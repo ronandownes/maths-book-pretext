@@ -56,9 +56,9 @@ def prepare_cover() -> None:
         raise SystemExit("A supported bold serif font is required for the cover.")
 
     lines = (
-        ("Junior Cycle · Leaving Certificate", 551),
-        ("LCA · TY · L2LP", 605),
-        ("Individualised Learning Units", 659),
+        ("Junior Cycle · Transition Year", 551),
+        ("Leaving Certificate · FL · OL · HL", 605),
+        ("LCA · L2LP", 659),
     )
     for wording, centre_y in lines:
         size = 43

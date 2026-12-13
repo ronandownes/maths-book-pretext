@@ -14,20 +14,13 @@ SOURCE = Path("source/main.ptx")
 ASSETS = Path("assets")
 
 PARTS = {
-    "part-jc-number": "number",
-    "part-jc-geometry": "geometry",
-    "part-jc-algebra": "algebra",
-    "part-jc-statistics": "statistics",
-    "part-lc-ol-statistics": "statistics",
-    "part-lc-ol-number": "number",
-    "part-lc-ol-algebra": "algebra",
-    "part-lc-ol-functions": "algebra",
-    "part-lc-ol-geometry": "geometry",
-    "part-lc-hl-statistics": "statistics",
-    "part-lc-hl-geometry": "geometry",
-    "part-lc-hl-number": "number",
-    "part-lc-hl-algebra": "algebra",
-    "part-lc-hl-functions": "algebra",
+    "part-jc": "number",
+    "part-ty": "assessment",
+    "part-fl": "geometry",
+    "part-ol": "statistics",
+    "part-hl": "algebra",
+    "part-lca": "geometry",
+    "part-l2lp": "statistics"
 }
 XML_ID = "{http://www.w3.org/XML/1998/namespace}id"
 
@@ -54,7 +47,7 @@ def main() -> None:
         raise RuntimeError("Expected chapter HTML files not built: " + ", ".join(missing))
     built_parts = {part.get(XML_ID) for part in doc.getroot().iter("part")}
     if built_parts != set(PARTS):
-        raise RuntimeError(f"Expected the active JC, LC OL and LC HL mathematical Parts, found: {sorted(built_parts)}")
+        raise RuntimeError(f"Expected the seven programme Parts, found: {sorted(built_parts)}")
     if len(chapters) < 10:
         raise RuntimeError(f"Unexpectedly few published teaching chapters: {len(chapters)}")
 

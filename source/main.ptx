@@ -5,7 +5,7 @@
   </docinfo>
   <book xml:id="mathematics-book">
     <title>Well Connected Maths</title>
-    <subtitle>Junior Cycle · Leaving Certificate · LCA · TY · L2LP · Individualised Learning Units</subtitle>
+    <subtitle>Junior Cycle · TY · Leaving Certificate (FL, OL, HL) · LCA · L2LP</subtitle>
     <frontmatter>
       <bibinfo>
         <author>
@@ -49,8 +49,8 @@
 
 
 
-    <part xml:id="part-jc-number">
-      <title>JC · Number</title>
+    <part xml:id="part-jc">
+      <title>JC</title>
       <xi:include href="./jc-looking-at-numbers.ptx" />
       <xi:include href="./jc-working-with-numbers.ptx" />
       <xi:include href="./jc-number-representation.ptx" />
@@ -67,16 +67,8 @@
       <xi:include href="./jc-number-graphs.ptx" />
       <xi:include href="./jc-number-sets.ptx" />
       <xi:include href="./jc-number-rich-investigations.ptx"/>
-    </part>
-
-<part xml:id="part-jc-geometry">
-      <title>JC · Geometry and Trigonometry</title>
       <xi:include href="./jc-geometry-reference-entry.ptx" />
       <xi:include href="./jc-trigonometry-ratios-triangles.ptx"/>
-    </part>
-
-<part xml:id="part-jc-algebra">
-      <title>JC · Algebra and Functions</title>
       <xi:include href="./jc-algebra-patterns.ptx" />
       <xi:include href="./jc-algebra-language.ptx" />
       <xi:include href="./jc-algebra-substitution.ptx" />
@@ -172,10 +164,6 @@
     <p>A strong investigation records not only an answer but also the reasoning, representations, difficulties and refinements that led to it.</p>
   </chapter>
       <xi:include href="./jc-second-year-practice.ptx" />
-    </part>
-
-<part xml:id="part-jc-statistics">
-      <title>JC · Statistics and Probability</title>
 <chapter xml:id="chapter-probability">
       <title>Sample Spaces</title>
       <introduction>
@@ -293,76 +281,71 @@
   </chapter>
     </part>
 
-    
+    <part xml:id="part-ty">
+      <title>TY</title>
+      <xi:include href="./ty-maths-introduction.ptx"/>
+      <xi:include href="./ty/maths-in-the-news.ptx"/>
+      <xi:include href="./ty/number-theory-projects.ptx"/>
+    </part>
 
-    
+    <part xml:id="part-fl">
+      <title>FL</title>
+      <chapter xml:id="fl-money">
+        <title>Foundation Level Maths — Shopping and change</title>
+        <p>You have €20. You buy three notebooks at €2.50 each and a pen for €1.20. How much change should you get?</p>
+        <p>Three notebooks cost <m>3 \times 2.50 = 7.50</m> euro. Add €1.20 for the pen. The total is €8.70.</p>
+        <p>Count up from €8.70 to €10, then to €20. Your change is €1.30 plus €10, which is €11.30.</p>
+        <p>Try it with four notebooks and one pen. Check that your total and your change add up to €20.</p>
+      </chapter>
+    </part>
 
-    
-
-    <part xml:id="part-lc-ol-statistics">
-      <title>LC OL · Statistics and Probability</title>
+    <part xml:id="part-ol">
+      <title>OL</title>
       <xi:include href="./lc-ol-statistics-counting.ptx"/>
-    </part>
-
-    
-
-    <part xml:id="part-lc-ol-geometry">
-      <title>LC OL · Geometry and Trigonometry</title>
       <xi:include href="./lc-ol-geometry-chapter.ptx"/>
-    </part>
-
-    <part xml:id="part-lc-ol-number">
-      <title>LC OL · Number</title>
       <xi:include href="./lc-ol-number-complex-numbers.ptx"/>
       <xi:include href="./lc-ol-number-sequences-series.ptx"/>
-    </part>
-
-    <part xml:id="part-lc-ol-algebra">
-      <title>LC OL · Algebra</title>
       <xi:include href="./lc-ol-algebra-fundamentals.ptx"/>
-    </part>
-
-    <part xml:id="part-lc-ol-functions">
-      <title>LC OL · Functions</title>
       <xi:include href="./lc-ol-functions-stationary-points.ptx"/>
     </part>
-    
 
-    <part xml:id="part-lc-hl-statistics">
-      <title>LC HL · Statistics and Probability</title>
+    <part xml:id="part-hl">
+      <title>HL</title>
       <chapter xml:id="lc-hl-statistics-introduction"><title>Extending Statistics and Probability</title>
         <p>Extend your work on probability and data to more advanced models and statistical inference.</p>
-        <p>Revise <xref ref="part-lc-ol-statistics"/> as needed. Higher Level teaching chapters for this strand are in development.</p>
+        <p>Revise <xref ref="lc-ol-counting"/> as needed. Higher Level teaching chapters for this strand are in development.</p>
       </chapter>
-    </part>
-
-    <part xml:id="part-lc-hl-geometry">
-      <title>LC HL · Geometry and Trigonometry</title>
       <chapter xml:id="lc-hl-geometry-introduction"><title>Extending Geometry and Trigonometry</title>
         <p>Build on Ordinary Level geometry and trigonometry with further proofs, relationships and applications.</p>
-        <p>Revise <xref ref="part-jc-geometry"/> as needed. Higher Level teaching chapters for this strand are in development.</p>
+        <p>Revise <xref ref="jc-geometry-reference-entry"/> as needed. Higher Level teaching chapters for this strand are in development.</p>
       </chapter>
-    </part>
-
-    <part xml:id="part-lc-hl-number">
-      <title>LC HL · Number</title>
       <chapter xml:id="lc-hl-number-introduction"><title>Extending Number</title>
         <p>Develop the Ordinary Level number topics further, including complex numbers, sequences and series.</p>
-        <p>Revise <xref ref="part-lc-ol-number"/> as needed. Higher Level teaching chapters for this strand are in development.</p>
+        <p>Revise <xref ref="chapter-complex"/> as needed. Higher Level teaching chapters for this strand are in development.</p>
       </chapter>
-    </part>
-
-    <part xml:id="part-lc-hl-algebra">
-      <title>LC HL · Algebra</title>
       <chapter xml:id="lc-hl-algebra-introduction"><title>Extending Algebra</title>
         <p>Extend algebraic reasoning, equations, inequalities and manipulation of expressions.</p>
-        <p>Revise <xref ref="part-lc-ol-algebra"/> as needed. Higher Level teaching chapters for this strand are in development.</p>
+        <p>Revise <xref ref="lc-ol-algebra-fundamentals"/> as needed. Higher Level teaching chapters for this strand are in development.</p>
+      </chapter>
+      <xi:include href="./lc-hl-functions-calculus.ptx"/>
+    </part>
+
+    <part xml:id="part-lca">
+      <title>LCA</title>
+      <chapter xml:id="lca-applications">
+        <title>Mathematical Applications</title>
+        <p>Choose an activity from the <url href="https://ronandownes.github.io/maths-book-pretext/lca-mathematical-applications.html">LCA modules and practice exercises</url>.</p>
       </chapter>
     </part>
 
-    <part xml:id="part-lc-hl-functions">
-      <title>LC HL · Functions</title>
-      <xi:include href="./lc-hl-functions-calculus.ptx"/>
+    <part xml:id="part-l2lp">
+      <title>L2LP</title>
+      <chapter xml:id="l2lp-money">
+        <title>Numeracy — Paying for a snack</title>
+        <p>Choose a snack. Its price is €2.</p>
+        <p>Use coins or pictures of coins. Show one way to pay exactly €2.</p>
+        <p>Can you pay the same amount using two coins? Show how you know.</p>
+      </chapter>
     </part>
 
     <backmatter>

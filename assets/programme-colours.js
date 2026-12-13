@@ -3,26 +3,14 @@
 (() => {
   "use strict";
   const partTargets = {
-    "part-jc-introduction.html":"assessment",
-    "part-jc-number.html":"number",
-    "part-jc-geometry.html":"geometry",
-    "part-jc-algebra.html":"algebra",
-    "part-jc-statistics.html":"statistics",
-    "part-jc-assessment.html":"assessment",
-    "part-transition-year.html":"assessment",
-    "part-lc-ol-introduction.html":"assessment",
-    "part-lc-ol-statistics.html":"statistics",
-    "part-lc-ol-geometry.html":"geometry",
-    "part-lc-ol-number.html":"number",
-    "part-lc-ol-algebra.html":"algebra",
-    "part-lc-ol-functions.html":"algebra",
-    "part-lc-hl-introduction.html":"assessment",
-    "part-lc-hl-statistics.html":"statistics",
-    "part-lc-hl-geometry.html":"geometry",
-    "part-lc-hl-number.html":"number",
-    "part-lc-hl-algebra.html":"algebra",
-    "part-lc-hl-functions.html":"algebra"
-  };
+    "part-jc.html": "number",
+    "part-ty.html": "assessment",
+    "part-fl.html": "geometry",
+    "part-ol.html": "statistics",
+    "part-hl.html": "algebra",
+    "part-lca.html": "geometry",
+    "part-l2lp.html": "statistics"
+};
   const chapterTargets = __MATHS_CHAPTERS__;
   const tocSelector = "nav, .toc, .ptx-toc, .toc-container, #toc, .toc-items, .toc-item-list, [role='navigation']";
   const rowSelector = ".toc-title-box, .toc-item-title, .tocitem-title, .tocitem-heading";

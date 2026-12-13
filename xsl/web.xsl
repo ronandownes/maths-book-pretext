@@ -19,14 +19,14 @@
     </script>
   </xsl:template>
 
-  <!-- The part summary emits its permalink immediately after the chapter links. -->
-  <xsl:template match="part[@xml:id='part-jc-statistics' or @xml:id='part-lc-ol-statistics' or @xml:id='part-lc-hl-statistics']" mode="permalink">
+  <!-- The chapter summary emits its permalink immediately after the chapter links. -->
+  <xsl:template match="chapter[@xml:id='chapter-probability' or @xml:id='lc-ol-counting' or @xml:id='lc-hl-statistics-introduction']" mode="permalink">
     <div id="local-rainfall" class="rainfall-activity">
       <xsl:choose>
-        <xsl:when test="@xml:id='part-lc-ol-statistics'">
+        <xsl:when test="@xml:id='lc-ol-counting'">
           <p>Choose six months at one station. Calculate the range and the mean monthly rainfall. Check your mean against the chart.</p>
         </xsl:when>
-        <xsl:when test="@xml:id='part-lc-hl-statistics'">
+        <xsl:when test="@xml:id='lc-hl-statistics-introduction'">
           <p>Compare December to February at the same station for three winters. How much does the total vary? What further evidence would you need before drawing a conclusion about the local climate?</p>
         </xsl:when>
       </xsl:choose>

@@ -215,7 +215,7 @@ jobs:
           PY
       - name: Verify curriculum source and published back matter
         run: python scripts/validate_curriculum.py --rendered
-      - name: Verify active JC, LC Ordinary and Higher Level Parts
+      - name: Verify programme Parts
         run: |
           set -euo pipefail
           python - <<'PY'
@@ -223,7 +223,7 @@ jobs:
           from lxml import etree
           xmlid="{http://www.w3.org/XML/1998/namespace}id"
           doc=etree.parse("source/main.ptx")
-          expected=["part-jc-number","part-jc-geometry","part-jc-algebra","part-jc-statistics","part-lc-ol-statistics","part-lc-ol-geometry","part-lc-ol-number","part-lc-ol-algebra","part-lc-ol-functions","part-lc-hl-statistics","part-lc-hl-geometry","part-lc-hl-number","part-lc-hl-algebra","part-lc-hl-functions"]
+          expected=["part-jc", "part-ty", "part-fl", "part-ol", "part-hl", "part-lca", "part-l2lp"]
           parts=[p.get(xmlid) for p in doc.findall(".//part")]
           if parts!=expected: raise SystemExit("Wrong Part order: "+str(parts))
           doc.xinclude()
@@ -247,7 +247,7 @@ jobs:
           for x in all_parts:
               if 'data-maths-programme="colour"' not in (site/x).read_text(encoding="utf-8"):
                   raise SystemExit("Missing colour design on "+x)
-          print("Verified the 13 active mathematical Parts and required reference pages.")
+          print("Verified the seven programme Parts and required reference pages.")
           PY
       - name: Enable one-click mathematical glossary popups
         run: |
@@ -313,7 +313,10 @@ jobs:
       - name: Build print PDF
         run: python scripts/build_print_pdf.py
       - name: Stage the home page, web book and PDF
-        run: pretext deploy --stage-only
+        run: |
+          pretext deploy --stage-only
+          cp lca-mathematical-applications.html output/stage/
+          python scripts/legacy_links.py
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
