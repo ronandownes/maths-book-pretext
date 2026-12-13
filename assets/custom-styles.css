@@ -414,3 +414,34 @@
     display: none;
   }
 }
+
+/* Only the snack shop uses the whole reading area. Keep the questions below it. */
+@media screen {
+  .ptx-page > .ptx-main > .ptx-content:has(> #l2lp-money) {
+    max-width: 1156px;
+    margin-inline: auto;
+  }
+  #l2lp-money > .para { max-width: 42em; }
+  #l2lp-money .interactive-iframe-container:has(#l2lp-snack-shop) {
+    overflow: visible;
+  }
+  #l2lp-money .interactive-iframe-container:has(#l2lp-snack-shop) + .interactive-iframe-container__opener {
+    display: none;
+  }
+  /* A viewport-sized frame for browsers without the native Fullscreen API. */
+  html:has(#l2lp-snack-shop.snack-expanded) { overflow: hidden; }
+  .ptx-main:has(#l2lp-snack-shop.snack-expanded) { container-type: normal; z-index: 9999; }
+  #l2lp-snack-shop.snack-expanded {
+    position: fixed;
+    inset: 0;
+    height: 100%;
+    height: 100dvh;
+    max-width: none;
+    z-index: 9999;
+    background: white;
+  }
+}
+@media print {
+  #l2lp-money .interactive-iframe-container,
+  #l2lp-money .interactive-iframe-container__opener { display: none; }
+}

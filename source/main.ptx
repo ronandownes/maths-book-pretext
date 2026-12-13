@@ -342,10 +342,15 @@
       <title>L2LP</title>
       <chapter xml:id="l2lp-money">
         <title>Numeracy — Paying for a snack</title>
+        <interactive xml:id="l2lp-snack-shop" iframe="https://ronandownes.github.io/apps/number/paying-for-a-snack/?embed=1"
+                     width="100%" aspect="3:2" resize-behavior="responsive">
+          <shortdescription>Pay for a snack with coins or a €5 or €10 note. Count out your change and check it.</shortdescription>
+        </interactive>
         <p>Choose a snack. Its price is €2.</p>
         <p>Use coins or pictures of coins. Show one way to pay exactly €2.</p>
         <p>Can you pay the same amount using two coins? Show how you know.</p>
-        <p><url href="https://ronandownes.github.io/apps/number/paying-for-a-snack/">Open the Paying for a snack app</url>. Pay the exact price from your purse. Then pay with a €5 or €10 note. Count out your change and check it.</p>
+        <p><url href="https://ronandownes.github.io/apps/number/paying-for-a-snack/">Open the app in a separate tab</url>.</p>
+        <p>Pay the exact price from your purse. Then pay with a €5 or €10 note. Count out your change and check it.</p>
       </chapter>
     </part>
 

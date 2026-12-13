@@ -2,6 +2,33 @@
 <xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
   <xsl:import href="core/pretext-html.xsl"/>
 
+  <!-- Keep the pupil's current payment in the same frame when expanding it. -->
+  <xsl:template match="interactive[@xml:id='l2lp-snack-shop']" mode="iframe-interactive">
+    <iframe id="l2lp-snack-shop" src="{@iframe}" width="100%" height="760"
+            title="{shortdescription}" allow="fullscreen" allowfullscreen="allowfullscreen"
+            style="border:0;display:block;width:100%"></iframe>
+    <script>
+      (() => {
+        const frame = document.currentScript.previousElementSibling;
+        const origin = new URL(frame.src).origin;
+        window.addEventListener("message", event => {
+          if (event.source !== frame.contentWindow || event.origin !== origin) return;
+          const data = event.data;
+          if (data?.type === "wcm-snack-height" &amp;&amp; Number.isFinite(data.height)) {
+            frame.height = String(Math.ceil(Math.min(5000, Math.max(300, data.height))));
+          }
+          if (data?.type === "wcm-snack-expand") {
+            frame.classList.toggle("snack-expanded", data.expand === true);
+          }
+        });
+        frame.addEventListener("load", () => {
+          frame.classList.remove("snack-expanded");
+          frame.contentWindow.postMessage({type: "wcm-snack-measure"}, origin);
+        });
+      })();
+    </script>
+  </xsl:template>
+
   <!-- The counting app reports its content height as pupils change modes and open controls. -->
   <xsl:template match="interactive[@xml:id='looking-counting-app']" mode="iframe-interactive">
     <xsl:apply-imports/>
