@@ -2,16 +2,83 @@
 """Prepare the Well Connected Maths cover and SVG artwork for PDF output."""
 
 from pathlib import Path
+import shutil
 
 import pymupdf
 from lxml import etree
-from PIL import Image
+from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "source" / "main.ptx"
 ASSETS = ROOT / "assets"
 COVER = ASSETS / "well-connected-maths-cover.webp"
 COVER_PDF = ASSETS / "well-connected-maths-cover.pdf"
+COVER_WEB = ASSETS / "well-connected-maths-cover-current.webp"
+
+
+def prepare_cover() -> None:
+    """Typeset the programme list using the original title and artwork.
+
+    The original illustration is retained as a source asset. Both published
+    editions receive the same newly composed cover, without the old slogan.
+    """
+    with Image.open(COVER) as original:
+        original = original.convert("RGB")
+    if original.size != (1024, 1536):
+        raise SystemExit("Unexpected source cover dimensions; review the cover layout.")
+
+    # Keep the existing title, logo, illustrations and author unchanged.
+    # Compose the new editable text band between the title and artwork.
+    top, bottom = 520, 690
+    composed = Image.new("RGB", original.size, original.getpixel((16, top)))
+    composed.paste(original.crop((0, 0, 1024, top)), (0, 0))
+    composed.paste(original.crop((0, bottom, 1024, 1536)), (0, bottom))
+    draw = ImageDraw.Draw(composed)
+    for y in range(top, bottom):
+        left = original.getpixel((12, y))
+        right = original.getpixel((1012, y))
+        fill = tuple((a + b) // 2 for a, b in zip(left, right))
+        draw.line((0, y, 1023, y), fill=fill)
+
+    font_names = (
+        "DejaVuSerif-Bold.ttf",
+        "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf",
+        "C:/Windows/Fonts/georgiab.ttf",
+        "C:/Windows/Fonts/timesbd.ttf",
+    )
+
+    def load_font(size: int):
+        for name in font_names:
+            try:
+                return ImageFont.truetype(name, size)
+            except OSError:
+                continue
+        raise SystemExit("A supported bold serif font is required for the cover.")
+
+    lines = (
+        ("Junior Cycle · Leaving Certificate", 551),
+        ("LCA · TY · L2LP", 605),
+        ("Individualised Learning Units", 659),
+    )
+    for wording, centre_y in lines:
+        size = 43
+        font = load_font(size)
+        while draw.textlength(wording, font=font) > 940 and size > 30:
+            size -= 1
+            font = load_font(size)
+        if draw.textlength(wording, font=font) > 940:
+            raise SystemExit("Cover programme label does not fit.")
+        draw.text((512, centre_y), wording, font=font, fill=(8, 46, 80), anchor="mm")
+
+    composed.save(COVER_WEB, "WEBP", quality=96, method=6)
+    composed.save(COVER_PDF, "PDF", resolution=300.0)
+
+    # CI builds the web edition before preparing the print assets.
+    web_output = ROOT / "output" / "web"
+    if web_output.is_dir():
+        external = web_output / "external"
+        external.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(COVER_WEB, external / COVER_WEB.name)
 
 
 def main() -> None:
@@ -60,8 +127,7 @@ def main() -> None:
 
     if not COVER.is_file():
         raise SystemExit(f"Cover image is missing: {COVER.relative_to(ROOT)}")
-    with Image.open(COVER) as image:
-        image.convert("RGB").save(COVER_PDF, "PDF", resolution=300.0)
+    prepare_cover()
     if COVER_PDF.stat().st_size < 10_000:
         raise SystemExit("The prepared PDF cover is unexpectedly small.")
 
