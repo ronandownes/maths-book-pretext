@@ -23,6 +23,22 @@
         <p>Welcome to Well Connected Maths.</p>
         <p>This book and its online resources are here to help you learn maths, enjoy learning it and make progress.</p>
         <p>Start here for <xref ref="jc-second-year-practice" text="title"/>.</p>
+        <paragraphs xml:id="preface-individual-progression">
+          <title>Your own learning path</title>
+          <p>Progression is based on readiness, understanding and mastery rather than age or school year. You have the freedom to revisit earlier mathematics, practise what you need, or move on when you are ready. The curriculum guides learning; it need not limit how far you can progress.</p>
+        </paragraphs>
+        <paragraphs xml:id="preface-digital-learning">
+          <title>Why digital learning?</title>
+          <p>Digital tools allow you to explore mathematical relationships, change values, make predictions, test ideas and see the results. Interactive activities help you investigate mathematics independently, at your own pace, rather than simply read about it.</p>
+        </paragraphs>
+        <paragraphs xml:id="preface-formative-assessment">
+          <title>Why formative assessment?</title>
+          <p>Checking your understanding as you learn helps you recognise what you can do and what you still need to practise. Use feedback to revisit difficulties, correct misconceptions and decide when you are ready to move on. The purpose is to improve learning, not simply to record a mark.</p>
+        </paragraphs>
+        <paragraphs xml:id="preface-spatial-organisers">
+          <title>Visual and spatial organisers</title>
+          <p>Tools such as the rainbow, frame, chicane, margin and helper triangle help you organise your mathematical working and get started on a task. You can often draw the organiser before you know how to complete the calculation. These visual structures make relationships and steps more visible. As your understanding develops, you can choose which supports you need and work increasingly independently.</p>
+        </paragraphs>
         <p xml:id="preface-values-heading"><em>What matters to us</em></p>
         <p xml:id="preface-values"><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-care" visual="Care"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-respect" visual="Respect"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-community" visual="Community"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-equality-of-opportunity" visual="A fair chance for everyone"/></p>
         <p xml:id="preface-principles-heading"><em>How learning works: choose a topic and explore it.</em></p>
