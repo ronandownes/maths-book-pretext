@@ -344,10 +344,10 @@
         <p><url href="https://ronandownes.github.io/lcamaths/#core">LCA learning outcomes</url> · <url href="https://ronandownes.github.io/maths-book-pretext/lca-mathematical-applications.html">Modules and practice exercises</url></p>
         <paragraphs xml:id="lca-cubes">
           <title>How many LEGO cubes are in this block?</title>
+          <p>Make a guess first. How will you count the cubes you can't see?</p>
           <image source="lca/solid-block.svg" width="46%">
             <shortdescription>A solid block of equal cubes, four across, three deep and three high. Each layer has the same number of cubes.</shortdescription>
           </image>
-          <p>Make a guess first. How will you count the cubes you can't see?</p>
           <p>Ask a partner to build the block using equal-sized cubes with no gaps. Lift off the top layer. How many cubes are in one row? How many rows make up the layer?</p>
           <p>Put the layer back. How many layers are there? Explain how you can find the total without counting every cube. Take the block apart to check.</p>
           <exercise xml:id="lca-packing">
