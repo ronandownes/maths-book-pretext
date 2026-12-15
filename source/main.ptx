@@ -23,6 +23,13 @@
         <p>Welcome to Well Connected Maths.</p>
         <p>This book and its online resources are here to help you learn maths, enjoy learning it and make progress.</p>
         <p>Start here for <xref ref="jc-second-year-practice" text="title"/>.</p>
+        <paragraphs xml:id="preface-lca">
+          <title>What will you do in LCA maths?</title>
+          <p>In <xref ref="lca-applications" text="title"/>, you'll apply maths to everyday situations through practical, hands-on tasks.</p>
+          <p>How many LEGO cubes are in a solid block? How can you count the ones you can't see? You'll take the block apart, layer by layer, and use the same idea to work out how many boxes will fit in a crate.</p>
+          <p>You'll measure a classroom wall to decide how much paint to buy. You'll also check a sample payslip against a timesheet to see if you've been paid for every hour you worked.</p>
+          <p><url href="https://ronandownes.github.io/lcamaths/#core">LCA learning outcomes</url></p>
+        </paragraphs>
         <paragraphs xml:id="preface-individual-progression">
           <title>Your own learning path</title>
           <p>Progression is based on readiness, understanding and mastery rather than age or school year. You have the freedom to revisit earlier mathematics, practise what you need, or move on when you are ready. The curriculum guides learning; it need not limit how far you can progress.</p>
@@ -334,7 +341,48 @@
       <title>LCA</title>
       <chapter xml:id="lca-applications">
         <title>Mathematical Applications</title>
-        <p>Choose an activity from the <url href="https://ronandownes.github.io/maths-book-pretext/lca-mathematical-applications.html">LCA modules and practice exercises</url>.</p>
+        <p><url href="https://ronandownes.github.io/lcamaths/#core">LCA learning outcomes</url> · <url href="https://ronandownes.github.io/maths-book-pretext/lca-mathematical-applications.html">Modules and practice exercises</url></p>
+        <paragraphs xml:id="lca-cubes">
+          <title>How many LEGO cubes are in this block?</title>
+          <image source="lca/solid-block.svg" width="46%">
+            <shortdescription>A solid block of equal cubes, four across, three deep and three high. Each layer has the same number of cubes.</shortdescription>
+          </image>
+          <p>Make a guess first. How will you count the cubes you can't see?</p>
+          <p>Ask a partner to build the block using equal-sized cubes with no gaps. Lift off the top layer. How many cubes are in one row? How many rows make up the layer?</p>
+          <p>Put the layer back. How many layers are there? Explain how you can find the total without counting every cube. Take the block apart to check.</p>
+          <exercise xml:id="lca-packing">
+            <statement>
+              <p>A shop packs small boxes in a crate. Four boxes fit along the front and three rows fill the base. The lid closes over two layers. Will an order of <m>30</m> boxes fit? Use your model to show the shopkeeper.</p>
+            </statement>
+            <solution>
+              <p>Each layer holds <m>4 \times 3 = 12</m> boxes. Two layers hold <m>2 \times 12 = 24</m>, so <m>6</m> boxes won't fit.</p>
+              <p>The original block has three layers of <m>12</m> cubes. That gives <m>36</m> cubes, including the hidden ones. The block is a <term>cuboid</term>. Take the edge of one small cube as your unit of length. The volume of the block is <m>36</m> cubic units.</p>
+              <p>For any cuboid, <m>\text{volume} = \text{length} \times \text{width} \times \text{height}</m>. Length times width gives the area of the base. Here, each layer is one unit high, so the height tells you how many layers to count.</p>
+            </solution>
+          </exercise>
+        </paragraphs>
+        <paragraphs xml:id="lca-paint">
+          <title>How much paint should we buy?</title>
+          <p>Measure a classroom wall and the door in it. Sketch both and label the measurements. We want two coats of paint on the wall and none on the door.</p>
+          <p>Check the coverage on a paint tin and the prices of two tin sizes. Which combination of tins will cover the wall for the least money? Show your partner how you checked.</p>
+          <exercise xml:id="lca-paint-check">
+            <statement>
+              <p>Try these figures. The wall is <m>4</m> m wide and <m>2.5</m> m high. The door is <m>1</m> m wide and <m>2</m> m high. A litre covers <m>10</m> square metres per coat. A one-litre tin costs €14 and a two-and-a-half-litre tin costs €30. Which would you buy?</p>
+            </statement>
+            <solution>
+              <p>Take the door area away from the wall area. That leaves <m>4 \times 2.5 - 1 \times 2 = 8</m> square metres. Two coats need <m>16 \div 10 = 1.6</m> litres.</p>
+              <p>Two small tins cost €28. The large tin costs less per litre, but the two small tins save €2 on this job.</p>
+            </solution>
+          </exercise>
+        </paragraphs>
+        <paragraphs xml:id="lca-payslip">
+          <title>Does the payslip match the timesheet?</title>
+          <p>Your timesheet shows a shift from 09:00 to 17:00 with a 30-minute unpaid break. Your sample payslip shows seven hours at €16 per hour. Mark the break on a timeline. Is the gross pay correct?</p>
+          <exercise xml:id="lca-pay-check">
+            <statement><p>Explain what you would say to the person who prepared the payslip. How much should you receive before deductions?</p></statement>
+            <solution><p>Eight hours less half an hour gives <m>7.5</m> paid hours. You earned <m>7.5 \times 16 = 120</m> euro. The payslip shows €112, so you're owed €8 for the missing half hour.</p></solution>
+          </exercise>
+        </paragraphs>
       </chapter>
     </part>
 

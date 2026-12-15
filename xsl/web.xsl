@@ -2,6 +2,14 @@
 <xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
   <xsl:import href="core/pretext-html.xsl"/>
 
+  <!-- Show the same student introduction above the chapter link on the LCA Part page. -->
+  <xsl:template match="part[@xml:id='part-lca']" mode="author-byline">
+    <xsl:apply-imports/>
+    <xsl:apply-templates select="ancestor::book/frontmatter/preface/paragraphs[@xml:id='preface-lca']">
+      <xsl:with-param name="heading-level" select="$chunk-heading-level + 1"/>
+    </xsl:apply-templates>
+  </xsl:template>
+
   <!-- Keep the pupil's current payment in the same frame when expanding it. -->
   <xsl:template match="interactive[@xml:id='l2lp-snack-shop']" mode="iframe-interactive">
     <iframe id="l2lp-snack-shop" src="{@iframe}" width="100%" height="760"

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="374" height="340" viewBox="0 0 374 340" role="img" aria-labelledby="name description">
+  <title id="name">A solid block of interlocking cubes</title>
+  <desc id="description">Four cubes across, three deep and three high. The grid lines mark the edges of the individual cubes.</desc>
+  <g stroke="#183d51" stroke-linejoin="round" stroke-linecap="round">
+    <g stroke-width="3.2">
+      <path fill="#f3f8fa" d="M12 78 162 12 362 100 212 166 Z"/>
+      <path fill="#c6dfe7" d="M12 78 212 166 212 328 12 240 Z"/>
+      <path fill="#8eb8c9" d="M212 166 362 100 362 262 212 328 Z"/>
+    </g>
+    <g fill="none" stroke-width="2">
+      <!-- Four columns, three rows, three layers. -->
+      <path d="M62 100 212 34 M112 122 262 56 M162 144 312 78 M62 56 262 144 M112 34 312 122"/>
+      <path d="M62 100v162 M112 122v162 M162 144v162 M262 144v162 M312 122v162"/>
+      <path d="M12 132 212 220 362 154 M12 186 212 274 362 208"/>
+    </g>
+  </g>
+</svg>
