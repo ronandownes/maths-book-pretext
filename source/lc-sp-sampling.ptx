@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="lc-sp-sampling">
+  <title>How much can samples vary?</title>
+  <p><em>Can a fair sample miss the correct answer every time?</em> In our fictional school, 24 of the 60 pupils walk. Choose 12 at random. Could exactly <m>40\%</m> of them walk?</p>
+  <p><em>1.4, 1.5 and 1.7</em> I can distinguish a sample proportion from a population proportion and explain why estimates vary.</p>
+  <example xml:id="lc-sp-school">
+    <title>The missing 40 per cent</title>
+    <statement><p>In our first sample, five of the twelve walked. Is the difference from the whole school evidence of a faulty method?</p></statement>
+    <solution>
+      <p>For the population, the proportion is <m>p=24/60=0.4</m>. For our sample, the estimate is <m>\hat p=5/12\approx0.417</m>.</p>
+      <p>For a perfect match we would need <m>0.4\times12=4.8</m> walkers. We can select four walkers or five, but never 4.8. Even with a fair draw, every sample of 12 misses the population proportion.</p>
+      <p>Changing just one non-walker to a walker changes the estimate by <m>1/12</m>, about 8.3 percentage points. In a group of 30 the step is only <m>1/30</m>, about 3.3 percentage points.</p>
+    </solution>
+  </example>
+  <p><url href="https://ronandownes.github.io/apps/statistics-probability/#sampling">Open How much can samples vary?</url> Draw once. The register contains each pupil once. Nobody can appear twice in the same sample. Each new draw starts with the full register.</p>
+  <p>Predict which plot will have the greater spread. Add 100 draws. The height of each bar counts <em>samples</em>, not pupils. Find one bar and describe in words exactly what it counts. Repeat and compare.</p>
+  <p>Different random samples give different estimates. We call this <term>sampling variability</term>. With the same method, the estimates from 30 pupils usually cluster more closely around <m>40\%</m>. A single larger sample can still miss by more.</p>
+  <exercise xml:id="lc-sp-sampling-try">
+    <title>Try it yourself</title>
+    <statement><p>Compare five walkers out of 12 with ten walkers out of 30. Which estimate is closer to <m>40\%</m>? Give both distances in percentage points.</p></statement>
+    <answer><p>The first estimate is about <m>41.7\%</m>, or 1.7 points above. The second is about <m>33.3\%</m>, or 6.7 points below. The smaller sample happens to be closer.</p></answer>
+  </exercise>
+  <exercise xml:id="lc-sp-sampling-further">
+    <title>Go further</title>
+    <statement><p>Two pupils propose a survey of the whole school. One would choose 12 names at random from the full register. The other would ask the first 30 people through the gate. Which method would you defend?</p></statement>
+    <answer><p>The random draw gives each group of 12 the same chance. The gate survey can miss pupils who arrive later, for example on a particular bus. A bigger sample cannot fix that selection bias.</p></answer>
+  </exercise>
+  <exercise xml:id="lc-sp-sampling-exit">
+    <title>Before you finish</title>
+    <statement><p>Count all 60 pupils on the register. What happens to sampling variability? Can you now say what percentage walk on a wet day next month?</p></statement>
+    <answer><p>A complete count is a census. For this fixed population it gives the same answer every time. Travel choices might change with the weather, so we need evidence from other days.</p></answer>
+  </exercise>
+  <paragraphs xml:id="lc-sp-sampling-hl">
+    <title>Higher Level · Who chooses the pupils?</title>
+    <p>There are five classes of 12. Draw two names at random from each class. Each class is a <term>stratum</term>. This is stratified random sampling.</p>
+    <p>Choose one whole class at random and include everybody in it. The class is the <term>cluster</term>. What if that class has a different start time?</p>
+    <p>Ask volunteers at the gate until two from each class have answered. Each class has a <term>quota</term> of two. Meeting that target tells you nothing about whether volunteers resemble the pupils you missed.</p>
+    <p>Two plans give exactly ten responses. Describe the difference in how those pupils were chosen, then check the three methods in the app.</p>
+  </paragraphs>
+</section>

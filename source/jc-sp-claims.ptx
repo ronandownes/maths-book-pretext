@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="jc-sp-claims">
+  <title>Question a claim</title>
+  <p><em>“Most pupils walk to school.”</em> Five walked, four came by bus, two by car and one by bicycle. Would you let that headline go to print?</p>
+  <p><em>SP.3g–h</em> I can check a claim against the data, say who the evidence describes and rewrite the claim accurately.</p>
+  <example xml:id="jc-sp-news">
+    <title>One word changes the story</title>
+    <statement><p>The school paper wants a short headline about our 12 journeys. How much can we say?</p></statement>
+    <solution>
+      <p>Walking had the highest frequency. That makes it the <term>mode</term>. A <term>majority</term> would mean more than half. Cover the five walkers with your hand. Seven pupils remain. More pupils travelled another way than walked.</p>
+      <p>The writer also left out the words <em>in our sample</em>. The other 48 pupils in the school could have answered differently.</p>
+      <p>Try this headline. “Walking was the most common way to travel among the 12 pupils we asked.” Underneath, give the evidence. “Five walked and four came by bus.”</p>
+    </solution>
+  </example>
+  <p><url href="https://ronandownes.github.io/apps/statistics-probability/#claims">Open Question a claim</url>. Compare the two bars. Which looks three times as tall? Change the start of the scale to zero. Say what changed and what stayed the same.</p>
+  <p>The first scale starts at <m>3.5</m>. The visible heights are <m>5-3.5=1.5</m> and <m>4-3.5=0.5</m>. The longer bar looks three times as tall. The actual counts are 5 and 4. Start both bars at zero so their lengths show the counts fairly.</p>
+  <exercise xml:id="jc-sp-claims-try">
+    <title>Try it yourself</title>
+    <statement><p>“A quarter of our sample travelled by car.” Check the fraction. Rewrite the sentence and ask a partner to check your denominator.</p></statement>
+    <answer><p>Two of the twelve travelled by car. The fraction is <m>\frac{2}{12}=\frac16</m>. A quarter of 12 would be three. The denominator counts everyone in the sample.</p></answer>
+  </exercise>
+  <exercise xml:id="jc-sp-claims-further">
+    <title>Go further</title>
+    <statement><p>The mean journey was 15 minutes. A pupil concludes that at least one journey must have taken exactly 15 minutes. Can you find two journey times that show why the reasoning fails?</p></statement>
+    <answer><p>Try 10 and 20 minutes. Their mean is 15 minutes and neither journey lasted 15 minutes. Our original list does contain 15, but we needed the list to check.</p></answer>
+  </exercise>
+  <exercise xml:id="jc-sp-claims-exit">
+    <title>Before you finish</title>
+    <statement><p>Imagine the same 12 answers came only from pupils who arrived before 8.15. What would you change about the headline? How could you improve the investigation?</p></statement>
+    <answer><p>Say that walking was the most common way to travel among the 12 early arrivals we asked. A later bus might bring many more pupils. Draw a random sample from the full register and ask the same question about the same day.</p></answer>
+  </exercise>
+  <p>In <xref ref="lc-sp-sampling" text="title"/>, take another sample from the same school. How much might the result change?</p>
+</section>

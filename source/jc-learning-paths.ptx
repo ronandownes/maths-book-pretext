@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="jc-learning-paths">
+  <title>Choose your starting point</title>
+  <p>Stages 1, 2 and 3 roughly follow first, second and third year. Choose a starting point for each topic. You might be ready for Algebra 3 and still want to revisit Geometry 1.</p>
+  <p>Try a question before opening the links. If you can explain your answer, move on. If you get stuck, try the example or the app, then come back to the question.</p>
+  <paragraphs xml:id="paths-number">
+    <title>Number</title>
+    <p xml:id="paths-number-1"><em>Number 1 · Counting and operations</em> How can you count 24 dots in two different ways? Try <url href="https://ronandownes.github.io/apps/apps/number/number-investigations/">Number investigations</url>. Connect <xref ref="jc-looking-at-numbers" text="custom">the groups you see</xref> to <xref ref="jc-working-with-numbers" text="custom">the calculations you write</xref>.</p>
+    <p xml:id="paths-number-2"><em>Number 2 · Factors and fractions</em> Why do <m>\frac68</m> and <m>\frac34</m> cover the same length? Use <url href="https://ronandownes.github.io/apps/number/fraction-strips/">Fraction strips</url>, then use <xref ref="chapter-factors-multiples-primes" text="custom">common factors</xref> to explain the <xref ref="chapter-fractions" text="custom">equivalent fractions</xref>.</p>
+    <p xml:id="paths-number-3"><em>Number 3 · Powers and proportion</em> Double the side of a square. How many times as large is its area? Explore squares in <url href="https://ronandownes.github.io/apps/number/number-studies/">Number Studies</url>. Use <xref ref="chapter-index-laws" text="custom">powers</xref> to explain the <xref ref="chapter-ratio-proportion" text="custom">ratio of the areas</xref>.</p>
+  </paragraphs>
+  <paragraphs xml:id="paths-algebra">
+    <title>Algebra</title>
+    <p xml:id="paths-algebra-1"><em>Algebra 1 · Patterns and expressions</em> A pattern starts with five dots and gains three at each step. Write a <xref ref="chapter-algebra-patterns" text="custom">rule for step <m>n</m></xref>, starting at step 1. <xref ref="chapter-algebra-simplifying" text="custom">Simplify it</xref>, then try <url href="https://ronandownes.github.io/apps/apps/sequence-challenges/">Sequence challenges</url>.</p>
+    <p xml:id="paths-algebra-2"><em>Algebra 2 · Equations and brackets</em> Solve <m>2(x+3)=14</m>. Can you start by dividing both sides by two? Try <xref ref="chapter-expanding" text="custom">expanding the brackets</xref> first instead. Revisit <xref ref="algebra-linear-one-step-unit" text="custom">one-step equations</xref> or practise in <url href="https://ronandownes.github.io/apps/algebra/equation-gestures/">Linear equations</url>.</p>
+    <p xml:id="paths-algebra-3"><em>Algebra 3 · Factors and formulae</em> Can you <xref ref="chapter-algebra-factorisation" text="custom">factorise</xref> <m>2\ell+2w</m>? Use that step to <xref ref="chapter-algebra-changing-subject" text="custom">make <m>w</m> the subject</xref> of the perimeter formula <m>P=2\ell+2w</m>. Try the <url href="https://ronandownes.github.io/apps/algebra/factorising/#factor-lab">HCF and factorising lab</url>.</p>
+  </paragraphs>
+  <paragraphs xml:id="paths-geometry">
+    <title>Geometry</title>
+    <p xml:id="paths-geometry-1"><em>Geometry 1 · Points, lines and angles</em> Draw two lines crossing at a point. If one angle is <m>65^\circ</m>, what are the other three? Check the <xref ref="jc-geometry-reference-start" text="custom">geometry terms</xref> and try <url href="https://ronandownes.github.io/apps/apps/geometry/exploring-angles/">Exploring angles</url>.</p>
+    <p xml:id="paths-geometry-2"><em>Geometry 2 · Triangles and Pythagoras</em> A right-angled triangle has sides of 3 cm and 4 cm meeting at the right angle. Find the third side using <url href="https://ronandownes.github.io/apps/apps/pythagoras/">Pythagoras</url>. If you turn the triangle around, how can you tell the two drawings are <xref ref="geometry-app-b-congruent-triangles" text="custom">congruent</xref>?</p>
+    <p xml:id="paths-geometry-3"><em>Geometry 3 · Trigonometric ratios</em> Mark one acute angle in a <xref ref="trig-intro" text="custom">right-angled triangle</xref>. Which two side names swap when you mark the other acute angle? Try <url href="https://ronandownes.github.io/apps/apps/trigonometry/ratio-match/">SOHCAHTOA ratio match</url>.</p>
+  </paragraphs>
+  <paragraphs xml:id="paths-statistics-probability">
+    <title>Statistics and Probability</title>
+    <p xml:id="paths-statistics-probability-1"><em>Statistics and Probability 1 · Outcomes and chance</em> Toss a coin and spin a spinner marked 1, 2 and 3. <xref ref="jc-sp-spaces" text="title"/>. Which outcomes count for heads <em>or</em> a 3? Try <xref ref="jc-sp-chance" text="title"/> and check in the <url href="https://ronandownes.github.io/apps/statistics-probability/#chance">probability app</url>.</p>
+    <p xml:id="paths-statistics-probability-2"><em>Statistics and Probability 2 · Collecting and displaying data</em> Who gets left out if you survey only bus users? <xref ref="jc-sp-survey" text="title"/>, then <xref ref="jc-sp-displays" text="custom">choose a display</xref> for the <url href="https://ronandownes.github.io/apps/statistics-probability/#displays">12 journeys to school</url>.</p>
+    <p xml:id="paths-statistics-probability-3"><em>Statistics and Probability 3 · Summaries and claims</em> Five of the 12 pupils walked. Is that a majority? <xref ref="jc-sp-summary" text="title"/>, then <xref ref="jc-sp-claims" text="custom">question a claim</xref> using the <url href="https://ronandownes.github.io/apps/statistics-probability/#claims">travel data</url>.</p>
+  </paragraphs>
+</chapter>

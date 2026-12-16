@@ -10,6 +10,7 @@ strand and topic. Existing TY chapter files remain under `source/ty/`.
 | `jc-geometry-` | Junior Cycle Geometry learning outcomes |
 | `jc-trigonometry-` | Junior Cycle Trigonometry |
 | `jc-statistics-` | Junior Cycle Statistics and Probability learning outcomes |
+| `jc-sp-`, `lc-sp-` | Linked Statistics and Probability lessons. See [the writing and review guide](LESSON_WRITING.md). |
 | `lc-ol-number-` | Leaving Certificate Ordinary Level Number |
 | `lc-ol-algebra-`, `lc-ol-functions-`, `lc-ol-geometry-`, `lc-ol-statistics-` | Other LC Ordinary Level strands |
 | `shared-` | Shared reference material and teaching source not assigned to a course |

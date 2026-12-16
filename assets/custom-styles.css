@@ -445,3 +445,30 @@
   #l2lp-money .interactive-iframe-container,
   #l2lp-money .interactive-iframe-container__opener { display: none; }
 }
+
+/* Separate extension tasks without changing the weight of the lesson text. */
+:is(#jc-sp-summary-hl,#jc-sp-displays-hl,#lc-sp-sampling-hl) {
+  border-top: 1px solid color-mix(in srgb, currentColor 32%, transparent);
+  padding-top: 1rem;
+  margin-top: 2rem;
+}
+:is(#jc-sp-summary-hl,#jc-sp-displays-hl,#lc-sp-sampling-hl) > .heading {
+  font: 600 1rem/1.45 system-ui, sans-serif;
+}
+:is([id^="jc-sp-"], #lc-sp-sampling) a[href*="/apps/statistics-probability/"] {
+  display: inline-block;
+  padding: .32em .7em;
+  border: 1px solid currentColor;
+  border-radius: .35em;
+  margin: .2em 0;
+  font: 600 .95em/1.45 system-ui, sans-serif;
+  text-decoration: none;
+}
+:is([id^="jc-sp-"], #lc-sp-sampling) a[href*="/apps/statistics-probability/"]:hover {
+  text-decoration: underline;
+}
+#jc-learning-paths .para[id^="paths-"] > em:first-child {
+  display:block;
+  font: 600 1rem/1.4 system-ui, sans-serif;
+  margin: 1.25em 0 .25em;
+}

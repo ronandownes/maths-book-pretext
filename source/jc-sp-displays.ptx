@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="jc-sp-displays">
+  <title>Choose a display</title>
+  <p><em>Did more pupils walk or take the bus?</em> Which would make a small difference easier to see, two bars or two slices of a circle?</p>
+  <p><em>SP.3d, f</em> I can draw a display, read it and explain why it suits the question.</p>
+  <example xml:id="jc-sp-display-categories">
+    <title>Compare the numbers or show a share?</title>
+    <statement>
+      <p>Of the 12 pupils, 5 walked, 4 came by bus, 2 by car and 1 by bicycle. Show how close the first two counts are. Then show what fraction of the group took the bus.</p>
+    </statement>
+    <solution>
+      <p>Draw a <term>bar chart</term>. Write Walk, Bus, Car and Cycle along the bottom. Mark the number of pupils up the side from 0 to 5 in equal steps. Draw four bars of equal width with gaps between the categories. The first bar is one step taller than the second. One more pupil walked than took the bus.</p>
+      <p>For a <term>pie chart</term>, draw a circle and a radius. Each pupil accounts for <m>360^\circ\div12=30^\circ</m>. Use a protractor at the centre to mark off each sector in turn. Label the sectors.</p>
+      <table xml:id="jc-sp-pie-angles">
+        <title>One full turn for 12 pupils</title>
+        <tabular row-headers="yes" halign="center">
+          <row header="yes"><cell>Method</cell><cell>Walk</cell><cell>Bus</cell><cell>Car</cell><cell>Cycle</cell></row>
+          <row><cell>Angle</cell><cell><m>150^\circ</m></cell><cell><m>120^\circ</m></cell><cell><m>60^\circ</m></cell><cell><m>30^\circ</m></cell></row>
+        </tabular>
+      </table>
+      <p>Check that the angles add to <m>360^\circ</m>. The bus sector takes up a third of the circle. The bar chart makes the difference of one pupil easier to see because the bars start at the same height.</p>
+    </solution>
+  </example>
+  <p><em>Now change the question.</em> How long did the journeys take? Here are the times in minutes.
+    <md>5,\ 8,\ 10,\ 10,\ 12,\ 15,\ 15,\ 15,\ 18,\ 20,\ 24,\ 28</md>
+  </p>
+  <p>For a <term>line plot</term>, draw a number line from 0 to 30 minutes. Mark each minute at equal spacing. Place one dot above each time, stacking repeats. You should see three dots above 15.</p>
+  <p>For a <term>histogram</term>, mark 0, 10, 20 and 30 minutes along the horizontal axis. Label the vertical axis “Number of pupils” and start at zero. Draw touching bars of equal width with heights 2, 7 and 3. The middle bar counts times from 10 up to, but excluding, 20. Put the 20 in the last bar.</p>
+  <p><url href="https://ronandownes.github.io/apps/statistics-probability/#displays">Open Choose a display</url>. Select Histogram and Clear. Predict which bar will grow for the next time shown. Choose Add one to check. Swap roles with a partner until you have plotted all 12.</p>
+  <exercise xml:id="jc-sp-displays-try">
+    <title>Try it yourself</title>
+    <statement>
+      <p>Draw an <term>ordered stem-and-leaf plot</term>. Write the tens digits 0, 1 and 2 down the page as stems. Put each units digit to the right of its stem, smallest first. Keep repeats. Give a key and count the leaves.</p>
+    </statement>
+    <answer>
+      <table xml:id="jc-sp-ordered-stems">
+        <title>Journey times in minutes</title>
+        <tabular row-headers="yes">
+          <row header="yes"><cell>Stem</cell><cell>Leaves</cell></row>
+          <row><cell>0</cell><cell><m>5\ 8</m></cell></row>
+          <row><cell>1</cell><cell><m>0\ 0\ 2\ 5\ 5\ 5\ 8</m></cell></row>
+          <row><cell>2</cell><cell><m>0\ 4\ 8</m></cell></row>
+        </tabular>
+      </table>
+      <p>The key <m>1\mid5</m> means 15 minutes. There are 12 leaves. If you have only ten, check that you kept all three 5s on stem 1.</p>
+    </answer>
+  </exercise>
+  <exercise xml:id="jc-sp-displays-further">
+    <title>Go further</title>
+    <statement><p>Change the histogram to five-minute intervals. Draw the new bars. What was hidden inside the old middle bar?</p></statement>
+    <answer><p>Starting at zero, the frequencies are 0, 2, 3, 4, 2 and 1. Of the seven journeys in the old middle bar, three took under 15 minutes and four took at least 15 minutes.</p></answer>
+  </exercise>
+  <exercise xml:id="jc-sp-displays-exit">
+    <title>Before you finish</title>
+    <statement><p>Someone reads the ten-minute histogram and says, “Seven pupils took exactly 15 minutes.” Choose a display to check the claim. Explain the mistake.</p></statement>
+    <answer><p>The line plot shows three dots at 15. The histogram bar includes all seven journeys from 10 up to, but excluding, 20 minutes. A stem-and-leaf plot also lets you recover each recorded time.</p></answer>
+  </exercise>
+  <paragraphs xml:id="jc-sp-displays-hl">
+    <title>Higher Level · Compare two groups</title>
+    <p>Call our 12 journeys Group A. Group B recorded these times in minutes.
+      <md>6,\ 9,\ 10,\ 12,\ 16,\ 17,\ 19,\ 20,\ 21,\ 21,\ 24,\ 29</md>
+    </p>
+    <p>Draw an <term>ordered back-to-back stem-and-leaf plot</term>. Put the stems down the centre. Write A on the left and B on the right. On each side put the smallest leaf nearest the stem, then work outwards.</p>
+    <exercise xml:id="jc-sp-displays-compare">
+      <title>Which group had more long journeys?</title>
+      <statement><p>Take a long journey to mean at least 20 minutes. Compare the groups and check your drawing with Back-to-back in the app.</p></statement>
+      <answer>
+        <table xml:id="jc-sp-paired-stems">
+          <title>Journey times for two groups</title>
+          <tabular>
+            <col halign="right"/><col halign="center"/><col halign="left"/>
+            <row header="yes"><cell>Group A</cell><cell>Stem</cell><cell>Group B</cell></row>
+            <row><cell><m>8\ 5</m></cell><cell>0</cell><cell><m>6\ 9</m></cell></row>
+            <row><cell><m>8\ 5\ 5\ 5\ 2\ 0\ 0</m></cell><cell>1</cell><cell><m>0\ 2\ 6\ 7\ 9</m></cell></row>
+            <row><cell><m>8\ 4\ 0</m></cell><cell>2</cell><cell><m>0\ 1\ 1\ 4\ 9</m></cell></row>
+          </tabular>
+        </table>
+        <p>For the key, <m>5\mid1\mid2</m> means 15 minutes in A and 12 in B. Stem 2 has three leaves in A and five in B. Group B had two more long journeys.</p>
+      </answer>
+    </exercise>
+  </paragraphs>
+</section>

@@ -20,27 +20,32 @@
 
       <preface xml:id="welcome">
         <title>Preface</title>
-        <p>Welcome to Well Connected Maths.</p>
-        <p>This book and its online resources are here to help you learn maths, enjoy learning it and make progress.</p>
-        <p>Start here for <xref ref="jc-second-year-practice" text="title"/>.</p>
-        <paragraphs xml:id="preface-lca">
-          <title>What will you do in LCA maths?</title>
-          <p>In <xref ref="lca-applications" text="title"/>, you'll apply maths to everyday situations through practical, hands-on tasks.</p>
-          <p>How many LEGO cubes are in a solid block? How can you count the ones you can't see? You'll take the block apart, layer by layer, and use the same idea to work out how many boxes will fit in a crate.</p>
-          <p>You'll measure a classroom wall to decide how much paint to buy. You'll also check a sample payslip against a timesheet to see if you've been paid for every hour you worked.</p>
-          <p><url href="https://ronandownes.github.io/lcamaths/#core">LCA learning outcomes</url></p>
+        <paragraphs xml:id="preface-promise">
+          <title>My promise to you</title>
+          <p>I believe every pupil can reach their full potential in maths. My hope is that you’ll enjoy it along the way.</p>
+          <p>One of the pleasures of maths is spotting something for yourself. You see a pattern, you wonder if it always works and, after a bit of exploring, you can explain why. I want you to experience that feeling often.</p>
+          <p>My promise to you is to explain each idea as clearly as I can, to show you what it looks like and to give you time to try it for yourself. You might see the answer in a picture before you have the words for it. Start with your own words. Together we’ll build the mathematical language to say exactly what you mean.</p>
+          <p>I’ll draw on evidence about how pupils learn maths and keep improving the explanations and activities. If you get stuck, try a smaller example, draw it or talk it through. Finding the point where you got stuck is often the first step towards understanding.</p>
+          <p>Ronan Downes</p>
         </paragraphs>
         <paragraphs xml:id="preface-individual-progression">
           <title>Your own learning path</title>
-          <p>Progression is based on readiness, understanding and mastery rather than age or school year. You have the freedom to revisit earlier mathematics, practise what you need, or move on when you are ready. The curriculum guides learning; it need not limit how far you can progress.</p>
+          <p><xref ref="jc-learning-paths" text="title"/>. Algebra 1, 2 and 3 roughly follow first, second and third year. The words beside the number tell you what you’ll learn. You can move ahead in one topic and take more time with another.</p>
+          <p>You can also go straight to <xref ref="jc-second-year-practice" text="title"/>.</p>
         </paragraphs>
         <paragraphs xml:id="preface-digital-learning">
-          <title>Why digital learning?</title>
-          <p>Digital tools allow you to explore mathematical relationships, change values, make predictions, test ideas and see the results. Interactive activities help you investigate mathematics independently, at your own pace, rather than simply read about it.</p>
+          <title>What can you try in an app?</title>
+          <p>Suppose you toss a coin and spin a spinner. Would you rather win on heads <em>and</em> a 3, or on heads <em>or</em> a 3? Make a prediction. In <xref ref="jc-sp-chance" text="title"/> you can play both games and see the difference one word makes.</p>
         </paragraphs>
         <paragraphs xml:id="preface-formative-assessment">
-          <title>Why formative assessment?</title>
-          <p>Checking your understanding as you learn helps you recognise what you can do and what you still need to practise. Use feedback to revisit difficulties, correct misconceptions and decide when you are ready to move on. The purpose is to improve learning, not simply to record a mark.</p>
+          <title>How will you know you understand?</title>
+          <p>Close the worked example. Try a new question and explain one step to someone else. If your answers differ, find the first step where you disagree. Use the feedback to change your working and try again.</p>
+        </paragraphs>
+        <paragraphs xml:id="preface-lca">
+          <title>What will you do in LCA maths?</title>
+          <p>In <xref ref="lca-applications" text="title"/>, you’ll apply maths to everyday situations. How many LEGO cubes are in a solid block? How can you count the ones you can’t see? Take the block apart, layer by layer. Now use that idea to work out how many boxes will fit in a crate.</p>
+          <p>You’ll measure a classroom wall to decide how much paint to buy. You’ll also check a sample payslip against a timesheet to see if you’ve been paid for every hour you worked.</p>
+          <p><url href="https://ronandownes.github.io/lcamaths/#core">LCA learning outcomes</url></p>
         </paragraphs>
         <paragraphs xml:id="preface-spatial-organisers">
           <title>Visual and spatial organisers</title>
@@ -48,8 +53,8 @@
         </paragraphs>
         <p xml:id="preface-values-heading"><em>What matters to us</em></p>
         <p xml:id="preface-values"><url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-care" visual="Care"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-respect" visual="Respect"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-community" visual="Community"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-equality-of-opportunity" visual="A fair chance for everyone"/></p>
-        <p xml:id="preface-principles-heading"><em>How learning works: choose a topic and explore it.</em></p>
-        <p xml:id="preface-principles"><url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-problem-solving" visual="Solve problems"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-formative-assessment" visual="Check what you know"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-immediate-feedback" visual="Get feedback right away"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-individuality" visual="Your learning path"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-language-accessibility" visual="Clear language"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-learning-gradients" visual="Small steps"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-scaffolding" visual="Help as you learn"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-low-floor-high-ceiling" visual="Start simply; go further"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-multimodal-learning" visual="Learn in different ways"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-digital-learning" visual="Use digital tools"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-resource-design" visual="Resources made for learning"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-professional-oversight" visual="Teacher checks"/></p>
+        <p xml:id="preface-principles-heading"><em>Choose a topic and explore it</em></p>
+        <p xml:id="preface-principles"><url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-problem-solving" visual="Solve problems"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-formative-assessment" visual="Check what you know"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-immediate-feedback" visual="Get feedback right away"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-individuality" visual="Your learning path"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-language-accessibility" visual="Clear language"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-learning-gradients" visual="Small steps"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-scaffolding" visual="Help as you learn"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-low-floor-high-ceiling" visual="Start simply and go further"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-multimodal-learning" visual="Learn in different ways"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-digital-learning" visual="Use digital tools"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-resource-design" visual="Resources made for learning"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-professional-oversight" visual="Teacher checks"/></p>
         
       </preface>
     </frontmatter>
@@ -58,6 +63,7 @@
 
     <part xml:id="part-jc">
       <title>JC</title>
+      <xi:include href="./jc-learning-paths.ptx"/>
       <xi:include href="./jc-looking-at-numbers.ptx" />
       <xi:include href="./jc-working-with-numbers.ptx" />
       <xi:include href="./jc-number-representation.ptx" />
@@ -279,9 +285,25 @@
       </section>
     </chapter>
     
+      <chapter xml:id="jc-statistics-probability">
+        <title>Statistics and Probability</title>
+        <introduction>
+          <p>How can you describe a game before you play it? What can 12 journeys tell you about a whole school? Make a prediction first, then use the evidence to decide whether to change your mind.</p>
+          <p><em>1 · Outcomes and chance</em>   <xref ref="jc-sp-spaces" text="title"/> and <xref ref="jc-sp-chance" text="title"/>.</p>
+          <p><em>2 · Collecting and displaying data</em>   <xref ref="jc-sp-survey" text="title"/> and <xref ref="jc-sp-displays" text="title"/>.</p>
+          <p><em>3 · Summaries and claims</em>   <xref ref="jc-sp-summary" text="title"/> and <xref ref="jc-sp-claims" text="title"/>.</p>
+          <p><url href="https://ronandownes.github.io/apps/?topic=Statistics%20and%20Probability">Open the matching lessons in Maths Apps</url>.</p>
+        </introduction>
+        <xi:include href="./jc-sp-spaces.ptx"/>
+        <xi:include href="./jc-sp-chance.ptx"/>
+        <xi:include href="./jc-sp-survey.ptx"/>
+        <xi:include href="./jc-sp-displays.ptx"/>
+        <xi:include href="./jc-sp-summary.ptx"/>
+        <xi:include href="./jc-sp-claims.ptx"/>
+      </chapter>
       <chapter xml:id="jc-cba2-statistical-investigation">
     <title>CBA 2 — Statistical Investigation</title>
-    <p>This investigation connects directly with the statistical enquiry cycle. </p>
+    <p>Start with <xref ref="jc-sp-survey" text="title"/>. Use <xref ref="jc-sp-claims" text="title"/> to check your conclusion before you write your report.</p>
     <p>Begin with a question that can be investigated using data. Plan how to gather appropriate evidence, consider bias and variability, organise the data, choose suitable visual and numerical summaries, and draw conclusions supported by the analysis.</p>
     <p>The final report should explain the question, methods, findings and limitations in clear mathematical language.</p>
     <p>For a local investigation, use the <url href="https://ronandownes.github.io/apps/statistics/local-rainfall/">rainfall bar chart</url>. Choose a station near your school. How does its wettest month compare with its driest over your chosen period? Give the station, dates and difference in millimetres.</p>
@@ -309,6 +331,11 @@
     <part xml:id="part-ol">
       <title>OL</title>
       <xi:include href="./lc-ol-statistics-counting.ptx"/>
+      <chapter xml:id="lc-statistical-reasoning">
+        <title>Statistical reasoning</title>
+        <introduction><p>How much trust can we place in a sample? Start with a school where we know the answer. That lets us test our sampling method.</p></introduction>
+        <xi:include href="./lc-sp-sampling.ptx"/>
+      </chapter>
       <xi:include href="./lc-ol-geometry-chapter.ptx"/>
       <xi:include href="./lc-ol-number-complex-numbers.ptx"/>
       <xi:include href="./lc-ol-number-sequences-series.ptx"/>
@@ -320,7 +347,7 @@
       <title>HL</title>
       <chapter xml:id="lc-hl-statistics-introduction"><title>Extending Statistics and Probability</title>
         <p>Extend your work on probability and data to more advanced models and statistical inference.</p>
-        <p>Revise <xref ref="lc-ol-counting"/> as needed. Higher Level teaching chapters for this strand are in development.</p>
+        <p>Revisit <xref ref="lc-ol-counting" text="title"/> or try <xref ref="lc-sp-sampling" text="title"/>. In the Higher Level task, compare three ways of choosing pupils from five classes. Which methods involve random selection?</p>
       </chapter>
       <chapter xml:id="lc-hl-geometry-introduction"><title>Extending Geometry and Trigonometry</title>
         <p>Build on Ordinary Level geometry and trigonometry with further proofs, relationships and applications.</p>
@@ -413,6 +440,9 @@
 
       <references xml:id="book-bibliography">
         <title>Bibliography</title>
+        <biblio type="raw" xml:id="ref-jc-maths-sp">National Council for Curriculum and Assessment. <title>Junior Cycle Mathematics</title>, pp. 13–14 and 20. <url href="https://www.curriculumonline.ie/getmedia/6a7f1ff5-9b9e-4d71-8e1f-6d4f932191db/JC_Mathematics_Specification.pdf" visual="Specification"/>.</biblio>
+        <biblio type="raw" xml:id="ref-lc-maths-sp">National Council for Curriculum and Assessment. <title>Leaving Certificate Mathematics Syllabus</title>, pp. 15–21. <url href="https://www.curriculumonline.ie/getmedia/f6f2e822-2b0c-461e-bcd4-dfcde6decc0c/SCSEC25_Maths_syllabus_examination-2015_English.pdf" visual="Syllabus"/>.</biblio>
+        <biblio type="raw" xml:id="ref-laos-post-primary">Department of Education, Inspectorate. <title>Looking at Our School 2022</title>. A Quality Framework for Post-Primary Schools, pp. 30–31. <url href="https://oide.ie/wp-content/uploads/2023/10/looking-at-our-school-2022-a-quality-framework-for-post-primary-schools-209e3a3a-19fd-.pdf" visual="Teaching and learning"/>.</biblio>
         <biblio type="raw" xml:id="ref-tao-genius">Tao, T. (2024). <title>Does One Have to be a Genius to Do Maths?</title> Notices of the American Mathematical Society, 71(1), 30–32. <url href="https://terrytao.wordpress.com/career-advice/does-one-have-to-be-a-genius-to-do-maths/" visual="Read the original online essay"/>.</biblio>
         <biblio type="raw" xml:id="ref-tao-problems">Tao, T. (2006). <title>Solving Mathematical Problems: A Personal Perspective.</title> Second edition. Oxford University Press. <url href="https://academic.oup.com/book/52922" visual="Publisher and contents"/>.</biblio>
         <biblio type="raw" xml:id="ref-descartes">Descartes, R. (1637). <title>La Géométrie.</title> Published with Discours de la méthode. <url href="https://mathshistory.st-andrews.ac.uk/Extras/Descartes_La_Geometrie/" visual="Translated extracts at MacTutor"/>.</biblio>

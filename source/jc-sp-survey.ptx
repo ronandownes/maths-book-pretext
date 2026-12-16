@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="jc-sp-survey">
+  <title>Plan an investigation</title>
+  <p><em>All 12 pupils you asked came to school by bus.</em> Where might you have been standing?</p>
+  <p><em>SP.3a–c</em> I can ask a statistical question, explain whom I would ask and organise the answers in a frequency table.</p>
+  <p>“How did pupil 23 travel to school today?” needs one answer. Change it to “How did pupils at this school travel to school today?” Now we expect different answers, and we need data to describe how they vary. That makes it a <term>statistical question</term>.</p>
+  <example xml:id="jc-sp-school-sample">
+    <title>Who had a chance to be asked?</title>
+    <statement>
+      <p>Our fictional school has 60 pupils. We have time to ask 12. How could we give every pupil a chance to take part?</p>
+    </statement>
+    <solution>
+      <p>The 60 pupils form the <term>population</term>. The 12 we select form our <term>sample</term>. Picking only pupils getting off the bus leaves everyone else out. This introduces <term>bias</term>.</p>
+      <p>Put the numbers 1 to 60 on identical slips, one per pupil. Mix well. Draw 12 without looking or putting any back. Every group of 12 has the same chance of selection. This is a <term>simple random sample</term>.</p>
+      <p>Ask everyone the same question. If someone walked to the bus, record the way they covered the greatest distance. Agree this rule before counting.</p>
+      <p>The main travel method is <term>categorical</term>. It gives a label such as Bus. Journey time is <term>numerical</term>. It measures how long the trip took in minutes.</p>
+      <table xml:id="jc-sp-school-table">
+        <title>Main travel method in the book sample</title>
+        <tabular row-headers="yes">
+          <row header="yes"><cell>Method</cell><cell>Frequency</cell></row>
+          <row><cell>Walk</cell><cell>5</cell></row>
+          <row><cell>Bus</cell><cell>4</cell></row>
+          <row><cell>Car</cell><cell>2</cell></row>
+          <row><cell>Cycle</cell><cell>1</cell></row>
+        </tabular>
+      </table>
+      <p>Each <term>frequency</term> tells us how often an answer occurs. Check the total. We counted <m>5+4+2+1=12</m> journeys.</p>
+    </solution>
+  </example>
+  <p><url href="https://ronandownes.github.io/apps/statistics-probability/#survey">Open Plan an investigation</url>. Predict how many of the 12 will be bus users if you select them at the bus stop. Test your prediction. Now draw two samples from the school register. Compare both counts with the book sample. Why might the counts differ?</p>
+  <p>In the whole school, 24 walked, 18 came by bus, 12 by car and 6 by bicycle. A <term>representative sample</term> would have roughly these proportions. Random selection gives everyone a chance, but a small sample can still miss a group.</p>
+  <exercise xml:id="jc-sp-survey-try">
+    <title>Try it yourself</title>
+    <statement>
+      <p>Here are the times for those 12 journeys, rounded to the nearest minute.
+        <md>5,\ 8,\ 10,\ 10,\ 12,\ 15,\ 15,\ 15,\ 18,\ 20,\ 24,\ 28</md>
+      </p>
+      <p>Make a frequency table for 0–9, 10–19 and 20–29 minutes. Where do the two 10s belong? Check your table in the app using the book sample.</p>
+    </statement>
+    <answer><p>The frequencies are 2, 7 and 3. Both 10s belong in 10–19. The 20 starts the last group. Check that the frequencies add to 12.</p></answer>
+  </exercise>
+  <exercise xml:id="jc-sp-survey-further">
+    <title>Go further</title>
+    <statement><p>Choose a paragraph with at least 30 words. Write a statistical question about word lengths. Decide how to count letters. Select 12 words at random, record their lengths and make a frequency table. Ask a partner to check your method.</p></statement>
+    <answer><p>One question is “How do word lengths vary in this paragraph?” Number every word, including repeats. Draw 12 different numbers using slips. Count letters only. List each length and its frequency. The frequencies should add to 12.</p></answer>
+  </exercise>
+  <exercise xml:id="jc-sp-survey-exit">
+    <title>Before you finish</title>
+    <statement><p>A pupil writes, “Most of the 12 walked.” Does walking have a majority? Rewrite the claim using the counts. Which two categories would you want a graph to help you compare?</p></statement>
+    <answer><p>Walking was the most common method, with 5 of the 12 journeys. A majority would take at least 7. A graph could help us see how close walking and taking the bus were, with just one journey between them.</p></answer>
+  </exercise>
+</section>

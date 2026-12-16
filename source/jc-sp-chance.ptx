@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="jc-sp-chance">
+  <title>Measure chance</title>
+  <p><em>Which game would you choose?</em> In one game you win with heads <em>and</em> a 3. In the other you win with heads <em>or</em> a 3. Both games have the same prize.</p>
+  <p><em>SP.2a–c</em> I can calculate a probability, place it on a scale and compare it with an estimate from trials.</p>
+  <p>Draw a scale from <m>0</m> (impossible) to <m>1</m> (certain). Mark the chance of heads on a fair coin halfway along, at <m>\frac12</m>. Where would you put a <m>30\%</m> chance of rain tomorrow? It belongs at <m>0.3</m>, below halfway.</p>
+  <example xml:id="jc-sp-winning-turns">
+    <title>Does H3 count twice?</title>
+    <statement>
+      <p>Toss a fair coin and independently spin a fair spinner marked 1, 2 and 3. Find the probability of winning each game.</p>
+    </statement>
+    <solution>
+      <p>Winning is an <term>event</term>. Since all six outcomes are equally likely, divide the number of winning outcomes by the total number of outcomes.</p>
+      <p>For <em>heads and a 3</em>, only H3 wins. The probability is <m>\frac16</m>.</p>
+      <p>For <em>heads or a 3</em>, first take the whole heads row, H1, H2 and H3. Now look down the 3 column. H3 is already in the row. Only T3 is new.</p>
+      <p><md>P(\text{heads or a 3})=\frac46=\frac23</md></p>
+      <p>Check by listing the losing turns, T1 and T2. Four wins and two losses account for all six outcomes.</p>
+    </solution>
+  </example>
+  <p><em>What happens in a real game?</em> Suppose you play the second game 12 times and win 7 times. Your <term>relative frequency</term> of winning is
+    <md>\frac{\text{number of wins}}{\text{number of trials}}=\frac7{12}\approx 0.58.</md>
+  </p>
+  <p>This estimates the probability. The model gives <m>\frac23</m>, about <m>0.67</m>. You can win seven times even when the model is correct.</p>
+  <p><url href="https://ronandownes.github.io/apps/statistics-probability/#chance">Open Measure chance</url>. Choose heads or a 3. Mark the winning pairs and check them. Predict where the graph will settle. Record the relative frequency after 10 trials, then run 1,000 more. Which estimate was closer to <m>\frac23</m>? Compare with a partner.</p>
+  <exercise xml:id="jc-sp-chance-try">
+    <title>Try it yourself</title>
+    <statement><p>You win with tails or an even number. List the winning turns. Is your chance of winning above or below halfway? Explain.</p></statement>
+    <answer><p>T1, T2, T3 and H2 win. The probability is <m>\frac46</m>, above halfway. If you got five wins, check whether you counted T2 twice.</p></answer>
+  </exercise>
+  <exercise xml:id="jc-sp-chance-further">
+    <title>Go further</title>
+    <statement><p>Change the spinner. The 3 now covers half the circle. The 1 and 2 each cover a quarter. The pointer is equally likely to land anywhere around the circle. Can you still use <m>\frac16</m> for H3?</p></statement>
+    <answer><p>No. The six outcomes have different chances. Imagine splitting the 3 into two equal sectors, both labelled 3. There are now eight equally likely paths. Two give heads and a 3, so the probability is <m>\frac28=\frac14</m>.</p></answer>
+  </exercise>
+  <exercise xml:id="jc-sp-chance-exit">
+    <title>Before you finish</title>
+    <statement><p>Back with the original spinner, you win 8 of 12 games with heads or a 3. You lose game 13. A friend says, “More trials always give a closer estimate.” How would you change that sentence?</p></statement>
+    <answer><p>After 12 games, <m>\frac8{12}=\frac23</m> exactly. After 13, <m>\frac8{13}</m> is further away. Over many independent trials under the same conditions, estimates generally get closer. Any single trial can move the estimate away.</p></answer>
+  </exercise>
+</section>

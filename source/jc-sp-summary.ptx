@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="jc-sp-summary">
+  <title>Summarise the data</title>
+  <p><em>One pupil is delayed by 24 minutes.</em> Everyone else gets to school in the usual time. Will the middle journey take any longer?</p>
+  <p><em>SP.3e</em> I can choose a measure of centre, calculate it and explain what the range tells me about the journeys.</p>
+  <example xml:id="jc-sp-centre-spread">
+    <title>Three ways to get 15 minutes</title>
+    <statement>
+      <p>These are the original 12 journey times in minutes, in order. What would you call a typical time? How far apart are the shortest and longest journeys?
+        <md>5,\ 8,\ 10,\ 10,\ 12,\ 15,\ 15,\ 15,\ 18,\ 20,\ 24,\ 28</md>
+      </p>
+    </statement>
+    <solution>
+      <p><term>Mean</term>. Imagine sharing the total time equally. The journeys add up to 180 minutes. Each pupil would get <m>180\div12=15</m> minutes. Check by multiplying 15 by 12.</p>
+      <p><term>Median</term>. Cross off the shortest and longest times together. Keep going until two are left. These are the sixth and seventh values in the ordered list. Their mean is <m>\frac{15+15}{2}=15</m> minutes.</p>
+      <p><term>Mode</term>. Look for the most frequent time. Three pupils took 15 minutes. Every other time occurs once or twice, so the mode is 15 minutes.</p>
+      <p><term>Range</term>. Subtract the smallest value from the largest. The difference is <m>28-5=23</m> minutes. This measures spread. It tells us how far apart the two extremes are.</p>
+    </solution>
+  </example>
+  <p><url href="https://ronandownes.github.io/apps/statistics-probability/#summary">Open Summarise the data</url>. The delay affects the pupil who usually takes 28 minutes. Predict which measures will change. Replace 28 by 52 and check.</p>
+  <p>The extra 24 minutes are shared across 12 journeys in the mean, so it rises by <m>24\div12=2</m> minutes, to 17 minutes. The range rises to <m>52-5=47</m> minutes. The two middle times are still 15, and 15 is still the most frequent time.</p>
+  <p><em>Which number would you report?</em> To describe a typical journey on the day of the delay, I would give the median of 15 minutes. To recover the total travel time, I would use the mean. It includes every minute of the delay.</p>
+  <exercise xml:id="jc-sp-summary-try">
+    <title>Try it yourself</title>
+    <statement><p>Four journeys took 6, 8, 8 and 14 minutes. Find the mean, median, mode and range. Include the units.</p></statement>
+    <answer><p>The mean is <m>36\div4=9</m> minutes. The middle two times are both 8 and only 8 repeats. The median and mode are both 8 minutes. The range is <m>14-6=8</m> minutes.</p></answer>
+  </exercise>
+  <exercise xml:id="jc-sp-summary-further">
+    <title>Go further</title>
+    <statement><p>Two groups each have a mean journey time of 15 minutes. All three journeys in the first group took 15 minutes. Choose three times for the second group so that its range is 20 minutes.</p></statement>
+    <answer><p>One choice is 5, 15 and 25 minutes. Check your own answer. The three times must add to 45 minutes and the longest must exceed the shortest by 20 minutes.</p></answer>
+  </exercise>
+  <exercise xml:id="jc-sp-summary-exit">
+    <title>Before you finish</title>
+    <statement><p>After the delay a pupil says, “The mean is 17 minutes, so somebody must have taken 17 minutes.” How would you answer?</p></statement>
+    <answer><p>No journey took 17 minutes. The 12 times add to 204 minutes. Sharing those minutes equally gives 17, even though no pupil recorded that time.</p></answer>
+  </exercise>
+  <paragraphs xml:id="jc-sp-summary-hl">
+    <title>Higher Level · Estimate the mean from grouped data</title>
+    <p>Reset the app to the original journeys. Imagine that you only have the histogram. You know how many times fall in each interval. Can you recover the exact total?</p>
+    <p>Use the <term>midpoint</term> of each interval to stand in for every time in that group. For example, <m>[10,20)</m> includes 10 and excludes 20. Its midpoint is <m>(10+20)\div2=15</m>. Estimate the total for those seven journeys as <m>7\times15=105</m> minutes.</p>
+    <table xml:id="jc-sp-grouped-estimates">
+      <title>Estimated journey times in minutes</title>
+      <tabular halign="right" row-headers="yes">
+        <row header="yes"><cell>Interval</cell><cell>Frequency</cell><cell>Midpoint</cell><cell>Product</cell></row>
+        <row><cell><m>[0,10)</m></cell><cell>2</cell><cell>5</cell><cell>10</cell></row>
+        <row><cell><m>[10,20)</m></cell><cell>7</cell><cell>15</cell><cell>105</cell></row>
+        <row><cell><m>[20,30)</m></cell><cell>3</cell><cell>25</cell><cell>75</cell></row>
+        <row><cell>Total</cell><cell>12</cell><cell></cell><cell>190</cell></row>
+      </tabular>
+    </table>
+    <p>Divide the estimated total by the number of journeys.
+      <md>\text{Estimated mean}=\frac{190}{12}\approx15.83\text{ minutes}.</md>
+    </p>
+    <p>Why divide by 12? The three intervals represent different numbers of journeys. Each of the 12 pupils needs to count once.</p>
+    <exercise xml:id="jc-sp-summary-width">
+      <title>Will narrower intervals give a closer estimate?</title>
+      <statement>
+        <p>Predict before changing to five-minute intervals. Start at zero and end at 30. The frequencies are 0, 2, 3, 4, 2 and 1. Find the six midpoints, multiply each by its frequency and estimate the mean. Compare both estimates with the exact mean of 15 minutes.</p>
+      </statement>
+      <answer>
+        <p>The midpoints are 2.5, 7.5, 12.5, 17.5, 22.5 and 27.5. The estimated total in minutes is
+          <md>0+15+37.5+70+45+27.5=195.</md>
+        </p>
+        <p>The new estimate is <m>195\div12=16.25</m> minutes. It misses by 1.25 minutes. The ten-minute estimate missed by about 0.83 minutes.</p>
+        <p>Look at the three 15s. The old midpoint of 15 represented them exactly. The new midpoint of 17.5 adds 2.5 minutes to each. Narrower intervals can still leave the estimated mean further away.</p>
+      </answer>
+    </exercise>
+  </paragraphs>
+</section>

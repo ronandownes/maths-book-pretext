@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="jc-sp-spaces">
+  <title>List the outcomes</title>
+  <p><em>The coin lands heads. Are you finished?</em> You still have to spin a spinner marked 1, 2 and 3. How many different ways can this turn end?</p>
+  <p><em>SP.1a–b</em> I can list every possible outcome once and explain how I know my list is complete.</p>
+  <example xml:id="jc-sp-coin-spinner">
+    <title>One turn, two results</title>
+    <statement>
+      <p>Toss a fair coin. Then spin a fair spinner with three equal sectors. The spin is independent of the toss. What is the <term>sample space</term>, the set of all possible outcomes for a turn?</p>
+    </statement>
+    <solution>
+      <p>Draw the first two branches of a tree. Label them H for heads and T for tails. From H, draw three branches labelled 1, 2 and 3. Read each path from the start. You get H1, H2 and H3.</p>
+      <p>What belongs on the T branch? The spinner still has all three numbers, so draw the same three branches from T.</p>
+      <table xml:id="jc-sp-outcomes-table">
+        <title>Coin results down the side and spinner numbers across the top</title>
+        <tabular row-headers="yes" halign="center">
+          <row header="yes"><cell>Coin</cell><cell>1</cell><cell>2</cell><cell>3</cell></row>
+          <row><cell>H</cell><cell>H1</cell><cell>H2</cell><cell>H3</cell></row>
+          <row><cell>T</cell><cell>T1</cell><cell>T2</cell><cell>T3</cell></row>
+        </tabular>
+      </table>
+      <p>Every turn has exactly one row and one column. There are three endings <em>for each</em> of two starts. That gives <m>2\times3=6</m> outcomes. This is the <term>fundamental principle of counting</term>.</p>
+    </solution>
+  </example>
+  <p><url href="https://ronandownes.github.io/apps/statistics-probability/#spaces">Open List the outcomes</url>. Point to where T2 will go before you fill the table. Trace that path on the tree. Explain how you know the sample space is complete. Ask a partner to check for gaps or repeats, then swap roles.</p>
+  <p><em>Why not add?</em> The list H, T, 1, 2, 3 gives five labels. Can you find even one complete turn in that list? A turn needs both a letter and a number.</p>
+  <exercise xml:id="jc-sp-spaces-try">
+    <title>Try it yourself</title>
+    <statement>
+      <p>Choose a roll or a wrap, then egg, cheese or chicken. List all the sandwiches. Each comes with water or milk. How many different lunches can you order?</p>
+    </statement>
+    <answer>
+      <p>There are egg, cheese and chicken rolls, and egg, cheese and chicken wraps. Each of the six sandwiches has two drink choices. That gives <m>2\times3\times2=12</m> lunches.</p>
+    </answer>
+  </exercise>
+  <exercise xml:id="jc-sp-spaces-further">
+    <title>Go further</title>
+    <statement><p>The chicken wrap sells out. The chicken roll is still available. Which lunches disappear? How many remain?</p></statement>
+    <answer><p>Cross out the chicken wrap with water and the chicken wrap with milk. The five remaining sandwiches each have two drink choices, so ten lunches remain.</p></answer>
+  </exercise>
+  <exercise xml:id="jc-sp-spaces-exit">
+    <title>Before you finish</title>
+    <statement><p>Replace the spinner with one marked 1, 2, 3 and 4. Someone adds just H4 to the table. What is missing? Explain using the tree.</p></statement>
+    <answer><p>T4 is missing. Both coin branches need a new ending. A fourth column adds two cells, bringing the total to eight.</p></answer>
+  </exercise>
+</section>
