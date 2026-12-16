@@ -3,6 +3,7 @@
   <title>Fundamentals of Algebra</title>
   <introduction>
     <p>Before we learn to manipulate algebra, we should learn to read algebra. We will give particular attention to the distinction between <em>additive structure</em> and <em>multiplicative structure</em>. This distinction underpins almost everything we subsequently do in algebra.</p>
+      <p>Begin with <xref ref="algebra-linear-one-step-unit" text="title"/> if you need to strengthen your equation-solving skills. Use the <url href="https://ronandownes.github.io/apps/algebra/equation-gestures/versions/v3/?activity=concept">interactive balance and number line</url>, then practise using the <url href="https://ronandownes.github.io/apps/algebra/equation-gestures/worksheets/additive-reasoning/">six-question additive reasoning worksheets</url>. The aim is confidence and accurate written working before combining operations.</p>
   </introduction>
   <section xml:id="lc-ol-fundamentals-notation">
     <title>The Language and Notation of Algebra</title>
