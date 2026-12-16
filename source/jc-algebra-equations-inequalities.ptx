@@ -68,7 +68,8 @@
       <me>x+4=7</me>
       <me>x=7-4=3</me>
       <p>When you can choose the inverse operation confidently, solve mentally and write <m>x=3</m>. You can always return to written working if you need it. Check by substitution: <m>3+4=7</m>.</p>
-      <p>The <url href="https://ronandownes.github.io/apps/algebra/equation-reasoning/">equation practice and printable worksheets</url> provide three rows of three questions for the first two practice sets: show the operation explicitly, shorten the working, then solve mentally.</p>
+      <p>The <url href="https://ronandownes.github.io/apps/algebra/equation-reasoning/">equation practice and printable worksheets</url> provide three rows of three questions for the first three practice sets: show the operation explicitly, shorten the working, then solve mentally.</p>
+      <p><em>Teacher note:</em> Research on <url href="https://doi.org/10.1080/00220970209599510">fading worked examples (Renkl, Atkinson, Maier and Staley, 2002)</url> supports a gradual transition towards independent problem solving. This sequence is one way of applying that principle. Move on when students understand the operation and can use it accurately; do not require a fixed number of repetitions from everyone.</p>
     </paragraphs>
     <p><url href="https://ronandownes.github.io/maths-book-pretext/interactives/linear-equations-one-step.html">Open the board presenter</url>. Display a question, allow students time to solve it, then reveal the operation, solution and check one at a time. Notice what changes from one question to the next.</p>
     <exercise xml:id="one-step-subtract">
@@ -86,6 +87,28 @@
       <answer><p>(a) <m>x=16</m>; (b) <m>x=15</m>; (c) <m>x=14</m>; (d) <m>x=13</m>; (e) <m>x=12</m>; (f) <m>x=11</m>.</p></answer>
     </exercise>
     <p>What changed between the last equation in Set A and the first equation in Set B? Explain why that changes the operation we use.</p>
+  </section>
+  <section xml:id="algebra-linear-divide-to-fractions">
+    <title>Solving Linear Equations — Exact Fractional Solutions</title>
+    <p>We now have a number multiplying <m>x</m>, rather than a number added to or subtracted from <m>x</m>. Undo multiplication by dividing both sides by the coefficient.</p>
+    <example xml:id="example-divide-exact-fraction">
+      <title>Divide both sides by the coefficient</title>
+      <statement><p>Solve <m>7x=2</m>.</p></statement>
+      <solution>
+        <me>\frac{7x}{7}=\frac{2}{7}</me>
+        <me>x=\frac{2}{7}</me>
+        <p>Check: <m>7\times\frac{2}{7}=2</m>. The solution is an exact fraction. There is no need to calculate a decimal approximation.</p>
+      </solution>
+    </example>
+    <p>The numbers in these examples are <term>relatively prime</term>: their highest common factor is 1. Hence each fractional solution is already in its simplest form.</p>
+    <exercise xml:id="exercise-linear-exact-fractions">
+      <title>Divide, shorten, solve mentally</title>
+      <statement><p>Divide both sides explicitly:</p><me>7x=2\qquad 7x=3\qquad 7x=4</me>
+      <p>Write the equivalent equation with <m>x</m> on its own:</p><me>9x=4\qquad 11x=4\qquad 11x=3</me>
+      <p>Solve mentally and write the exact fraction:</p><me>11x=5\qquad 11x=6\qquad 13x=6</me></statement>
+      <answer><p><m>\frac{2}{7},\quad \frac{3}{7},\quad \frac{4}{7}</m>; <m>\frac{4}{9},\quad \frac{4}{11},\quad \frac{3}{11}</m>; <m>\frac{5}{11},\quad \frac{6}{11},\quad \frac{6}{13}</m>.</p></answer>
+    </exercise>
+    <p><url href="https://ronandownes.github.io/apps/algebra/equation-reasoning/">Practise or print the three-by-three worksheet</url>: select Divide to get x — exact fractions. If you are unsure, return to the explicit method.</p>
   </section>
   <section xml:id="algebra-equations-inequalities-practice">
     <title>Preserving Equality: Worked Example and Practice</title>
