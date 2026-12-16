@@ -59,6 +59,17 @@
       <li><p>Check the solution by substituting it into the original equation.</p></li>
     </ol></objectives>
     <p>Our first move is always to look at what has happened to <m>x</m>. Undo that operation by doing the same thing on both sides. The coefficient of <m>x</m> is 1 throughout this lesson.</p>
+    <paragraphs xml:id="one-step-withdrawing-support">
+      <title>From written working to mental solving</title>
+      <p>Begin by writing the inverse operation on both sides. For <m>x+4=7</m>, subtract 4 from both sides. Cross out the opposite terms on the left only, because their sum is zero.</p>
+      <me>x\cancel{+4}\cancel{-4}=7-4</me>
+      <me>x=3</me>
+      <p>Once you understand why those terms cancel, you can shorten your working. This is called <term>transposition</term>: the new equation is equivalent because the same operation has been applied to both sides. A term does not simply change sign because it crosses the equals sign.</p>
+      <me>x+4=7</me>
+      <me>x=7-4=3</me>
+      <p>When you can choose the inverse operation confidently, solve mentally and write <m>x=3</m>. You can always return to written working if you need it. Check by substitution: <m>3+4=7</m>.</p>
+      <p>The <url href="https://ronandownes.github.io/apps/algebra/equation-reasoning/">equation practice and printable worksheets</url> provide three rows of three questions for the first two practice sets: show the operation explicitly, shorten the working, then solve mentally.</p>
+    </paragraphs>
     <p><url href="https://ronandownes.github.io/maths-book-pretext/interactives/linear-equations-one-step.html">Open the board presenter</url>. Display a question, allow students time to solve it, then reveal the operation, solution and check one at a time. Notice what changes from one question to the next.</p>
     <exercise xml:id="one-step-subtract">
       <title>Set A — Subtract from both sides</title>
