@@ -154,6 +154,10 @@ jobs:
           grep -q 'prime-factor-lab.html' output/web/number-square-free-almost-primes.html
           test -s output/web/interactives/similar-triangles.html
           grep -q 'similar-triangles.html' output/web/trig-proportion-and-limits.html
+          node --check assets/linear-equations-presenter.js
+          python scripts/build_one_step_presenter.py
+          test -s output/web/interactives/linear-equations-one-step.html
+          grep -q 'data-wc-linear-equations' output/web/algebra-linear-one-step-unit.html
       - name: Add A B C PP shortcuts to PreTeXt toolbar
         run: |
           set -euo pipefail

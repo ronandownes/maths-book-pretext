@@ -51,6 +51,31 @@
     </exercise>
     <p>Revisit the mathematical glossary whenever you need it: <xref ref="glossary-equation" text="title"/>, <xref ref="glossary-expression" text="title"/>, <xref ref="glossary-identity" text="title"/> and <xref ref="glossary-solution-set" text="title"/>. For an earlier treatment of these distinctions, see Wentworth, <xref ref="ref-wentworth"/>, Chapter II, sections 43–49.</p>
   </section>
+  <section xml:id="algebra-linear-one-step-unit">
+    <title>Solving Linear Equations — One Step at a Time</title>
+    <objectives><title>Learning Intentions</title><ol>
+      <li><p>Solve a linear equation with <m>x</m> as the unit linear term on the left-hand side and a constant on the right-hand side.</p></li>
+      <li><p>Add or subtract the same number on both sides to leave <m>x</m> on its own.</p></li>
+      <li><p>Check the solution by substituting it into the original equation.</p></li>
+    </ol></objectives>
+    <p>Our first move is always to look at what has happened to <m>x</m>. Undo that operation by doing the same thing on both sides. The coefficient of <m>x</m> is 1 throughout this lesson.</p>
+    <p><url href="https://ronandownes.github.io/maths-book-pretext/interactives/linear-equations-one-step.html">Open the board presenter</url>. Display a question, allow students time to solve it, then reveal the operation, solution and check one at a time. Notice what changes from one question to the next.</p>
+    <exercise xml:id="one-step-subtract">
+      <title>Set A — Subtract from both sides</title>
+      <statement><p>Solve each equation. Write the same subtraction on both sides. Check each answer in the original equation.</p>
+        <ol><li><p><m>x+4=7</m></p></li><li><p><m>x+4=8</m></p></li><li><p><m>x+4=9</m></p></li><li><p><m>x+5=9</m></p></li><li><p><m>x+6=9</m></p></li><li><p><m>x+7=9</m></p></li></ol>
+      </statement>
+      <answer><p>(a) <m>x=3</m>; (b) <m>x=4</m>; (c) <m>x=5</m>; (d) <m>x=4</m>; (e) <m>x=3</m>; (f) <m>x=2</m>.</p></answer>
+    </exercise>
+    <exercise xml:id="one-step-add">
+      <title>Set B — Add to both sides</title>
+      <statement><p>Solve each equation. Write the same addition on both sides. Check each answer in the original equation.</p>
+        <ol><li><p><m>x-7=9</m></p></li><li><p><m>x-7=8</m></p></li><li><p><m>x-7=7</m></p></li><li><p><m>x-6=7</m></p></li><li><p><m>x-5=7</m></p></li><li><p><m>x-4=7</m></p></li></ol>
+      </statement>
+      <answer><p>(a) <m>x=16</m>; (b) <m>x=15</m>; (c) <m>x=14</m>; (d) <m>x=13</m>; (e) <m>x=12</m>; (f) <m>x=11</m>.</p></answer>
+    </exercise>
+    <p>What changed between the last equation in Set A and the first equation in Set B? Explain why that changes the operation we use.</p>
+  </section>
   <section xml:id="algebra-equations-inequalities-practice">
     <title>Preserving Equality: Worked Example and Practice</title>
     <p>Imagine the two sides of an equation as a balanced scale. If equal quantities are on both sides, adding the same amount to each side or subtracting the same amount from each side preserves equality. So does multiplying or dividing both sides by the same non-zero number. These reversible operations preserve the solution set.</p>
