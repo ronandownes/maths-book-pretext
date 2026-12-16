@@ -24,6 +24,23 @@
 </figure>
 <p><url href="https://ronandownes.github.io/apps/number/count-them/?theme=allotment&amp;scene=potato&amp;count=6&amp;mode=tap" visual="ronandownes.github.io/apps/number/count-them/">Open Count them on its own</url></p>
 </section>
+<section xml:id="looking-unit-of-counting">
+<title>What counts as one?</title>
+<objectives><title>Learning Intentions</title><ul><li>Count the same collection in different ways and explain what you counted as one each time.</li></ul></objectives>
+<p>How many do you see? Say your answer aloud.</p>
+<me>\boxed{\begin{array}{cc}\bullet&amp;\bullet\\\bullet&amp;\bullet\end{array}}\qquad \boxed{\begin{array}{cc}\bullet&amp;\bullet\\\bullet&amp;\bullet\end{array}}\qquad \boxed{\begin{array}{cc}\bullet&amp;\bullet\\\bullet&amp;\bullet\end{array}}</me>
+<p>“Three,” says Aoife. “Twelve,” says Ben.</p>
+<p>Can they both be right? Point to what Aoife counted as <em>one</em>. Now point to what Ben counted as <em>one</em>.</p>
+<p>Aoife counted boxes. Ben counted dots. Each box holds four dots, so three boxes hold twelve dots. What you count as one is called your <term>unit</term>.</p>
+<exercise xml:id="looking-counting-pairs">
+<statement><p>Can you get the answer <em>six</em> without moving a single dot? Point as you count aloud. Finish the sentence “I counted six …”</p></statement>
+<answer><p>“I counted six pairs of dots.” Trace one row at a time inside each box. There are two pairs in each box.</p></answer>
+</exercise>
+<exercise xml:id="looking-counting-counters">
+<statement><p>Put your six counters back on the table. Arrange them so that a partner can count <em>two</em> or <em>six</em>. What is the unit each time?</p></statement>
+<answer><p>Make two groups of three. Count each group as one and you get two groups. Count each counter as one and you get six counters.</p></answer>
+</exercise>
+</section>
 <section xml:id="looking-numerals">
 <title>Writing numerals</title>
 <p>The counters are objects. The word “six” is spoken. The written numeral <m>6</m> represents the same number. These are different ways to express the same quantity.</p>
