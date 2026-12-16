@@ -67,6 +67,11 @@
         <p>Check in the original equation. The LHS has value <m>3(5)+5=20</m>; the RHS has value <m>20</m>. The two values are equal, so <m>x=5</m> satisfies the equation.</p>
       </solution>
     </example>
+    <figure xml:id="equation-reasoning-figure">
+      <caption>Practise choosing inverse operations, using mathematical vocabulary and checking a solution.</caption>
+      <interactive xml:id="equation-reasoning-practice" iframe="https://ronandownes.github.io/apps/algebra/equation-reasoning/" width="100%" aspect="3:4"/>
+    </figure>
+    <p><url href="https://ronandownes.github.io/apps/algebra/equation-reasoning/">Open the equation practice activity in a separate tab.</url> Explain why each operation preserves equality, then compare your explanation with the model.</p>
     <exercise xml:id="exercise-equation-solution-check">
       <statement><p>Solve <m>2x+7=17</m>. Name each operation, apply it to both sides, and check your solution using the original equation.</p></statement>
       <answer><p>Subtract 7 from both sides to obtain <m>2x=10</m>. Divide both sides by 2 to obtain <m>x=5</m>. Check: <m>2(5)+7=17</m>, the value of the RHS.</p></answer>
