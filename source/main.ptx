@@ -346,6 +346,7 @@
     <part xml:id="part-hl">
       <title>HL</title>
       <chapter xml:id="lc-hl-statistics-introduction"><title>Statistics and Probability: The Normal Distribution</title>
+        <p>Higher Level builds on every Ordinary Level learning outcome. The common material is in <xref ref="part-ol" text="title"/>; the Higher Level part adds the additional concepts, greater mathematical depth and more demanding applications. Revisit the Ordinary Level sections as needed.</p>
         <p>Extend your work on probability and data to more advanced models and statistical inference.</p>
         <p>Revisit <xref ref="lc-ol-counting" text="title"/> or try <xref ref="lc-sp-sampling" text="title"/>. In the Higher Level task, compare three ways of choosing pupils from five classes. Which methods involve random selection?</p>
 
