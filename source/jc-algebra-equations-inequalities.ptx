@@ -59,6 +59,22 @@
       <li><p>Check the solution by substituting it into the original equation.</p></li>
     </ol></objectives>
     <p>Our first move is always to look at what has happened to <m>x</m>. Undo that operation by doing the same thing on both sides. The coefficient of <m>x</m> is 1 throughout this lesson.</p>
+    <paragraphs xml:id="one-step-additive-reasoning">
+      <title>Additive reasoning — addition and subtraction</title>
+      <p>Algebra is central to mathematics. Take your time here: we want you to become really confident at solving equations. For now we will focus on one thing at a time, beginning with positive quantities and a single <m>x</m>.</p>
+      <p>Imagine a balance with an unknown weight <m>x</m> and a block of 4 on one side, and blocks of 4 and 8 on the other. The sides are equal. Removing the block of 4 from each side leaves the balance level.</p>
+      <me>x+4=12</me>
+      <me>x+4-4=12-4</me>
+      <me>x=8</me>
+      <p>On a number line, subtracting 4 moves both quantities four units to the left. Both become smaller by the same amount. Subtraction is the <term>inverse operation</term> of addition: it undoes addition.</p>
+      <p>Now imagine <m>x-4=8</m>. A balloon labelled <m>-4</m> represents an upward pull, not a negative physical mass. Adding a block of 4 cancels that effect. Add 4 to each side to keep the balance level.</p>
+      <me>x-4=8</me>
+      <me>x-4+4=8+4</me>
+      <me>x=12</me>
+      <p>On the number line, adding 4 moves both quantities four units to the right. Addition is the inverse operation of subtraction. These ideas work with negative numbers too: subtracting a positive number moves left, while adding a positive number moves right.</p>
+      <p>Try the <url href="https://ronandownes.github.io/apps/algebra/equation-gestures/versions/v3/?activity=concept">interactive balance and number line</url>. Choose grouped blocks or individual units, and try moving left and right. Notice what happens if you change only one side.</p>
+      <p>Can you explain why both sides must change by the same amount? When you can do this confidently with one <m>x</m>, you will be ready to combine these ideas with multiplication and division.</p>
+    </paragraphs>
     <paragraphs xml:id="one-step-withdrawing-support">
       <title>From written working to mental solving</title>
       <p>Begin by writing the inverse operation on both sides. For <m>x+4=7</m>, subtract 4 from both sides. Cross out the opposite terms on the left only, because their sum is zero.</p>
@@ -66,7 +82,8 @@
       <me>x=3</me>
       <p>Once you understand why those terms cancel, you can shorten your working. This is called <term>transposition</term>: the new equation is equivalent because the same operation has been applied to both sides. A term does not simply change sign because it crosses the equals sign.</p>
       <me>x+4=7</me>
-      <me>x=7-4=3</me>
+      <me>x=7-4</me>
+      <me>x=3</me>
       <p>When you can choose the inverse operation confidently, solve mentally and write <m>x=3</m>. You can always return to written working if you need it. Check by substitution: <m>3+4=7</m>.</p>
       <p>The <url href="https://ronandownes.github.io/apps/algebra/equation-reasoning/">equation practice and printable worksheets</url> provide three rows of three questions for the first three practice sets: show the operation explicitly, shorten the working, then solve mentally.</p>
       <p><em>Teacher note:</em> Research on <url href="https://doi.org/10.1080/00220970209599510">fading worked examples (Renkl, Atkinson, Maier and Staley, 2002)</url> supports a gradual transition towards independent problem solving. This sequence is one way of applying that principle. Move on when students understand the operation and can use it accurately; do not require a fixed number of repetitions from everyone.</p>
@@ -74,14 +91,14 @@
     <p><url href="https://ronandownes.github.io/maths-book-pretext/interactives/linear-equations-one-step.html">Open the board presenter</url>. Display a question, allow students time to solve it, then reveal the operation, solution and check one at a time. Notice what changes from one question to the next.</p>
     <exercise xml:id="one-step-subtract">
       <title>Set A — Subtract from both sides</title>
-      <statement><p>Solve each equation. Write the same subtraction on both sides. Check each answer in the original equation.</p>
+      <statement><p>Solve each equation. Write the same subtraction on both sides. Checking by substitution is good practice; unless asked, it is optional.</p>
         <ol><li><p><m>x+4=7</m></p></li><li><p><m>x+4=8</m></p></li><li><p><m>x+4=9</m></p></li><li><p><m>x+5=9</m></p></li><li><p><m>x+6=9</m></p></li><li><p><m>x+7=9</m></p></li></ol>
       </statement>
       <answer><p>(a) <m>x=3</m>; (b) <m>x=4</m>; (c) <m>x=5</m>; (d) <m>x=4</m>; (e) <m>x=3</m>; (f) <m>x=2</m>.</p></answer>
     </exercise>
     <exercise xml:id="one-step-add">
       <title>Set B — Add to both sides</title>
-      <statement><p>Solve each equation. Write the same addition on both sides. Check each answer in the original equation.</p>
+      <statement><p>Solve each equation. Write the same addition on both sides. Checking by substitution is good practice; unless asked, it is optional.</p>
         <ol><li><p><m>x-7=9</m></p></li><li><p><m>x-7=8</m></p></li><li><p><m>x-7=7</m></p></li><li><p><m>x-6=7</m></p></li><li><p><m>x-5=7</m></p></li><li><p><m>x-4=7</m></p></li></ol>
       </statement>
       <answer><p>(a) <m>x=16</m>; (b) <m>x=15</m>; (c) <m>x=14</m>; (d) <m>x=13</m>; (e) <m>x=12</m>; (f) <m>x=11</m>.</p></answer>
