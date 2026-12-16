@@ -345,9 +345,31 @@
 
     <part xml:id="part-hl">
       <title>HL</title>
-      <chapter xml:id="lc-hl-statistics-introduction"><title>Extending Statistics and Probability</title>
+      <chapter xml:id="lc-hl-statistics-introduction"><title>Statistics and Probability: The Normal Distribution</title>
         <p>Extend your work on probability and data to more advanced models and statistical inference.</p>
         <p>Revisit <xref ref="lc-ol-counting" text="title"/> or try <xref ref="lc-sp-sampling" text="title"/>. In the Higher Level task, compare three ways of choosing pupils from five classes. Which methods involve random selection?</p>
+
+        <section xml:id="lc-normal-empirical-rule"><title>Begin with the shape</title>
+          <p>Statistics describes the data we have. Probability describes what we expect under a model. A roughly symmetric, bell-shaped histogram may suggest a normal model; not every set of data is normal.</p>
+          <p>The mean <m>\mu</m> locates the centre, and the standard deviation <m>\sigma</m> describes spread. Under a normal model, approximately <m>68\%</m>, <m>95\%</m> and <m>99.7\%</m> of values lie within one, two and three standard deviations of the mean, respectively.</p>
+          <p>If <m>\mu=50</m> and <m>\sigma=4</m>, about <m>68\%</m> lie between <m>46</m> and <m>54</m>. The remaining <m>32\%</m> are shared equally between the tails, so about <m>16\%</m> exceed <m>54</m>.</p>
+        </section>
+        <section xml:id="lc-normal-tables"><title>Higher Level: z-scores and the normal tables</title>
+          <p><em>First move:</em> Sketch the curve and shade the region in the question. Then convert each boundary to a z-score: <m>z=(x-\mu)/\sigma</m>. A negative z-score is below the mean.</p>
+          <p>The cumulative standard normal table in <url href="https://ronandownes.github.io/ft/#page=33">Formulae and Tables</url> gives area to the left. For a right tail, subtract the left area from <m>1</m>. For a middle region, subtract the left area at the lower boundary from the left area at the upper boundary. Use symmetry if your table shows only positive z-scores.</p>
+          <example xml:id="lc-normal-example"><title>Worked example: a right tail</title>
+            <p>Travel times follow a normal model with mean <m>40</m> minutes and standard deviation <m>5</m> minutes. Find the probability of taking longer than <m>46</m> minutes.</p>
+            <p><m>z=(46-40)/5=1.20</m>. The table gives <m>P(Z\le 1.20)=0.8849</m>. We want the right tail, so <m>P(X&gt;46)=1-0.8849=0.1151</m>, or about <m>11.5\%</m>.</p>
+          </example>
+        </section>
+        <section xml:id="lc-normal-practice"><title>Try it, then check your working</title>
+          <p>Sketch each region before reading the solution. Use the same travel-time model, with mean <m>40</m> and standard deviation <m>5</m>.</p>
+          <exercise xml:id="lc-normal-check-rule"><statement><p>Using the empirical rule, approximately what percentage of journeys take between <m>30</m> and <m>50</m> minutes?</p></statement><solution><p>Both boundaries are two standard deviations from the mean, so the estimate is <m>95\%</m>.</p></solution></exercise>
+          <exercise xml:id="lc-normal-check-left"><statement><p>Find <m>P(X&lt;36)</m> using the table.</p></statement><solution><p><m>z=(36-40)/5=-0.80</m>. By symmetry the left area is <m>1-0.7881=0.2119</m>.</p></solution></exercise>
+          <exercise xml:id="lc-normal-check-middle"><statement><p>Find <m>P(36&lt;X&lt;46)</m> using the table.</p></statement><solution><p>The boundaries are <m>z=-0.80</m> and <m>z=1.20</m>. Subtract the cumulative areas: <m>0.8849-0.2119=0.6730</m>.</p></solution></exercise>
+          <exercise xml:id="lc-normal-check-inverse"><statement><p>About <m>90\%</m> of journeys finish within what time? Give your answer to the nearest minute.</p></statement><solution><p>Find the left area nearest <m>0.9000</m>: <m>z\approx1.28</m>. Reverse the conversion: <m>x=40+5(1.28)=46.4</m>, or <m>46</m> minutes to the nearest minute.</p></solution></exercise>
+          <p><url href="https://curriculumonline.ie/senior-cycle/senior-cycle-subjects/mathematics/">Current Leaving Certificate Mathematics syllabus</url>, Strand 1.</p>
+        </section>
       </chapter>
       <chapter xml:id="lc-hl-geometry-introduction"><title>Extending Geometry and Trigonometry</title>
         <p>Build on Ordinary Level geometry and trigonometry with further proofs, relationships and applications.</p>
