@@ -495,6 +495,25 @@
         <xi:include href="./statistics/mean-interval.ptx"/>
         <xi:include href="./statistics/proportion-interval.ptx"/>
       </chapter>
+      <chapter xml:id="lc-hl-p-values">
+        <title>Hypothesis Tests and p-values</title>
+        <introduction>
+          <p><em>What are we taking as the starting point?</em> For a p-value, start with the <term>claimed population mean</term>, not the sample mean. Assume the claim is true for the calculation. Then ask: if we took samples of this size again and again, how often would the sample mean be at least as far from the claimed mean as the one we observed? In a two-tailed test, count distances in both directions.</p>
+          <p>A <xref ref="lc-mean-interval" text="custom">confidence interval for the mean</xref> starts at the <em>observed sample mean</em>. It extends about two <term>standard errors</term> either way for a 95% interval in this large-sample method. We do not assume the true population mean is inside. The method is designed so that about 95% of the intervals made from repeated samples would contain the fixed population mean.</p>
+          <p>The standard error describes how much <em>sample means</em> vary from sample to sample. It is not the standard deviation of individual readings.</p>
+        </introduction>
+        <section xml:id="lc-p-value-two-anchors">
+          <title>Same sample, two starting points</title>
+          <p>A machine is claimed to fill bottles to an average of 500 mL. A large sample averages 504 mL, with an estimated standard error of 2 mL.</p>
+          <p><em>Testing the claim:</em> Centre the curve at 500. The observed mean is 4 mL away, or two standard errors. Mark 504 on the right and its mirror, 496, on the left. The p-value is the area in both tails, about 0.046. It is not the probability that the claim is false.</p>
+          <p><em>Estimating the mean:</em> Centre the interval at 504. Extend <m>1.96 \times 2 = 3.92</m> mL each way to get the 95% confidence interval <m>(500.08,507.92)</m> mL.</p>
+          <exercise>
+            <statement><p>The sample mean is 496 mL instead, with the same standard error. What happens to the two-tailed p-value? What happens to the centre of the confidence interval?</p></statement>
+            <answer><p>The p-value stays the same: the sample mean is still 4 mL from the claim. The interval is now centred at 496 mL.</p></answer>
+          </exercise>
+          <p><url href="https://ronandownes.github.io/apps/lc_statistics_probability/inference/p_value/">Try the p-value lesson and shade both tails</url>.</p>
+        </section>
+      </chapter>
       <xi:include href="./lc-hl-functions-calculus.ptx"/>
     </part>
 
