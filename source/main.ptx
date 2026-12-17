@@ -52,6 +52,8 @@
         </paragraphs>
         <paragraphs xml:id="preface-words">
           <title>What does the word mean?</title>
+          <p>Mathematical literacy is about developing an appreciation of individual words as well as longer mathematical phrases. A single word can change the meaning of a question. We will explore what these words mean, use them precisely and practise expressing our mathematical thinking in our own words.</p>
+          <p>Adjustable reading registers and accessible mathematical explanations are central to the approach of this book and its accompanying digital resources. Where alternative reading registers are available, you can choose language that is easier for you to read without changing the mathematics, the level of challenge or the reasoning required. Reading ability and mathematical ability are not the same thing.</p>
           <p>Start with something you can touch. In <xref ref="number-multiples-foundations" text="title"/>, put twelve counters into groups of three. Draw your groups. Where can you see the 4 in <m>4\times3=12</m>?</p>
           <p>Say it both ways. <q>Three is a <xref ref="glossary-factor" text="custom">factor</xref> of twelve.</q> <q>Twelve is a <xref ref="glossary-multiple" text="custom">multiple</xref> of three.</q> Add one counter. Which sentences could you write about thirteen?</p>
         </paragraphs>
