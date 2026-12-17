@@ -96,7 +96,7 @@
        the first lesson. On the web, show it once above the lesson links. -->
   <xsl:template match="part[@xml:id='part-fl']" mode="author-byline">
     <xsl:apply-imports/>
-    <div id="fl-welcome">
+    <div class="introduction" id="fl-welcome">
       <xsl:apply-templates select="chapter/paragraphs[@xml:id='fl-welcome']/p"/>
     </div>
   </xsl:template>
