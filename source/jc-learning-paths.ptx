@@ -39,6 +39,17 @@
       <li><p><xref ref="first-year-perimeter-equations" text="custom">Algebra starts with a perimeter problem.</xref> Give the unknown a name, write what you know, and solve. Then ask what changes if only whole-number answers are allowed.</p></li>
       <li><p><xref ref="first-year-diagonal" text="custom">Points, lines and a diagonal</xref>: draw and measure, then use a right triangle to find an exact distance. This is a first look; we’ll return to it when we need coordinates and slope.</p></li>
     </ol>
+    <p>Practise on paper: <xref ref="first-year-fraction-practice" text="title"/>, <xref ref="first-year-perimeter-practice" text="title"/>, and <xref ref="first-year-diagonal-practice" text="title"/>.</p>
     <p>There’s more than one good route through maths. This is ours. Come on the journey and keep asking what the next idea lets you do.</p>
   </paragraphs>
+  <paragraphs xml:id="first-year-p1-understand">
+    <title>P1: Understand the problem</title>
+    <p>Before you solve, tell someone what the problem says in your own words. What are you being asked to find? What are you given? What does each number measure? Draw a picture, move some counters or make a table. Is there enough information?</p>
+    <p><em>If you cannot explain the problem yet, don’t start calculating.</em> Read it again, sketch it, say what you do understand, and ask about the part that isn’t clear. Explaining the problem is maths work.</p>
+    <ol><li><p><em>Understand.</em> Name the question and show what it means.</p></li><li><p><em>Plan.</em> Begin with your <term>priors</term>: the ideas, pictures, words and skills you can already use. Choose a possible route.</p></li><li><p><em>Carry it out.</em> Keep track of what each step means. If you change an equation, check the new one has the same solutions.</p></li><li><p><em>Look back.</em> Check your answer in the situation. Compare methods. Which steps do you actually need? Can you say the same thing more clearly or use the idea somewhere else?</p></li></ol>
+    <p>We use this four-stage approach from Pólya. We may spend a lot of time talking through a new idea. Once it’s clear, decide what can be said in fewer words without losing the maths.</p>
+    <p>Try P1 only: A cyclist goes 3 kilometres in 12 minutes. One pupil asks for the time it took; another asks for the distance covered. Both are given. Another asks how far the cyclist goes in 20 minutes. What would you need to assume before finding that distance?</p>
+    <p><em>Check:</em> You would need to assume the cyclist keeps the same speed. Time could be written as <m>t</m> in minutes and distance as <m>x</m> in kilometres. The letters have jobs and units. A letter can label something given, something to find or a quantity that changes.</p>
+  </paragraphs>
+
 </preface>
