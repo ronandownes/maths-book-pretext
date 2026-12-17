@@ -30,4 +30,15 @@
     <p xml:id="paths-statistics-probability-2"><em><xref ref="jc-data-investigation" text="global"/> · Collecting and displaying data</em> Who gets left out if you survey only bus users? <xref ref="jc-sp-survey" text="title"/>, then <xref ref="jc-sp-displays" text="custom">choose a display</xref> for the <url href="https://ronandownes.github.io/apps/statistics-probability/#displays">12 journeys to school</url>.</p>
     <p xml:id="paths-statistics-probability-3"><em><xref ref="jc-data-claims" text="global"/> · Summaries and claims</em> Five of the 12 pupils walked. Is that a majority? <xref ref="jc-sp-summary" text="title"/>, then <xref ref="jc-sp-claims" text="custom">question a claim</xref> using the <url href="https://ronandownes.github.io/apps/statistics-probability/#claims">travel data</url>.</p>
   </paragraphs>
+
+  <paragraphs xml:id="first-year-maths-journey">
+    <title>First Year: come on this journey</title>
+    <p>We won’t wait until the end of a chapter to find out what the maths is for. We’ll meet an idea when we have a reason to use it. A few dots become a way to see a number. A garden boundary gives us an equation. A diagonal makes us ask what kind of number a length can be.</p>
+    <ol>
+      <li><p><xref ref="jc-looking-at-numbers" text="title"/>: count, group and split numbers. Then get to <xref ref="first-year-fractions-first" text="custom">fractions early</xref>: share something fairly before naming the shortcuts.</p></li>
+      <li><p><xref ref="first-year-perimeter-equations" text="custom">Algebra starts with a perimeter problem.</xref> Give the unknown a name, write what you know, and solve. Then ask what changes if only whole-number answers are allowed.</p></li>
+      <li><p><xref ref="first-year-diagonal" text="custom">Points, lines and a diagonal</xref>: draw and measure, then use a right triangle to find an exact distance. This is a first look; we’ll return to it when we need coordinates and slope.</p></li>
+    </ol>
+    <p>There’s more than one good route through maths. This is ours. Come on the journey and keep asking what the next idea lets you do.</p>
+  </paragraphs>
 </preface>
