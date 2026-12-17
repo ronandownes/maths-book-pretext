@@ -3,6 +3,7 @@
   <title>Could the mean be 500 ml?</title>
   <objectives><title>Learning Intentions</title><ul><li><p xml:id="lc-mean-interval-2-2-1-1">I can construct and interpret a <m>95\%</m> confidence interval for a population mean from a large random sample. <em>(1.7)</em></p></li></ul></objectives>
   <p xml:id="lc-mean-interval-3">Back at the factory, the label says <m>500</m> ml. The 100 bottles we measured averaged <m>499</m> ml. Does that one millilitre give us good reason to doubt the target?</p>
+  <p>We use one sample of 100 bottles. To understand why the method works, imagine taking many more random samples of 100 bottles from the same population. Each one would give a different sample mean and its own interval. The true population mean does not move.</p>
   <paragraphs xml:id="lc-mean-reverse">
     <title>Turn the question around</title>
     <p xml:id="lc-mean-reverse-2">Our population is the <m>100\,000</m> bottles filled today. The population mean <m>\mu</m> is unknown. The sample mean <m>\bar{x}</m> is <m>499</m> ml. We are given the population standard deviation <m>\sigma=10</m> ml.</p>
