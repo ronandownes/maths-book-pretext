@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="lc-mean-interval">
+  <title>Could the mean be 500 ml?</title>
+  <objectives><title>Learning Intentions</title><ul><li><p>I can construct and interpret a <m>95\%</m> confidence interval for a population mean from a large random sample. <em>(1.7)</em></p></li></ul></objectives>
+  <p>Back at the factory, the label says <m>500</m> ml. The 100 bottles we measured averaged <m>499</m> ml. Does that one millilitre give us good reason to doubt the target?</p>
+  <paragraphs xml:id="lc-mean-reverse">
+    <title>Turn the question around</title>
+    <p>Our population is the <m>100\,000</m> bottles filled today. The population mean <m>\mu</m> is unknown. The sample mean <m>\bar{x}</m> is <m>499</m> ml. We are given the population standard deviation <m>\sigma=10</m> ml.</p>
+    <p>Recall <xref ref="lc-sample-means" text="title"/>. For samples of 100 the standard error is <m>10/\sqrt{100}=1</m> ml. The sample means are approximately normally distributed.</p>
+    <p>If the population mean were <m>500</m> ml, roughly <m>95\%</m> of sample means would be within two standard errors of it. Would <m>499</m> ml surprise you?</p>
+    <p>Now stand at <m>499</m> on a number line. Which possible centres are within two steps of you? You can reach from <m>497</m> to <m>501</m>. This rough estimate gives us a way to check the calculation.</p>
+  </paragraphs>
+  <example xml:id="lc-mean-bottles">
+    <title>Find the 95 per cent confidence interval</title>
+    <statement><p>Use the normal table to refine our estimate. Is <m>500</m> ml inside the resulting interval?</p></statement>
+    <solution>
+      <p>Leave <m>2.5\%</m> in each tail. At the right boundary, the area to the left is <m>0.025+0.95=0.9750</m>. On <url href="https://ronandownes.github.io/ft/#page=37" visual="Normal table, page 37">page 37</url>, row <m>1.9</m> and column <m>0.06</m> give <m>z=1.96</m>. Try the <xref ref="lc-normal-inverse" text="custom">inverse lookup</xref>.</p>
+      <p>Our <term>margin of error</term> is the distance from the sample mean to either end. Here it is <m>1.96\times1=1.96</m> ml.</p>
+      <p>The lower limit is <m>499-1.96=497.04</m> ml. The upper limit is <m>499+1.96=500.96</m> ml.</p>
+      <p>We are <m>95\%</m> confident that the mean volume of all the bottles filled today is between <m>497.04</m> ml and <m>500.96</m> ml. The target of <m>500</m> ml is consistent with the sample. This does not establish that the mean is exactly <m>500</m> ml.</p>
+    </solution>
+  </example>
+  <paragraphs xml:id="lc-mean-long-run">
+    <title>What does the 95 per cent describe?</title>
+    <p>Open <url href="https://ronandownes.github.io/apps/lc_statistics_probability/sampling/#interval" visual="Could the mean be 500 ml?">Could the mean be 500 ml?</url> First check the book example. Then try the simulated batch with its known mean. Draw one interval, then 100. Find an interval that misses the vertical line. Explain what moved.</p>
+    <p>Each random sample gives its own interval. In many repetitions under these conditions, about <m>95\%</m> of the intervals will contain the fixed population mean. One set of 100 need not give exactly 95 successes.</p>
+    <p>A bottle holding <m>510</m> ml is outside our interval. That is quite ordinary for one bottle. Our interval estimates the <em>mean</em> of the batch.</p>
+  </paragraphs>
+  <paragraphs xml:id="lc-mean-exam">
+    <title>Looking back · The short exam method</title>
+    <p>Identify <m>\bar x</m>, <m>n</m> and the standard deviation. Write the substitution before using your calculator.</p>
+    <p><md>\bar x\pm1.96\frac{\sigma}{\sqrt n}
+      =499\pm1.96\frac{10}{\sqrt{100}}</md></p>
+    <p>Give both limits with units. Check their midpoint is <m>499</m>. If the question gives only the sample standard deviation <m>s</m>, use <m>s/\sqrt n</m> to estimate the standard error for a large random sample.</p>
+  </paragraphs>
+  <exercise xml:id="lc-mean-interval-try">
+    <title>Try it yourself</title>
+    <statement><p>A random sample of 64 batteries has a mean life of <m>12.4</m> hours and a sample standard deviation of <m>1.6</m> hours. Estimate the population mean life with a <m>95\%</m> confidence interval. Give both limits to two decimal places. Is a mean of <m>12.5</m> hours plausible?</p></statement>
+    <answer><p>The estimated standard error is <m>1.6/\sqrt{64}=0.2</m> hours. Use <m>12.4\pm1.96(0.2)</m>. The unrounded limits are <m>12.008</m> and <m>12.792</m>. The interval for the population mean is <m>12.01</m> to <m>12.79</m> hours. It includes <m>12.5</m>, so yes.</p></answer>
+  </exercise>
+  <exercise xml:id="lc-mean-width">
+    <title>Before you finish</title>
+    <statement><p>Sketch two intervals centred on 499. One uses 100 bottles and the other 400, with the same population standard deviation. Label both margins. If you wanted more confidence from the same data, would the interval need to be wider or narrower?</p></statement>
+    <answer><p>The margins are <m>1.96</m> ml and <m>0.98</m> ml. Quadrupling the size halves the margin. With the same data we need a wider interval to catch the fixed mean more often.</p></answer>
+  </exercise>
+  <p>Try <url href="https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2026-P2.pdf#page=6" visual="2026 HL Paper 2, Q2(b)(i)">2026 Higher Level Paper 2, Question 2(b)(i)</url>. Decide first whether the standard deviation comes from the population or the sample.</p>
+</section>

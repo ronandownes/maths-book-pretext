@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="lc-proportion-interval">
+  <title>When is the margin widest?</title>
+  <objectives><title>Learning Intentions</title><ul><li><p>I can construct a <m>95\%</m> interval for a population proportion and explain the maximum margin of error. <em>(1.7)</em></p></li></ul></objectives>
+  <p>Two surveys each have 400 replies. In one, <m>50\%</m> say yes. In the other, <m>80\%</m> say yes. Will their margins of error be the same?</p>
+  <p>Recall <xref ref="lc-survey-margin" text="title"/>. The rule <m>1/\sqrt n</m> uses only the sample size. It gives the same margin of 5 percentage points for both. The normal approximation can use the split between yes and no as well.</p>
+  <example xml:id="lc-proportion-bottles">
+    <title>Return to the 320 pupils</title>
+    <statement><p>Use the sample of 400 pupils to estimate the proportion <m>p</m> in the whole population who bring a refillable bottle. Use the 95% normal interval.</p></statement>
+    <solution>
+      <p>The sample proportion is <m>\hat p=320/400=0.80</m>. The proportion answering no is <m>1-\hat p=0.20</m>.</p>
+      <p>Find the standard error of a proportion on <url href="https://ronandownes.github.io/ft/#page=34" visual="Formulae and Tables, page 34">page 34</url>. The formula uses the population proportion <m>p</m>. For this interval, estimate it with <m>\hat p</m>.</p>
+      <p><md>\sqrt{\frac{0.80(0.20)}{400}}=0.02</md></p>
+      <p>Use <m>1.96</m> from <url href="https://ronandownes.github.io/ft/#page=37" visual="Normal table, page 37">page 37</url>. The margin is <m>1.96(0.02)=0.0392</m>, or 3.92 percentage points.</p>
+      <p>The interval <m>0.80\pm0.0392</m> gives <m>76.08\%</m> to <m>83.92\%</m> for the population percentage. Both methods have the same centre.</p>
+    </solution>
+  </example>
+  <paragraphs xml:id="lc-proportion-max">
+    <title>Find the pattern</title>
+    <p>In <url href="https://ronandownes.github.io/apps/lc_statistics_probability/sampling/#limits" visual="When is the margin widest?">When is the margin widest?</url> keep 400 replies. Try <m>20\%</m>, <m>50\%</m> and <m>80\%</m>. Why do two give the same width?</p>
+    <p>The products are <m>0.2(0.8)=0.16</m>, <m>0.5(0.5)=0.25</m> and <m>0.8(0.2)=0.16</m>. Can any split give more than a quarter? Complete the square.</p>
+    <p><md>\hat p(1-\hat p)=\frac14-\left(\hat p-\frac12\right)^2\leq\frac14.</md></p>
+    <p>The square is zero for an even split. So for a fixed sample size, the largest margin in this calculation is</p>
+    <p><md>1.96\sqrt{\frac{1/4}{n}}=\frac{0.98}{\sqrt n}.</md></p>
+    <p>Rounding <m>0.98</m> up to 1 explains the convenient upper estimate <m>1/\sqrt n</m>. The empirical rule describes the shape of a normal distribution. This maximum comes from the product of two proportions.</p>
+  </paragraphs>
+  <exercise xml:id="lc-proportion-bounds">
+    <title>Can 102 per cent say yes?</title>
+    <statement><p>Try 98 yes replies out of 100. The normal calculation gives <m>0.98\pm1.96(0.014)</m>. Check the upper end. Now swap yes and no.</p></statement>
+    <answer><p>The upper end is <m>1.00744</m>. After swapping, the lower end is <m>-0.00744</m>. A proportion must lie between 0 and 1. There are only two replies on one side, so the normal approximation is unreliable here. Report the difficulty. Simply cutting off the impossible part does not establish 95% confidence.</p></answer>
+  </exercise>
+  <exercise xml:id="lc-proportion-exam">
+    <title>Looking back · Choose the method</title>
+    <statement><p>In a large random sample, 100 out of 400 say yes. Calculate the interval using <m>1/\sqrt n</m>. Then use the more precise normal formula. Give both as percentages to two decimal places.</p></statement>
+    <answer>
+      <p>The estimate is <m>0.25</m>. The first method gives <m>0.25\pm0.05</m>, or <m>20.00\%</m> to <m>30.00\%</m>.</p>
+      <p>For the second method use <m>\hat p\pm1.96\sqrt{\hat p(1-\hat p)/n}</m>. The calculation <m>0.25\pm1.96\sqrt{0.25(0.75)/400}</m> gives <m>20.76\%</m> to <m>29.24\%</m>. Keep the full precision until the end.</p>
+    </answer>
+  </exercise>
+  <p>Read the instruction in each part of <url href="https://archive.maths.nuim.ie/staff/dmalone/StateExamPapers/Maths-LC-H-2022-P2.pdf#page=12" visual="2022 HL Paper 2, Q5(a)">2022 Higher Level Paper 2, Question 5(a)</url>. Which margin is requested each time?</p>
+</section>

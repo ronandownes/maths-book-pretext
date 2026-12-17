@@ -378,14 +378,11 @@
         <title>Statistical Reasoning</title>
         <introduction><p>How much trust can we place in a sample? Start with a school where we know the answer. That lets us test our sampling method.</p></introduction>
         <xi:include href="./lc-sp-sampling.ptx"/>
+        <xi:include href="./statistics/which-mean.ptx"/>
       </chapter>
       <chapter xml:id="lc-ol-empirical-rule"><title>Distributions and the Empirical Rule</title>
-        <section xml:id="lc-normal-empirical-rule"><title>Begin with the shape</title>
-          <p>Statistics describes the data we have. Probability describes what we expect under a model. A roughly symmetric, bell-shaped histogram may suggest a normal model; not every set of data is normal.</p>
-          <p>The mean <m>\mu</m> locates the centre, and the standard deviation <m>\sigma</m> describes spread. Under a normal model, approximately <m>68\%</m>, <m>95\%</m> and <m>99.7\%</m> of values lie within one, two and three standard deviations of the mean, respectively.</p>
-          <p>If <m>\mu=50</m> and <m>\sigma=4</m>, about <m>68\%</m> lie between <m>46</m> and <m>54</m>. The remaining <m>32\%</m> are shared equally between the tails, so about <m>16\%</m> exceed <m>54</m>.</p>
-                  <exercise xml:id="lc-normal-check-rule"><statement><p>Journey times follow a normal model with mean <m>40</m> minutes and standard deviation <m>5</m> minutes. Using the empirical rule, approximately what percentage of journeys take between <m>30</m> and <m>50</m> minutes?</p></statement><solution><p>Both boundaries are two standard deviations from the mean, so the estimate is <m>95\%</m>.</p></solution></exercise>
-        </section>
+        <xi:include href="./statistics/empirical-rule.ptx"/>
+        <xi:include href="./statistics/survey-margin.ptx"/>
       </chapter>
       <xi:include href="./lc-ol-functions-stationary-points.ptx"/>
     </part>
@@ -450,11 +447,13 @@
         </section>
       </chapter>
       <chapter xml:id="lc-hl-statistics-introduction"><title>The Normal Distribution</title>
+        <introduction>
         <p>Higher Level builds on every Ordinary Level learning outcome. The common material is in <xref ref="part-ol" text="title"/>; the Higher Level part adds the additional concepts, greater mathematical depth and more demanding applications. Revisit the Ordinary Level sections as needed.</p>
         <p>Extend your work on probability and data to more advanced models and statistical inference.</p>
         <p>Revisit <xref ref="lc-ol-counting" text="title"/> or try <xref ref="lc-sp-sampling" text="title"/>. In the Higher Level task, compare three ways of choosing pupils from five classes. Which methods involve random selection?</p>
 
         <p>Recall the <xref ref="lc-normal-empirical-rule" text="title"/> in Ordinary Level before working with z-scores.</p>
+        </introduction>
         <section xml:id="lc-hl-sampling-methods"><title>Sampling Methods</title>
   <paragraphs xml:id="lc-sp-sampling-hl">
     <title>Who chooses the pupils?</title>
@@ -468,6 +467,9 @@
         <xi:include href="./statistics/normal-inverse.ptx"/>
         <xi:include href="./statistics/normal-symmetry.ptx"/>
         <xi:include href="./statistics/normal-practice.ptx"/>
+        <xi:include href="./statistics/sample-means.ptx"/>
+        <xi:include href="./statistics/mean-interval.ptx"/>
+        <xi:include href="./statistics/proportion-interval.ptx"/>
       </chapter>
       <xi:include href="./lc-hl-functions-calculus.ptx"/>
     </part>

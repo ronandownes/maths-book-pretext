@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="lc-which-mean">
+  <title>Which mean do we know?</title>
+  <objectives><title>Learning Intentions</title><ul><li><p>I can name the population, describe a sample and say which mean I have calculated. <em>(1.4 and 1.7)</em></p></li></ul></objectives>
+  <p>A factory fills <m>100\,000</m> bottles today. Every label says <m>500</m> ml. How could we check the average amount of water without opening every bottle?</p>
+  <paragraphs xml:id="lc-which-mean-recall">
+    <title>Start with four</title>
+    <p>Share <m>1\,996</m> ml equally among four bottles. How far short of <m>500</m> ml is each share? Try <xref ref="jc-four-bottles" text="title"/> if you need a picture.</p>
+    <p>Each share is <m>499</m> ml. We know the mean for those four bottles. What would we need to know to calculate the mean for the whole day exactly?</p>
+  </paragraphs>
+  <example xml:id="lc-which-mean-batch">
+    <title>One day at the factory</title>
+    <statement><p>We select 100 bottles at random from the whole day's production. They contain <m>49\,900</m> ml in total. Which mean can we calculate?</p></statement>
+    <solution>
+      <p>The <term>population</term> is all <m>100\,000</m> bottles filled today. The <term>sample</term> is the 100 selected bottles. We measure the volume of water in each bottle, in millilitres.</p>
+      <tabular row-headers="yes">
+        <row header="yes"><cell>Group</cell><cell>Size</cell><cell>Mean volume</cell></row>
+        <row><cell>Population</cell><cell><m>N=100\,000</m></cell><cell><m>\mu</m> unknown</cell></row>
+        <row><cell>Sample</cell><cell><m>n=100</m></cell><cell><m>\bar{x}=499</m> ml</cell></row>
+      </tabular>
+      <p>Read <m>\bar{x}</m> as <q>x-bar</q>. The <term>sample mean</term> is <m>49\,900\div100=499</m> ml. A number calculated from a sample is a <term>statistic</term>.</p>
+      <p>Read <m>\mu</m> as <q>mu</q>. The <term>population mean</term> is the total volume in all the bottles divided by <m>100\,000</m>. It is a <term>parameter</term>, a number describing the population. For today's completed batch it is fixed. We use <m>\bar{x}</m> to estimate it.</p>
+    </solution>
+  </example>
+  <p>On <url href="https://ronandownes.github.io/ft/#page=33" visual="Formulae and Tables, page 33">page 33 of Formulae and Tables</url>, the mean of a list is labelled <m>\mu</m>. The arithmetic is the same for any list. When estimating from a sample we use two symbols to keep track of the two groups.</p>
+  <p>Open <url href="https://ronandownes.github.io/apps/lc_statistics_probability/sampling/#means" visual="Which mean do we know?">Which mean do we know?</url> Predict what can move. Draw twice. Explain the result by pointing to the marks or completing <q>The sample changed because … The batch stayed …</q></p>
+  <exercise xml:id="lc-which-mean-exit">
+    <title>Before you finish</title>
+    <statement><p>A second sample of 100 contains <m>50\,100</m> ml. Someone says the factory has changed the setting. Do the two means show that? What does the label tell us?</p></statement>
+    <answer><p>The second mean is <m>501</m> ml. Both samples came from the same completed batch. Different bottles can give different means by chance. The label gives a target. Neither sample gives the exact batch mean.</p></answer>
+  </exercise>
+  <p>Next, look at <xref ref="lc-normal-empirical-rule" text="custom">individual bottles</xref>. At Higher Level, come back to <xref ref="lc-sample-means" text="custom">many samples of 100</xref>.</p>
+</section>

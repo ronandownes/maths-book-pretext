@@ -30,6 +30,14 @@
     <statement><p>Two groups each have a mean journey time of 15 minutes. All three journeys in the first group took 15 minutes. Choose three times for the second group so that its range is 20 minutes.</p></statement>
     <answer><p>One choice is 5, 15 and 25 minutes. Check your own answer. The three times must add to 45 minutes and the longest must exceed the shortest by 20 minutes.</p></answer>
   </exercise>
+  <exercise xml:id="jc-four-bottles">
+    <title>Can you fill four bottles equally?</title>
+    <statement>
+      <p>Four bottles hold <m>494</m>, <m>498</m>, <m>502</m> and <m>502</m> ml. Imagine pouring all the water into a jug and sharing it equally. How much will each bottle get?</p>
+      <p>Draw the water levels or try <url href="https://ronandownes.github.io/apps/lc_statistics_probability/sampling/#start" visual="Four bottles">Four bottles</url>. Can you change the amounts in two bottles and keep the same mean?</p>
+    </statement>
+    <answer><p>We have <m>1\,996</m> ml altogether. Each bottle gets <m>1\,996\div4=499</m> ml. Pouring 4 ml from the last bottle into the first gives 498, 498, 502 and 498. The total and the number of bottles stay the same, so the mean stays the same.</p></answer>
+  </exercise>
   <exercise xml:id="jc-sp-summary-exit">
     <title>Before you finish</title>
     <statement><p>After the delay a pupil says, “The mean is 17 minutes, so somebody must have taken 17 minutes.” How would you answer?</p></statement>

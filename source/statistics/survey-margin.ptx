@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="lc-survey-margin">
+  <title>How close is the survey?</title>
+  <objectives><title>Learning Intentions</title><ul><li><p>I can use a margin of error to check a claim about a population proportion. <em>(1.7)</em></p></li></ul></objectives>
+  <p>A survey reports that <m>80\%</m> of pupils bring a refillable bottle to school. Would you trust that estimate equally if 8 out of 10 or 320 out of 400 said yes?</p>
+  <p>Look back at <xref ref="lc-sp-sampling" text="title"/>. Small random samples can give very different answers. Larger random samples tend to give estimates that are closer together. Who gets asked still matters.</p>
+  <example xml:id="lc-survey-example">
+    <title>How far either side of 80 per cent?</title>
+    <statement><p>A random sample of 400 pupils is drawn from a large population of pupils. Of these, 320 bring a refillable bottle today. A previous survey reported <m>86\%</m>. Is there evidence of a change at the <m>5\%</m> significance level?</p></statement>
+    <solution>
+      <p>Let <m>p</m> be the proportion in the whole population who bring a bottle today. The sample proportion is <m>\hat p=320/400=0.80</m>. Read <m>\hat p</m> as <q>p-hat</q>.</p>
+      <p>Start with the claim that the proportion is unchanged. This is the <term>null hypothesis</term>, <m>H_0\colon p=0.86</m>. The alternative is <m>H_1\colon p\ne0.86</m>.</p>
+      <p>The Ordinary Level rule for the maximum margin of error gives</p>
+      <p><md>\frac{1}{\sqrt{n}}=\frac{1}{\sqrt{400}}=\frac{1}{20}=0.05.</md></p>
+      <p>Move 5 percentage points each way from <m>80\%</m>. The approximate <m>95\%</m> confidence interval for the population proportion runs from <m>0.75</m> to <m>0.85</m>.</p>
+      <p>The old value <m>0.86</m> lies outside. Reject <m>H_0</m>. At the <m>5\%</m> level there is evidence that the proportion bringing a bottle has changed.</p>
+    </solution>
+  </example>
+  <p>Open <url href="https://ronandownes.github.io/apps/lc_statistics_probability/sampling/#poll" visual="How close is the survey?">How close is the survey?</url> Keep <m>80\%</m> and compare 100, 400 and <m>1\,600</m> replies. Find a sample size for which the old figure is inside. What happens to the margin when you quadruple the sample size?</p>
+  <exercise xml:id="lc-survey-try">
+    <title>Try it yourself</title>
+    <statement><p>In another large district 360 out of a random sample of 900 pupils bring a bottle. Test the earlier figure of <m>42\%</m> at the <m>5\%</m> level. Give the margin in percentage points to one decimal place.</p></statement>
+    <answer><p><m>H_0\colon p=0.42</m> and <m>H_1\colon p\ne0.42</m>. The estimate is <m>360/900=0.40</m>. The margin is <m>1/30</m>, about 3.3 percentage points. The interval is approximately <m>36.7\%</m> to <m>43.3\%</m>. Since <m>42\%</m> is inside, we do not reject <m>H_0</m>. There is insufficient evidence of a change. We have not proved the figure is unchanged.</p></answer>
+  </exercise>
+  <exercise xml:id="lc-survey-exit">
+    <title>Before you finish</title>
+    <statement><p>Would asking <m>1\,600</m> pupils at the water fountain solve the problem of bias? Explain one change you would make.</p></statement>
+    <answer><p>People with bottles may visit the fountain more often. Draw names at random from a full list instead. A smaller margin of error cannot remove selection bias.</p></answer>
+  </exercise>
+  <p><em>Looking back.</em> State the claim. Show <m>\hat p</m> and <m>1/\sqrt n</m>. Subtract and add. Compare the claim with both ends and answer in context. Follow any rounding instructions in the question.</p>
+  <p>Try <url href="https://ronandownes.github.io/apps/lc_statistics_probability/#1.78" visual="Testing a proportion">Testing a proportion</url>. For the Higher Level method, see <xref ref="lc-proportion-interval" text="title"/>.</p>
+</section>

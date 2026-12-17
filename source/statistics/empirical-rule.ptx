@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="lc-normal-empirical-rule">
+  <title>Begin with the shape</title>
+  <objectives><title>Learning Intentions</title><ul><li><p>I can mark the scale on a normal curve and estimate the percentage of individual values in a region. <em>(1.7)</em></p></li></ul></objectives>
+  <p>One bottle holds <m>484</m> ml. Is that unusual? What would you like to know about the other bottles before you decide?</p>
+  <paragraphs xml:id="lc-normal-steps">
+    <title>What does one step mean?</title>
+    <p>Look at the histogram first. Is there one peak with roughly matching sides and thin tails? If so, a normal model may be useful. For this investigation, imagine a batch with a bell-shaped distribution, mean <m>500</m> ml and standard deviation <m>10</m> ml.</p>
+    <p>Mark <m>500</m> at the centre. Take one step of <m>10</m> ml each way. Where will the next two marks go?</p>
+    <figure xml:id="lc-normal-bottle-curve">
+      <caption>One step is one standard deviation. The shaded region is within two steps of the mean.</caption>
+      <image source="diagrams/bottle-bands" width="100%"><shortdescription>Normal curve centred at 500 ml. About 95% lies between 480 and 520 ml with 2.5% in each tail.</shortdescription></image>
+    </figure>
+    <p>The <term>empirical rule</term> gives these approximate percentages for a normal distribution.</p>
+    <tabular halign="center">
+      <row header="yes"><cell>Steps each way</cell><cell>Volume (ml)</cell><cell>Inside</cell></row>
+      <row><cell>1</cell><cell>490 to 510</cell><cell><m>68\%</m></cell></row>
+      <row><cell>2</cell><cell>480 to 520</cell><cell><m>95\%</m></cell></row>
+      <row><cell>3</cell><cell>470 to 530</cell><cell><m>99.7\%</m></cell></row>
+    </tabular>
+    <p>The <m>484</m> ml bottle is between one and two steps below the mean. It is still inside the middle <m>95\%</m>. How much of the curve lies below <m>480</m> ml?</p>
+  </paragraphs>
+  <example xml:id="lc-normal-one-tail">
+    <title>Find what is left</title>
+    <statement><p>About how many bottles out of <m>1\,000</m> would you expect to contain less than <m>480</m> ml?</p></statement>
+    <solution>
+      <p>About <m>100\%-95\%=5\%</m> lie outside the shaded region. Symmetry gives half to each tail. About <m>2.5\%</m> lie below <m>480</m> ml.</p>
+      <p>Expect about <m>0.025\times1\,000=25</m> bottles. The actual count can vary.</p>
+    </solution>
+  </example>
+  <p>In <url href="https://ronandownes.github.io/apps/lc_statistics_probability/sampling/#shape" visual="Begin with the shape">Begin with the shape</url>, predict the percentage from 480 to 510 before you reveal it. Draw a different region and challenge a partner to find its area.</p>
+  <exercise xml:id="lc-normal-check-rule">
+    <title>Try it yourself</title>
+    <statement><p>Journey times follow a normal model with mean <m>40</m> minutes and standard deviation <m>5</m> minutes. Estimate the percentage between <m>30</m> and <m>50</m> minutes. How many of 200 journeys would you expect in that range?</p></statement>
+    <answer><p>Each end is two steps from 40. Expect about <m>95\%</m>, or <m>0.95\times200=190</m> journeys.</p></answer>
+  </exercise>
+  <exercise xml:id="lc-normal-reverse">
+    <title>Work backwards</title>
+    <statement><p>A normal model has mean 50. The lower end of the middle <m>95\%</m> is about 42. Estimate the standard deviation and the upper end.</p></statement>
+    <answer><p>Two steps cover <m>50-42=8</m>. Each step is 4. The upper end is about <m>50+8=58</m>.</p></answer>
+  </exercise>
+  <exercise xml:id="lc-normal-model-check">
+    <title>Does this model make sense?</title>
+    <statement><p>Scores run from 0 to 100. A class has mean 92 and standard deviation 10. A pupil predicts about <m>16\%</m> scored above 102. What went wrong?</p></statement>
+    <answer><p>That prediction uses the upper tail beyond one step. Nobody can score above 100. The normal model fits this end badly. Check the actual distribution. The empirical rule gives estimates for a suitable shape. It sets no universal upper limit.</p></answer>
+  </exercise>
+  <p><em>Looking back.</em> Mark the centre. Label equal steps. Shade the region. Use symmetry. Multiply by the total only if you need a count.</p>
+</section>
