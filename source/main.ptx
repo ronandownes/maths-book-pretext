@@ -500,10 +500,12 @@
         <introduction>
           <p><em>What are we taking as the starting point?</em> For a p-value, start with the <term>claimed population mean</term>, not the sample mean. Assume the claim is true for the calculation. Then ask: if we took samples of this size again and again, how often would the sample mean be at least as far from the claimed mean as the one we observed? In a two-tailed test, count distances in both directions.</p>
           <p>A <xref ref="lc-mean-interval" text="custom">confidence interval for the mean</xref> starts at the <em>observed sample mean</em>. It extends about two <term>standard errors</term> either way for a 95% interval in this large-sample method. We do not assume the true population mean is inside. The method is designed so that about 95% of the intervals made from repeated samples would contain the fixed population mean.</p>
+          <p>Imagine taking a fresh random sample of the same size each time. If the original sample had 100 bottles, each imagined sample also has 100. You do not need to collect new samples to do either calculation.</p>
           <p>The standard error describes how much <em>sample means</em> vary from sample to sample. It is not the standard deviation of individual readings.</p>
         </introduction>
         <section xml:id="lc-p-value-two-anchors">
           <title>Same sample, two starting points</title>
+          <figure xml:id="lc-inference-anchor-picture"><caption>One sample, two questions: which mean is the centre?</caption><image source="inference-two-anchors.svg" width="100%"><description>The test curve is centred at the claimed mean of 500 mL. Areas below 496 and above 504 are shaded. The confidence interval is centred at the observed mean of 504 mL, from 500.08 to 507.92 mL.</description></image></figure>
           <p>A machine is claimed to fill bottles to an average of 500 mL. A large sample averages 504 mL, with an estimated standard error of 2 mL.</p>
           <p><em>Testing the claim:</em> Centre the curve at 500. The observed mean is 4 mL away, or two standard errors. Mark 504 on the right and its mirror, 496, on the left. The p-value is the area in both tails, about 0.046. It is not the probability that the claim is false.</p>
           <p><em>Estimating the mean:</em> Centre the interval at 504. Extend <m>1.96 \times 2 = 3.92</m> mL each way to get the 95% confidence interval <m>(500.08,507.92)</m> mL.</p>
