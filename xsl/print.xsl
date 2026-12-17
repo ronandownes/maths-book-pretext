@@ -5,6 +5,25 @@
   <!-- Keep the printed contents to programmes, years and chapters. -->
   <xsl:variable name="latex-toc-level" select="0"/>
 
+  <!-- Latin Modern Roman lacks these literal symbols, including those in
+       the geometry appendix. Keep source wording and use the maths glyphs. -->
+  <xsl:template name="font-xelatex-style">
+    <xsl:text>\usepackage{newunicodechar}
+\newunicodechar{⁴}{\textsuperscript{4}}
+\newunicodechar{⁷}{\textsuperscript{7}}
+\newunicodechar{≠}{\ensuremath{\ne}}
+\newunicodechar{π}{\ensuremath{\pi}}
+\newunicodechar{∠}{\ensuremath{\angle}}
+\newunicodechar{∆}{\ensuremath{\triangle}}
+\newunicodechar{α}{\ensuremath{\alpha}}
+\newunicodechar{≤}{\ensuremath{\le}}
+\newunicodechar{∴}{\ensuremath{\therefore}}
+\newunicodechar{′}{\ensuremath{{}^{\prime}}}
+\newunicodechar{⊥}{\ensuremath{\perp}}
+\newunicodechar{∩}{\ensuremath{\cap}}
+</xsl:text>
+  </xsl:template>
+
   <!-- Align the book codes in one column and give the year headings more weight. -->
   <xsl:template name="titletoc-chapter-style">
     <xsl:text>\usepackage{needspace}
