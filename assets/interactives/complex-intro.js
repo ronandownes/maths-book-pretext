@@ -116,7 +116,9 @@
         const y=cy-unit*v;
         g+=dot(cx,y,9)+text(cx+21,y+7,imag(v),'hot math','start');
       }
-      return svg(349,`Argand diagram. ${imag(b)} and ${imag(-b)} are ${b} units above and below zero.`,g);
+      const distance = b === 1 ? 'one unit' : b + ' units';
+      const name = b === 1 ? 'i' : b + ' i';
+      return svg(349,`Argand diagram. ${name} is ${distance} above zero. Minus ${name} is ${distance} below zero.`,g);
     }
     const x=cx+a*unit, y=cy-b*unit;
     if(a&&b)g+=guide(x,cy,x,y)+guide(cx,y,x,y);
