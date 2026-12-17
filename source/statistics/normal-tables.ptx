@@ -3,49 +3,49 @@
   <title>Reading the normal table</title>
   <objectives>
     <title>Learning Intentions</title>
-    <ul><li><p>I can explain a z-score, shade the area it cuts off and find that probability in the table.</p></li></ul>
+    <ul><li><p xml:id="lc-normal-tables-2-2-1-1">I can explain a z-score, shade the area it cuts off and find that probability in the table.</p></li></ul>
   </objectives>
   <p><url href="https://ronandownes.github.io/apps/lc_statistics_probability/normal_distribution/#positive" visual="Normal distribution app">Positive z</url> · <url href="https://ronandownes.github.io/ft/#page=36" visual="Formulae and Tables, page 36">Formulae and Tables</url> · <url href="https://ronandownes.github.io/calculator/compare/#both" visual="Well Connected calculator">Calculator</url></p>
   <p><em>If the mark on the axis is zero, why does the table say <m>0.5000</m>?</em></p>
-  <p><idx>standard normal distribution</idx>The standard normal variable <m>Z</m> has mean <m>0</m> and standard deviation <m>1</m>. The small letter <m>z</m> marks a position on its axis. A <term>z-score</term> tells you how many standard deviations above or below the mean a value lies. At <m>z=0</m> you are at the mean.</p>
-  <p>The area under the whole curve is <m>1</m>. A vertical line through the mean cuts it into equal halves. So the probability of landing to the left of zero is <m>0.5000</m>.</p>
-  <p><idx>cumulative probability</idx>As you move the line to the right, you collect more area. This is the <term>cumulative probability</term>. We write it as <m>\Phi(z)=P(Z\leq z)</m>. Read that last expression aloud as <q>the probability that <m>Z</m> is at most <m>z</m></q>.</p>
+  <p xml:id="lc-normal-tables-5"><idx>standard normal distribution</idx>The standard normal variable <m>Z</m> has mean <m>0</m> and standard deviation <m>1</m>. A small <m>z</m> marks a position on the axis. A <term>z-score</term> counts standard deviations above or below the mean. At <m>z=0</m> you are at the mean.</p>
+  <p xml:id="lc-normal-tables-6">The total area is <m>1</m>. The mean splits it in half. The probability of a value below zero is <m>0.5000</m>.</p>
+  <p xml:id="lc-normal-tables-7"><idx>cumulative probability</idx>Move the line right. The area to its left grows. This area gives the <term>cumulative probability</term>. Write <m>\Phi(z)=P(Z\leq z)</m>. Say <q>the probability that <m>Z</m> is at most <m>z</m></q>.</p>
   <figure xml:id="lc-normal-area-figure">
     <caption>The line is at <m>2.10</m>. The shaded area to its left is about <m>0.9821</m>.</caption>
     <image source="diagrams/normal-cumulative" width="92%"><shortdescription>A bell curve centred on zero. The area to the left of 2.10 is shaded. Only a small tail on the right remains unshaded.</shortdescription></image>
   </figure>
   <example xml:id="lc-normal-read-positive">
     <title>From a position to an area</title>
-    <statement><p>Find <m>P(Z\leq 2.10)</m>. Before looking, should the answer be above or below <m>0.5</m>?</p></statement>
+    <statement><p xml:id="lc-normal-read-positive-2-1">Find <m>P(Z\leq 2.10)</m>. Before looking, should the answer be above or below <m>0.5</m>?</p></statement>
     <solution>
-      <p>The shaded region includes the entire left half, so the answer must be above <m>0.5</m>. The table starts on <url href="https://ronandownes.github.io/ft/#page=36" visual="page 36">page 36</url> at <m>0.00</m> and continues on <url href="https://ronandownes.github.io/ft/#page=37" visual="page 37">page 37</url> from <m>1.10</m> to <m>3.09</m>.</p>
-      <p>Write <m>2.10=2.1+0.00</m>. Read down to row <m>2.1</m> for the units and tenths. Read across to column <m>0.00</m> for the hundredths.</p>
+      <p xml:id="lc-normal-read-positive-3-1">The shaded region includes the entire left half, so the answer must be above <m>0.5</m>. The table starts on <url href="https://ronandownes.github.io/ft/#page=36" visual="page 36">page 36</url> at <m>0.00</m> and continues on <url href="https://ronandownes.github.io/ft/#page=37" visual="page 37">page 37</url> from <m>1.10</m> to <m>3.09</m>.</p>
+      <p xml:id="lc-normal-read-positive-3-2">Write <m>2.10=2.1+0.00</m>. Read down to row <m>2.1</m> for the units and tenths. Read across to column <m>0.00</m> for the hundredths.</p>
       <tabular row-headers="yes" halign="center">
         <row header="yes"><cell><m>z</m></cell><cell>0.00</cell><cell>0.01</cell><cell>0.02</cell></row>
         <row><cell>2.0</cell><cell>0.9772</cell><cell>0.9778</cell><cell>0.9783</cell></row>
         <row><cell>2.1</cell><cell><alert>0.9821</alert></cell><cell>0.9826</cell><cell>0.9830</cell></row>
         <row><cell>2.2</cell><cell>0.9861</cell><cell>0.9864</cell><cell>0.9868</cell></row>
       </tabular>
-      <p>The two headings meet at <m>0.9821</m>. That means about <m>98.21\%</m> of the distribution lies to the left of <m>2.10</m>.</p>
+      <p xml:id="lc-normal-read-positive-3-4">The two headings meet at <m>0.9821</m>. That means about <m>98.21\%</m> of the distribution lies to the left of <m>2.10</m>.</p>
     </solution>
   </example>
-  <p><em>How accurate is the table?</em> The axis goes up in steps of <m>0.01</m>. The areas are given to four decimal places. For example, <m>\Phi(2.10)=0.9821355\ldots</m> rounds to <m>0.9821</m>. If you calculate a z-score, keep the digits until you choose a table entry. A calculator using the full z-score can give a slightly different result.</p>
+  <p xml:id="lc-normal-tables-10"><em>How accurate is the table?</em> The axis goes up in steps of <m>0.01</m>. The areas are given to four decimal places. For example, <m>\Phi(2.10)=0.9821355\ldots</m> rounds to <m>0.9821</m>. If you calculate a z-score, keep the digits until you choose a table entry. A calculator using the full z-score can give a slightly different result.</p>
   <exercise xml:id="lc-normal-read-hundredths">
     <title>Move two columns</title>
-    <statement><p>Keep row <m>2.1</m>. Which column gives <m>z=2.12</m>? Give the probability to four decimal places, then as a percentage.</p></statement>
-    <solution><p>Use column <m>0.02</m>. The area is approximately <m>0.9830</m>, or <m>98.30\%</m>. Moving the line to the right adds a small strip of area.</p></solution>
+    <statement><p xml:id="lc-normal-read-hundredths-2-1">Keep row <m>2.1</m>. Which column gives <m>z=2.12</m>? Give the probability to four decimal places, then as a percentage.</p></statement>
+    <solution><p xml:id="lc-normal-read-hundredths-3-1">Use column <m>0.02</m>. The area is approximately <m>0.9830</m>, or <m>98.30\%</m>. Moving the line to the right adds a small strip of area.</p></solution>
   </exercise>
   <exercise xml:id="lc-normal-read-alone">
     <title>Try a different page</title>
-    <statement><p>Find <m>P(Z\leq 0.37)</m> on paper. Use the <url href="https://ronandownes.github.io/apps/lc_statistics_probability/normal_distribution/#positive" visual="Positive z">interactive table</url> to check. Explain what you would shade.</p></statement>
-    <solution><p>Row <m>0.3</m> and column <m>0.07</m> give <m>0.6443</m>. Shade everything to the left of <m>0.37</m>, including the half below zero.</p></solution>
+    <statement><p xml:id="lc-normal-read-alone-2-1">Find <m>P(Z\leq 0.37)</m> on paper. Use the <url href="https://ronandownes.github.io/apps/lc_statistics_probability/normal_distribution/#positive" visual="Positive z">interactive table</url> to check. Explain what you would shade.</p></statement>
+    <solution><p xml:id="lc-normal-read-alone-3-1">Row <m>0.3</m> and column <m>0.07</m> give <m>0.6443</m>. Shade everything to the left of <m>0.37</m>, including the half below zero.</p></solution>
   </exercise>
   <paragraphs xml:id="lc-normal-integral">
     <title>What does the integral on page 36 mean?</title>
-    <p>The formula describes exactly the area you shaded.</p>
+    <p xml:id="lc-normal-integral-2">The formula describes exactly the area you shaded.</p>
     <p><md>P(Z\leq z)=\frac{1}{\sqrt{2\pi}}\int_{-\infty}^{z} e^{-t^2/2}\,dt.</md></p>
-    <p>Imagine many thin vertical strips. At position <m>t</m>, the curve has height <m>e^{-t^2/2}/\sqrt{2\pi}</m>. The integral adds up strip areas from the far left, <m>-\infty</m>, to your chosen boundary <m>z</m>. The factor <m>1/\sqrt{2\pi}</m> scales the whole area to <m>1</m>.</p>
-    <p>One vertical line has no width, so it has zero area. That explains why <m>P(Z&lt;z)=P(Z\leq z)</m> for this continuous distribution. The table has already done the integration for you.</p>
+    <p xml:id="lc-normal-integral-4">Imagine many thin vertical strips. At position <m>t</m>, the curve has height <m>e^{-t^2/2}/\sqrt{2\pi}</m>. The integral adds up strip areas from the far left, <m>-\infty</m>, to your chosen boundary <m>z</m>. The factor <m>1/\sqrt{2\pi}</m> scales the whole area to <m>1</m>.</p>
+    <p xml:id="lc-normal-integral-5">One vertical line has no width, so it has zero area. That explains why <m>P(Z&lt;z)=P(Z\leq z)</m> for this continuous distribution. The table has already done the integration for you.</p>
   </paragraphs>
-  <p>Now take the question in reverse in <xref ref="lc-normal-inverse" text="title"/>.</p>
+  <p xml:id="lc-normal-tables-14">Now take the question in reverse in <xref ref="lc-normal-inverse" text="title"/>.</p>
 </section>

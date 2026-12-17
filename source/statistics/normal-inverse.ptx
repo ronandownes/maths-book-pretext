@@ -3,38 +3,38 @@
   <title>Inverse lookup from an area to a z-score</title>
   <objectives>
     <title>Learning Intentions</title>
-    <ul><li><p>I can locate a given left-hand area inside the table and read the matching z-score from the margins.</p></li></ul>
+    <ul><li><p xml:id="lc-normal-inverse-2-2-1-1">I can locate a given left-hand area inside the table and read the matching z-score from the margins.</p></li></ul>
   </objectives>
-  <p><em>Where should I draw the line so that <m>97.5\%</m> of the area is to its left?</em> As <m>97.5\%</m> is more than half, the line must be to the right of zero.</p>
+  <p xml:id="lc-normal-inverse-3"><em>Where should I draw the line so that <m>97.5\%</m> of the area is to its left?</em> As <m>97.5\%</m> is more than half, the line must be to the right of zero.</p>
   <example xml:id="lc-normal-read-inverse">
     <title>Find the cut-off</title>
-    <statement><p>Find <m>z</m> if <m>P(Z\leq z)=0.9750</m>.</p></statement>
+    <statement><p xml:id="lc-normal-read-inverse-2-1">Find <m>z</m> if <m>P(Z\leq z)=0.9750</m>.</p></statement>
     <solution>
-      <p>Use the same table backwards. On <url href="https://ronandownes.github.io/ft/#page=37" visual="Formulae and Tables, page 37">page 37</url>, find <m>0.9750</m> inside the table. Follow that row to the left and that column to the top.</p>
-      <p>The row is <m>1.9</m>. The column is <m>0.06</m>. Add the two headings to get <m>z\approx1.96</m>.</p>
-      <p>Check by looking up <m>1.96</m> in the usual direction. The left area is about <m>0.9750</m>, leaving <m>0.0250</m> on the right.</p>
+      <p xml:id="lc-normal-read-inverse-3-1">Use the same table backwards. On <url href="https://ronandownes.github.io/ft/#page=37" visual="Formulae and Tables, page 37">page 37</url>, find <m>0.9750</m> inside the table. Follow that row to the left and that column to the top.</p>
+      <p xml:id="lc-normal-read-inverse-3-2">The row is <m>1.9</m>. The column is <m>0.06</m>. Add the two headings to get <m>z\approx1.96</m>.</p>
+      <p xml:id="lc-normal-read-inverse-3-3">Check by looking up <m>1.96</m> in the usual direction. The left area is about <m>0.9750</m>, leaving <m>0.0250</m> on the right.</p>
     </solution>
   </example>
   <exercise xml:id="lc-normal-inverse-round-trip">
     <title>Cover the row and column</title>
-    <statement><p>A partner chooses the entry <m>0.9821</m>. Predict the z-score, then uncover the headings. What z-score would give a left area of exactly <m>0.5000</m>?</p></statement>
-    <solution><p>Row <m>2.1</m> and column <m>0.00</m> give <m>z\approx2.10</m>. The mean divides the area in half, so the second answer is <m>z=0</m>.</p></solution>
+    <statement><p xml:id="lc-normal-inverse-round-trip-2-1">A partner chooses the entry <m>0.9821</m>. Predict the z-score, then uncover the headings. What z-score would give a left area of exactly <m>0.5000</m>?</p></statement>
+    <solution><p xml:id="lc-normal-inverse-round-trip-3-1">Row <m>2.1</m> and column <m>0.00</m> give <m>z\approx2.10</m>. The mean divides the area in half, so the second answer is <m>z=0</m>.</p></solution>
   </exercise>
   <example xml:id="lc-normal-nearest-entry">
     <title>When the area falls between two entries</title>
-    <statement><p>Find the 90th percentile, the cut-off with <m>90\%</m> of the area below it.</p></statement>
+    <statement><p xml:id="lc-normal-nearest-entry-2-1">Find the 90th percentile, the cut-off with <m>90\%</m> of the area below it.</p></statement>
     <solution>
-      <p>The target is <m>0.9000</m>. At <m>1.28</m> the table gives <m>0.8997</m>, just <m>0.0003</m> below the target. At <m>1.29</m> it gives <m>0.9015</m>, which is <m>0.0015</m> above.</p>
-      <p>The closer entry gives <m>z\approx1.28</m>.</p>
+      <p xml:id="lc-normal-nearest-entry-3-1">The target is <m>0.9000</m>. At <m>1.28</m> the table gives <m>0.8997</m>, just <m>0.0003</m> below the target. At <m>1.29</m> it gives <m>0.9015</m>, which is <m>0.0015</m> above.</p>
+      <p xml:id="lc-normal-nearest-entry-3-2">The closer entry gives <m>z\approx1.28</m>.</p>
     </solution>
   </example>
   <exercise xml:id="lc-normal-repeated-entry">
     <title>Can two positions give the same printed area?</title>
-    <statement><p>Open the <url href="https://ronandownes.github.io/apps/lc_statistics_probability/normal_distribution/#inverse" visual="Inverse lookup">inverse lookup</url>. Explore left areas from <m>0.5000</m> to <m>0.9990</m>. At the upper end, check the last two entries on page 37. Has the curve run out of area?</p></statement>
+    <statement><p xml:id="lc-normal-repeated-entry-2-1">Open the <url href="https://ronandownes.github.io/apps/lc_statistics_probability/normal_distribution/#inverse" visual="Inverse lookup">inverse lookup</url>. Explore left areas from <m>0.5000</m> to <m>0.9990</m>. At the upper end, check the last two entries on page 37. Has the curve run out of area?</p></statement>
     <solution>
-      <p>Both <m>3.08</m> and <m>3.09</m> give <m>0.9990</m> when rounded to four places. The extra strip is too small to change the printed digits. Both entries match the printed target.</p>
-      <p>For a left area of exactly <m>0.9990</m>, an inverse normal calculation gives <m>z\approx3.09023</m>, which rounds to <m>3.09</m>. There is still <m>0.0010</m> of the area to its right.</p>
+      <p xml:id="lc-normal-repeated-entry-3-1">Both <m>3.08</m> and <m>3.09</m> give <m>0.9990</m> when rounded to four places. The extra strip is too small to change the printed digits. Both entries match the printed target.</p>
+      <p xml:id="lc-normal-repeated-entry-3-2">For a left area of exactly <m>0.9990</m>, an inverse normal calculation gives <m>z\approx3.09023</m>, which rounds to <m>3.09</m>. There is still <m>0.0010</m> of the area to its right.</p>
     </solution>
   </exercise>
-  <p>What if the left area is only <m>0.0250</m>? Start by folding the curve in <xref ref="lc-normal-symmetry" text="title"/>.</p>
+  <p xml:id="lc-normal-inverse-8">What if the left area is only <m>0.0250</m>? Start by folding the curve in <xref ref="lc-normal-symmetry" text="title"/>.</p>
 </section>

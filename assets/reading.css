@@ -1,0 +1,79 @@
+/* Shared lesson and TY wording controls. Preserve the native type size controls. */
+.ty-reading-page .ty-wording[hidden], .ty-reading-page .ty-original[hidden],
+.ty-display-dialog .ty-wording[hidden], .ty-display-dialog .ty-original[hidden] { display: none !important; }
+.ty-reading-page :is(.subsection, .para, .task, figure) {
+  scroll-margin-top: calc(var(--ty-reader, 4rem) + var(--ty-nav, 3rem) + 1rem);
+}
+.ty-reading-page > .ty-reader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .35rem;
+  padding: .5rem 0;
+  position: sticky;
+  top: var(--ty-nav, 0);
+  z-index: 4;
+  background: var(--content-background, Canvas);
+  border-bottom: 1px solid #c8c3d9;
+  margin: .4rem 0 1rem;
+  font: 650 .97rem/1.35 system-ui, sans-serif;
+}
+.ty-options {
+  display: flex;
+  gap: 2px;
+  max-width: 100%;
+  border-radius: .55rem;
+  background: #efedf7;
+  padding: 3px;
+  box-sizing: border-box;
+}
+.ty-options button, dialog.ty-display-dialog .ty-options button {
+  min-height: 42px;
+  padding: .4rem .8rem;
+  flex: 1 1 auto;
+  margin: 0;
+  background: transparent;
+  color: #3f386f;
+  border: 0;
+  border-radius: .38rem;
+  font: 600 .94rem/1.2 system-ui, sans-serif;
+  cursor: pointer;
+}
+.ty-options button:hover, dialog.ty-display-dialog .ty-options button:hover { background: #ded8f1; }
+.ty-options button[aria-pressed=true], dialog.ty-display-dialog .ty-options button[aria-pressed=true] {
+  background: #51458c;
+  color: #fff;
+}
+.ty-options button:focus-visible {
+  outline: 3px solid #007a78; outline-offset: 2px;
+}
+
+.ty-reading-page .ty-options button, dialog.ty-display-dialog .ty-options button { min-height: 44px; }
+.ty-reading-page > .lesson-reader {
+  padding: .3rem 0;
+  background: var(--page-color, Canvas);
+  border-bottom-color: var(--page-border-color, #ccd7d9);
+  font-size: .92rem;
+}
+.lesson-reader .ty-options { background: #eaf1f2; }
+.lesson-reader .ty-options button { color: #234048; }
+.lesson-reader .ty-options button:hover { background: #d7e6e8; }
+.lesson-reader .ty-options button[aria-pressed=true] { background: #23565c; color: white; }
+.lesson-reader .ty-options button:focus-visible { outline: 3px solid #00837e; outline-offset: 2px; }
+.ty-reading-page :is(.paragraphs, .example, .exercise, .objectives, .heading, summary) {
+  scroll-margin-top: calc(var(--ty-reader, 4rem) + var(--ty-nav, 3rem) + 1rem);
+}
+@media (max-width: 640px) {
+  .ty-display-chooser .ty-options, .ty-reader .ty-options { width: 100%; }
+  .ty-reading-page > .ty-reader { padding: .3rem 0; gap: .15rem; }
+  .ty-reading-page > .ty-reader > span { font-size: .85rem; }
+  .ty-options button, dialog.ty-display-dialog .ty-options button { font-size: .86rem; padding: .38rem; }
+  .ty-reading-page > .lesson-reader > span { display: none; }
+}
+@media (max-height: 460px) {
+  .ty-reading-page > .ty-reader { position: static; }
+}
+@media print {
+  .ty-reader { display: none !important; }
+}

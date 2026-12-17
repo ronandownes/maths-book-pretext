@@ -49,3 +49,15 @@ Pair each strand outcome (SP) with a skill from the Unifying strand (U). The las
 Check the [Junior Cycle specification, pp. 14 and 20](https://curriculumonline.ie/getmedia/6a7f1ff5-9b9e-4d71-8e1f-6d4f932191db/JC_Mathematics_Specification.pdf#page=20). Use a thin rule and a Higher Level label for ordered back-to-back stem-and-leaf plots (SP.3d) and the mean of a grouped frequency distribution (SP.3e). Check the [Leaving Certificate syllabus, pp. 17, 19 and 21](https://curriculumonline.ie/getmedia/f6f2e822-2b0c-461e-bcd4-dfcde6decc0c/SCSEC25_Maths_syllabus_examination-2015_English.pdf#page=17) for progression. Keep consultation drafts separate.
 
 Recalculate examples independently. Does the task actually elicit each claimed skill? A correct click alone gives little evidence of reasoning. Look for an independent explanation in a new case. Use fictional data, keep student information out of public materials and check relevant school policies on assessment and data protection when planning a class survey. Never invent classroom experiences or results.
+
+### Offer three ways to read a statistics lesson
+
+Keep the concise version in the PreTeXt paragraph. It also serves print and readers with scripts disabled. Give the paragraph a stable XML ID, keeping its existing web anchor. Add the two alternatives under the corresponding lesson in [statistics-readings.xml](../xsl/statistics-readings.xml).
+
+* **Simpler** uses short sentences and familiar actions. Explain each term when it first appears.
+* **Concise** gives the idea directly.
+* **More formal** uses the mathematical language pupils will meet in questions and solutions.
+
+Each empty tag stands for the matching inline element in the paragraph, in order. Keep the same tags, including links, maths and terms. Omit index entries. Only write where the source paragraph already has text. Check that the question asks for the same reasoning in every version. These choices describe language, with no age or attainment label.
+
+After building the web book, run `python scripts/check_statistics_readings.py` and `python scripts/add_ty_displays.py`. Change the wording midway through a worked example, keep a solution open and follow a link to the next lesson.

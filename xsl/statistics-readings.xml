@@ -1,0 +1,754 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<readings>
+  <!-- Each empty tag reuses the next inline element in the source paragraph. -->
+  <lesson ref="lc-which-mean">
+    <passage ref="lc-which-mean-2-2-1-1">
+      <plain>I can name the whole group and the sample. I can say which group my mean describes. <em/></plain>
+      <formal>I can identify the population and sample and distinguish their means. <em/></formal>
+    </passage>
+    <passage ref="lc-which-mean-3">
+      <plain>A factory fills <m/> bottles today. Each label says <m/> ml. How could we check the average fill without opening them all?</plain>
+      <formal>A factory fills <m/> bottles today, each labelled <m/> ml. How could we estimate the mean volume without opening every bottle?</formal>
+    </passage>
+    <passage ref="lc-which-mean-recall-2">
+      <plain>Put <m/> ml into four bottles. Give each the same amount. How much more would each need to reach <m/> ml? For a picture, try <xref/>.</plain>
+      <formal>Divide <m/> ml equally among four bottles. By how much does each volume fall short of <m/> ml? See <xref/> for a diagram.</formal>
+    </passage>
+    <passage ref="lc-which-mean-recall-3">
+      <plain>Each bottle gets <m/> ml. That is the mean for these four. What else do we need to find the exact mean for all the bottles filled today?</plain>
+      <formal>The mean volume for the four bottles is <m/> ml. What information would determine the exact mean for today’s entire batch?</formal>
+    </passage>
+    <passage ref="lc-which-mean-batch-2-1">
+      <plain>We pick 100 bottles at random from all those filled today. Together they hold <m/> ml. Which mean can we find?</plain>
+      <formal>A random sample of 100 bottles from today’s production contains <m/> ml in total. Which mean can we determine?</formal>
+    </passage>
+    <passage ref="lc-which-mean-batch-3-1">
+      <plain>Our <term/> is the whole batch. That means all <m/> bottles filled today. Our <term/> is the 100 we picked. We measure the water in each bottle in millilitres.</plain>
+      <formal>The <term/> consists of all <m/> bottles filled today. The 100 randomly selected bottles form the <term/>. We record the volume of water per bottle in millilitres.</formal>
+    </passage>
+    <passage ref="lc-which-mean-batch-3-3">
+      <plain>Read <m/> as <q/>. To find the <term/>, share the total equally across the 100 bottles. We get <m/> ml. A number we work out from a sample is a <term/>.</plain>
+      <formal>The symbol <m/>, read as <q/>, denotes the <term/>. Here it equals <m/> ml. A numerical measure calculated from a sample is a <term/>.</formal>
+    </passage>
+    <passage ref="lc-which-mean-batch-3-4">
+      <plain>Read <m/> as <q/>. To find the <term/>, add the water volumes for the whole batch. Divide by <m/>. This mean is a <term/>. It describes the whole group. The batch is finished, so its mean stays fixed. We use <m/> to estimate it.</plain>
+      <formal>The symbol <m/>, read as <q/>, denotes the <term/>. It equals the total batch volume divided by <m/>. This mean is a <term/>, a numerical property of the population. It is fixed for the completed batch. We use <m/> as its estimate.</formal>
+    </passage>
+    <passage ref="lc-which-mean-6">
+      <plain>Look at <url/>. The book uses <m/> for the mean of a list. We always add and divide. We use two symbols to tell the sample mean and the population mean apart.</plain>
+      <formal>On <url/>, the arithmetic mean of a list is denoted by <m/>. The calculation is identical for both groups. Separate symbols distinguish a sample estimate from the population mean.</formal>
+    </passage>
+    <passage ref="lc-which-mean-7">
+      <plain>Open <url/> Which mark might move? Take two samples. Point to the marks to explain what happened. Or finish these sentences. <q/></plain>
+      <formal>Open <url/> Predict which marks may move, then draw two samples. Explain your observations using the marks or complete the prompt <q/></formal>
+    </passage>
+    <passage ref="lc-which-mean-exit-2-1">
+      <plain>We pick another 100 bottles. They hold <m/> ml in all. Did the factory change the setting? Can the two means tell us that? What does the label tell us?</plain>
+      <formal>A second sample of 100 bottles contains <m/> ml. Do the two sample means establish that the factory changed its setting? What information does the label provide?</formal>
+    </passage>
+    <passage ref="lc-which-mean-exit-3-1">
+      <plain>The new mean is <m/> ml. We picked twice from the same batch. By chance we can pick bottles with a different average fill. The label tells us the target. We still don’t know the exact batch mean.</plain>
+      <formal>The second sample mean is <m/> ml. Random samples from the same completed batch can differ by chance. The label states the target volume. Neither sample determines the exact population mean.</formal>
+    </passage>
+  </lesson>
+  <lesson ref="lc-normal-empirical-rule">
+    <passage ref="lc-normal-empirical-rule-2-2-1-1">
+      <plain>I can label a normal curve. I can estimate what percentage of the values lie in one part of it. <em/></plain>
+      <formal>I can mark the scale of a normal curve and estimate the percentage of observations in a given region. <em/></formal>
+    </passage>
+    <passage ref="lc-normal-empirical-rule-3">
+      <plain>One bottle holds <m/> ml. Is that unusual? What do you need to know about the rest?</plain>
+      <formal>A bottle contains <m/> ml. What information about the other fills would help you judge whether this value is unusual?</formal>
+    </passage>
+    <passage ref="lc-normal-steps-2">
+      <plain>Look at the histogram. Is there one peak? Do the sides nearly match? Are the tails thin? If so, a normal model may fit. Imagine a bell shape. The mean is <m/> ml. The standard deviation is <m/> ml.</plain>
+      <formal>Check the histogram for a single peak, approximate symmetry and thin tails. These features may justify a normal model. Assume a bell-shaped distribution of fills with mean <m/> ml and standard deviation <m/> ml.</formal>
+    </passage>
+    <passage ref="lc-normal-steps-3">
+      <plain>Start at <m/> in the middle. Move <m/> ml to the left and the same distance to the right. Where do you put the next two marks?</plain>
+      <formal>Mark the mean, <m/>, at the centre. Use intervals of <m/> ml on either side. Where do the next two marks belong?</formal>
+    </passage>
+    <passage ref="lc-normal-steps-5">
+      <plain>For a normal curve, the <term/> tells us roughly what percentage of the values lie in each range below.</plain>
+      <formal>For a normal distribution, the <term/> estimates the percentage of values within one, two or three standard deviations of the mean.</formal>
+    </passage>
+    <passage ref="lc-normal-steps-7">
+      <plain>Find <m/> ml on the scale. It is one to two steps below the mean. It is still in the middle <m/>. What percentage lies below <m/> ml?</plain>
+      <formal>A fill of <m/> ml lies between one and two standard deviations below the mean, within the central <m/>. What proportion of the area lies below <m/> ml?</formal>
+    </passage>
+    <passage ref="lc-normal-one-tail-2-1">
+      <plain>Think of <m/> bottles. About how many would you expect to hold less than <m/> ml?</plain>
+      <formal>Of <m/> bottles, estimate the expected number with a volume below <m/> ml.</formal>
+    </passage>
+    <passage ref="lc-normal-one-tail-3-1">
+      <plain>About <m/> of the bottles fall outside the shaded part. The two tails match. Each gets half. So about <m/> of the bottles hold less than <m/> ml.</plain>
+      <formal>The two tails together account for approximately <m/> of the distribution. By symmetry, each contains half this area. Hence about <m/> of the fills are below <m/> ml.</formal>
+    </passage>
+    <passage ref="lc-normal-one-tail-3-2">
+      <plain>We expect about <m/> bottles. We might count more or fewer.</plain>
+      <formal>The expected count is approximately <m/> bottles. The observed count may differ.</formal>
+    </passage>
+    <passage ref="lc-normal-empirical-rule-6">
+      <plain>Open <url/>. What percentage is between 480 and 510 ml? Make a prediction. Then check. Shade a new part and ask a partner to find its area.</plain>
+      <formal>In <url/>, estimate the percentage of fills between 480 and 510 ml before revealing the result. Shade another region for a partner to analyse.</formal>
+    </passage>
+    <passage ref="lc-normal-check-rule-2-1">
+      <plain>Journey times follow a normal curve. The mean is <m/> minutes. The standard deviation is <m/> minutes. About what percentage take between <m/> and <m/> minutes? How many journeys is that out of 200?</plain>
+      <formal>Journey times are normally distributed with mean <m/> minutes and standard deviation <m/> minutes. Estimate the percentage between <m/> and <m/> minutes and the corresponding expected count in 200 journeys.</formal>
+    </passage>
+    <passage ref="lc-normal-check-rule-3-1">
+      <plain>Start at 40. Each end is two steps away. That gives about <m/> of the journeys, or <m/> journeys.</plain>
+      <formal>Both limits lie two standard deviations from the mean of 40. The interval contains approximately <m/> of the distribution, giving an expected count of about <m/> journeys.</formal>
+    </passage>
+    <passage ref="lc-normal-reverse-2-1">
+      <plain>The mean of a normal curve is 50. The middle <m/> starts at about 42. About how big is one step, the standard deviation? Where does the middle region end?</plain>
+      <formal>A normal distribution has mean 50. The lower limit of the central <m/> is approximately 42. Estimate the standard deviation and the corresponding upper limit.</formal>
+    </passage>
+    <passage ref="lc-normal-reverse-3-1">
+      <plain>Take two steps from 42 to the mean. The gap is <m/>. One step is 4. Go two steps above the mean to reach about <m/>.</plain>
+      <formal>Two standard deviations span approximately <m/> units. The estimated standard deviation is 4. By symmetry the upper limit is approximately <m/>.</formal>
+    </passage>
+    <passage ref="lc-normal-model-check-2-1">
+      <plain>Marks go from 0 to 100. The class mean is 92. The standard deviation is 10. A pupil thinks about <m/> of the class scored over 102. What is wrong?</plain>
+      <formal>Scores range from 0 to 100, with class mean 92 and standard deviation 10. A pupil estimates that approximately <m/> of the class scored above 102. Identify the error.</formal>
+    </passage>
+    <passage ref="lc-normal-model-check-3-1">
+      <plain>The pupil used the part of the curve more than one step above the mean. But the highest possible score is 100. The curve fits poorly here. Look at the real scores. The empirical rule gives rough figures when the shape fits. It gives no upper limit that works for every shape.</plain>
+      <formal>The estimate uses the upper tail beyond one standard deviation. The maximum possible score of 100 makes the normal model unsuitable in this region. Inspect the observed distribution. The empirical rule gives approximate percentages for a suitable model and imposes no universal upper bound.</formal>
+    </passage>
+    <passage ref="lc-normal-empirical-rule-10">
+      <plain><em/> Mark the middle. Take equal steps. Shade the part you want. Look for matching areas. If you need a count, multiply the fraction by the total.</plain>
+      <formal><em/> Mark the mean and equal standard deviation intervals. Shade the required region and use symmetry. For a count, multiply the estimated proportion by the total.</formal>
+    </passage>
+  </lesson>
+  <lesson ref="lc-survey-margin">
+    <passage ref="lc-survey-margin-2-2-1-1">
+      <plain>I can use the margin of error to check a claim about the proportion in the whole group. <em/></plain>
+      <formal>I can assess a claim about a population proportion using the margin of error. <em/></formal>
+    </passage>
+    <passage ref="lc-survey-margin-3">
+      <plain>A survey says <m/> of pupils bring a refillable bottle to school. In one survey, 8 out of 10 say yes. In another, 320 out of 400 say yes. Would you trust both results equally?</plain>
+      <formal>A survey estimates that <m/> of pupils bring a refillable bottle to school. Would 8 positive replies out of 10 give you as much confidence in the estimate as 320 out of 400?</formal>
+    </passage>
+    <passage ref="lc-survey-margin-4">
+      <plain>Look back at <xref/>. Take a few small random samples. Their answers can be far apart. With larger random samples, the answers tend to be closer. Who you ask still matters.</plain>
+      <formal>Recall <xref/>. Estimates from larger random samples tend to vary less than estimates from smaller ones. The method of selection still matters.</formal>
+    </passage>
+    <passage ref="lc-survey-example-2-1">
+      <plain>We pick 400 pupils at random from a large group. Today 320 of them bring a refillable bottle. An earlier survey gave <m/>. Is there evidence of a change? Use the <m/> significance level.</plain>
+      <formal>Of 400 pupils selected at random from a large population, 320 bring a refillable bottle today. A previous survey reported <m/>. Test for a change at the <m/> significance level.</formal>
+    </passage>
+    <passage ref="lc-survey-example-3-1">
+      <plain>Use <m/> for the share of all pupils who bring a bottle today. For our sample, the proportion is <m/>. Read <m/> as <q/>.</plain>
+      <formal>Let <m/> denote the population proportion bringing a bottle today. The sample proportion is <m/>. The symbol <m/> is read as <q/>.</formal>
+    </passage>
+    <passage ref="lc-survey-example-3-2">
+      <plain>Start by assuming the proportion stayed the same. We call this the <term/>, <m/>. The other possibility is that it changed. We write <m/>.</plain>
+      <formal>The <term/> states that the population proportion is unchanged, <m/>. The two-sided alternative is <m/>.</formal>
+    </passage>
+    <passage ref="lc-survey-example-3-3">
+      <plain>Use the Ordinary Level rule to find the largest margin of error.</plain>
+      <formal>Calculate the maximum margin of error using the Ordinary Level formula.</formal>
+    </passage>
+    <passage ref="lc-survey-example-3-5">
+      <plain>Start at <m/>. Go down 5 percentage points and up 5 percentage points. This gives an approximate <m/> confidence interval for the whole group’s proportion. It runs from <m/> to <m/>.</plain>
+      <formal>Applying a margin of 5 percentage points to <m/> gives an approximate <m/> confidence interval for the population proportion from <m/> to <m/>.</formal>
+    </passage>
+    <passage ref="lc-survey-example-3-6">
+      <plain>The old figure, <m/>, is outside the interval. Reject <m/>. At the <m/> level, we have evidence that the share of pupils bringing a bottle has changed.</plain>
+      <formal>The previous proportion of <m/> lies outside the interval. Reject <m/>. At the <m/> significance level, the data indicate a change in the proportion of pupils bringing a bottle.</formal>
+    </passage>
+    <passage ref="lc-survey-margin-6">
+      <plain>Open <url/> Keep the result at <m/>. Try 100 replies, then 400, then <m/>. When is the old figure inside the interval? What happens to the margin when you use four times as many replies?</plain>
+      <formal>Open <url/> Hold the sample proportion at <m/> and compare samples of 100, 400 and <m/> pupils. Identify a sample size for which the interval contains the earlier figure. How does quadrupling the sample size affect the margin of error?</formal>
+    </passage>
+    <passage ref="lc-survey-try-2-1">
+      <plain>In another large district, we pick 900 pupils at random. Of these, 360 bring a bottle. Test the old figure of <m/> at the <m/> level. Give the margin in percentage points. Round it to one decimal place.</plain>
+      <formal>In a random sample of 900 pupils from another large district, 360 bring a bottle. Test the previous proportion of <m/> at the <m/> significance level. Express the margin of error in percentage points to one decimal place.</formal>
+    </passage>
+    <passage ref="lc-survey-try-3-1">
+      <plain><m/> and <m/>. Our sample gives <m/>. The margin is <m/>, about 3.3 percentage points. The interval runs from about <m/> to <m/>. The old figure of <m/> is inside. We do not reject <m/>. We have too little evidence to say it changed. That does not prove it stayed the same.</plain>
+      <formal><m/> and <m/>. The sample proportion is <m/>. The margin of error is <m/>, approximately 3.3 percentage points. The approximate interval extends from <m/> to <m/>. As <m/> lies within the interval, we do not reject <m/>. The evidence is insufficient to establish a change or to prove that the proportion is unchanged.</formal>
+    </passage>
+    <passage ref="lc-survey-exit-2-1">
+      <plain>Suppose you ask <m/> pupils at the water fountain. Could the survey still be biased? How would you change it? Explain why.</plain>
+      <formal>Would sampling <m/> pupils at the water fountain eliminate selection bias? Propose and justify one change.</formal>
+    </passage>
+    <passage ref="lc-survey-exit-3-1">
+      <plain>Pupils with bottles may use the fountain more often. Pick names at random from a list of all pupils. A smaller margin of error cannot fix bias in who you ask.</plain>
+      <formal>Pupils with bottles may be overrepresented at the fountain. Select a random sample from the full pupil list. Reducing the margin of error cannot correct selection bias.</formal>
+    </passage>
+    <passage ref="lc-survey-margin-9">
+      <plain><em/> State the claim. Work out <m/> and <m/>. Subtract the margin, then add it to the same starting value. Is the claim inside the interval? Say what this means for the survey. Round as the question asks.</plain>
+      <formal><em/> State the claim. Calculate <m/> and <m/>. Subtract and add the margin to form the interval. Compare the claimed proportion with both limits and interpret the decision in context. Round as specified.</formal>
+    </passage>
+  </lesson>
+  <lesson ref="lc-normal-curves">
+    <passage ref="lc-normal-curves-2-2-1-1">
+      <plain>I can mark the steps on a normal curve. I can show why three different values have the same z-score. <em/></plain>
+      <formal>I can label a normal curve and explain why distinct measurements can have equal z-scores. <em/></formal>
+    </passage>
+    <passage ref="lc-normal-curves-3">
+      <plain>Look at the three curves. Point to the tallest one. Which one spreads out the most? Mark the middle of each curve.</plain>
+      <formal>Compare the heights and spreads of the three normal curves. Identify the tallest and the widest. Mark each centre.</formal>
+    </passage>
+    <passage ref="lc-normal-curves-5">
+      <plain><url/>. Change only the mean of A. What stays the same? Now change only its standard deviation. Look again.</plain>
+      <formal><url/>. Vary the mean and standard deviation of A separately. Which features remain unchanged in each case?</formal>
+    </passage>
+    <passage ref="lc-normal-centres-2">
+      <plain>A bottle holds <m/> ml. The target is 500 ml. Take 500 away. You get <m/> ml. The minus sign tells you the bottle is <m/> ml short.</plain>
+      <formal>For a fill of <m/> ml, the deviation from the target is <m/> ml. The negative sign indicates a shortfall of <m/> ml.</formal>
+    </passage>
+    <passage ref="lc-normal-centres-3">
+      <plain>The average fills are <m/>, <m/> and <m/> ml. Take 500 from each. You get <m/>, <m/> and <m/> ml. Look straight down from each peak. That is the <term/> <m/>. Change just the mean. The curve moves left or right.</plain>
+      <formal>The mean fills are <m/>, <m/> and <m/> ml. Subtracting the target gives means of <m/>, <m/> and <m/> ml. The <term/> <m/> locates the centre of each normal curve, directly below its peak. Varying the mean alone shifts the curve horizontally.</formal>
+    </passage>
+    <passage ref="lc-normal-widths-2">
+      <plain>B’s bottles hold nearly the same amount. The <term/> <m/> tells us how spread out the fills are. For B it is <m/> ml. For A it is <m/> ml. For C it is <m/> ml.</plain>
+      <formal>Machine B has the least variation. Its <term/> <m/> is <m/> ml, whereas A and C have standard deviations of <m/> ml and <m/> ml respectively.</formal>
+    </passage>
+    <passage ref="lc-normal-widths-3">
+      <plain>The area under each curve is <m/>. That means <m/> of the bottles it filled. Spread that area out. The peak drops. Squeeze it in. The peak rises. Can you tell which machine filled the most bottles?</plain>
+      <formal>Each curve encloses an area of <m/>, representing <m/> of that machine’s fills. A greater spread lowers the peak, while a smaller spread raises it. Can the peak height identify the machine with the largest output?</formal>
+    </passage>
+    <passage ref="lc-normal-widths-4">
+      <plain>We need to count the bottles. Say B filled half as many as C. The area under each curve would still be <m/>.</plain>
+      <formal>That requires the actual counts. Even if B filled half as many bottles as C, each probability density would still have total area <m/>.</formal>
+    </passage>
+    <passage ref="lc-normal-short-bottle-2-1">
+      <plain>A fills a bottle to <m/> ml. How far short of 500 ml is it? Mark that difference on A’s curve. Count the steps from A’s mean.</plain>
+      <formal>A fill from machine A measures <m/> ml. Plot its deviation from the target and determine its distance in steps from A’s mean.</formal>
+    </passage>
+    <passage ref="lc-normal-short-bottle-3-1">
+      <plain>It is <m/> ml short. Mark <m/>. Put your finger on the mean, <m/>. Move <m/> ml to the next mark, <m/>. Move once more to <m/>. You went <em/> both times.</plain>
+      <formal>The shortfall is <m/> ml, so plot <m/>. Starting at the mean of <m/>, one step of <m/> ml brings you to <m/>. A second brings you to <m/>. Both steps are to the <em/>.</formal>
+    </passage>
+    <passage ref="lc-normal-short-bottle-3-3">
+      <plain>One step is one standard deviation. Take one step each way from the mean. Mark <m/> and <m/>. Take another step each way. Mark <m/> and <m/>. What comes next?</plain>
+      <formal>One step represents one standard deviation. The first pair of marks is <m/> and <m/>. The second pair is <m/> and <m/>. Identify the next pair.</formal>
+    </passage>
+    <passage ref="lc-normal-common-scale-2">
+      <plain>Start at B’s mean. Move two steps right. You reach <m/>. Try that on C. You reach <m/>. Can we put <m/>, <m/> and <m/> on the same mark?</plain>
+      <formal>The mark two standard deviations above the mean is <m/> for B and <m/> for C. How could we represent <m/>, <m/> and <m/> by a single coordinate?</formal>
+    </passage>
+    <passage ref="lc-normal-common-scale-3">
+      <plain><alert/> Now all three centres are at zero. Our marks are <m/>, <m/> and <m/> ml to the right. The curves still have different widths.</plain>
+      <formal><alert/> This centres each distribution at zero. The deviations are <m/>, <m/> and <m/> ml. The spreads remain unequal.</formal>
+    </passage>
+    <passage ref="lc-normal-common-scale-4">
+      <plain><alert/> How many steps did we take? Work out <m/>, <m/> and <m/>. Each answer is <m/>. The mean is now <m/>. The standard deviation is <m/>. All three curves fit on top of each other.</plain>
+      <formal><alert/> The ratios <m/>, <m/> and <m/> each equal <m/>. All three normal distributions now have mean <m/> and standard deviation <m/>, so their curves coincide.</formal>
+    </passage>
+    <passage ref="lc-normal-common-scale-5">
+      <plain>This is <term/>. A <term/> counts steps from the mean. One step is one standard deviation. The sign tells you which way to go. Try the <url/> for A’s bottle.</plain>
+      <formal>This procedure is called <term/>. A <term/> expresses the signed distance from the mean in standard deviations. For A’s bottle, use the <url/>.</formal>
+    </passage>
+    <passage ref="lc-normal-common-scale-7">
+      <plain>Start at the mean. That is zero. Go right for a positive z-score. Go left for a negative one. A’s bottle is two steps to the right. We divided millilitres by millilitres, so the z-score has no units.</plain>
+      <formal>The z-score of two places this fill two standard deviations above A’s mean. Positive and negative scores lie to the right and left of the mean respectively. The mean maps to zero. The ratio has no units.</formal>
+    </passage>
+    <passage ref="lc-normal-common-scale-8">
+      <plain>In the app, choose <em/>. You see just one curve. It is the <term/>. Look to the left of each matching mark. The area stays the same. We can use one table for all three machines.</plain>
+      <formal>In the app, choose <em/>. The three distributions now share the <term/>. Standardisation preserves the area to the left of each corresponding value, so a single probability table applies to all three.</formal>
+    </passage>
+    <passage ref="lc-normal-normalisation-2">
+      <plain>The word <term/> can mean putting things on the same scale. Where is zero? At the mean. How big is one step? One standard deviation. We call this method <em/>.</plain>
+      <formal>The term <term/> can refer to several changes of scale. Here the mean becomes zero and one standard deviation becomes one unit. This particular transformation is <em/>.</formal>
+    </passage>
+    <passage ref="lc-normal-normalisation-3">
+      <plain>Think of a curve with a long tail on the right. Move the centre. Change the step size. The tail is still there. Our three curves were already bell-shaped.</plain>
+      <formal>Standardising preserves the shape of the distribution. A right-skewed distribution remains right-skewed. The three original distributions were already normal.</formal>
+    </passage>
+    <passage ref="lc-normal-curves-try-2-1">
+      <plain>C fills a bottle to <m/> ml. Is that more or less than 500 ml? Mark it on C’s scale. Look at C’s mean. Will the z-score be positive or negative?</plain>
+      <formal>A fill from C measures <m/> ml. Sketch its position relative to the target and predict the sign of its z-score before calculating.</formal>
+    </passage>
+    <passage ref="lc-normal-curves-try-3-1">
+      <plain>It is <m/> ml above target. Start at C’s mean, <m/>. One step is <m/> ml. Go one step left to reach the bottle’s mark. So <m/>.</plain>
+      <formal>The fill exceeds the target by <m/> ml. On this scale C has mean <m/> and standard deviation <m/>. The fill is one standard deviation below the mean, so <m/>.</formal>
+    </passage>
+    <passage ref="lc-normal-curves-transfer-2-1">
+      <plain>The new machine fills bottles to <m/> ml on average. Its standard deviation is <m/> ml. Think of A’s <m/> ml bottle. How many steps did you take? Find the fill with the same z-score. Use words.</plain>
+      <formal>A different machine has mean fill <m/> ml and standard deviation <m/> ml. Identify the fill with the same z-score as A’s <m/> ml bottle. Justify your answer without using a formula.</formal>
+    </passage>
+    <passage ref="lc-normal-curves-transfer-3-1">
+      <plain>Each step is <m/> ml. Start at <m/> ml. Take two steps up. You reach <m/> ml. That is exactly on target and two steps above the mean.</plain>
+      <formal>Moving two standard deviations of <m/> ml above the mean of <m/> ml gives <m/> ml. This fill meets the target exactly.</formal>
+    </passage>
+    <passage ref="lc-normal-curves-13">
+      <plain>Draw a line up from <m/>. How much area is on the left? Try <xref/>.</plain>
+      <formal>What proportion of the area lies to the left of <m/>? Continue to <xref/>.</formal>
+    </passage>
+  </lesson>
+  <lesson ref="lc-normal-tables">
+    <passage ref="lc-normal-tables-2-2-1-1">
+      <plain>I can say what a z-score means. I can shade the area to its left and find the probability in the table.</plain>
+      <formal>I can interpret a z-score, shade the corresponding left-hand region and use the table to determine its probability.</formal>
+    </passage>
+    <passage ref="lc-normal-tables-5">
+      <plain>The standard normal variable <m/> has mean <m/> and standard deviation <m/>. Use a small <m/> to mark a place on the line. A <term/> counts steps from the mean. Each step is one standard deviation. Go right for positive scores and left for negative scores. At <m/> you are at the mean.</plain>
+      <formal>The standard normal variable <m/> has mean <m/> and standard deviation <m/>. Lower-case <m/> denotes a point on the horizontal axis. A <term/> gives the signed distance from the mean in standard deviations. At <m/> the value equals the mean.</formal>
+    </passage>
+    <passage ref="lc-normal-tables-6">
+      <plain>The whole area under the curve is <m/>. Draw a line straight up from the mean. Each side has half the area. So the probability of landing to the left of zero is <m/>.</plain>
+      <formal>The total area under the curve is <m/>. By symmetry, the vertical line through the mean bisects this area. The probability of a value below zero is therefore <m/>.</formal>
+    </passage>
+    <passage ref="lc-normal-tables-7">
+      <plain>Shade to the left of the line. Move the line right. The shaded area grows. This area gives the <term/>. We write <m/>. Say it aloud as <q/>.</plain>
+      <formal>The area to the left increases as the boundary moves right. It represents the <term/>, denoted by <m/>. Read the probability aloud as <q/>.</formal>
+    </passage>
+    <passage ref="lc-normal-read-positive-2-1">
+      <plain>Find <m/>. First look at the shading. Will the answer be more or less than <m/>?</plain>
+      <formal>Find <m/>. Before consulting the table, predict whether the probability exceeds or falls below <m/>.</formal>
+    </passage>
+    <passage ref="lc-normal-read-positive-3-1">
+      <plain>All of the left half is shaded. So is most of the right half. The answer must be more than <m/>. The table starts on <url/> at <m/>. Turn to <url/> for scores from <m/> to <m/>.</plain>
+      <formal>The shading covers more than half the area, so the probability exceeds <m/>. The table begins on <url/> at <m/> and continues on <url/> for z-scores from <m/> to <m/>.</formal>
+    </passage>
+    <passage ref="lc-normal-read-positive-3-2">
+      <plain>Write <m/>. Go down to row <m/> for the units and tenths. Go across to column <m/> for the hundredths.</plain>
+      <formal>Express the z-score as <m/>. The units and tenths identify row <m/>. The hundredths identify column <m/>.</formal>
+    </passage>
+    <passage ref="lc-normal-read-positive-3-4">
+      <plain>Where the row and column meet, you see <m/>. So about <m/> of the area is to the left of <m/>.</plain>
+      <formal>The entry at the intersection is <m/>. Hence approximately <m/> of the area lies to the left of <m/>.</formal>
+    </passage>
+    <passage ref="lc-normal-tables-10">
+      <plain><em/> The z-scores go up in steps of <m/>. The table rounds areas to four decimal places. For example, <m/> rounds to <m/>. Keep all the digits of your z-score until you use the table. Your calculator may use more digits and give a slightly different answer.</plain>
+      <formal><em/> The table lists z-scores at intervals of <m/> and rounds cumulative probabilities to four decimal places. For instance, <m/> rounds to <m/>. Retain the full z-score until selecting the entry. A calculator using the unrounded score may give a slightly different probability.</formal>
+    </passage>
+    <passage ref="lc-normal-read-hundredths-2-1">
+      <plain>Stay on row <m/>. Which column do you need for <m/>? Write the probability to four decimal places. Now write it as a percentage.</plain>
+      <formal>On row <m/>, identify the column corresponding to <m/>. Express the probability to four decimal places and as a percentage.</formal>
+    </passage>
+    <passage ref="lc-normal-read-hundredths-3-1">
+      <plain>Use column <m/>. The area is about <m/>, or <m/>. You moved the line right, so you picked up one more thin strip.</plain>
+      <formal>Select column <m/>. The cumulative probability is approximately <m/>, or <m/>. Shifting the boundary right adds a narrow strip to the shaded area.</formal>
+    </passage>
+    <passage ref="lc-normal-read-alone-2-1">
+      <plain>Find <m/> in the printed table. Check it with the <url/>. Which area under the curve would you shade?</plain>
+      <formal>Determine <m/> using the printed table. Verify your result with the <url/>. Describe the corresponding shaded region.</formal>
+    </passage>
+    <passage ref="lc-normal-read-alone-3-1">
+      <plain>Go down to row <m/> and across to column <m/>. Read off <m/>. Shade all the area to the left of <m/>. Include the whole half to the left of zero.</plain>
+      <formal>Row <m/> and column <m/> give the approximate probability <m/>. Shade the region to the left of <m/>, including the entire negative half of the distribution.</formal>
+    </passage>
+    <passage ref="lc-normal-integral-2">
+      <plain>This formula gives the area you shaded.</plain>
+      <formal>The integral gives the exact area of the shaded region.</formal>
+    </passage>
+    <passage ref="lc-normal-integral-4">
+      <plain>Picture thin strips standing side by side. At <m/>, the height is <m/>. The integral adds up the areas of the strips. Start at the far left, <m/>, and stop at <m/>. The factor <m/> makes the total area under the curve equal to <m/>.</plain>
+      <formal>Consider thin vertical strips. At position <m/>, the height is <m/>. The integral sums their areas from <m/> to the upper limit <m/>. The factor <m/> ensures that the total area under the curve is <m/>.</formal>
+    </passage>
+    <passage ref="lc-normal-integral-5">
+      <plain>A line has no width. Including it adds no area. That is why <m/> on this continuous curve. The table gives the result of the integration.</plain>
+      <formal>A single vertical line has zero area. For this continuous distribution, it follows that <m/>. The table supplies the values of the integral.</formal>
+    </passage>
+    <passage ref="lc-normal-tables-14">
+      <plain>Can you start with the area and find the z-score? Try <xref/>.</plain>
+      <formal>Reverse the lookup to recover a z-score from a probability in <xref/>.</formal>
+    </passage>
+  </lesson>
+  <lesson ref="lc-normal-inverse">
+    <passage ref="lc-normal-inverse-2-2-1-1">
+      <plain>I can start with the area to the left of a line. I can find that number in the table and read off the z-score.</plain>
+      <formal>I can use the row and column headings to recover a z-score from a given cumulative probability.</formal>
+    </passage>
+    <passage ref="lc-normal-inverse-3">
+      <plain><em/> Think about <m/>. That is more than half. Draw the line to the right of zero.</plain>
+      <formal><em/> Since <m/> exceeds half the total area, the boundary lies to the right of zero.</formal>
+    </passage>
+    <passage ref="lc-normal-read-inverse-2-1">
+      <plain>What is <m/> if <m/>?</plain>
+      <formal>Determine <m/> given that <m/>.</formal>
+    </passage>
+    <passage ref="lc-normal-read-inverse-3-1">
+      <plain>Start inside the table. On <url/>, find <m/>. Run your finger left to the row heading. Go back to the number. Now run your finger up to the column heading.</plain>
+      <formal>Read the table in reverse. On <url/>, locate <m/> in the body of the table. Trace the row to its left margin and the column to its heading.</formal>
+    </passage>
+    <passage ref="lc-normal-read-inverse-3-2">
+      <plain>Read <m/> on the left. Read <m/> at the top. Add them to get <m/>.</plain>
+      <formal>The row heading is <m/> and the column heading is <m/>. Their sum gives <m/>.</formal>
+    </passage>
+    <passage ref="lc-normal-read-inverse-3-3">
+      <plain>Now look up <m/> to check. The area on the left is about <m/>. That leaves about <m/> on the right.</plain>
+      <formal>Verify the result by looking up <m/>. The cumulative probability is approximately <m/>, leaving a right-tail probability of approximately <m/>.</formal>
+    </passage>
+    <passage ref="lc-normal-inverse-round-trip-2-1">
+      <plain>A partner picks <m/>. Predict the z-score. Uncover the headings and check. Which z-score puts exactly <m/> of the area on the left?</plain>
+      <formal>A partner selects the entry <m/>. Estimate the corresponding z-score before revealing the headings. Which z-score has a cumulative probability of exactly <m/>?</formal>
+    </passage>
+    <passage ref="lc-normal-inverse-round-trip-3-1">
+      <plain>Use row <m/> and column <m/>. You get <m/>. The mean splits the area in half, so the second answer is <m/>.</plain>
+      <formal>Combining row <m/> and column <m/> yields <m/>. By symmetry, half the area lies below the mean, so the second solution is <m/>.</formal>
+    </passage>
+    <passage ref="lc-normal-nearest-entry-2-1">
+      <plain>Find the 90th percentile. Where would you draw a line with <m/> of the area to its left?</plain>
+      <formal>Determine the 90th percentile, the z-score below which <m/> of the distribution lies.</formal>
+    </passage>
+    <passage ref="lc-normal-nearest-entry-3-1">
+      <plain>Look for <m/>. At <m/> you find <m/>. That is <m/> too low. At <m/> you find <m/>. That is <m/> too high.</plain>
+      <formal>The target probability is <m/>. The z-score <m/> gives <m/>, a shortfall of <m/>. The z-score <m/> gives <m/>, an excess of <m/>.</formal>
+    </passage>
+    <passage ref="lc-normal-nearest-entry-3-2">
+      <plain>Pick the closer number. It gives <m/>.</plain>
+      <formal>The smaller absolute difference gives the estimate <m/>.</formal>
+    </passage>
+    <passage ref="lc-normal-repeated-entry-2-1">
+      <plain>Open the <url/>. Try areas on the left from <m/> to <m/>. Look at the last two entries on page 37. Is there any area left on the right?</plain>
+      <formal>Use the <url/> to explore cumulative probabilities from <m/> to <m/>. Compare the final two entries on page 37. Has the right-tail probability reached zero?</formal>
+    </passage>
+    <passage ref="lc-normal-repeated-entry-3-1">
+      <plain>Look up <m/> and <m/>. Both show <m/>. The extra strip is too small to change the fourth decimal place here. Both entries match the printed target.</plain>
+      <formal>At <m/> and <m/>, the table gives the same rounded probability of <m/>. The extra area is too small to affect the result at four decimal places.</formal>
+    </passage>
+    <passage ref="lc-normal-repeated-entry-3-2">
+      <plain>For an exact left area of <m/>, use the inverse normal calculation. It gives <m/>. This rounds to <m/>. The area on the right is still <m/>.</plain>
+      <formal>For a cumulative probability of exactly <m/>, the inverse normal calculation gives <m/>, which rounds to <m/>. The remaining right-tail probability is <m/>.</formal>
+    </passage>
+    <passage ref="lc-normal-inverse-8">
+      <plain>What if the area on the left is just <m/>? Fold the curve in <xref/>.</plain>
+      <formal>How would you locate a cumulative probability of <m/>? Explore reflection in <xref/>.</formal>
+    </passage>
+  </lesson>
+  <lesson ref="lc-normal-symmetry">
+    <passage ref="lc-normal-symmetry-2-2-1-1">
+      <plain>The two halves of the curve match. I can use this symmetry to explain when to take a table value away from one.</plain>
+      <formal>I can use symmetry to justify when to subtract a tabulated probability from one.</formal>
+    </passage>
+    <passage ref="lc-normal-symmetry-3">
+      <plain><em/> Draw the curve. Mark the line. Shade the tail on its left. It covers less than half the area.</plain>
+      <formal><em/> Sketch the curve and shade the left tail. Its area must be less than half the total.</formal>
+    </passage>
+    <passage ref="lc-normal-negative-example-3-1">
+      <plain>Fold the picture at zero. The shaded tail to the left of <m/> now covers the tail to the right of <m/>.</plain>
+      <formal>Reflect the boundary and the shaded region in the vertical line through zero. The left tail at <m/> maps onto the right tail at <m/>.</formal>
+    </passage>
+    <passage ref="lc-normal-negative-example-3-2">
+      <plain>Find <m/> on <url/>. The area to the left is about <m/>. The area on the right is the <term/>. The two areas add up to one.</plain>
+      <formal>Look up <m/> on <url/>. The cumulative probability is approximately <m/>. The right tail represents its <term/>, the difference between one and that probability.</formal>
+    </passage>
+    <passage ref="lc-normal-negative-example-3-4">
+      <plain>Check that <m/>. The z-score is negative. The area is still positive.</plain>
+      <formal>Verify that <m/>. A negative z-score gives a positive left-tail probability.</formal>
+    </passage>
+    <passage ref="lc-normal-reflection-proof-2">
+      <plain>In the formula, we square <m/> to get <m/>. We know that <m/>. So the curve is just as high at <m/> as it is at <m/>. Pick a thin strip on one side. Its partner on the other side has the same width and height. The areas match too.</plain>
+      <formal>The formula depends on <m/> through its square, <m/>. Since <m/>, the curve has equal heights at <m/> and <m/>. Reflection pairs each strip with one of equal width and height, so the corresponding areas are equal.</formal>
+    </passage>
+    <passage ref="lc-normal-reflection-proof-3">
+      <plain>Take any <m/>. Fold at zero. The left tail at <m/> fits the right tail at <m/>. That right tail and the area to the left of <m/> add up to one. So <md/></plain>
+      <formal>For <m/>, symmetry equates the left tail at <m/> with the right tail at <m/>. This right tail complements the cumulative probability at <m/>. Hence <md/></formal>
+    </passage>
+    <passage ref="lc-normal-complement-check-2-1">
+      <plain>Work out <m/>, <m/> and <m/>. Before you use a calculator, ask yourself how big each answer should be.</plain>
+      <formal>Calculate <m/>, <m/> and <m/>. Estimate each difference before using a calculator.</formal>
+    </passage>
+    <passage ref="lc-normal-complement-check-3-1">
+      <plain>Write <m/> as <m/>. You get <m/>, <m/> and <m/>. Add each answer to the number you took away. Do you get one each time?</plain>
+      <formal>Express <m/> as <m/>. The differences are <m/>, <m/> and <m/>. Verify that each difference and the corresponding decimal sum to one.</formal>
+    </passage>
+    <passage ref="lc-normal-direct-right-2-1">
+      <plain>Find <m/>. Which side of the line would you shade?</plain>
+      <formal>Calculate <m/>. Which region under the curve represents this probability?</formal>
+    </passage>
+    <passage ref="lc-normal-direct-right-3-1">
+      <plain>Shade to the right of <m/>. Fold at zero. The shading now lies to the left of <m/>. Read the answer straight from the table. It is about <m/>.</plain>
+      <formal>The region to the right of <m/> reflects onto the region to the left of <m/>. The table therefore gives the required probability directly, approximately <m/>.</formal>
+    </passage>
+    <passage ref="lc-normal-inverse-negative-2-1">
+      <plain>The area on the left is <m/>. Is the line to the left or right of zero? What is its z-score?</plain>
+      <formal>The left-tail probability is <m/>. Determine which side of zero the boundary lies on and find the corresponding z-score.</formal>
+    </passage>
+    <passage ref="lc-normal-inverse-negative-3-1">
+      <plain>Less than half the area is shaded, so the line is left of zero. Look up <m/>. You find <m/>. Move the same distance to the left of zero. This gives <m/>.</plain>
+      <formal>The area is less than half, so the z-score is negative. The complementary probability <m/> gives a positive z-score of <m/>. Reflect this position in zero to obtain <m/>.</formal>
+    </passage>
+    <passage ref="lc-normal-symmetry-10">
+      <plain>Try <url/> and <url/>. Ask a partner to hide the number and point to the shaded part. Can they explain why it covers more or less than half?</plain>
+      <formal>Try <url/> and <url/>. Ask a partner to conceal the value, identify the region and explain why its area exceeds or falls short of half the total.</formal>
+    </passage>
+  </lesson>
+  <lesson ref="lc-normal-practice">
+    <passage ref="lc-normal-practice-2-2-1-1">
+      <plain>I can link a journey time to a z-score and an area on the graph. I can say what my answer means in minutes or as a probability.</plain>
+      <formal>I can convert between journey times, z-scores and areas under the curve, then interpret each result as a time or a probability.</formal>
+    </passage>
+    <passage ref="lc-normal-practice-3">
+      <plain>We use a normal curve for journey times <m/>. The mean is <m/> minutes. The standard deviation is <m/> minutes. You have <m/> minutes to get there. How likely are you to be late?</plain>
+      <formal>Journey time <m/> is normally distributed with mean <m/> minutes and standard deviation <m/> minutes. If you allow <m/> minutes, what is the probability of arriving late?</formal>
+    </passage>
+    <passage ref="lc-normal-practice-4">
+      <plain>Sketch the area first. To <term/> a time <m/>, take away the mean. This gives the gap in minutes. Divide by the standard deviation to count the steps. <md/></plain>
+      <formal>Sketch the relevant region. To <term/> the time <m/>, subtract the mean and divide the difference by the standard deviation. <md/></formal>
+    </passage>
+    <passage ref="lc-normal-example-2-1">
+      <plain>What is the chance that the journey takes more than <m/> minutes?</plain>
+      <formal>Calculate the probability that the journey time exceeds <m/> minutes.</formal>
+    </passage>
+    <passage ref="lc-normal-example-3-1">
+      <plain>You have <m/> minutes more than the mean. That puts you <m/> standard deviations above the mean. Shade the part to the right of <m/>.</plain>
+      <formal>The difference of <m/> minutes places the cut-off <m/> standard deviations above the mean. Shade the right tail beyond <m/>.</formal>
+    </passage>
+    <passage ref="lc-normal-example-3-3">
+      <plain>The model tells us that about <m/> of journeys last more than <m/> minutes.</plain>
+      <formal>The model predicts that approximately <m/> of journey times exceed <m/> minutes.</formal>
+    </passage>
+    <passage ref="lc-normal-check-left-2-1">
+      <plain>Use the table to find <m/>. Where on the standard normal curve would you draw the line for <m/> minutes?</plain>
+      <formal>Use the table to calculate <m/>. Which z-score corresponds to a journey time of <m/> minutes?</formal>
+    </passage>
+    <passage ref="lc-normal-check-left-3-1">
+      <plain>Draw the line at <m/>. Fold the curve at zero. The left tail matches the right tail on the other side. Its area is about <m/>.</plain>
+      <formal>Standardising gives <m/>. By symmetry, the required left-tail probability equals the opposite right-tail probability, approximately <m/>.</formal>
+    </passage>
+    <passage ref="lc-normal-check-middle-2-1">
+      <plain>Find <m/>. Draw the curve. Shade everything to the left of <m/>. Which part do you need to rub out?</plain>
+      <formal>Calculate <m/>. Sketch the cumulative area up to <m/>. Which region must you subtract?</formal>
+    </passage>
+    <passage ref="lc-normal-check-middle-3-1">
+      <plain>Draw lines at <m/> and <m/>. Take the area to the left of <m/> away from the area to the left of <m/>. Using the table, you get <m/>.</plain>
+      <formal>The standardised limits are <m/> and <m/>. Subtract the cumulative probability at <m/> from the cumulative probability at <m/>. The table gives <m/>.</formal>
+    </passage>
+    <passage ref="lc-normal-check-middle-3-2">
+      <plain>Add the three areas. They make one whole. <m/>.</plain>
+      <formal>Check that the three regions account for the entire area under the curve. <m/>.</formal>
+    </passage>
+    <passage ref="lc-normal-check-inverse-2-1">
+      <plain>You want to be on time for about <m/> of journeys. How many minutes should you allow? Round to the nearest minute.</plain>
+      <formal>Approximately <m/> of journeys finish within a given time. Determine this time to the nearest minute.</formal>
+    </passage>
+    <passage ref="lc-normal-check-inverse-3-1">
+      <plain>Look in the table for the area closest to <m/>. Read off <m/>. To get back to minutes, use <m/>. You get <m/> minutes. This rounds to <m/> minutes.</plain>
+      <formal>The cumulative probability closest to <m/> corresponds to <m/>. Convert to the original scale using <m/>. The result is <m/> minutes, or <m/> minutes to the nearest minute.</formal>
+    </passage>
+    <passage ref="lc-normal-decision-2-1">
+      <plain>Choose a whole number of minutes. You want <em/> a <m/> chance of being on time. Do you need <m/> or <m/> minutes? Why?</plain>
+      <formal>Allow a whole number of minutes so that you have <em/> a <m/> probability of arriving on time. Should you allow <m/> or <m/> minutes? Justify your choice.</formal>
+    </passage>
+    <passage ref="lc-normal-decision-3-1">
+      <plain>With <m/> minutes, your chance is about <m/>. That is too low. With <m/> minutes, <m/> and your chance is about <m/>. Allow <m/> minutes. Last time you rounded to the nearest minute. This time you must reach the target.</plain>
+      <formal>For <m/> minutes, the probability is approximately <m/>, below the required minimum. For <m/> minutes, <m/> gives a probability of approximately <m/>. Allow <m/> minutes. The previous question required rounding to the nearest minute. Here the probability must reach the required minimum.</formal>
+    </passage>
+    <passage ref="lc-normal-practice-10">
+      <plain>Try <url/>. Then have a go at a <url/>.</plain>
+      <formal>Practise <url/>, then apply the method to a <url/>.</formal>
+    </passage>
+  </lesson>
+  <lesson ref="lc-sample-means">
+    <passage ref="lc-sample-means-2-2-1-1">
+      <plain>I can compare two spreads. How much do single measurements vary? How much do sample means vary? <em/></plain>
+      <formal>I can compare the variability of individual measurements with that of sample means. <em/></formal>
+    </passage>
+    <passage ref="lc-sample-means-3">
+      <plain>One bottle holds <m/> ml. Pick 100 bottles at random. Suppose their <em/> is <m/> ml. Which result surprises you more?</plain>
+      <formal>Which is more surprising, a single fill of <m/> ml or a random sample of 100 bottles with a <em/> of <m/> ml?</formal>
+    </passage>
+    <passage ref="lc-sample-means-4">
+      <plain>In <xref/> we didn’t know the batch mean. Now we’ll test the method on a computer model. We know the mean this time. The <m/> fills follow a roughly normal pattern. The mean is <m/> ml. The standard deviation is <m/> ml.</plain>
+      <formal>In <xref/> the batch mean was unknown. We can test the method using a simulated population with a known mean. Its <m/> volumes are approximately normally distributed with mean <m/> ml and standard deviation <m/> ml.</formal>
+    </passage>
+    <passage ref="lc-collect-means-2">
+      <plain>Open <url/> Pick 100 bottles at random. Write down just <em/> number, the mean. Put all the bottles back. Try again.</plain>
+      <formal>Open <url/> Select a random sample of 100 bottles. Record <em/> value, the sample mean. Replace the full sample before repeating.</formal>
+    </passage>
+    <passage ref="lc-collect-means-3">
+      <plain>Sketch where the next ten dots might land. Add 100 samples. How many fills did you measure to get those 100 dots? Now try 400 bottles per sample. Keep the same scale along the bottom of both sketches.</plain>
+      <formal>Sketch the predicted positions of the next ten dots. Add 100 samples. How many measurements do the 100 additional dots represent? Repeat with samples of 400, keeping the horizontal scale fixed.</formal>
+    </passage>
+    <passage ref="lc-collect-means-4">
+      <plain>At first, each dot stood for the mean of 100 fills. We needed <m/> measurements for 100 dots. A high fill and a low fill can balance each other out.</plain>
+      <formal>Each dot in the first experiment represents a mean of 100 fills. The 100 dots required <m/> measurements. High and low values can offset each other in the sample mean.</formal>
+    </passage>
+    <passage ref="lc-sample-means-error-2">
+      <plain>Keep the sample size the same. Think of the mean of every possible random sample. The pattern of those means is the <term/>. Its centre is <m/>. We call its standard deviation the <term/>.</plain>
+      <formal>For a fixed sample size, the means of all possible random samples form the <term/>. Its mean is <m/> and its standard deviation is the <term/>.</formal>
+    </passage>
+    <passage ref="lc-sample-means-error-3">
+      <plain>Turn to <url/>. Find <q/>. When the observations are independent, use this formula</plain>
+      <formal>On <url/>, locate <q/>. For independent observations, the standard error is given by</formal>
+    </passage>
+    <passage ref="lc-sample-means-error-5">
+      <plain>We take very few bottles compared with the whole batch. So the formula gives a close estimate. For 100 bottles, the standard error is <m/> ml. For 400 bottles, it falls to <m/> ml.</plain>
+      <formal>The sampling fraction is small, so this approximation is accurate. Increasing the sample size from 100 to 400 reduces the standard error from <m/> ml to <m/> ml.</formal>
+    </passage>
+    <passage ref="lc-sample-means-error-6">
+      <plain>A single bottle at <m/> ml is <m/> standard deviations below the mean. Now take 100 bottles. A mean of <m/> ml would be <em/> below the batch mean. That second result would be very surprising.</plain>
+      <formal>An individual fill of <m/> ml lies <m/> standard deviations below the population mean. A sample mean of <m/> ml for 100 bottles would lie <em/> below the population mean, an exceptionally unlikely result.</formal>
+    </passage>
+    <passage ref="lc-sample-means-test-2-1">
+      <plain>The masses of single items have a standard deviation of <m/> g. Take two random samples, one of 64 items and one of 256. Compare the standard errors. How could you halve the second one?</plain>
+      <formal>Individual masses have a standard deviation of <m/> g. Compare the standard errors of the mean for random samples of size 64 and 256. How could you halve the latter standard error?</formal>
+    </passage>
+    <passage ref="lc-sample-means-test-3-1">
+      <plain>For 64 items we get <m/> g. For 256 items we get <m/> g. Take four times as many items again. That makes <m/> items. The standard error falls to <m/> g.</plain>
+      <formal>The respective standard errors are <m/> g and <m/> g. Increasing the sample size fourfold again to <m/> reduces the standard error to <m/> g.</formal>
+    </passage>
+    <passage ref="lc-sample-means-9">
+      <plain>Here we knew the mean of the whole batch. How could we estimate it from <xref/>?</plain>
+      <formal>How can we estimate an unknown population mean from <xref/>?</formal>
+    </passage>
+  </lesson>
+  <lesson ref="lc-mean-interval">
+    <passage ref="lc-mean-interval-2-2-1-1">
+      <plain>I can use a large random sample to find a <m/> confidence interval for the population mean. I can explain what it means. <em/></plain>
+      <formal>I can calculate and interpret a <m/> confidence interval for the population mean using a large random sample. <em/></formal>
+    </passage>
+    <passage ref="lc-mean-interval-3">
+      <plain>The label says <m/> ml. Our 100 bottles had a mean fill of <m/> ml. Is a gap of one millilitre enough to make us doubt the target?</plain>
+      <formal>The target fill is <m/> ml. A sample of 100 bottles has a mean fill of <m/> ml. Does this difference of one millilitre give us reason to question the target?</formal>
+    </passage>
+    <passage ref="lc-mean-reverse-2">
+      <plain>All <m/> bottles filled today make up the population. We don’t know their mean <m/>. We do know the sample mean <m/>. It is <m/> ml. We also know the population standard deviation, <m/> ml.</plain>
+      <formal>The population consists of the <m/> bottles filled today. Its mean <m/> is unknown. The observed sample mean <m/> is <m/> ml and the known population standard deviation is <m/> ml.</formal>
+    </passage>
+    <passage ref="lc-mean-reverse-3">
+      <plain>Look back at <xref/>. With 100 bottles per sample, the standard error is <m/> ml. The sample means follow a roughly normal pattern.</plain>
+      <formal>Recall the result from <xref/>. For samples of size 100, the standard error is <m/> ml and the sampling distribution of the mean is approximately normal.</formal>
+    </passage>
+    <passage ref="lc-mean-reverse-4">
+      <plain>Suppose the mean for all the bottles is <m/> ml. About <m/> of sample means would be within two standard errors of that mark. Would a sample mean of <m/> ml surprise you?</plain>
+      <formal>If the population mean were <m/> ml, approximately <m/> of sample means would lie within two standard errors of it. Would a sample mean of <m/> ml be unusual?</formal>
+    </passage>
+    <passage ref="lc-mean-reverse-5">
+      <plain>Mark <m/> on a number line. Take two steps of one millilitre each way. Which centres can you reach? They run from <m/> to <m/>. Use this rough answer to check your work.</plain>
+      <formal>Mark <m/> on a number line. Which possible population means lie within two standard errors of the sample mean? The approximate limits, <m/> and <m/>, provide a check on the calculation.</formal>
+    </passage>
+    <passage ref="lc-mean-bottles-2-1">
+      <plain>Use the normal table for a closer estimate. Does the interval include <m/> ml?</plain>
+      <formal>Refine the estimate using the normal table. Does the resulting interval contain the target of <m/> ml?</formal>
+    </passage>
+    <passage ref="lc-mean-bottles-3-1">
+      <plain>Leave <m/> in each tail. Draw the line at the start of the right tail. The area to its left is <m/>. Turn to <url/>. Find row <m/> and column <m/>. Together they give <m/>. Try the <xref/>.</plain>
+      <formal>Allow <m/> in each tail. The cumulative probability at the upper boundary is <m/>. On <url/>, row <m/> and column <m/> give <m/>. Check using the <xref/>.</formal>
+    </passage>
+    <passage ref="lc-mean-bottles-3-2">
+      <plain>The <term/> tells you how far to go from the sample mean in each direction. Here we go <m/> ml each way.</plain>
+      <formal>The <term/> measures the distance from the sample mean to either confidence limit. Its value is <m/> ml.</formal>
+    </passage>
+    <passage ref="lc-mean-bottles-3-3">
+      <plain>Subtract to get the lower end, <m/> ml. Add to get the upper end, <m/> ml.</plain>
+      <formal>The lower and upper confidence limits are <m/> ml and <m/> ml respectively.</formal>
+    </passage>
+    <passage ref="lc-mean-bottles-3-4">
+      <plain>We are <m/> confident that the mean fill for all of today’s bottles lies between <m/> ml and <m/> ml. The target of <m/> ml fits the data. Can we be sure the mean is exactly <m/> ml? No.</plain>
+      <formal>We are <m/> confident that the population mean fill lies between <m/> ml and <m/> ml. The data are consistent with a mean of <m/> ml, although they do not establish that the mean equals <m/> ml.</formal>
+    </passage>
+    <passage ref="lc-mean-long-run-2">
+      <plain>Open <url/> Check the book example. Now use the model where you know the batch mean. Draw one interval. Then draw 100. Find one that misses the vertical line. What moved?</plain>
+      <formal>Open <url/> Check the worked example. Using the simulated population with a known mean, generate one interval and then 100. Identify an interval that misses the vertical line. Explain what varied.</formal>
+    </passage>
+    <passage ref="lc-mean-long-run-3">
+      <plain>Take a new random sample each time. The interval can change. The population mean stays put. Repeat this many times under the same conditions. About <m/> of the intervals will cover the mean. In one set of 100, the count may be higher or lower than 95.</plain>
+      <formal>Under repeated random sampling in the same conditions, approximately <m/> of the intervals will contain the fixed population mean. Any one set of 100 intervals may contain more or fewer than 95 such intervals.</formal>
+    </passage>
+    <passage ref="lc-mean-long-run-4">
+      <plain>One bottle holds <m/> ml. That is outside our interval. Is that odd? No. We used the interval to estimate the <em/> of the whole batch.</plain>
+      <formal>An individual fill of <m/> ml lies outside the interval but is quite ordinary. The interval estimates the population <em/>.</formal>
+    </passage>
+    <passage ref="lc-mean-exam-2">
+      <plain>Find the sample mean <m/>, the sample size <m/> and the standard deviation. Put the numbers into the formula on paper first. Then use your calculator.</plain>
+      <formal>Identify <m/>, <m/> and the standard deviation. Show the substitution before evaluating the expression.</formal>
+    </passage>
+    <passage ref="lc-mean-exam-4">
+      <plain>Give both ends and their units. Is <m/> halfway between them? You may only know the sample standard deviation <m/>. For a large random sample, use <m/> to estimate the standard error.</plain>
+      <formal>State both confidence limits with units and verify that the midpoint is <m/>. If only the sample standard deviation <m/> is available, estimate the standard error of the mean by <m/> for a large random sample.</formal>
+    </passage>
+    <passage ref="lc-mean-interval-try-2-1">
+      <plain>We pick 64 batteries at random. Their mean life is <m/> hours. The sample standard deviation is <m/> hours. Find a <m/> confidence interval for the mean life of all the batteries. Round each end to two decimal places. Could the mean be <m/> hours?</plain>
+      <formal>A random sample of 64 batteries has mean life <m/> hours and sample standard deviation <m/> hours. Construct a <m/> confidence interval for the population mean life, giving the limits to two decimal places. Is a population mean of <m/> hours consistent with the data?</formal>
+    </passage>
+    <passage ref="lc-mean-interval-try-3-1">
+      <plain>First estimate the standard error. It is <m/> hours. Now work out <m/>. The two ends are <m/> and <m/>. Round them to get an interval from <m/> to <m/> hours for the population mean. Yes, <m/> hours is inside it.</plain>
+      <formal>The estimated standard error is <m/> hours. Evaluating <m/> gives limits of <m/> and <m/> hours before rounding. The confidence interval for the population mean is <m/> to <m/> hours, so a mean of <m/> hours is plausible.</formal>
+    </passage>
+    <passage ref="lc-mean-width-2-1">
+      <plain>Draw two intervals with 499 in the middle. Use 100 bottles for one and 400 for the other. Keep the population standard deviation the same. Mark each margin. With the same data, would more confidence need a wider or a narrower interval?</plain>
+      <formal>Sketch intervals centred at 499 for samples of 100 and 400 bottles, holding the population standard deviation fixed. Label each margin of error. For a given sample, how would increasing the confidence level affect the width?</formal>
+    </passage>
+    <passage ref="lc-mean-width-3-1">
+      <plain>For 100 bottles the margin is <m/> ml. For 400 it is <m/> ml. Four times as many bottles give half the margin. With the same data, we need a wider interval to cover the mean more often.</plain>
+      <formal>The respective margins are <m/> ml and <m/> ml. Quadrupling the sample size halves the margin. For a fixed sample, a higher confidence level requires a wider interval to increase coverage of the population mean.</formal>
+    </passage>
+    <passage ref="lc-mean-interval-10">
+      <plain>Try <url/>. First ask where the standard deviation came from. Was it the whole population or just the sample?</plain>
+      <formal>In <url/>, first establish whether the given standard deviation refers to the population or to the sample.</formal>
+    </passage>
+  </lesson>
+  <lesson ref="lc-proportion-interval">
+    <passage ref="lc-proportion-interval-2-2-1-1">
+      <plain>I can find a <m/> confidence interval for a population proportion. I can explain when the margin of error is largest. <em/></plain>
+      <formal>I can construct a <m/> confidence interval for a population proportion and justify the maximum margin of error. <em/></formal>
+    </passage>
+    <passage ref="lc-proportion-interval-3">
+      <plain>Two surveys get 400 replies each. In the first, <m/> say yes. In the second, <m/> say yes. Will the margins of error match?</plain>
+      <formal>Two surveys of 400 respondents record yes rates of <m/> and <m/>. Should their margins of error be equal?</formal>
+    </passage>
+    <passage ref="lc-proportion-interval-4">
+      <plain>Look back at <xref/>. The rule <m/> only needs the number of replies. Both surveys give a margin of 5 percentage points. The normal approximation also uses how many said yes and how many said no.</plain>
+      <formal>Recall the rule in <xref/>. As <m/> depends only on sample size, both surveys have a margin of 5 percentage points by this method. The normal approximation also accounts for the proportions of yes and no responses.</formal>
+    </passage>
+    <passage ref="lc-proportion-bottles-2-1">
+      <plain>Use the replies from 400 pupils. What proportion <m/> of all pupils in the population bring a refillable bottle? Estimate it with a 95% normal interval.</plain>
+      <formal>Use the sample of 400 pupils to construct a 95% normal confidence interval for the population proportion <m/> who bring a refillable bottle.</formal>
+    </passage>
+    <passage ref="lc-proportion-bottles-3-1">
+      <plain>The share who said yes is the sample proportion, <m/>. The rest said no. Their share is <m/>.</plain>
+      <formal>The sample proportion answering yes is <m/>. The corresponding proportion answering no is <m/>.</formal>
+    </passage>
+    <passage ref="lc-proportion-bottles-3-2">
+      <plain>Turn to <url/>. Find the standard error of a proportion. The formula needs the population proportion <m/>. We estimate it with the sample proportion <m/>.</plain>
+      <formal>Locate the standard error of a proportion on <url/>. Substitute an estimate for the unknown population proportion <m/>, using the sample proportion <m/>.</formal>
+    </passage>
+    <passage ref="lc-proportion-bottles-3-4">
+      <plain>Find <m/> on <url/>. Multiply it by the standard error. The margin is <m/>. That is 3.92 percentage points.</plain>
+      <formal>Using the critical value <m/> from <url/> gives a margin of error of <m/>, equivalent to 3.92 percentage points.</formal>
+    </passage>
+    <passage ref="lc-proportion-bottles-3-5">
+      <plain>Start with <m/>. Change both ends to percentages. We get <m/> to <m/> for the whole population. Both methods have the same midpoint.</plain>
+      <formal>Expressing <m/> as percentages gives an interval from <m/> to <m/> for the population percentage. Both intervals are centred on the same estimate.</formal>
+    </passage>
+    <passage ref="lc-proportion-max-2">
+      <plain>Open <url/> Keep 400 replies. Try yes rates of <m/>, <m/> and <m/>. Why are two intervals the same width?</plain>
+      <formal>In <url/> keep the sample size fixed at 400. Compare the intervals for <m/>, <m/> and <m/> positive responses. Why are two widths equal?</formal>
+    </passage>
+    <passage ref="lc-proportion-max-3">
+      <plain>Multiply the yes and no shares in each survey. We get <m/>, <m/> and <m/>. Could the answer ever be more than a quarter? Complete the square to check.</plain>
+      <formal>The products of the two proportions are <m/>, <m/> and <m/>. Can the product exceed one quarter? Justify your answer by completing the square.</formal>
+    </passage>
+    <passage ref="lc-proportion-max-5">
+      <plain>When half say yes, the square is zero. Keep the sample size fixed. The biggest margin we can get with this formula is</plain>
+      <formal>The squared term vanishes when the two proportions are equal. For a fixed sample size, the maximum margin of error under this approximation is</formal>
+    </passage>
+    <passage ref="lc-proportion-max-7">
+      <plain>Round <m/> up to 1. This gives a handy upper estimate, <m/>. The empirical rule tells us how values spread out under a normal curve. Here the largest margin comes from multiplying the yes and no shares.</plain>
+      <formal>Rounding <m/> up to 1 gives the convenient upper estimate <m/>. The empirical rule describes the spread of a normal distribution. The maximum here follows from the product of two complementary proportions.</formal>
+    </passage>
+    <passage ref="lc-proportion-bounds-2-1">
+      <plain>Suppose 98 people out of 100 say yes. The normal formula gives <m/>. Check the upper end. Now swap the yes and no counts.</plain>
+      <formal>With 98 positive responses out of 100, the normal approximation gives <m/>. Inspect the upper limit, then interchange the response counts.</formal>
+    </passage>
+    <passage ref="lc-proportion-bounds-3-1">
+      <plain>The upper end is <m/>. Swap yes and no. The lower end is now <m/>. Both answers fall outside the allowed range of 0 to 1. Only two people gave one of the answers. The normal approximation is unreliable here. Say why. Cutting off the impossible part cannot guarantee 95% confidence.</plain>
+      <formal>The upper limit is <m/>. Reversing the responses gives a lower limit of <m/>. Both violate the bounds of a proportion. With only two responses in one category, the normal approximation is unreliable. State this limitation. Restricting the interval to the range from 0 to 1 does not establish 95% coverage.</formal>
+    </passage>
+    <passage ref="lc-proportion-exam-2-1">
+      <plain>We ask 400 people at random. Of these, 100 say yes. Find the interval using <m/>. Then use the more precise normal formula. Give both intervals as percentages. Round to two decimal places.</plain>
+      <formal>In a random sample of 400, 100 respondents answer yes. Calculate the intervals using <m/> and the more precise normal approximation. Express both intervals as percentages to two decimal places.</formal>
+    </passage>
+    <passage ref="lc-proportion-exam-3-1">
+      <plain>The share who said yes is <m/>. The first rule gives <m/>. As percentages, the limits are <m/> and <m/>.</plain>
+      <formal>The sample proportion is <m/>. The first method yields <m/>, giving percentage limits of <m/> and <m/>.</formal>
+    </passage>
+    <passage ref="lc-proportion-exam-3-2">
+      <plain>Now use <m/>. Put in the numbers to get <m/>. The interval runs from <m/> to <m/>. Round only at the end.</plain>
+      <formal>For the normal approximation use <m/>. Substituting gives <m/>, with limits of <m/> and <m/>. Retain full precision until the final rounding.</formal>
+    </passage>
+    <passage ref="lc-proportion-interval-9">
+      <plain>Read each part of <url/>. Which margin does it ask you to use?</plain>
+      <formal>For each part of <url/>, identify the margin of error specified in the question.</formal>
+    </passage>
+  </lesson>
+</readings>

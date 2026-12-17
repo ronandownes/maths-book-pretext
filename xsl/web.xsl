@@ -163,11 +163,46 @@
     <xsl:apply-imports/>
   </xsl:template>
 
+  <!-- Keep the mathematical objects, terminology, references and diagrams in
+       the book. Only the text between them changes. Empty elements in the
+       readings correspond to those same inline objects in source order. -->
+  <xsl:variable name="reading-lessons" select="document('statistics-readings.xml')/readings/lesson"/>
+  <xsl:template match="p[@xml:id]/text()">
+    <xsl:variable name="reading" select="$reading-lessons/passage[@ref=current()/../@xml:id]"/>
+    <xsl:choose>
+      <xsl:when test="$reading">
+        <xsl:variable name="n" select="count(preceding-sibling::*[not(self::idx)])"/>
+        <span class="reading-text" data-plain="{$reading/plain/text()[count(preceding-sibling::*)=$n]}" data-formal="{$reading/formal/text()[count(preceding-sibling::*)=$n]}"><xsl:value-of select="."/></span>
+      </xsl:when>
+      <xsl:otherwise><xsl:apply-imports/></xsl:otherwise>
+    </xsl:choose>
+  </xsl:template>
+
+  <!-- In these passages, sentence punctuation belongs to the wording.
+       Leave it outside MathJax so a question can become two short sentences. -->
+  <xsl:template match="p[@xml:id]/m" mode="get-clause-punctuation-mark">
+    <xsl:if test="not($reading-lessons/passage[@ref=current()/../@xml:id])">
+      <xsl:apply-imports/>
+    </xsl:if>
+  </xsl:template>
+
+  <xsl:template name="reading-assets">
+    <link rel="stylesheet" href="external/reading.css?v=1"/>
+    <script defer="defer" src="external/reading.js?v=1"></script>
+  </xsl:template>
+  <xsl:template match="section" mode="file-wrap-head-post">
+    <xsl:apply-imports/>
+    <xsl:if test="$reading-lessons[@ref=current()/@xml:id]">
+      <xsl:call-template name="reading-assets"/>
+    </xsl:if>
+  </xsl:template>
+
   <!-- Load these only on TY pages, including in an ordinary local web build. -->
   <xsl:template match="part[@xml:id='part-ty'] | chapter/introduction[ancestor::part[@xml:id='part-ty']] | section[ancestor::part[@xml:id='part-ty']]" mode="file-wrap-head-post">
     <xsl:apply-imports/>
-    <link rel="stylesheet" href="external/ty-display.css?v=3"/>
-    <script defer="defer" src="external/ty-display.js?v=3"></script>
+    <xsl:call-template name="reading-assets"/>
+    <link rel="stylesheet" href="external/ty-display.css?v=4"/>
+    <script defer="defer" src="external/ty-display.js?v=4"></script>
     <xsl:if test="@xml:id='ty-news-story'">
       <link rel="stylesheet" href="external/ty-unit-pairs.css?v=1"/>
       <script defer="defer" src="external/ty-unit-pairs.js?v=1"></script>

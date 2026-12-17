@@ -3,61 +3,61 @@
   <title>Why do normal curves look different?</title>
   <objectives>
     <title>Learning Intentions</title>
-    <ul><li><p>I can mark a normal curve and explain how three different values can have the same z-score. <em>(1.3)</em></p></li></ul>
+    <ul><li><p xml:id="lc-normal-curves-2-2-1-1">I can mark a normal curve and explain why three different values have the same z-score. <em>(1.3)</em></p></li></ul>
   </objectives>
-  <p>These are all normal curves. What do you notice? Which is tallest? Which is widest? Where would you put a mark for the middle of each one?</p>
+  <p xml:id="lc-normal-curves-3">Look at the three normal curves. Which is tallest? Which is widest? Mark the centre of each one.</p>
   <figure xml:id="lc-normal-three-machines">
     <caption>Three machines fill bottles. Each aims for 500 ml. Zero on this scale means exactly 500 ml.</caption>
     <image source="diagrams/normal-machines" width="100%"><shortdescription>On the same axes, A peaks at minus 8, B at zero and C at 8 ml. B is tallest and narrowest. C is lowest and widest. A is in between in height and width.</shortdescription></image>
   </figure>
-  <p><url href="https://ronandownes.github.io/apps/lc_statistics_probability/normal_distribution/#curves" visual="Compare curves">Try it with the three machines</url>. Change just the mean of A. Now change just its standard deviation. What stays the same each time?</p>
+  <p xml:id="lc-normal-curves-5"><url href="https://ronandownes.github.io/apps/lc_statistics_probability/normal_distribution/#curves" visual="Compare curves">Try it with the three machines</url>. Change A’s mean. Then change its standard deviation. What stays the same each time?</p>
   <paragraphs xml:id="lc-normal-centres">
     <title>How can the mean be negative?</title>
-    <p>What would you record for a bottle containing <m>492</m> ml? We record the difference from the target, so <m>x=492-500=-8</m> ml. The minus sign tells us the bottle is <m>8</m> ml short.</p>
-    <p>The mean fills are <m>492</m>, <m>500</m> and <m>508</m> ml. On our new scale the means are <m>-8</m>, <m>0</m> and <m>8</m> ml. The <term>mean</term> <m>\mu</m> marks the centre of each normal curve, directly below its peak. Moving the mean alone slides the curve sideways.</p>
+    <p xml:id="lc-normal-centres-2">A bottle holds <m>492</m> ml. Subtract the target to get <m>x=492-500=-8</m> ml. The bottle is <m>8</m> ml short.</p>
+    <p xml:id="lc-normal-centres-3">The mean fills are <m>492</m>, <m>500</m> and <m>508</m> ml. Relative to the target, their means are <m>-8</m>, <m>0</m> and <m>8</m> ml. The <term>mean</term> <m>\mu</m> lies directly below the peak. Change only the mean and the curve slides sideways.</p>
   </paragraphs>
   <paragraphs xml:id="lc-normal-widths">
     <title>Why is B so tall?</title>
-    <p>B fills its bottles very consistently. Its <term>standard deviation</term> <m>\sigma</m> is just <m>1</m> ml. For A it is <m>2</m> ml and for C it is <m>3</m> ml.</p>
-    <p>Each whole curve has area <m>1</m>, representing <m>100\%</m> of that machine’s fills. Spread the same area over a wider range and the peak comes down. Squeeze it into a narrower range and the peak rises. Can you tell from the heights which machine filled the most bottles?</p>
-    <p>We would need the counts. Even if B filled half as many bottles as C, the area under each probability curve would still be <m>1</m>.</p>
+    <p xml:id="lc-normal-widths-2">B’s fills vary least. Its <term>standard deviation</term> <m>\sigma</m> is <m>1</m> ml, compared with <m>2</m> ml for A and <m>3</m> ml for C.</p>
+    <p xml:id="lc-normal-widths-3">The area under each curve is <m>1</m>. That represents <m>100\%</m> of its fills. A wider curve has a lower peak. A narrower curve has a higher peak. Can height tell you which machine filled the most bottles?</p>
+    <p xml:id="lc-normal-widths-4">We need the counts. Even if B filled half as many bottles as C, both areas would still be <m>1</m>.</p>
   </paragraphs>
   <example xml:id="lc-normal-short-bottle">
     <title>Can a bottle be short and still be above average?</title>
-    <statement><p>A bottle from A contains <m>496</m> ml. Mark its difference from the target on A’s curve. How many steps is it from A’s mean?</p></statement>
+    <statement><p xml:id="lc-normal-short-bottle-2-1">A bottle from A holds <m>496</m> ml. Mark its difference from the target. How many steps is it from A’s mean?</p></statement>
     <solution>
-      <p>The bottle is <m>4</m> ml short, so mark <m>-4</m>. Start at <m>-8</m>. One step of <m>2</m> ml takes you to <m>-6</m>. A second takes you to <m>-4</m>. You went <em>right</em> both times.</p>
+      <p xml:id="lc-normal-short-bottle-3-1">The bottle is <m>4</m> ml short, so mark <m>-4</m>. Start at <m>-8</m>. One step of <m>2</m> ml takes you to <m>-6</m>. The next takes you to <m>-4</m>. Both steps go <em>right</em>.</p>
       <figure xml:id="lc-normal-steps-figure">
         <caption>Follow the dot down. The same bottle is 4 ml below the target, 4 ml above A’s mean and two steps to the right of centre.</caption>
         <image source="diagrams/normal-steps" width="100%"><shortdescription>Machine A. Seven marks run from minus 14 to minus 2 in twos. Subtracting the mean changes these to minus 6 through 6. Dividing by 2 gives minus 3 through 3. The marked value minus 4 becomes 4, then 2.</shortdescription></image>
       </figure>
-      <p>One step is one standard deviation. The first pair of marks is at <m>\mu-\sigma</m> and <m>\mu+\sigma</m>. Two steps take us to <m>\mu-2\sigma</m> and <m>\mu+2\sigma</m>. Where would you place the next pair?</p>
+      <p xml:id="lc-normal-short-bottle-3-3">One step is one standard deviation. Mark <m>\mu-\sigma</m> and <m>\mu+\sigma</m>, then <m>\mu-2\sigma</m> and <m>\mu+2\sigma</m>. Where does the next pair go?</p>
     </solution>
   </example>
   <paragraphs xml:id="lc-normal-common-scale">
     <title>Could we use one scale for all three?</title>
-    <p>On B, two steps to the right take us to <m>2</m>. On C, they take us to <m>14</m>. How can we make <m>-4</m>, <m>2</m> and <m>14</m> land on the same mark?</p>
-    <p><alert>Subtract the mean.</alert> Each centre moves to zero. Our three distances are now <m>4</m>, <m>2</m> and <m>6</m> ml. The widths still differ.</p>
-    <p><alert>Divide by the standard deviation.</alert> How many steps fit into each distance? <m>4/2</m>, <m>2/1</m> and <m>6/3</m> all give <m>2</m>. Each curve now has mean <m>0</m> and standard deviation <m>1</m>. All three coincide.</p>
-    <p><idx>standardisation</idx>We call this <term>standardisation</term>. The <term>z-score</term> is the signed number of steps from the mean. Here is the <url href="https://ronandownes.github.io/ft/#page=34" visual="Formulae and Tables, page 34">standardising formula on page 34</url> for A’s bottle.</p>
+    <p xml:id="lc-normal-common-scale-2">Two steps right of the mean give <m>2</m> on B and <m>14</m> on C. How could <m>-4</m>, <m>2</m> and <m>14</m> share one mark?</p>
+    <p xml:id="lc-normal-common-scale-3"><alert>Subtract the mean.</alert> Each centre moves to zero. The distances are <m>4</m>, <m>2</m> and <m>6</m> ml. The widths still differ.</p>
+    <p xml:id="lc-normal-common-scale-4"><alert>Divide by the standard deviation.</alert> The calculations <m>4/2</m>, <m>2/1</m> and <m>6/3</m> each give <m>2</m> steps. Each curve now has mean <m>0</m> and standard deviation <m>1</m>. The curves match.</p>
+    <p xml:id="lc-normal-common-scale-5"><idx>standardisation</idx>We call this <term>standardisation</term>. A <term>z-score</term> tells you how many standard deviations a value lies above or below the mean. Apply the <url href="https://ronandownes.github.io/ft/#page=34" visual="Formulae and Tables, page 34">standardising formula on page 34</url> to A’s bottle.</p>
     <p><md number="no">z=\frac{x-\mu}{\sigma}=\frac{-4-(-8)}{2}=\frac{4}{2}=2.</md></p>
-    <p>Zero means you are at the mean. A negative z-score puts you to its left. A positive z-score puts you to its right. The millilitres cancel, so a z-score has no units.</p>
-    <p>In the app, choose <em>Standardise</em>. The three normal curves now share one <term>standard normal curve</term>. The fraction to the left of each matching mark stays the same. That is why one probability table works for all three machines.</p>
+    <p xml:id="lc-normal-common-scale-7">A’s bottle is two standard deviations above A’s mean. Positive z-scores lie to the right of the mean. Negative ones lie to the left. At the mean, the z-score is zero. The units cancel.</p>
+    <p xml:id="lc-normal-common-scale-8">In the app, choose <em>Standardise</em>. The three curves become one <term>standard normal curve</term>. The area to the left of each matching mark stays the same. One table now works for all three machines.</p>
   </paragraphs>
   <paragraphs xml:id="lc-normal-normalisation">
     <title>Is that normalisation?</title>
-    <p><idx>normalisation</idx>You may hear <term>normalisation</term> used for putting values on a common scale. Ask what the new zero means and what counts as one unit. Here zero is the mean and one unit is one standard deviation. The precise name for this method is <em>standardisation</em>.</p>
-    <p>Would this turn a skewed distribution into a bell curve? Imagine a long tail on the right. Moving the centre and changing the unit leaves that tail on the right. Our three curves were normal to begin with.</p>
+    <p xml:id="lc-normal-normalisation-2"><idx>normalisation</idx>You may hear <term>normalisation</term> for a change of scale. Here zero is the mean and one unit is one standard deviation. The precise name for this change is <em>standardisation</em>.</p>
+    <p xml:id="lc-normal-normalisation-3">Would this make a skewed distribution normal? A long right tail stays on the right. Our three curves were normal to begin with.</p>
   </paragraphs>
   <exercise xml:id="lc-normal-curves-try">
     <title>Try it yourself</title>
-    <statement><p>C fills a bottle to <m>505</m> ml. Is it above or below target? Is its z-score positive or negative? Sketch the marks before you calculate.</p></statement>
-    <answer><p>It is <m>5</m> ml above target. C’s centre is <m>8</m> and one step is <m>3</m>. The bottle is one step below the mean, so <m>z=(5-8)/3=-1</m>.</p></answer>
+    <statement><p xml:id="lc-normal-curves-try-2-1">C fills a bottle to <m>505</m> ml. Is it above or below target? Is its z-score positive or negative? Sketch first.</p></statement>
+    <answer><p xml:id="lc-normal-curves-try-3-1">It is <m>5</m> ml above target. C’s mean is <m>8</m> and its step size is <m>3</m>. The bottle is one step below the mean, so <m>z=(5-8)/3=-1</m>.</p></answer>
   </exercise>
   <exercise xml:id="lc-normal-curves-transfer">
     <title>Before you finish</title>
-    <statement><p>Another machine has mean fill <m>490</m> ml and standard deviation <m>5</m> ml. Which fill has the same z-score as A’s <m>496</m> ml bottle? Explain it without a formula.</p></statement>
-    <answer><p>Take two steps of <m>5</m> ml above <m>490</m> ml. You reach <m>500</m> ml. This bottle is exactly on target and two standard deviations above its machine’s mean.</p></answer>
+    <statement><p xml:id="lc-normal-curves-transfer-2-1">A new machine has mean fill <m>490</m> ml and standard deviation <m>5</m> ml. Which fill matches the z-score of A’s <m>496</m> ml bottle? Explain without a formula.</p></statement>
+    <answer><p xml:id="lc-normal-curves-transfer-3-1">Move two steps of <m>5</m> ml up from <m>490</m> ml. You reach <m>500</m> ml, exactly on target and two standard deviations above the mean.</p></answer>
   </exercise>
-  <p>If we put a mark at <m>z=0</m>, how much area lies to its left? Try <xref ref="lc-normal-tables" text="title"/>.</p>
+  <p xml:id="lc-normal-curves-13">How much area lies to the left of <m>z=0</m>? Try <xref ref="lc-normal-tables" text="title"/>.</p>
 </section>
