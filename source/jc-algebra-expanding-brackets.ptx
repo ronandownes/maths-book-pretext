@@ -43,7 +43,8 @@
 <li><p><em>Retrieve and transfer.</em> On a later day, try <m>9x^2-42x+49</m> without first looking at a worked solution. Decide whether it is a perfect square, factorise it and expand to check.</p></li>
 </ol>
 <p>These are illustrative visits, not a compulsory timetable. Some learners need several returns to the positive case. Revisit a question later in the lesson, in the next lesson or a week later; practise without a model first, then use feedback to decide whether to consolidate or extend.</p>
-<paragraphs xml:id="algebra-spiral-metacognition"><title>Learning to Learn — Metacognition</title><p>What can you now recognise without help? Which part still requires deliberate attention? Can you explain why the method works, reverse it, and choose it when a question does not tell you which method to use?</p></paragraphs>
+<paragraphs xml:id="algebra-spiral-metacognition"><title>Learning to Learn — Metacognition</title><p>What can you now recognise without help? Which part still requires deliberate attention? Can you explain why the method works, reverse it, and choose it when a question does not tell you which method to use?</p>
+<p><url href="https://ronandownes.github.io/apps/apps/retrieval-practice/" visual="Learn how to learn maths">Learn how to learn maths</url>. Which values of <m>k</m> make <m>4x^2+kx+25</m> a perfect square? Start with a positive coefficient. What changes if you allow a minus sign? Explain how you could recover your method if you forgot it.</p></paragraphs>
 </section>
 
 <section xml:id="expanding-principle">
