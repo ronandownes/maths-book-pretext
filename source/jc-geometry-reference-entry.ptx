@@ -14,4 +14,11 @@
     <p><xref ref="geometry-app-b-definition-5" text="title"/>: midpoints.</p>
     <p><xref ref="geometry-app-b-angles" text="title"/>: angles.</p>
   </section>
+  <section xml:id="first-year-diagonal">
+    <title>A diagonal makes us ask a new question</title>
+    <p>On squared paper, mark a point. Use a ruler to draw two units right. From there, use a set square to draw one unit up. Join the start to the finish. You’ve made a right triangle. Before measuring, decide which is longer: two units or the diagonal. Is the diagonal as long as walking along both sides?</p>
+    <p>Build squares on the two shorter sides. They have areas 4 and 1 square units. Pythagoras tells us their total, 5 square units, is the area of the square on the diagonal. So the diagonal is <m>\sqrt5</m> units long. The square root is the length whose square gives 5. We can measure it approximately, but <m>\sqrt5</m> gives it exactly.</p>
+    <exercise><statement><p>Make another triangle, three units right and four units up. Predict the diagonal and check by measuring. Why can you write this answer without a root sign?</p></statement><answer><p>The square on the diagonal has area <m>9+16=25</m>. The diagonal is 5 units, since <m>5^2=25</m>.</p></answer></exercise>
+    <p>Later, <xref ref="rise-run-and-distance" text="custom">one coordinate triangle</xref> will help us answer two different questions: how steep, and how far?</p>
+  </section>
 </chapter>
