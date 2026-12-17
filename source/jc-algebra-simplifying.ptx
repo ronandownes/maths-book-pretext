@@ -1,7 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="chapter-algebra-simplifying">
   <title>Simplifying Expressions</title>
-  <section xml:id="algebra-simplifying-intro">
+    <section xml:id="first-year-perimeter-equations">
+    <title>First equations: walk around the garden</title>
+    <p>A rectangular garden is 4 metres wide. The fence around it is 22 metres long. We want the length. Call that unknown length <m>x</m>. Draw the rectangle. Label opposite sides alike, then write down the four lengths in the order you would walk them.</p>
+    <me>\begin{array}{ccc}
+    &amp;x&amp;\\[-2pt]
+    4&amp;\boxed{\phantom{xxxxxxxx}}&amp;4\\[-2pt]
+    &amp;x&amp;
+    \end{array}</me>
+    <p>Say it aloud: “Two lengths and two fours make twenty-two.” Now write what you said.</p>
+    <me>x+4+x+4=22</me>
+    <me>2x+8=22</me>
+    <p>Remove the two widths by subtracting 8 from both sides. The two lengths total 14, so one is 7 m. Walk the perimeter again: <m>7+4+7+4=22</m>.</p>
+    <exercise><statement><p>A rectangle is 5 m wide and has a perimeter of 28 m. Write an equation for its length. Tell a partner what each term measures before you solve.</p></statement><answer><p><m>2x+10=28</m>, so <m>2x=18</m> and <m>x=9</m> m. Check <m>9+5+9+5=28</m>.</p></answer></exercise>
+    <paragraphs xml:id="first-year-diophantus">
+      <title>Meet Diophantus: what if the answers have to be whole numbers?</title>
+      <p>Now take away the 4 m label. The perimeter is still 22 m, so if the length is <m>x</m> and the width is <m>y</m>, then <m>x+y=11</m>. If both lengths must be whole metres and the longer side comes first, how many different rectangles are possible?</p>
+      <p>Trying to solve an equation while insisting on integer answers is called a <term>Diophantine</term> problem, named after <url href="https://mathshistory.st-andrews.ac.uk/Biographies/Diophantus/">Diophantus</url>. This garden is our own example.</p>
+      <exercise><statement><p>List the pairs systematically, then explain why you can stop.</p></statement><answer><p>The pairs are <m>(10,1),(9,2),(8,3),(7,4),(6,5)</m>. Starting with a shorter side of 6 would repeat the last rectangle with the sides swapped.</p></answer></exercise>
+    </paragraphs>
+  </section>
+<section xml:id="algebra-simplifying-intro">
     <title>Introduction</title>
     <introduction><p>Two terms are like terms when they have the same variable part, including the same powers. Their coefficients may be added or subtracted, but unlike variable parts cannot be combined by addition.</p></introduction>
     <p>Use the properties of arithmetic to rearrange and collect terms without changing the value of the expression.</p>
