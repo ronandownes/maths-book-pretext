@@ -9,7 +9,8 @@
   const $ = sel => root.querySelector(sel);
   const css = document.createElement('link');
   css.rel = 'stylesheet';
-  css.href = new URL('complex-intro.css', document.currentScript.src);
+  const scriptURL = new URL(document.currentScript.src);
+  css.href = new URL('complex-intro.css'+scriptURL.search, scriptURL);
   const panel = document.createElement('main');
   panel.setAttribute('aria-label','Explore complex numbers');
   panel.innerHTML = `
@@ -77,23 +78,47 @@
     return svg(290, `The graph of y equals x squared. The line at ${num(c)} meets it at ${c>0?'two points':c===0?'the origin':'no points'}.`, g);
   }
 
+  // Use indices for stepping, but the actual values for positions and snapping.
   const reals = [
-    [-1,'−1','an integer','(−1)² = 1'],
-    [0,'0','a whole number','0² = 0'],
-    [0.5,'½','a rational number','(½)² = ¼'],
-    [1,'1','a natural number','1² = 1'],
-    [Math.SQRT2,'√2','an irrational number','(√2)² = 2']
+    [-1,'−1','Integer','(−1)² = 1'],
+    [0,'0','Whole number','0² = 0'],
+    [1/Math.PI,'1/π','Irrational number','(1/π)² = 1/π²'],
+    [1/Math.E,'1/e','Irrational number','(1/e)² = 1/e²'],
+    [0.5,'½','Rational number','(½)² = ¼'],
+    [1,'1','Natural number','1² = 1'],
+    [Math.SQRT2,'√2','Irrational number','(√2)² = 2'],
+    [2,'2','Natural number','2² = 4'],
+    [Math.E,'e','Irrational number','e²'],
+    [Math.PI,'π','Irrational number','π²'],
+    [4,'4','Natural number','4² = 16'],
+    [6,'6','Natural number','6² = 36'],
+    [Math.E ** 2,'e²','Irrational number','(e²)² = e⁴']
   ];
-  function realLine(index) {
-    const [n,label] = reals[index];
-    const x=260+100*n;
-    let g='<path class="axis" d="M16 91H504m-9 -5l9 5 -9 5M25 86l-9 5 9 5"/>';
-    for(let i=-2;i<=2;i++){
-      const u=260+100*i;
-      g+=line(u,82,u,100,'axis')+text(u,127,num(i));
-    }
-    g+=line(x,52,x,81,'axis')+dot(x,91,9)+text(x,40,label,'math hot');
-    return svg(154,`${label} marked on the real number line.`,g);
+  const realMin=-2, realMax=8;
+  const position = n => 100*(n-realMin)/(realMax-realMin)+'%';
+  function realLine() {
+    let ticks='';
+    for(let i=realMin;i<=realMax;i++)
+      ticks+=`<span class="tick" style="left:${position(i)}">${num(i)}</span>`;
+    const stops=reals.map(([n])=>`<span class="stop" style="left:${position(n)}"></span>`).join('');
+    return `<div data-plot data-drag="real">
+      <div class="real-scale">
+        <div class="real-axis" aria-hidden="true">${ticks}${stops}</div>
+        <div class="real-handle" tabindex="0" role="slider" aria-label="Real number"
+          aria-valuemin="0" aria-valuemax="${reals.length-1}"></div>
+      </div>
+    </div>
+    <div class="real-controls">
+      <button data-step="-1" aria-label="Previous real number">‹</button>
+      ${note}
+      <button data-step="1" aria-label="Next real number">›</button>
+    </div>`;
+  }
+  function selectReal(index) {
+    index=clamp(index,0,reals.length-1);
+    if(index===state.real)return;
+    state.real=index;
+    paint();
   }
 
   // A single unit length on both axes. Axis ticks are numerical components.
@@ -126,7 +151,7 @@
     return svg(349,`Argand diagram. ${complex(a,b)} at (${num(a)}, ${num(b)}).`,g);
   }
 
-  const initial = () => ({level:1,real:2,scale:1,a:0,b:0,target:0});
+  const initial = () => ({level:1,real:reals.findIndex(([n])=>n===0),scale:1,a:0,b:0,target:0});
   let state=initial(), stage=0;
   const targets=[[2,1],[-2,1],[1,-2],[-1,-3],[0,-1],[3,0]];
   const titles=['Can a square be negative?', 'Solve z² = −1', 'A new number',
@@ -174,8 +199,9 @@
           <p>The graph of <i>y</i> = <i>x</i>² hasn’t changed. We’ve extended the number system.</p>`;
         break;
       case 4:
-        body.innerHTML=`<p><strong>The real number line is full.</strong> Even between the marks, each point already stands for a real number. Try one.</p>
-          ${plot}${options('real',reals.map((r,j)=>[j,r[1]]))}${note}
+        body.innerHTML=`<p><strong>The real number line is full.</strong> Every point stands for a real number, even between the marks.</p>
+          <p>Drag the number or tap the arrows. Can its square be negative?</p>
+          ${realLine()}
           <details><summary>Revisit the Junior Cycle number sets</summary>
           <img src="external/sets/number-sets-hierarchy.svg" alt="The natural numbers sit inside the integers, the integers inside the rational numbers, and the rationals inside the real numbers.">
           <p>Here ℕ starts at 1. Include zero and you get the whole numbers, sometimes written ℕ₀.</p>
@@ -224,9 +250,17 @@
         `<strong>No real solution to x² = ${num(c)}</strong>Every real square is at least 0. The curve never enters Quadrant III (Q3) or IV (Q4).`;
       next=c>0?'Lower to 0':c===0?'Try −1':'Solve z² = −1';
     } else if(stage===4) {
-      const [,label,family,square]=reals[real];
-      plotBox.innerHTML=realLine(real);
-      result.innerHTML=`<strong>${label} is ${family}.</strong>${square}. Its square is still at least zero.`;
+      const [n,label,family,square]=reals[real];
+      const value=Number.isInteger(n) ? label : label+(n===0.5?' = 0.5':' ≈ '+n.toFixed(4));
+      const squareValue=Number.isInteger(n)||n===0.5||n===Math.SQRT2 ? square : square+' ≈ '+(n*n).toFixed(4);
+      const handle=$('.real-handle');
+      handle.style.left=position(n);
+      handle.textContent=label;
+      handle.setAttribute('aria-valuenow',real);
+      handle.setAttribute('aria-valuetext',value);
+      $('[data-step="-1"]').disabled=real===0;
+      $('[data-step="1"]').disabled=real===reals.length-1;
+      result.innerHTML=`<strong>${value}</strong> <span>${family}</span><div>${squareValue}</div>`;
     } else if(stage===6) {
       plotBox.innerHTML=plane(0,s,true);
       result.innerHTML=`<strong>z = ${imag(s)} or z = ${imag(-s)}</strong>
@@ -273,11 +307,19 @@
   root.addEventListener('keydown',e=>{
     if(e.key==='Escape' && host.hasAttribute('data-wide')) toggleWide();
     if(e.target.type==='range') e.stopPropagation();
+    if(e.target.matches('.real-handle')) {
+      const steps={ArrowLeft:-1,ArrowDown:-1,ArrowRight:1,ArrowUp:1,Home:-reals.length,End:reals.length};
+      if(!Object.hasOwn(steps,e.key))return;
+      e.preventDefault();
+      e.stopPropagation();
+      selectReal(state.real+steps[e.key]);
+    }
   });
   root.addEventListener('click',async e=>{
     const button=e.target.closest('button');
     if(!button)return;
     const {set,do:action}=button.dataset;
+    if(button.dataset.step) return selectReal(state.real+Number(button.dataset.step));
     if(set) {
       state[set]=Number(button.value);
       paint();
@@ -314,8 +356,18 @@
     }
   });
 
+  // Preserve the grab offset so pressing the edge of the handle never changes its value.
+  let grabOffset=0;
+  function moveReal(e,box) {
+    const {left,width}=box.querySelector('.real-scale').getBoundingClientRect();
+    const value=realMin+(e.clientX-grabOffset-left)*(realMax-realMin)/width;
+    let nearest=0;
+    while(nearest<reals.length-1 && value>(reals[nearest][0]+reals[nearest+1][0])/2) nearest++;
+    selectReal(nearest);
+  }
   // Capture on the persistent wrapper, so replacing the SVG does not interrupt a drag.
   function move(e,box) {
+    if(box.dataset.drag==='real') return moveReal(e,box);
     const matrix=box.querySelector('svg').getScreenCTM();
     if(!matrix)return;
     const {x,y}=new DOMPoint(e.clientX,e.clientY).matrixTransform(matrix.inverse());
@@ -330,6 +382,12 @@
     const box=e.target.closest('[data-drag]');
     if(!box||!e.isPrimary||e.button!==0)return;
     box.setPointerCapture(e.pointerId);
+    if(box.dataset.drag==='real') {
+      const handle=$('.real-handle');
+      const rect=handle.getBoundingClientRect();
+      grabOffset=e.target===handle ? e.clientX-rect.left-rect.width/2 : 0;
+      handle.focus({preventScroll:true});
+    }
     move(e,box);
   });
   root.addEventListener('pointermove',e=>{
@@ -341,6 +399,7 @@
   const reading=document.createElement('details');
   reading.innerHTML='<summary style="cursor:pointer;padding:.7em 0;font-weight:600">Read the explanation or sketch it on paper</summary>';
   css.onload=()=>{
+    css.onload=null;
     paper.before(reading);
     reading.append(paper);
     reading.open=location.hash.startsWith('#complex-paper');

@@ -247,7 +247,7 @@
   <!-- Enhance only OL50.1. The illustrated lesson remains usable without scripts and in print. -->
   <xsl:template match="section[@xml:id='complex-intro']" mode="permalink">
     <xsl:apply-imports/>
-    <script defer="defer" src="external/interactives/complex-intro.js"></script>
+    <script defer="defer" src="external/interactives/complex-intro.js?v=2"></script>
   </xsl:template>
 
   <!-- Fit both counting activities to their content, including narrow phone screens. -->
