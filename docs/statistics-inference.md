@@ -9,12 +9,12 @@ Begin by asking what one dot represents. In a distribution of measurements, one 
 | Where to start | Ask before giving a formula | What a pupil can show |
 | --- | --- | --- |
 | SP31 · Four bottles | Can you change two fills without changing the mean? | Transfer a fixed amount, draw both sets of levels or explain why the total is unchanged. |
-| OL62 · Which mean do we know? | If we sample again, what can change? | Point to the fixed batch, name the statistic and distinguish both from the target on the label. |
-| OL63 · Begin with the shape | Does the curve fit the variable? | Mark an axis, find the unshaded tails or reject an impossible prediction. |
-| OL63 · How close is the survey? | How could the same percentage lead to different conclusions? | Keep 80% fixed, vary the sample size and justify an inside or outside decision. |
-| HL63 · What does each dot represent? | Would one low bottle or a low mean surprise you more? | Compare two plots on the same axis. Quadruple the sample size and explain the change in spread. |
-| HL63 · Could the mean be 500 ml? | Which centres are within two steps of 499? | Estimate on paper, refine with 1.96 and explain a missed interval. |
-| HL63 · When is the margin widest? | Which two splits have the same margin? | Swap yes and no, complete the square and test an extreme split. |
+| OL SP62 · Which mean do we know? | If we sample again, what can change? | Point to the fixed batch, name the statistic and distinguish both from the target on the label. |
+| OL SP63 · Begin with the shape | Does the curve fit the variable? | Mark an axis, find the unshaded tails or reject an impossible prediction. |
+| OL SP63 · How close is the survey? | How could the same percentage lead to different conclusions? | Keep 80% fixed, vary the sample size and justify an inside or outside decision. |
+| HL SP62 · What does each dot represent? | Would one low bottle or a low mean surprise you more? | Compare two plots on the same axis. Quadruple the sample size and explain the change in spread. |
+| HL SP62 · Could the mean be 500 ml? | Which centres are within two steps of 499? | Estimate on paper, refine with 1.96 and explain a missed interval. |
+| HL SP62 · When is the margin widest? | Which two splits have the same margin? | Swap yes and no, complete the square and test an extreme split. |
 
 Allow a sketch, spoken explanation or calculation before opening a worked answer. For the final attempt, remove the prompts. Ask for the population quantity, substitution, limits with units, and a reasoned conclusion when requested.
 

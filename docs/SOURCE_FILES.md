@@ -16,13 +16,13 @@ strand and topic. Existing TY chapter files remain under `source/ty/`.
 | `shared-` | Shared reference material and teaching source not assigned to a course |
 | `draft-` | Future draft material |
 
-Start with [N10, Looking at Numbers](../source/jc-looking-at-numbers.ptx). Its opening sections are “Counting objects” and “What counts as one?”. Continue in [N11, Working with Numbers](../source/jc-working-with-numbers.ptx).
+Start with [N11, Looking at Numbers](../source/jc-looking-at-numbers.ptx). Its opening sections are “Counting objects” and “What counts as one?”. Continue in [N12, Working with Numbers](../source/jc-working-with-numbers.ptx).
 
 ## Years and learning outcomes
 
 Edit the lesson in its PreTeXt source. Keep its `xml:id` so bookmarks continue to work. A new section in an existing chapter needs no entry in the year list.
 
-[main.ptx](../source/main.ptx) assembles the chapters in reading order. [years.xml](../xsl/years.xml) assigns the book codes and groups chapters by year for the web and PDF. When adding a chapter to a year, put its ID in the corresponding group in the same order as the book. Titles come directly from the chapter. The reading guide is a preface in [jc-learning-paths.ptx](../source/jc-learning-paths.ptx).
+[main.ptx](../source/main.ptx) assembles the chapters in reading order. [years.xml](../xsl/years.xml) groups chapters by programme, year and strand for the web and PDF. When adding a chapter to a year, put its ID in the corresponding group in the same order as the book. Use a single group per strand in each year. Add a `unit` with its chapter `ref`. The [numbering template](../xsl/year-numbers.xsl) adds the strand letters, year digit and position within that group, starting at 1. After N29 comes N210, the tenth Second Year Number chapter. Foundation Level has no year digit. Use the level with the code when referring across programmes. Titles come directly from the chapter. The reading guide is a preface in [jc-learning-paths.ptx](../source/jc-learning-paths.ptx).
 
 Check coverage against the [learning outcomes index](https://ronandownes.github.io/learning-outcomes/). Keep the separate syllabus codes intact. The glossary, geometry appendix and bibliography belong in the back matter.
 

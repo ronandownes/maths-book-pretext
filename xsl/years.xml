@@ -1,128 +1,138 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Book references only. Chapter titles and lesson content come from PreTeXt. -->
+<!-- Each group starts at 1. Its units follow the chapter order in source/main.ptx. -->
 <programmes>
+  <strand code="N" name="Number"/>
+  <strand code="AF" name="Algebra and Functions"/>
+  <strand code="GT" name="Geometry and Trigonometry"/>
+  <strand code="SP" name="Statistics and Probability"/>
+  <strand code="I" name="Investigations"/>
+  <strand code="C" name="Calculus"/>
   <programme ref="part-jc">
-    <year id="first-year" name="First Year">
-      <group name="Number">
-        <unit code="N10" ref="jc-looking-at-numbers"/>
-        <unit code="N11" ref="jc-working-with-numbers"/>
-        <unit code="N12" ref="chapter-number-introduction"/>
-        <unit code="N13" ref="chapter-arithmetic"/>
-        <unit code="N14" ref="chapter-order-operations"/>
-        <unit code="N15" ref="chapter-sets"/>
+    <year id="first-year" name="First Year" digit="1">
+      <group strand="N">
+        <unit ref="jc-looking-at-numbers"/>
+        <unit ref="jc-working-with-numbers" example="yes"/>
+        <unit ref="chapter-number-introduction"/>
+        <unit ref="chapter-arithmetic"/>
+        <unit ref="chapter-order-operations"/>
+        <unit ref="chapter-sets"/>
       </group>
-      <group name="Algebra">
-        <unit code="A10" ref="algebra-vocabulary"/>
-        <unit code="A11" ref="chapter-algebra-substitution"/>
-        <unit code="A12" ref="chapter-algebra-simplifying"/>
+      <group strand="AF">
+        <unit ref="algebra-vocabulary"/>
+        <unit ref="chapter-algebra-substitution"/>
+        <unit ref="chapter-algebra-simplifying"/>
       </group>
-      <group name="Geometry">
-        <unit code="G10" ref="jc-geometry-reference-entry"/>
+      <group strand="GT">
+        <unit ref="jc-geometry-reference-entry"/>
       </group>
-      <group name="Statistics and Probability">
-        <unit code="SP10" ref="chapter-probability"/>
-        <unit code="SP11" ref="jc-statistics-probability"/>
-      </group>
-    </year>
-    <year id="second-year" name="Second Year">
-      <group name="Number">
-        <unit code="N20" ref="chapter-factors-multiples-primes"/>
-        <unit code="N21" ref="chapter-fractions"/>
-        <unit code="N22" ref="chapter-ratio-proportion"/>
-        <unit code="N23" ref="chapter-indices-roots"/>
-        <unit code="N24" ref="chapter-accuracy-standard-form"/>
-      </group>
-      <group name="Algebra">
-        <unit code="A20" ref="chapter-algebra-patterns"/>
-        <unit code="A21" ref="chapter-expanding"/>
-        <unit code="A22" ref="chapter-algebra-equations-inequalities"/>
-      </group>
-      <group name="Geometry and measurement">
-        <unit code="G20" ref="jc-second-year-practice"/>
-      </group>
-      <group name="Statistics and Probability">
-        <unit code="SP20" ref="jc-data-investigation"/>
-      </group>
-      <group name="Investigations">
-        <unit code="I20" ref="jc-number-rich-investigations"/>
-        <unit code="I21" ref="jc-cba1-mathematical-investigation"/>
+      <group strand="SP">
+        <unit ref="chapter-probability"/>
+        <unit ref="jc-statistics-probability"/>
       </group>
     </year>
-    <year id="third-year" name="Third Year">
-      <group name="Number">
-        <unit code="N31" ref="chapter-index-laws"/>
-        <unit code="N32" ref="chapter-scientific-notation"/>
-        <unit code="N33" ref="chapter-number-patterns"/>
-        <unit code="N34" ref="chapter-number-graphs"/>
+    <year id="second-year" name="Second Year" digit="2">
+      <group strand="N">
+        <unit ref="chapter-factors-multiples-primes"/>
+        <unit ref="chapter-fractions"/>
+        <unit ref="chapter-ratio-proportion"/>
+        <unit ref="chapter-indices-roots" example="yes"/>
+        <unit ref="chapter-accuracy-standard-form"/>
       </group>
-      <group name="Algebra">
-        <unit code="A31" ref="chapter-algebra-factorisation"/>
-        <unit code="A32" ref="chapter-algebra-division-fractions"/>
-        <unit code="A33" ref="chapter-algebra-changing-subject"/>
-        <unit code="A34" ref="chapter-functions"/>
+      <group strand="AF">
+        <unit ref="chapter-algebra-patterns"/>
+        <unit ref="chapter-expanding"/>
+        <unit ref="chapter-algebra-equations-inequalities"/>
       </group>
-      <group name="Geometry">
-        <unit code="G31" ref="chapter-trigonometry"/>
+      <group strand="GT">
+        <unit ref="jc-second-year-practice"/>
       </group>
-      <group name="Statistics and Probability">
-        <unit code="SP31" ref="jc-data-claims"/>
-        <unit code="SP32" ref="jc-cba2-statistical-investigation"/>
+      <group strand="SP">
+        <unit ref="jc-data-investigation"/>
+      </group>
+      <group strand="I">
+        <unit ref="jc-number-rich-investigations"/>
+        <unit ref="jc-cba1-mathematical-investigation"/>
+      </group>
+    </year>
+    <year id="third-year" name="Third Year" digit="3">
+      <group strand="N">
+        <unit ref="chapter-index-laws"/>
+        <unit ref="chapter-scientific-notation"/>
+        <unit ref="chapter-number-patterns" example="yes"/>
+        <unit ref="chapter-number-graphs"/>
+      </group>
+      <group strand="AF">
+        <unit ref="chapter-algebra-factorisation"/>
+        <unit ref="chapter-algebra-division-fractions"/>
+        <unit ref="chapter-algebra-changing-subject"/>
+        <unit ref="chapter-functions"/>
+      </group>
+      <group strand="GT">
+        <unit ref="chapter-trigonometry"/>
+      </group>
+      <group strand="SP">
+        <unit ref="jc-data-claims"/>
+        <unit ref="jc-cba2-statistical-investigation"/>
       </group>
     </year>
   </programme>
   <programme ref="part-ty">
-    <year id="transition-year" name="Transition Year">
-      <group name="Investigations">
-        <unit code="40" ref="chapter-ty-number-theory"/>
-        <unit code="41" ref="chapter-ty-programme"/>
-        <unit code="42" ref="chapter-ty-maths-news"/>
+    <year id="transition-year" name="Transition Year" digit="4">
+      <group strand="I">
+        <unit ref="chapter-ty-number-theory"/>
+        <unit ref="chapter-ty-programme"/>
+        <unit ref="chapter-ty-maths-news"/>
       </group>
     </year>
   </programme>
   <programme ref="part-fl">
-    <group name="Number">
-      <unit code="FL50" ref="fl-money"/>
+    <group strand="N">
+      <unit ref="fl-money"/>
     </group>
   </programme>
   <programme ref="part-ol">
-    <year id="fifth-year" name="Fifth Year">
-      <group name="Number">
-        <unit code="OL50" ref="chapter-complex"/>
-        <unit code="OL51" ref="chapter-sequences"/>
+    <year id="fifth-year" name="Fifth Year" digit="5">
+      <group strand="N">
+        <unit ref="chapter-complex"/>
+        <unit ref="chapter-sequences" example="yes"/>
       </group>
-      <group name="Algebra and geometry">
-        <unit code="OL52" ref="lc-ol-algebra-fundamentals"/>
-        <unit code="OL53" ref="lc-ol-geometry-introduction"/>
+      <group strand="AF">
+        <unit ref="lc-ol-algebra-fundamentals"/>
+      </group>
+      <group strand="GT">
+        <unit ref="lc-ol-geometry-introduction"/>
       </group>
     </year>
-    <year id="sixth-year" name="Sixth Year">
-      <group name="Statistics and Probability">
-        <unit code="OL61" ref="lc-ol-counting"/>
-        <unit code="OL62" ref="lc-statistical-reasoning"/>
-        <unit code="OL63" ref="lc-ol-empirical-rule"/>
+    <year id="sixth-year" name="Sixth Year" digit="6">
+      <group strand="SP">
+        <unit ref="lc-ol-counting"/>
+        <unit ref="lc-statistical-reasoning" example="yes"/>
+        <unit ref="lc-ol-empirical-rule"/>
       </group>
-      <group name="Calculus">
-        <unit code="OL64" ref="lc-ol-stationary-points"/>
+      <group strand="C">
+        <unit ref="lc-ol-stationary-points"/>
       </group>
     </year>
   </programme>
   <programme ref="part-hl">
-    <year id="fifth-year" name="Fifth Year">
-      <group name="Number and algebra">
-        <unit code="HL50" ref="lc-hl-number-introduction"/>
-        <unit code="HL51" ref="lc-hl-algebra-introduction"/>
+    <year id="fifth-year" name="Fifth Year" digit="5">
+      <group strand="N">
+        <unit ref="lc-hl-number-introduction" example="yes"/>
+      </group>
+      <group strand="AF">
+        <unit ref="lc-hl-algebra-introduction"/>
       </group>
     </year>
-    <year id="sixth-year" name="Sixth Year">
-      <group name="Geometry and trigonometry">
-        <unit code="HL61" ref="lc-hl-geometry-introduction"/>
+    <year id="sixth-year" name="Sixth Year" digit="6">
+      <group strand="GT">
+        <unit ref="lc-hl-geometry-introduction"/>
       </group>
-      <group name="Statistics and Probability">
-        <unit code="HL62" ref="lc-hl-counting-extension"/>
-        <unit code="HL63" ref="lc-hl-statistics-introduction"/>
+      <group strand="SP">
+        <unit ref="lc-hl-counting-extension"/>
+        <unit ref="lc-hl-statistics-introduction" example="yes"/>
       </group>
-      <group name="Calculus">
-        <unit code="HL64" ref="lc-hl-calculus"/>
+      <group strand="C">
+        <unit ref="lc-hl-calculus"/>
       </group>
     </year>
   </programme>

@@ -399,7 +399,7 @@
       <!-- Fifth Year -->
       <chapter xml:id="lc-hl-number-introduction"><title>Extending Number</title>
         <p>Develop the Ordinary Level number topics further, including complex numbers, sequences and series.</p>
-        <p>Revise <xref ref="chapter-complex"/> and the Ordinary Level <xref ref="chapter-sequences" text="title"/> as needed.</p>
+        <p>For revision, see the Ordinary Level chapters on <xref ref="chapter-complex" text="title"/> and <xref ref="chapter-sequences" text="title"/>.</p>
         <section xml:id="lc-hl-geometric-series"><title>Geometric series</title>
           <p>Recall the geometric sequence and its common ratio. Here we extend that work to sums of geometric sequences.</p>
           <paragraphs xml:id="sequences-geometric-extension"><title>Finite and infinite geometric sums</title>
@@ -413,7 +413,7 @@
       </chapter>
       <chapter xml:id="lc-hl-algebra-introduction"><title>Extending Algebra</title>
         <p>Extend algebraic reasoning, equations, inequalities and manipulation of expressions.</p>
-        <p>Revise <xref ref="lc-ol-algebra-fundamentals"/> as needed. Higher Level teaching chapters for this strand are in development.</p>
+        <p>For revision, see <xref ref="lc-ol-algebra-fundamentals" text="title"/> at Ordinary Level. Higher Level teaching chapters for this strand are in development.</p>
       </chapter>
 
       <!-- Sixth Year -->
@@ -422,7 +422,7 @@
         <p>Revise <xref ref="jc-geometry-reference-entry"/> as needed. Higher Level teaching chapters for this strand are in development.</p>
       </chapter>
       <chapter xml:id="lc-hl-counting-extension"><title>Selections and Binomial Coefficients</title>
-        <p>Revise <xref ref="lc-ol-counting" text="title"/>: arrangements distinguish the order of the objects. A selection does not.</p>
+        <p>Revisit <xref ref="lc-ol-counting" text="title"/> at Ordinary Level. An arrangement takes account of order. A selection does not.</p>
         <section xml:id="lc-hl-counting-selections"><title>Combinations</title>
           <example>
             <statement><p>Choose three pupils from eight. How many different groups are possible?</p></statement>

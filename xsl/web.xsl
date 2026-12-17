@@ -75,6 +75,12 @@
     <xsl:if test="count($year/../year) &gt; 1">#<xsl:value-of select="$year/@id"/></xsl:if>
   </xsl:template>
 
+  <!-- A direct link to a senior lesson should still identify its level. -->
+  <xsl:template match="chapter[parent::part[@xml:id='part-ol' or @xml:id='part-hl']] | section[ancestor::part[@xml:id='part-ol' or @xml:id='part-hl']]" mode="heading-content">
+    <span class="lesson-level"><xsl:value-of select="ancestor::part/shorttitle"/></span>
+    <xsl:apply-imports/>
+  </xsl:template>
+
   <xsl:template match="part" mode="intermediate">
     <xsl:variable name="part" select="."/>
     <xsl:variable name="years" select="$programmes[@ref=$part/@xml:id]/year"/>
@@ -93,16 +99,26 @@
                 <xsl:for-each select="$years">
                   <div class="year-topics" id="topics-{@id}" aria-labelledby="{@id}" role="group">
                     <h2><xsl:value-of select="@name"/></h2>
+                    <!-- Decode a real chapter from the selected year. -->
+                    <xsl:for-each select="group/unit[@example='yes']">
+                      <p class="code-key">
+                        <strong><xsl:apply-templates select="." mode="chapter-code"/></strong>
+                        <xsl:text> is chapter </xsl:text><xsl:number count="unit"/>
+                        <xsl:text> of </xsl:text><xsl:value-of select="$strands[@code=current()/../@strand]/@name"/>
+                        <xsl:text> in </xsl:text><xsl:value-of select="../../@name"/>.
+                      </p>
+                    </xsl:for-each>
                     <xsl:for-each select="group">
+                      <xsl:variable name="strand" select="$strands[@code=current()/@strand]/@name"/>
                       <details>
                         <xsl:if test="position()=1 or $part/@xml:id!='part-jc'"><xsl:attribute name="open">open</xsl:attribute></xsl:if>
-                        <summary><xsl:value-of select="@name"/></summary>
+                        <summary><xsl:value-of select="$strand"/></summary>
                         <ul>
                           <xsl:for-each select="unit">
                             <xsl:variable name="chapter" select="$part/chapter[@xml:id=current()/@ref]"/>
                             <li>
                               <a class="internal" href="{@ref}.html">
-                                <span class="unit-code"><xsl:value-of select="@code"/></span>
+                                <span class="unit-code" title="{$strand}, {../../@name}, chapter {position()}"><xsl:apply-templates select="." mode="chapter-code"/></span>
                                 <span><xsl:apply-templates select="$chapter" mode="title-short"/></span>
                               </a>
                             </li>
@@ -244,7 +260,7 @@
     </script>
   </xsl:template>
 
-  <!-- Enhance only OL50.1. The illustrated lesson remains usable without scripts and in print. -->
+  <!-- Enhance only the introduction to complex numbers. The illustrated lesson remains usable without scripts and in print. -->
   <xsl:template match="section[@xml:id='complex-intro']" mode="permalink">
     <xsl:apply-imports/>
     <script defer="defer" src="external/interactives/complex-intro.js?v=2"></script>
@@ -294,7 +310,7 @@
     </div>
     <xsl:apply-imports/>
   </xsl:template>
-  <!-- N20.1 uses the same diagram on paper, offline and while the counters load. -->
+  <!-- The multiples lesson uses the same diagram on paper, offline and while the counters load. -->
   <xsl:template match="image[@xml:id='multiples-counters']">
     <div id="groups-in-book">
       <div class="groups-on-paper"><xsl:apply-imports/></div>

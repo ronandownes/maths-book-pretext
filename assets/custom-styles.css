@@ -475,6 +475,17 @@
     .year-nav:has(a:nth-child(3):target) + .year-topics + .year-topics + .year-topics {display: block}
   }
 }
+.school-years .code-key {
+  margin: .7em .75em .4em;
+  font: 400 .9em/1.45 system-ui, sans-serif;
+}
+.school-years .code-key strong {color: var(--year-ink)}
+.ptx-content .heading .lesson-level {
+  display: block;
+  margin-bottom: .35rem;
+  font: 500 .97rem/1.4 system-ui, sans-serif;
+  color: var(--body-text-color);
+}
 .school-years details {
   margin: 0;
   padding: 0;
@@ -529,7 +540,7 @@
   border: 0;
 }
 .school-years .unit-code {
-  flex: 0 0 2.8em;
+  flex: 0 0 3.3em;
   font: 500 .8em/1.4 system-ui, sans-serif;
   color: var(--year-ink);
   font-variant-numeric: tabular-nums;

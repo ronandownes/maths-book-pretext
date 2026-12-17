@@ -10,6 +10,8 @@ import json
 from pathlib import Path
 from lxml import etree
 
+from count_chapters import chapter_codes
+
 ROOT = Path("output/web")
 SOURCE = Path("source/main.ptx")
 ASSETS = Path("assets")
@@ -32,13 +34,23 @@ def main() -> None:
     # A missing entry would hide a chapter in the year view. Also check the
     # order, since PreTeXt uses document order for Previous, Next and print.
     years = etree.parse("xsl/years.xml")
-    codes = years.xpath("//unit/@code")
-    if len(codes) != len(set(codes)):
-        raise ValueError("Duplicate chapter code in xsl/years.xml")
+    strands = set(years.xpath("/programmes/strand/@code"))
+    year_ids = ["first-year", "second-year", "third-year", "transition-year", "fifth-year", "sixth-year"]
     for programme in years.findall("programme"):
         part_id = programme.get("ref")
         part = doc.find(f".//part[@{XML_ID}='{part_id}']")
-        planned = programme.xpath(".//unit/@ref")
+        for year in programme.findall("year"):
+            if year.get("digit") != str(year_ids.index(year.get("id")) + 1):
+                raise ValueError(f"Incorrect year digit in {part_id} for {year.get('id')}")
+        groups = programme.findall(".//group")
+        if any(group.get("strand") not in strands for group in groups):
+            raise ValueError(f"Unknown strand in {part_id}")
+        # The same code can appear in different levels. IDs remain unique book-wide.
+        entries = [item for group in groups for item in chapter_codes(group)]
+        codes = [code for code, ref in entries]
+        if len(set(codes)) != len(codes):
+            raise ValueError(f"Duplicate chapter code within {part_id}")
+        planned = [ref for code, ref in entries]
         if part is None or planned != [chapter.get(XML_ID) for chapter in part.findall("chapter")]:
             raise ValueError(f"Check chapter IDs and order for {part_id} in xsl/years.xml and source/main.ptx")
         if len(programme.findall("year")) > 1:
@@ -46,6 +58,12 @@ def main() -> None:
             links = page.xpath("//div[@class='year-topics']//li/a/@href")
             if links != [f"{ref}.html" for ref in planned]:
                 raise ValueError(f"Missing or misplaced links in {part_id}.html")
+            if page.xpath("//span[@class='unit-code']/text()") != codes:
+                raise ValueError(f"Unexpected chapter labels in {part_id}.html")
+        for code, ref in entries:
+            page = etree.HTML((ROOT / f"{ref}.html").read_bytes())
+            if page.xpath("//main//h1/span[@class='codenumber']/text()") != [code]:
+                raise ValueError(f"Expected chapter {code} on {ref}.html")
 
     chapters: dict[str, str] = {}
     missing = []

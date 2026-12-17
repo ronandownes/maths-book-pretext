@@ -1,4 +1,4 @@
-/* OL50.1. All graphics are computed in the page. No responses leave the device. */
+/* Introduction to complex numbers. All graphics are computed in the page. No responses leave the device. */
 (() => {
   'use strict';
   const paper = document.querySelector('#complex-intro #complex-paper');
