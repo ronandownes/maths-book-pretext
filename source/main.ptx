@@ -424,6 +424,10 @@
       <chapter xml:id="lc-hl-counting-extension"><title>Selections and Binomial Coefficients</title>
         <p>Revisit <xref ref="lc-ol-counting" text="title"/> at Ordinary Level. An arrangement takes account of order. A selection does not.</p>
         <section xml:id="lc-hl-counting-selections"><title>Combinations</title>
+          <p><em>Before we begin:</em> Four pupils volunteer. Which gives more outcomes: choosing two for a team or assigning a captain and a secretary? Make a prediction, then test it.</p>
+          <paragraphs xml:id="lc-hl-counting-literacy"><title>Literacy wall</title><p>Do you know these words? Explain each in your own words, then compare.</p><ul><li><p><term>Distinct</term>: different objects; none are identical in this model.</p></li><li><p><term>Arrange</term> or <term>permute</term>: put objects in particular positions. Order matters.</p></li><li><p><term>Select</term> or <term>choose</term>: form a group. A <term>combination</term> is a selection in which order does not matter.</p></li><li><p><term>Without repetition</term>: use each object at most once.</p></li><li><p><term>Factor</term>: a number being multiplied. <term>Product</term>: the result. <term>Factorial</term>: the product of consecutive positive integers down to one.</p></li><li><p><term>Numerator</term>: the expression above the fraction bar. <term>Denominator</term>: the expression below it.</p></li><li><p><m>n</m> is the number available; <m>r</m> is the number arranged or selected.</p></li></ul><p>Watch the phrases: <q>choose a committee</q> and <q>award first, second and third place</q>. The word <q>choose</q> alone does not determine the method: choosing a captain and secretary creates different roles.</p></paragraphs>
+          <p><url href="https://ronandownes.github.io/apps/lc_statistics_probability/counting/">Open Arrange or select?</url> Use the literacy wall, coloured counters, adjustable language support and calculator methods. The mathematical questions stay the same when you change the language setting.</p>
+          <paragraphs xml:id="lc-hl-counting-model"><title>See the difference</title><p>Take four different objects A, B, C and D. Choose two. List the six groups AB, AC, AD, BC, BD and CD. Now reverse each pair. The group AB is the same group as BA, but the arrangement AB is different from BA. There are twelve arrangements and six selections.</p></paragraphs>
           <example>
             <statement><p>Choose three pupils from eight. How many different groups are possible?</p></statement>
             <solution>
@@ -434,6 +438,13 @@
             </solution>
           </example>
           <p>In general, each group of <m>r</m> pupils occurs in <m>r!</m> orders. Divide the number of ordered arrangements by <m>r!</m> to get <m>\binom nr=\frac{n!}{r!(n-r)!}</m>, with <m>0\leq r\leq n</m>.</p>
+          <paragraphs xml:id="lc-hl-counting-products"><title>Calculate without the factorial buttons</title>
+            <p>Write exactly <m>r</m> factors in the numerator, starting at <m>n</m> and counting down. Write exactly <m>r</m> factors in the denominator, starting at one and counting up.</p>
+            <me>\binom{10}{4}=\dfrac{10\times9\times8\times7}{1\times2\times3\times4}=210</me>
+            <p>This method is particularly manageable when selecting four, five or six objects. When <m>r=0</m>, both empty products are one.</p>
+            <p>Older Casio fx-83GT PLUS / fx-85GT PLUS: enter 10, SHIFT, the division key labelled nCr, 4, then equals. For arrangements use SHIFT and the multiplication key labelled nPr. See the <url href="https://support.casio.com/pdf/004/fx-83_85GT_PLUS_E.pdf#page=21">manual</url>.</p>
+            <p>Newer fx-83GT CW / fx-85GT CW: enter 10, open CATALOG, select Probability, then Combination(C), enter 4, and press EXE. For arrangements choose Permutation(P). See the <url href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/advanced_calculations/probability.html">manual</url>. Alternatively use the fraction template for the two products.</p>
+          </paragraphs>
           <exercise><statement><p>Choose two from nine. Choose four from ten.</p></statement><answer><p><m>36</m> and <m>210</m>.</p></answer></exercise>
           <exercise xml:id="counting-group-captain">
             <title>Change one condition</title>
@@ -449,6 +460,15 @@
             <p>Use your list to explain why the same eight volunteers gave three different answers. What did you count as a different outcome each time?</p></statement>
             <answer><p>The groups are ABC, ABD, ACD and BCD. Each has three possible captains and six ways to fill all three roles. So four pupils give 4 groups, 12 groups with a captain or 24 teams with three distinct roles. For eight pupils, the corresponding counts are 56, 168 and 336.</p></answer>
           </exercise>
+        </section>
+        <section xml:id="lc-hl-binomial-coefficients"><title>Binomial coefficients and Pascal's triangle</title>
+          <p>Learning outcome 6.14. A binomial coefficient <m>\binom nr</m> counts the groups of size <m>r</m> from <m>n</m> distinct objects.</p>
+          <p>Start with row zero: 1. Each row begins and ends with 1. Add the two adjacent entries above to find each inside entry.</p>
+          <me>\binom{4}{2}=\binom{3}{1}+\binom{3}{2}=3+3=6</me>
+          <p>Why? Choose two objects from four. Fix one of the four. The group either contains that object (choose one of the other three) or it does not (choose two of the other three).</p>
+          <p><url href="https://ronandownes.github.io/apps/lc_statistics_probability/counting/#pascal">Explore Pascal's triangle.</url> Tap an entry to highlight the two entries above it.</p>
+          <exercise><statement><p>Use the triangle and the product method to calculate <m>\binom{6}{2}</m> and <m>\binom{6}{4}</m>. Explain why they are equal.</p></statement><answer><p>Both are 15. Choosing two to include is equivalent to choosing the four to leave out.</p></answer></exercise>
+          <exercise xml:id="lc-hl-counting-exit"><title>Problem-solving exit ticket</title><statement><p>Ten people volunteer. A group of five is needed, with one of its members acting as captain. Count the groups with a captain in two ways. Explain why the answers agree.</p></statement><answer><p>Choose a group first: <m>\binom{10}{5}\times5=1260</m>. Choose a captain first: <m>10\times\binom{9}{4}=1260</m>.</p></answer></exercise>
         </section>
       </chapter>
       <chapter xml:id="lc-hl-statistics-introduction"><title>The Normal Distribution</title>
