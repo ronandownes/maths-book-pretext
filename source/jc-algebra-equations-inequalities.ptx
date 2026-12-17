@@ -107,19 +107,40 @@
     <paragraphs xml:id="literal-unit-equations"><title>Generalise — use letters for constants</title><p>The same argument works if the constants are represented by letters. Solve for <m>x</m>.</p><me>x+a=b\qquad\Longrightarrow\qquad x=b-a</me><me>x-a=b\qquad\Longrightarrow\qquad x=b+a</me><p>Explain why each result follows from applying the same inverse operation to both sides. A letter can represent any fixed number, not just the specific numbers from the practice set.</p></paragraphs>
   </section>
   <section xml:id="additive-reasoning-unknowns-both-sides">
-    <title>Additive Reasoning — Unknowns on Both Sides</title>
-    <p>We can subtract the same number or the same variable term from both sides of an equation. We preserve equality. On a number line the two equal quantities move together by the same amount. Subtracting a positive number moves both to the left. When we subtract <m>2x</m>, the direction depends on the sign of <m>x</m>, which we may not yet know.</p>
-    <p>Choose the smaller positive variable coefficient to eliminate, so the remaining coefficient is positive. We are still using additive reasoning; division comes later.</p>
-    <example>
-      <title>Eliminate the number, then the variable term</title>
-      <statement><p>Solve <m>4x+3=3x+11</m>.</p></statement>
-      <solution><p>Subtract 3 from both sides, then subtract <m>3x</m> from both sides.</p><md><mrow>4x+3-3\amp=3x+11-3</mrow><mrow>4x\amp=3x+8</mrow><mrow>4x-3x\amp=3x+8-3x</mrow><mrow>x\amp=8</mrow></md><p>We have solved the equation. Checking by substitution is good practice.</p></solution>
-    </example>
-    <p><term>Transpose</term> is a shortcut for adding or subtracting the same term on both sides: the term is written on the other side with the opposite sign.</p>
+    <title>Additive Reasoning — Eliminate Terms</title>
+    <p>We can add or subtract the same quantity on both sides. Think of sliding two equal values together on a number line, not multiplying or dividing them.</p>
+    <paragraphs xml:id="additive-eliminate-number"><title>Eliminate a number</title>
+      <image source="diagrams/additive-constant.svg" width="92%"><shortdescription>Two coincident marks move four units left; two balanced pans lose the same block of four.</shortdescription></image>
+      <p>Subtract 4 from both sides.</p>
+      <md><mrow>x+4&amp;=12</mrow><mrow>x+4-4&amp;=12-4</mrow><mrow>x&amp;=8</mrow></md>
+      <p><term>Transpose</term> the <m>+4</m> term: <m>x=12-4</m>. Then <m>x=8</m>.</p>
+      <p><em>Your turn.</em> Solve, leaving a separate line for the simplified solution.</p>
+      <me>\begin{array}{ccc}x+5=14&amp;x+6=11&amp;x+3=10\\[1.9em]x+7=15&amp;x+2=9&amp;x+8=13\\[1.9em]x+4=10&amp;x+9=12&amp;x+6=14\end{array}</me>
+    </paragraphs>
+    <paragraphs xml:id="additive-eliminate-x"><title>Eliminate an x-term</title>
+      <image source="diagrams/additive-x.svg" width="92%"><shortdescription>Two balanced pans carry two x-blocks on the left and one x-block plus six on the right. Removing one x-block from each leaves x equal to six. Two coincident number-line marks translate together by minus x.</shortdescription></image>
+      <p>Subtract <m>x</m> from both sides. Eliminate the <m>x</m> on the right.</p>
+      <md><mrow>2x&amp;=x+6</mrow><mrow>2x-x&amp;=x+6-x</mrow><mrow>x&amp;=6</mrow></md>
+      <p>Shortcut: <term>transpose</term> the <m>+x</m> term from right to left.</p>
+      <md><mrow>2x&amp;=x+6</mrow><mrow>2x-x&amp;=6</mrow><mrow>x&amp;=6</mrow></md>
+      <p>On the number line, both marks move by <m>-x</m>. If <m>x&gt;0</m>, they move left; if <m>x&lt;0</m>, they move right. If <m>x=0</m>, they stay where they are. We do not need to know the value first. A physical balance with weights pictures positive <m>x</m> only; the algebra works for any real <m>x</m>.</p>
+      <p><em>Your turn.</em> Transpose the smaller positive x-term so that the coefficient remaining is positive.</p>
+      <me>\begin{array}{ccc}3x=\overset{\leftarrow}{2x}+7&amp;4x=3x+5&amp;2x=x+9\\[1.9em]5x=4x+8&amp;3x+4=4x&amp;5x+6=6x\\[1.9em]7x=6x+3&amp;4x+2=5x&amp;8x=7x+9\end{array}</me>
+    </paragraphs>
+    <paragraphs xml:id="additive-eliminate-both"><title>Eliminate x-terms and numbers</title>
+      <p>Use additive reasoning twice. Choose which x-term to eliminate so that a positive <m>x</m>-coefficient remains.</p>
+      <md><mrow>3x+4&amp;=2x+11</mrow><mrow>3x+4-2x&amp;=2x+11-2x</mrow><mrow>x+4&amp;=11</mrow><mrow>x+4-4&amp;=11-4</mrow><mrow>x&amp;=7</mrow></md>
+      <p>Shortcut: transpose <m>+2x</m> first and then transpose <m>+4</m>.</p>
+      <md><mrow>3x+4&amp;=2x+11</mrow><mrow>3x-2x&amp;=11-4</mrow><mrow>x&amp;=7</mrow></md>
+      <p><em>Your turn.</em></p>
+      <me>\begin{array}{ccc}4x+3=\overset{\leftarrow}{3x}+9&amp;2x+5=x+12&amp;5x+2=4x+7\\[1.9em]3x+4=4x+1&amp;2x-3=x+4&amp;6x+4=5x+12\\[1.9em]8x+6=7x+10&amp;3x+8=4x+2&amp;4x-2=3x+3\end{array}</me>
+      <p>Check your answer in the original equation.</p>
+    </paragraphs>
     <p><url href="https://ronandownes.github.io/apps/algebra/equation-gestures/versions/v4/?activity=both">Explore the balance, number line and algebra</url>. Then complete the <url href="https://ronandownes.github.io/apps/algebra/equation-gestures/worksheets/unknowns-both-sides/">six-question worksheet</url>: one worked example, one small cue, and four independent questions.</p>
+    <p>We have been sliding equal quantities by equal amounts. Next we change from additive reasoning to multiplicative reasoning: scaling or dividing both equal quantities.</p>
   </section>
   <section xml:id="algebra-linear-divide-to-fractions">
-    <title>Solving Linear Equations — Exact Fractional Solutions</title>
+    <title>Multiplicative Reasoning — Divide Both Sides</title>
     <p>We now have a number multiplying <m>x</m>, rather than a number added to or subtracted from <m>x</m>. Undo multiplication by dividing both sides by the coefficient.</p>
     <example xml:id="example-divide-exact-fraction">
       <title>Divide both sides by the coefficient</title>
@@ -142,7 +163,7 @@
     <p><url href="https://ronandownes.github.io/apps/algebra/equation-reasoning/">Practise or print the three-by-three worksheet</url>: select Divide to get x — exact fractions. If you are unsure, return to the explicit method.</p>
   </section>
   <section xml:id="algebra-linear-multiply-both-sides">
-    <title>Solving Linear Equations — Undo Division</title>
+    <title>Multiplicative Reasoning — Multiply Both Sides</title>
     <p>What has happened to <m>x</m> in <m>\frac{x}{4}=2</m>? It has been divided by 4. Multiply both sides by 4.</p>
     <me>4\times\frac{x}{4}=4\times2</me>
     <me>x=8</me>
@@ -165,8 +186,10 @@
     <me>\frac{3x}{3}=\frac{6}{3}</me>
     <me>x=2</me>
     <p>Check: <m>3(2)+7=13</m>. Once the method is understood, the intermediate operations can be written more efficiently.</p>
-    <me>3x=13-7=6</me>
-    <me>x=\frac{6}{3}=2</me>
+    <me>3x=13-7</me>
+    <me>3x=6</me>
+    <me>x=\frac{6}{3}</me>
+    <me>x=2</me>
     <p>Generalise immediately. If <m>ax+b=c</m>, where <m>a\ne0</m>, subtract <m>b</m> and then divide by <m>a</m>.</p>
     <me>ax=c-b\qquad\Longrightarrow\qquad x=\frac{c-b}{a}</me>
     <exercise xml:id="exercise-linear-two-step-mixed">

@@ -2,6 +2,13 @@
 <chapter xml:id="lc-ol-stationary-points">
 <title>Stationary Points and Turning Points</title>
 <introduction><p>In F2 (Calculus), we connect differentiation with the shape of a graph. Recognise the shape first; use a systematic test when necessary.</p></introduction>
+  <section xml:id="lc-hl-composite-functions">
+    <title>Composite Functions</title>
+    <objectives><title>Learning Intentions</title><ol><li><p>Identify the inner and outer functions in a composite expression.</p></li><li><p>Express a composition using function notation.</p></li></ol></objectives>
+    <definition xml:id="lc-hl-definition-composition"><title>Composite Function</title><statement><p><idx>composite function</idx>If the output of <m>g</m> lies in the domain of <m>f</m>, then their composition is <m>(f\circ g)(x)=f(g(x))</m>. Apply <m>g</m> first and <m>f</m> second.</p></statement></definition>
+    <example><title>Two Functions in Succession</title><p>Consider <m>y=(3x+2)^4</m>. First calculate <m>u=3x+2</m>, then calculate <m>y=u^4</m>.</p><me>x\longrightarrow u=3x+2\longrightarrow y=u^4</me><p>The inner function is <m>g(x)=3x+2</m>; the outer function is <m>f(u)=u^4</m>.</p></example>
+    <exercise><statement><p>Identify the inner and outer functions in <m>y=(x^2+1)^3</m>.</p></statement><answer><p>Inner: <m>u=x^2+1</m>. Outer: <m>y=u^3</m>.</p></answer></exercise>
+  </section>
 <section xml:id="lc-ol-stationary-quadratics"><title>Recognise the Shape</title>
 <p>A quadratic <m>f(x)=ax^2+bx+c</m>, with <m>a\ne0</m>, has one turning point. If <m>a&gt;0</m>, the parabola opens upwards and its turning point is a minimum. If <m>a&lt;0</m>, it opens downwards and its turning point is a maximum.</p>
 <definition xml:id="quadratic-vertex-form"><title>Vertex Form</title><statement><p>The vertex form of a quadratic function is</p><me>f(x)=a(x-h)^2+k,\qquad a\ne0.</me><p>The vertex (turning point) is <m>(h,k)</m>. The axis of symmetry is <m>x=h</m>.</p></statement></definition>

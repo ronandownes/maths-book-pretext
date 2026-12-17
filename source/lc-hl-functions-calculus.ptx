@@ -1,18 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="lc-hl-calculus">
   <title>Calculus</title>
-  <objectives><title>Learning Intentions</title><introduction><p>By the end of this chapter, you should be able to:</p></introduction><ol><li><p>Recognise a composite function and identify its component functions.</p></li><li><p>Differentiate composite functions using the chain rule.</p></li><li><p>Apply derivatives to rates of change, and connect these with earlier work on gradients.</p></li></ol></objectives>
-  <introduction><p>Higher Level builds on Ordinary Level differentiation. Before proceeding, recall the power rule and <xref ref="lc-ol-stationary-points"/>. This chapter begins with composite functions; further differentiation rules and integration will be developed in this strand.</p></introduction>
-  <section xml:id="lc-hl-composite-functions">
-    <title>Composite Functions</title>
-    <objectives><title>Learning Intentions</title><ol><li><p>Identify the inner and outer functions in a composite expression.</p></li><li><p>Express a composition using function notation.</p></li></ol></objectives>
-    <definition xml:id="lc-hl-definition-composition"><title>Composite Function</title><statement><p><idx>composite function</idx>If the output of <m>g</m> lies in the domain of <m>f</m>, then their composition is <m>(f\circ g)(x)=f(g(x))</m>. Apply <m>g</m> first and <m>f</m> second.</p></statement></definition>
-    <example><title>Two Functions in Succession</title><p>Consider <m>y=(3x+2)^4</m>. First calculate <m>u=3x+2</m>, then calculate <m>y=u^4</m>.</p><me>x\longrightarrow u=3x+2\longrightarrow y=u^4</me><p>The inner function is <m>g(x)=3x+2</m>; the outer function is <m>f(u)=u^4</m>.</p></example>
-    <exercise><statement><p>Identify the inner and outer functions in <m>y=\sin(x^2+1)</m>.</p></statement><answer><p>Inner: <m>u=x^2+1</m>. Outer: <m>y=\sin u</m>.</p></answer></exercise>
-  </section>
+  <objectives><title>Learning Intentions</title><introduction><p>By the end of this chapter, you should be able to:</p></introduction><ol><li><p>Differentiate composite functions using the chain rule.</p></li><li><p>Apply derivatives to rates of change, and connect these with earlier work on gradients.</p></li></ol></objectives>
+  <introduction><p>Higher Level builds on Ordinary Level differentiation. Before proceeding, recall the power rule and <xref ref="lc-ol-stationary-points"/>. This chapter builds on composite functions by differentiating them; further differentiation rules and integration will be developed in this strand.</p></introduction>
+
   <section xml:id="lc-hl-chain-rule">
     <title>The Chain Rule</title>
     <objectives><title>Learning Intentions</title><ol><li><p>State the chain rule in Leibniz and function notation.</p></li><li><p>Differentiate the outer function and multiply by the derivative of the inner function.</p></li><li><p>Check a derivative by expanding when practical.</p></li></ol></objectives>
+    <p>Recall <xref ref="lc-hl-composite-functions" text="title"/> from Ordinary Level before differentiating composites.</p>
     <p>How do we differentiate <m>y=(3x+2)^4</m> without expanding four brackets? The chain rule connects the two stages of the calculation.</p>
     <theorem xml:id="lc-hl-theorem-chain-rule"><title>Chain Rule</title><statement><p><idx>chain rule</idx><idx><h>differentiation</h><h>chain rule</h></idx>If <m>g</m> is differentiable at <m>x</m> and <m>f</m> is differentiable at <m>g(x)</m>, then</p><me>\frac{d}{dx}f(g(x))=f'(g(x))g'(x).</me><p>Equivalently, if <m>y=f(u)</m> and <m>u=g(x)</m>, then</p><me>\frac{dy}{dx}=\frac{dy}{du}\frac{du}{dx}.</me></statement></theorem>
     <p>In words: differentiate the outside, keep the inside unchanged, and multiply by the derivative of the inside.</p>

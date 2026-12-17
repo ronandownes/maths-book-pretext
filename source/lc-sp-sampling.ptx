@@ -30,11 +30,5 @@
     <statement><p>Count all 60 pupils on the register. What happens to sampling variability? Can you now say what percentage walk on a wet day next month?</p></statement>
     <answer><p>A complete count is a census. For this fixed population it gives the same answer every time. Travel choices might change with the weather, so we need evidence from other days.</p></answer>
   </exercise>
-  <paragraphs xml:id="lc-sp-sampling-hl">
-    <title>Higher Level · Who chooses the pupils?</title>
-    <p>There are five classes of 12. Draw two names at random from each class. Each class is a <term>stratum</term>. This is stratified random sampling.</p>
-    <p>Choose one whole class at random and include everybody in it. The class is the <term>cluster</term>. What if that class has a different start time?</p>
-    <p>Ask volunteers at the gate until two from each class have answered. Each class has a <term>quota</term> of two. Meeting that target tells you nothing about whether volunteers resemble the pupils you missed.</p>
-    <p>Two plans give exactly ten responses. Describe the difference in how those pupils were chosen, then check the three methods in the app.</p>
-  </paragraphs>
+
 </section>
