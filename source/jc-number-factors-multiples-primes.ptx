@@ -240,9 +240,9 @@
 <section xml:id="number-divisibility-by-six-eight-eleven">
   <title>Divisibility by 6, 8 and 11</title>
   <objectives><title>Learning Intentions</title><ul><li>I can choose the right test for 6, 8 or 11 and show the steps.</li></ul></objectives>
-  <p><em>Six.</em> A number is divisible by six exactly when it passes <em>both</em> the test for two and the test for three. The number 138 is even and its digit sum is 12. It passes both. Which test does 135 fail?</p>
-  <p><em>Eight.</em> A thousand makes 125 groups of eight. Check the last three digits, or the whole number if it is shorter. For 1328, I test <m>328=8\times41</m>. That leaves no remainder, so 1328 is divisible by eight.</p>
-  <p><em>Eleven.</em> To <term>alternate</term> means to take turns. Start with the first digit, then subtract, add, subtract and keep taking turns. Check whether the result is a multiple of eleven. Zero and negative multiples count too.</p>
+  <p><em>Six.</em> A number is <xref ref="glossary-divisible-by" text="custom">divisible by</xref> six exactly when it passes <em>both</em> the test for two and the test for three. The number 138 is even and its <xref ref="glossary-digit-sum" text="custom">digit sum</xref> is 12. It passes both. Which test does 135 fail? Its digit sum is 9, but the last digit is odd. It fails the test for two.</p>
+  <p><em>Eight.</em> A thousand makes 125 groups of eight. Check the last three digits, or the whole number if it is shorter. For 1328, I test <m>328=8\times41</m>. That leaves no <xref ref="glossary-remainder" text="custom">remainder</xref>, so 1328 is divisible by eight.</p>
+  <p><em>Eleven.</em> To <term>alternate</term> means to take turns. Start with the first digit, then subtract, add, subtract and keep taking turns. Check whether the result is a <xref ref="glossary-multiple" text="custom">multiple</xref> of eleven. Zero and negative multiples count too.</p>
   <example><title>Testing 1001 and 121</title>
     <p><md number="no">1-0+0-1=0\qquad 1-2+1=0</md></p>
     <p>Both numbers pass because <m>0=0\times11</m>. For 121 you can check by multiplying <m>11\times11</m>.</p>
@@ -255,8 +255,10 @@
 </section>
 <section xml:id="number-divisibility-optional">
   <title>Further Divisibility Rules (Optional)</title>
+  <objectives><title>Learning Intentions</title><ul><li>I can test a number for divisibility by seven and check by multiplication.</li></ul></objectives>
+  <p>Write 91 on a card. Point to the <xref ref="glossary-units-digit" text="custom">units digit</xref>. Can you tell from that digit alone whether 91 is <xref ref="glossary-divisible-by" text="custom">divisible by</xref> seven? Compare 91 with 81. Both end in 1.</p>
   <aside xml:id="explore-further-divisibility-seven"><title>Divisibility by seven</title>
-    <p>Cover the last digit of 91. You can see 9. Now double the hidden digit, 1, and subtract the result from 9. You get <m>9-2\times1=7</m>. So 91 is divisible by seven.</p>
+    <p>I cover the 1 in 91. I double that 1 and subtract the result from the 9 I can still see. I get <m>9-2\times1=7</m>. Seven is a <xref ref="glossary-multiple" text="custom">multiple</xref> of seven, so 91 passes. I check with <m>13\times7=91</m>. Now try 81. You get <m>8-2=6</m>, so 81 fails. It lies between <m>11\times7=77</m> and <m>12\times7=84</m>.</p>
     <p>For longer numbers, repeat the same step. The original number is divisible by seven exactly when the result is divisible by seven.</p>
     <p><md number="no">1729\ \longrightarrow\ 172-18=154\ \longrightarrow\ 15-8=7</md></p>
     <p><em>Why does it work?</em> Let <m>b</m> be the last digit and <m>a</m> the number you can see when you cover it. The original number is</p>
@@ -335,7 +337,7 @@
   </ul></objectives>
   <p>Make number cards. Write one <xref ref="glossary-prime" text="custom">prime</xref> on each card. Lay out <m>30=2\times3\times5</m> and <m>12=2\times2\times3</m>. Which row has a repeated prime? Can you see why 4 divides 12?</p>
   <definition xml:id="definition-square-free"><statement>
-    <p><idx>Square-free number</idx>A positive integer is <term>square-free</term> if no prime occurs twice or more in its prime factorisation. In other words, no square of a prime divides it. The number 1 is also square-free.</p>
+    <p><idx>Square-free number</idx>A positive integer is <term>square-free</term> if no prime occurs twice or more in its <xref ref="glossary-prime-factorisation" text="custom">prime factorisation</xref>. In other words, no square of a prime divides it. The number 1 is also square-free.</p>
   </statement></definition>
   <p>Two primes are <term>distinct</term> if they are different. Both rows contain three prime factors when we count repeats. Only the row for 30 contains three distinct primes.</p>
   <definition xml:id="definition-almost-prime"><statement>
