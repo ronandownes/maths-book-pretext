@@ -2,26 +2,26 @@
 <chapter xml:id="chapter-ty-programme">
         <title>Mathematical Modelling</title>
         <introduction>
-          <p><xref ref="ty-news-story">From chess and Go to mathematical discovery</xref>: a visual story with match diagrams, photographs and linked videos. Open its classroom display to explore it together.</p>
-          <p><xref ref="ty-number-theory-projects">Choose from 20 number theory projects</xref>, with a question, a checked starting example and a manageable investigation for each choice.</p>
+          <p xml:id="ty-model-start">Could you predict next month’s electricity use from four bills? Draw what you think will happen before you calculate.</p>
+          <p>Or start with <xref ref="ty-news-story" text="custom">The Changing of the Guard</xref> and choose one of our <xref ref="ty-number-theory-projects" text="custom">20 number theory projects</xref>.</p>
         </introduction>
         <section xml:id="ty-programme-introduction">
           <title>Investigations and Mathematical Modelling</title>
           <p><em>Learning intentions:</em> Interpret data, construct a model, justify assumptions and communicate the limitations of a conclusion.</p>
-          <p>In Transition Year we can investigate interesting questions without treating mathematics as a fixed sequence of yearly chapters. We use diagrams, data, calculation, reasoning and technology to explore and test ideas.</p>
+          <p xml:id="ty-model-method">A model helps you make a prediction. Your partner’s job is to find something the model missed. Swap roles and see if you’d change your prediction.</p>
           <activity xml:id="ty-first-modelling-investigation">
             <title>A first modelling investigation</title>
-            <p>The following electricity-use figures are illustrative, not readings from a particular home. Four consecutive months record <m>240</m>, <m>220</m>, <m>205</m> and <m>195</m> kWh.</p>
+            <introduction><p xml:id="ty-model-data">A made-up example uses <m>240</m>, <m>220</m>, <m>205</m> and <m>195</m> kilowatt-hours (kWh) of electricity over four months, in that order. Each number is one month’s use.</p></introduction>
             <task>
-              <p>Represent the data in a table and plot it on a graph. Describe the pattern and explain whether it is reasonable to fit a straight line.</p>
+              <p xml:id="ty-model-task-1">Make a table and plot the four points. What pattern do you see? How well would a straight line fit?</p>
               <answer><p>The values decline, but the decreases of <m>20</m>, <m>15</m> and <m>10</m> kWh are not constant. A straight line might serve as an approximation over these four months, not as an exact rule.</p></answer>
             </task>
             <task>
-              <p>Make a tentative estimate for the next month. Explain your choice and why it should not be treated as a reliable prediction.</p>
+              <p xml:id="ty-model-task-2">Estimate next month’s use. Explain your method. What could make your prediction unreliable?</p>
               <answer><p>One possible estimate is around <m>185</m> kWh if recent changes continue. However, seasonal patterns, occupancy, weather and appliances could all change the trend. Other reasonable estimates with a stated method are acceptable.</p></answer>
             </task>
             <task>
-              <p>Identify one additional measurement or source of evidence that would make your conclusion stronger.</p>
+              <p xml:id="ty-model-task-3">What else could you measure to check your prediction?</p>
               <answer><p>For example, collect comparable monthly readings from the same household over a full year to examine seasonal variation, or compare consumption with local temperatures.</p></answer>
             </task>
           </activity>

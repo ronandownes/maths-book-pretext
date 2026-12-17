@@ -53,6 +53,14 @@
           <title>How will you know you understand?</title>
           <p>Close the worked example. Try a new question and explain one step to someone else. If your answers differ, find the first step where you disagree. Use the feedback to change your working and try again.</p>
         </paragraphs>
+        <paragraphs xml:id="preface-ty">
+          <title>How we do TY Maths</title>
+          <p>Start with <xref ref="ty-news-story" text="custom">The Changing of the Guard</xref>. If a computer can find an answer, what’s left for us to do?</p>
+          <p xml:id="ty-welcome">Transition Year comes between Junior Cycle and fifth year. You get a say in what we explore. You’ll try new things, find out how you learn, take part in your community and explore careers through work experience.</p>
+          <p xml:id="ty-routine">Bring a question. Have a go before anyone shows you how. Show a partner what you tried. If you disagree, find the first step where your ideas differ. Swap roles.</p>
+          <p xml:id="ty-portfolio">Keep a sketch, a few lines or a voice note in your TY portfolio. Show what you changed after feedback. Finish the thought, <q>I used to think … Now I think … because …</q></p>
+          <p>Which question would you like our class to tackle next?</p>
+        </paragraphs>
         <paragraphs xml:id="preface-lca">
           <title>What will you do in LCA maths?</title>
           <p>In <xref ref="lca-applications" text="title"/>, you’ll apply maths to everyday situations. How many LEGO cubes are in a solid block? How can you count the ones you can’t see? Take the block apart, layer by layer. Now use that idea to work out how many boxes will fit in a crate.</p>

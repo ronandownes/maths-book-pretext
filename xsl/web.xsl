@@ -105,6 +105,36 @@
     <xsl:apply-templates select="ancestor::part" mode="containing-filename"/>
   </xsl:template>
 
+  <!-- Use the same TY welcome in print, the preface and the online programme page. -->
+  <xsl:template match="part[@xml:id='part-ty']" mode="author-byline">
+    <xsl:apply-imports/>
+    <xsl:apply-templates select="ancestor::book/frontmatter/preface/paragraphs[@xml:id='preface-ty']">
+      <xsl:with-param name="heading-level" select="$chunk-heading-level + 1"/>
+    </xsl:apply-templates>
+  </xsl:template>
+
+  <!-- Bundle the two alternative wordings with each original paragraph. The
+       native text, links and maths also work in print and without JavaScript. -->
+  <xsl:variable name="ty-passages" select="document('ty-readings.xml')/readings/passage | document('ty-project-readings.xml')/readings/passage"/>
+  <xsl:template match="p[starts-with(@xml:id,'ty-')]" mode="permalink">
+    <xsl:variable name="reading" select="$ty-passages[@ref=current()/@xml:id]"/>
+    <xsl:if test="$reading">
+      <span class="ty-wording" hidden="hidden" data-plain="{$reading/plain}" data-formal="{$reading/formal}"></span>
+    </xsl:if>
+    <xsl:apply-imports/>
+  </xsl:template>
+
+  <!-- Load these only on TY pages, including in an ordinary local web build. -->
+  <xsl:template match="part[@xml:id='part-ty'] | chapter/introduction[ancestor::part[@xml:id='part-ty']] | section[ancestor::part[@xml:id='part-ty']]" mode="file-wrap-head-post">
+    <xsl:apply-imports/>
+    <link rel="stylesheet" href="external/ty-display.css?v=3"/>
+    <script defer="defer" src="external/ty-display.js?v=3"></script>
+    <xsl:if test="@xml:id='ty-news-story'">
+      <link rel="stylesheet" href="external/ty-unit-pairs.css?v=1"/>
+      <script defer="defer" src="external/ty-unit-pairs.js?v=1"></script>
+    </xsl:if>
+  </xsl:template>
+
   <!-- Show the same student introduction above the chapter link on the LCA Part page. -->
   <xsl:template match="part[@xml:id='part-lca']" mode="author-byline">
     <xsl:apply-imports/>

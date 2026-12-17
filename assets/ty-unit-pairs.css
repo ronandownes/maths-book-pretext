@@ -1,0 +1,89 @@
+@media screen {
+  #ty-news-figure-unit-pairs.ty-unit-ready > .image-box { display: none; }
+}
+@media print {
+  #ty-news-figure-unit-pairs > .ty-unit-pairs { display: none; }
+}
+
+#ty-news-figure-unit-pairs .ty-unit-pairs {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  padding: .8rem 3% .45rem;
+  border: 1px solid #dedbea;
+  border-radius: .6rem;
+  background: #f8f7fc;
+  color: #24233c;
+  font: 500 1rem/1.35 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+  color-scheme: light;
+}
+.ty-unit-pairs .ty-pair-total {
+  font-size: 1.15em;
+  font-weight: 700;
+  color: #51458c;
+}
+#ty-news-figure-unit-pairs .ty-unit-pairs svg {
+  display: block;
+  width: 100%;
+  max-height: clamp(10.5rem, 32vh, 18rem);
+  margin: .25rem auto;
+  height: auto;
+}
+.ty-unit-pairs .ty-distances {
+  display: flex;
+  justify-content: space-evenly;
+  gap: .3rem;
+  flex-wrap: wrap;
+  padding-bottom: .6rem;
+  border-bottom: 1px solid #dedbea;
+}
+.ty-unit-pairs.ty-five line:last-child {
+  stroke: #146f9a;
+  stroke-width: 4;
+  stroke-dasharray: none;
+}
+.ty-unit-pairs.ty-five .ty-distances span:last-child {
+  font-weight: 750;
+  color: #146f9a;
+}
+#ty-news-figure-unit-pairs .ty-unit-pairs label {
+  display: block;
+  margin: .45rem 0 0;
+  font-weight: 600;
+}
+.ty-unit-pairs .ty-angle-controls {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .6rem;
+  margin-top: .35rem;
+}
+#ty-news-figure-unit-pairs .ty-angle-controls button,
+#ty-news-figure-unit-pairs .ty-angle-controls input {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 44px;
+  cursor: pointer;
+}
+#ty-news-figure-unit-pairs .ty-angle-controls button {
+  min-width: 44px;
+  padding: .3rem .45rem;
+  font: 650 1rem/1.25 system-ui, sans-serif;
+  background: white;
+  color: #51458c;
+  border: 1px solid #b6add7;
+  border-radius: .4rem;
+}
+#ty-news-figure-unit-pairs .ty-angle-controls button:hover { background: #ebe7fb; }
+#ty-news-figure-unit-pairs .ty-angle-controls input {
+  width: 100%;
+  padding: 0;
+  accent-color: #51458c;
+}
+#ty-news-figure-unit-pairs .ty-angle-controls :focus-visible {
+  outline: 3px solid #146f9a;
+  outline-offset: 2px;
+}

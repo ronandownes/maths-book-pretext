@@ -1,29 +1,38 @@
 #!/usr/bin/env python3
-"""Add classroom displays to the two native TY pages; keep their text authoritative."""
+"""Check the TY reading controls and displays emitted directly by web.xsl."""
 from pathlib import Path
-import shutil
-from lxml import html
+from lxml import etree, html
 
 root = Path("output/web")
-pages = {"ty-news-story": 18, "ty-number-theory-projects": 20}
-for stem, expected in pages.items():
-    path = root / f"{stem}.html"
-    source = path.read_text(encoding="utf-8")
-    doc = html.fromstring(source)
-    sections = doc.xpath(f'//*[@id="{stem}"]')
-    if len(sections) != 1:
-        raise SystemExit(f"Missing unique TY section: {stem}")
-    slides = sections[0].xpath('./*[contains(concat(" ", normalize-space(@class), " "), " subsection ")]')
-    if len(slides) != expected:
-        raise SystemExit(f"Expected {expected} display entries on {stem}; found {len(slides)}")
-    if "</head>" not in source or "</body>" not in source:
-        raise SystemExit(f"Incomplete TY page: {stem}")
-    if 'data-ty-display="1"' not in source:
-        css = '<link rel="stylesheet" href="ty-display.css?v=2" data-ty-display="1"/>'
-        js = '<script defer src="ty-display.js?v=2" data-ty-display="1"></script>'
-        source = source.replace("</head>", "  " + css + "\n</head>", 1)
-        source = source.replace("</body>", "  " + js + "\n</body>", 1)
-        path.write_text(source, encoding="utf-8")
-for name in ("ty-display.css", "ty-display.js"):
-    shutil.copy2(Path("assets") / name, root / name)
-print("Enabled 18 visual story slides and 20 number theory project displays.")
+ids = set()
+for path in Path("xsl").glob("ty-*readings.xml"):
+    for passage in etree.parse(str(path)).findall("passage"):
+        ref = passage.get("ref")
+        assert ref and ref not in ids, f"Missing or duplicate passage in {path}: {ref}"
+        assert all(passage.findtext(mode, "").strip() for mode in ("plain", "formal")), ref
+        ids.add(ref)
+
+found = set()
+for stem in ("part-ty", "ty-news-story", "ty-number-theory-projects", "ty-programme-introduction",
+             "chapter-ty-number-theory-2", "chapter-ty-programme-2", "chapter-ty-maths-news-2"):
+    page = html.fromstring((root / (stem + ".html")).read_text(encoding="utf-8"))
+    assert len(page.xpath('//script[starts-with(@src,"external/ty-display.js")]')) == 1, stem
+    assert page.xpath('//link[starts-with(@href,"external/ty-display.css")]'), stem
+    alts = page.xpath('//main//span[@class="ty-wording"]')
+    assert alts, stem
+    for alt in alts:
+        ref = alt.getparent().get("id")
+        assert ref not in found and alt.get("data-plain") and alt.get("data-formal"), ref
+        found.add(ref)
+    if stem in ("ty-number-theory-projects", "ty-news-story"):
+        slides = page.xpath(f'//section[@id="{stem}"]/section[@class="subsection"]')
+        assert len(slides) == 20, stem
+        for slide in slides:
+            assert slide.xpath('.//span[@class="ty-wording"]'), slide.get("id")
+        if stem == "ty-news-story":
+            assert page.xpath('//script[starts-with(@src,"external/ty-unit-pairs.js")]')
+            assert len(page.xpath('//main//iframe[@class="video"]')) == 3
+assert found == ids, f"Unmatched reading alternatives: {found ^ ids}"
+for name in ("ty-display.js", "ty-display.css", "ty-unit-pairs.js", "ty-unit-pairs.css"):
+    assert (root / "external" / name).read_bytes() == (Path("assets") / name).read_bytes(), name
+print(f"Verified {len(found)} passages, 20 story slides and 20 projects.")

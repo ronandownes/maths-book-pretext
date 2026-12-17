@@ -1,12 +1,80 @@
-.ty-display-toolbar {
-  margin: 1.4rem 0 1.8rem;
-  padding: 1.2rem;
-  border-left: .4rem solid #6256a2;
-  border-radius: .5rem;
-  background: #f0edf8;
-  color: #27223f;
+/* One wording choice for all TY pages. Preserve the native type size controls. */
+.ty-reading-page .ty-wording[hidden], .ty-reading-page .ty-original[hidden],
+.ty-display-dialog .ty-wording[hidden], .ty-display-dialog .ty-original[hidden] { display: none !important; }
+.ty-reading-page :is(.subsection, .para, .task, figure) {
+  scroll-margin-top: calc(var(--ty-reader, 4rem) + var(--ty-nav, 3rem) + 1rem);
 }
-.ty-display-toolbar p { margin: .65rem 0 0; font-size: .95rem; }
+.ty-reading-page > .ty-reader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .35rem;
+  padding: .5rem 0;
+  position: sticky;
+  top: var(--ty-nav, 0);
+  z-index: 4;
+  background: var(--content-background, Canvas);
+  border-bottom: 1px solid #c8c3d9;
+  margin: .4rem 0 1rem;
+  font: 650 .97rem/1.35 system-ui, sans-serif;
+}
+.ty-options {
+  display: flex;
+  gap: 2px;
+  max-width: 100%;
+  border-radius: .55rem;
+  background: #efedf7;
+  padding: 3px;
+  box-sizing: border-box;
+}
+.ty-options button, dialog.ty-display-dialog .ty-options button {
+  min-height: 42px;
+  padding: .4rem .8rem;
+  flex: 1 1 auto;
+  margin: 0;
+  background: transparent;
+  color: #3f386f;
+  border: 0;
+  border-radius: .38rem;
+  font: 600 .94rem/1.2 system-ui, sans-serif;
+  cursor: pointer;
+}
+.ty-options button:hover, dialog.ty-display-dialog .ty-options button:hover { background: #ded8f1; }
+.ty-options button[aria-pressed=true], dialog.ty-display-dialog .ty-options button[aria-pressed=true] {
+  background: #51458c;
+  color: #fff;
+}
+.ty-options button:focus-visible, .ty-more summary:focus-visible, .ty-story-page .video-box [role=button]:focus-visible {
+  outline: 3px solid #007a78; outline-offset: 2px;
+}
+.ty-reading-page .ty-hint { font-size: .9em; margin: .4rem 0 1rem; }
+.ty-reading-page > .introduction:has(#ty-news-hook) { margin: 0; }
+#ty-news-hook { font-size: 1.18em; line-height: 1.45; font-weight: 600; }
+.ty-display-toolbar, .ty-more, .ty-display-toolbar nav {
+  display: flex;
+  align-items: center;
+  gap: .4rem 1rem;
+  flex-wrap: wrap;
+  font: 550 .95rem/1.45 system-ui, sans-serif;
+}
+.ty-display-toolbar { margin: 1rem 0 .4rem; }
+.ty-display-toolbar nav { gap: .35rem .85rem; }
+.ty-display-toolbar a, .ty-more a { text-underline-offset: .15em; }
+.ty-more { justify-content: space-between; margin: .45rem 0 .75rem; }
+.ty-more summary { cursor: pointer; padding: .5rem 0; }
+.ty-more details[open] { width: 100%; }
+.ty-more details[open] .objectives { margin: .4rem 0 !important; }
+.ty-reading-page .ty-more summary, .ty-reading-page .ty-more a { font-size: .92em; }
+.ty-reading-page .ty-display-toolbar + .ty-more + .subsection { margin-top: .6rem; padding-top: 1rem; }
+.ty-reading-page .ty-display-toolbar + .ty-more + .subsection .heading { margin-top: 0; }
+.ty-reading-page .ty-project-launch {
+  padding: .4rem .75rem;
+  border-width: 1px;
+  margin: .45rem 0;
+  font-size: .88rem;
+}
+.ty-reading-page .ty-project-launch:hover, .ty-display-launch:hover { background:#3f386f; color: white; }
 .ty-display-launch, .ty-project-launch {
   padding: .65rem 1rem;
   border: 2px solid #51458c;
@@ -67,9 +135,9 @@ dialog.ty-display-dialog.ty-display-expanded { width: 100vw; height: 100dvh; bor
 .ty-display-kicker { font-size: .9rem; letter-spacing: .04em; }
 .ty-display-counter { font-size: 1.35rem; font-weight: 700; margin-top: .25rem !important; }
 .ty-display-tools { display: flex; flex-wrap: wrap; gap: .4rem; }
-.ty-display-chooser { padding: .65rem 1.5rem; border-bottom: 1px solid #ddd7eb; }
-.ty-display-chooser label { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem; font-weight: 600; }
-.ty-display-chooser select { flex: 1; min-width: 12rem; max-width: 100%; }
+.ty-display-chooser { display: flex; align-items: center; flex-wrap: wrap; gap: .35rem 1rem; padding: .45rem 1.5rem; border-bottom: 1px solid #ddd7eb; }
+.ty-display-chooser label { min-width: 0; flex: 1 1 18rem; display: flex; align-items: center; flex-wrap: wrap; gap: .4rem; font-weight: 600; }
+.ty-display-chooser select { flex: 1; min-width: 0; width: 100%; max-width: 100%; }
 .ty-display-scroll { overflow: auto; overscroll-behavior: contain; padding: clamp(1.3rem, 3vw, 3rem) clamp(1.3rem, 5vw, 5rem); }
 .ty-display-scroll h2 {
   max-width: 46ch;
@@ -101,7 +169,7 @@ dialog.ty-display-dialog.ty-display-expanded { width: 100vw; height: 100dvh; bor
 .ty-display-footer p { margin: 0; color: #4c455d; font-size: .95rem; }
 .ty-display-dialog button:disabled { opacity: .42; cursor: default; }
 .ty-story-page > .subsection { padding-top: 1.4rem; margin-top: 2rem; border-top: 1px solid #dfd9eb; }
-.ty-story-page .ty-story-source { color: #4d5260; font-size: .9rem; }
+.ty-story-page .ty-story-source { color: inherit; font-size: .9rem; }
 .ty-story-page a.external code, .ty-story-dialog a.external code {
   font: inherit;
   white-space: normal;
@@ -110,7 +178,7 @@ dialog.ty-display-dialog.ty-display-expanded { width: 100vw; height: 100dvh; bor
 .ty-story-page .video-box > div:first-child {
   position: absolute;
   inset: 0;
-  background: #f1edf7 url("external/ty-news/go-match.svg") center / contain no-repeat;
+  background: #f1edf7 url("ty-news/go-match.svg") center / contain no-repeat;
   cursor: pointer;
 }
 .ty-story-page .video-box > div:first-child > svg {
@@ -123,7 +191,7 @@ dialog.ty-display-dialog.ty-display-expanded { width: 100vw; height: 100dvh; bor
 .ty-story-dialog .video-box > div:first-child {
   position: absolute;
   inset: 0;
-  background: #f1edf7 url("external/ty-news/go-match.svg") center / contain no-repeat;
+  background: #f1edf7 url("ty-news/go-match.svg") center / contain no-repeat;
   cursor: pointer;
 }
 .ty-story-dialog .video-box > div:first-child > svg {
@@ -133,6 +201,30 @@ dialog.ty-display-dialog.ty-display-expanded { width: 100vw; height: 100dvh; bor
   top: 50% !important;
   transform: translate(-50%, -50%);
 }
+/* Generic PreTeXt previews do not show film stills. Label each interview
+   with its speaker, leaving the Go scoreboard for the documentary alone. */
+:is(#ty-news-video-tao, #ty-news-video-tsimerman) .video-box > div:first-child {
+  background: linear-gradient(125deg,#302659,#225876);
+  color: white;
+  text-align: center;
+}
+:is(#ty-news-video-tao, #ty-news-video-tsimerman) .video-box > div:first-child::before {
+  display: block;
+  position: absolute;
+  width: 100%;
+  top: 17%;
+  font: 650 clamp(1.05rem,2.2vw,2rem)/1.15 system-ui, sans-serif;
+}
+#ty-news-video-tao .video-box > div:first-child::before { content: "Terence Tao"; }
+#ty-news-video-tsimerman .video-box > div:first-child::before { content: "Jacob Tsimerman"; }
+:is(#ty-news-video-tao, #ty-news-video-tsimerman) .video-box > div:first-child > svg {
+  top: 62% !important;
+  width: min(20%, 86px) !important;
+  height: auto !important;
+}
+.ty-story-dialog .video-box { position: relative; }
+.ty-story-dialog .video-box iframe.video { position: absolute; inset: 0; height:100%; min-height: 0; border: 0; }
+.ty-story-dialog .video-box .hidden-content { display: none; }
 .ty-story-page .ty-story-video-link a {
   display: inline-block;
   padding: .55rem .8rem;
@@ -156,7 +248,7 @@ dialog.ty-display-dialog.ty-display-expanded { width: 100vw; height: 100dvh; bor
 }
 .ty-story-dialog .ty-display-content figure {
   grid-column: 1;
-  grid-row: 1 / span 12;
+  grid-row: 1 / span 16;
   margin: 0;
   align-self: start;
 }
@@ -171,7 +263,7 @@ dialog.ty-display-dialog.ty-display-expanded { width: 100vw; height: 100dvh; bor
   line-height: 1.4;
   margin-top: .45rem;
 }
-.ty-story-dialog .ty-display-content > .subsection > .para { grid-column: 2; margin: 0; }
+.ty-story-dialog .ty-display-content > .subsection > .para { grid-column: 2; min-width: 0; margin: 0; overflow-wrap: anywhere; }
 .ty-story-dialog .ty-display-content :is(.para, p) {
   font-size: calc(clamp(1.05rem, 1.35vw, 1.35rem) * var(--ty-display-scale));
   line-height: 1.45;
@@ -189,7 +281,19 @@ dialog.ty-display-dialog.ty-display-expanded { width: 100vw; height: 100dvh; bor
 }
 @media (max-width: 640px) {
   dialog.ty-display-dialog { width: 100vw; height: 100dvh; border-radius: 0; }
-  .ty-display-header { padding: .7rem; gap: .5rem; align-items: flex-start; }
+  .ty-display-header { padding: .5rem; gap: .4rem; }
+  .ty-display-header .ty-display-kicker { display: none; }
+  .ty-display-header .ty-display-counter { font-size: .88rem; }
+  .ty-display-chooser .ty-options, .ty-reader .ty-options { width: 100%; }
+  .ty-reading-page > .ty-reader { padding: .3rem 0; }
+  .ty-reading-page > .ty-reader > span { font-size: .85rem; }
+  .ty-options button, dialog.ty-display-dialog .ty-options button { font-size: .86rem; padding: .38rem; }
+  .ty-display-dialog .ty-display-chooser label > span { display:none; }
+  .ty-display-dialog .ty-display-chooser label { font-size: 0; gap: 0; }
+  .ty-display-dialog .ty-display-chooser select { font-size: .94rem; }
+  .ty-display-dialog .ty-display-scroll { padding: 1rem; }
+  .ty-display-dialog .ty-display-tools { gap: .22rem; }
+  .ty-display-dialog .ty-display-tools button { padding: .35rem .43rem; }
   .ty-display-kicker { font-size: .75rem; }
   .ty-display-counter { font-size: 1.05rem; }
   .ty-display-tools { justify-content: flex-end; max-width: 15rem; }
@@ -199,6 +303,27 @@ dialog.ty-display-dialog.ty-display-expanded { width: 100vw; height: 100dvh; bor
   .ty-display-chooser select { width: 100%; min-width: 0; }
   .ty-display-footer p { display: none; }
 }
+@media (max-height: 460px) {
+  .ty-reading-page > .ty-reader { position: static; }
+  .ty-display-dialog .ty-display-header, .ty-display-dialog .ty-display-chooser,
+  .ty-display-dialog .ty-display-footer { padding-block: .2rem; }
+  .ty-display-kicker { display:none; }
+}
 @media print {
+  .ty-reader, .ty-more summary, .ty-more > a, .ty-hint { display:none !important; }
   .ty-display-toolbar, .ty-project-launch, dialog.ty-display-dialog { display: none !important; }
 }
+@media (max-width: 640px) {
+  .ty-display-toolbar nav {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: .1rem 1rem;
+    width: 100%;
+  }
+  .ty-display-toolbar nav a { display: flex; align-items: center; min-height: 2.45rem; }
+  .ty-more :is(summary, a) { min-height: 2.5rem; box-sizing: border-box; }
+  .ty-more a { display: flex; align-items: center; }
+  .ty-reading-page > .ty-reader { gap: .15rem; }
+}
+.ty-reading-page .ty-options button, dialog.ty-display-dialog .ty-options button { min-height: 44px; }
+.ty-reading-page .ty-project-launch { min-height: 44px; }

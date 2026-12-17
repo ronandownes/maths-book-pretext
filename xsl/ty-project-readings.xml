@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<readings>
+  <passage ref="ty-project-recurring-decimals-question">
+    <plain>Why do some fractions give decimals that stop? When the digits repeat, how many are in the repeating block?</plain>
+    <formal>What determines whether a fraction’s decimal expansion terminates and, if it recurs, its period length?</formal>
+  </passage>
+  <passage ref="ty-project-recurring-decimals-investigate">
+    <plain>Divide 1 by each number from 2 to 30. Use long division and keep the remainders. A calculator may round the answer. Write the digits before any repeat. Mark the shortest block that repeats and count its digits. If the decimal stops, record a length of 0.</plain>
+    <formal>For each integer n from 2 to 30, determine the exact decimal expansion of 1/n. Record the non-recurring prefix, minimal repeating block and period length. Track long-division remainders to avoid rounding errors.</formal>
+  </passage>
+  <passage ref="ty-project-cyclic-numbers-question">
+    <plain>When you multiply 142857, why do its digits sometimes seem to go round in a circle?</plain>
+    <formal>Why do certain multiples of 142857 give cyclic permutations of its six digits?</formal>
+  </passage>
+  <passage ref="ty-project-cyclic-numbers-investigate">
+    <plain>Multiply 142857 by each number from 1 to 7. Now divide 1, 2, 3, 4, 5 and 6 by 7. Use long division to check which digits repeat. Compare them with your products.</plain>
+    <formal>Calculate the first seven positive multiples of 142857. Use long division to verify the recurring blocks of k/7 for integers k from 1 to 6 and compare them with the corresponding products.</formal>
+  </passage>
+  <passage ref="ty-project-egyptian-fractions-question">
+    <plain>Can you make any fraction between 0 and 1 by adding fractions with 1 on top? Use each fraction only once.</plain>
+    <formal>Can every positive proper fraction be expressed as a sum of distinct unit fractions?</formal>
+  </passage>
+  <passage ref="ty-project-egyptian-fractions-investigate">
+    <plain>List each fraction between 0 and 1 in its simplest form. Use bottom numbers from 2 to 12. Take away the biggest fraction with 1 on top that fits. Do this again with what is left. Stop at zero. Count the fractions you used and note the largest bottom number.</plain>
+    <formal>Enumerate all reduced fractions a/b with 1 ≤ a &lt; b ≤ 12. At each step subtract the largest unit fraction no greater than the current remainder. Continue to zero, then record the term count and maximum denominator.</formal>
+  </passage>
+  <passage ref="ty-project-goldbach-question">
+    <plain>How many different pairs of prime numbers add up to each small even number?</plain>
+    <formal>How many unordered representations as a sum of two primes does each small even integer admit?</formal>
+  </passage>
+  <passage ref="ty-project-goldbach-investigate">
+    <plain>Try every even number from 4 to 200. List all pairs of primes that add up to it. You can use the same prime twice. Count each pair once, even if you swap the order.</plain>
+    <formal>For every even integer N with 4 ≤ N ≤ 200, enumerate and count all prime pairs (p, q) satisfying p ≤ q and p + q = N. Include equal primes and exclude duplicate orderings.</formal>
+  </passage>
+  <passage ref="ty-project-perfect-numbers-question">
+    <plain>Add the positive factors of a number. Leave out the number itself. When does the total equal the number you started with?</plain>
+    <formal>Which positive integers equal the sum of all their positive divisors strictly smaller than themselves?</formal>
+  </passage>
+  <passage ref="ty-project-perfect-numbers-investigate">
+    <plain>Check every number from 2 to 10,000. Find the positive factors in pairs. Leave out the number itself. Count each factor once and record the total. Use the pairs to speed up your spreadsheet or program.</plain>
+    <formal>For each integer n with 2 ≤ n ≤ 10,000, record the sum of its positive divisors less than n. Use factor pairs in a spreadsheet or program, counting a repeated square root only once.</formal>
+  </passage>
+  <passage ref="ty-project-amicable-numbers-question">
+    <plain>Add the positive factors smaller than your number. Can you get a different number that takes you back to the first one when you do this again?</plain>
+    <formal>Can two distinct positive integers each equal the sum of the other’s positive proper divisors?</formal>
+  </passage>
+  <passage ref="ty-project-amicable-numbers-investigate">
+    <plain>For each number from 2 to 1,000, add its positive factors apart from itself. Call this sum s(n). Look for two different numbers in that range that give each other as their sums. Write each pair once.</plain>
+    <formal>Compute the positive proper-divisor sum s(n) for 2 ≤ n ≤ 1,000. List every pair with 2 ≤ a &lt; b ≤ 1,000 satisfying s(a) = b and s(b) = a.</formal>
+  </passage>
+  <passage ref="ty-project-abundant-deficient-question">
+    <plain>Add the positive factors smaller than your number. Is the total smaller than, equal to or bigger than your number?</plain>
+    <formal>How does the sum of a positive integer’s proper divisors compare with the integer itself?</formal>
+  </passage>
+  <passage ref="ty-project-abundant-deficient-investigate">
+    <plain>Try each number from 1 to 100. Add its positive factors apart from itself. For 1, use 0. If the sum is smaller than the number, call it deficient. If equal, call it perfect. If bigger, call it abundant.</plain>
+    <formal>For 1 ≤ n ≤ 100, compute the positive proper-divisor sum s(n), taking s(1) = 0. Classify n as deficient for s(n) &lt; n, perfect for s(n) = n and abundant for s(n) &gt; n.</formal>
+  </passage>
+  <passage ref="ty-project-aliquot-chains-question">
+    <plain>Add the positive factors smaller than your number. Use the total as your next number. Where does this take you?</plain>
+    <formal>What behaviour results from repeatedly applying the positive proper-divisor sum to an integer?</formal>
+  </passage>
+  <passage ref="ty-project-aliquot-chains-investigate">
+    <plain>Start a new chain for each of 6, 10, 12, 20, 28 and 220. Add the positive factors smaller than the number to get the next one. After 1, write 0. Stop at 0, at the first repeat or after 30 steps. Say why each chain stopped.</plain>
+    <formal>Iterate the proper-divisor sum s from each initial value 6, 10, 12, 20, 28 and 220, with s(1) = 0. Terminate at zero, the first repeated value or 30 iterations, whichever occurs first. Record the stopping condition.</formal>
+  </passage>
+  <passage ref="ty-project-twin-primes-question">
+    <plain>Where can you find two primes that are exactly 2 apart?</plain>
+    <formal>How are pairs of primes with difference 2 distributed?</formal>
+  </passage>
+  <passage ref="ty-project-twin-primes-investigate">
+    <plain>Find every pair of primes that are 2 apart. Both must be at most 1,000. Count the pairs in each group of 100. Use the smaller prime to choose the group, such as 1 to 100 or 101 to 200.</plain>
+    <formal>Enumerate the prime pairs (p, p + 2) with p + 2 ≤ 1,000. Count them in successive intervals of 100, starting at 1, assigning each pair by its smaller prime p.</formal>
+  </passage>
+  <passage ref="ty-project-prime-gaps-question">
+    <plain>Pick any length you like. Can you find that many whole numbers in a row, all above 1 and none of them prime?</plain>
+    <formal>For every positive integer k, does a sequence of k consecutive composite integers exist?</formal>
+  </passage>
+  <passage ref="ty-project-prime-gaps-investigate">
+    <plain>List all primes up to 1,000 in order. Take each pair of neighbours. Subtract the smaller prime from the larger to find the gap. Take 1 off the gap to count the composite numbers in between. Record both numbers.</plain>
+    <formal>List the primes up to 1,000. For each consecutive pair p &lt; q, record both the prime gap q − p and the count q − p − 1 of intervening composite integers.</formal>
+  </passage>
+  <passage ref="ty-project-euler-polynomial-question">
+    <plain>A rule keeps giving you prime numbers. How sure can you be that it always will?</plain>
+    <formal>How much evidence does a run of prime outputs provide for the claim that a formula always generates primes?</formal>
+  </passage>
+  <passage ref="ty-project-euler-polynomial-investigate">
+    <plain>Try each whole number n from 0 to 50. Square it. Add n and then 41. Check every answer to see if it is prime, even if the pattern looks clear.</plain>
+    <formal>Evaluate n² + n + 41 for every integer n with 0 ≤ n ≤ 50. Test each output independently for primality.</formal>
+  </passage>
+  <passage ref="ty-project-mersenne-primes-question">
+    <plain>Start with a power of 2. Take away 1. When do you get a prime?</plain>
+    <formal>For which positive integer exponents n is one less than the nth power of 2 prime?</formal>
+  </passage>
+  <passage ref="ty-project-mersenne-primes-investigate">
+    <plain>Try each number n from 2 to 20. Multiply n copies of 2 together. Take away 1. Write down n and your answer. Show how you checked it was prime or give a factor other than 1 and the answer itself.</plain>
+    <formal>For every integer exponent n with 2 ≤ n ≤ 20, record n and the value obtained by subtracting 1 from the nth power of 2. Verify primality or exhibit a factor strictly between 1 and the resulting value.</formal>
+  </passage>
+  <passage ref="ty-project-fermat-numbers-question">
+    <plain>Raise 2 to the power n. Use that answer as the power of 2. Add 1. Do you always get a prime?</plain>
+    <formal>For every non-negative integer n, does raising 2 to the power (2 raised to n) and adding 1 yield a prime?</formal>
+  </passage>
+  <passage ref="ty-project-fermat-numbers-investigate">
+    <plain>Try n from 0 to 5. Work out all six answers. For the first five, try dividing by primes up to the square root to check they are prime. Use a calculator or computer if you need it. For the sixth, multiply the two factors below and check the exact answer.</plain>
+    <formal>Compute the Fermat numbers for integer indices 0 to 5. Establish primality for indices 0 to 4 by trial division, using technology as needed. Verify the given factorisation for index 5 by exact multiplication.</formal>
+  </passage>
+  <passage ref="ty-project-ulam-spiral-question">
+    <plain>Write numbers in a square spiral. Mark the primes. What patterns can you see?</plain>
+    <formal>What spatial patterns emerge when the primes are highlighted on a square spiral of consecutive positive integers?</formal>
+  </passage>
+  <passage ref="ty-project-ulam-spiral-investigate">
+    <plain>Put 1 in the middle. Move right one square for 2. Go up one, left two, down two, right three, up three and so on. Turn left each time and use each length twice. Number each square up to 441. Mark the primes. Leave 1 unmarked.</plain>
+    <formal>Place 1 at the centre and 2 immediately to its right. Number consecutive squares to 441, turning 90° anticlockwise after runs of 1, 1, 2, 2, 3, 3, … steps. Highlight precisely the primes, excluding 1.</formal>
+  </passage>
+  <passage ref="ty-project-euclid-algorithm-question">
+    <plain>Which pairs need the most divisions to find the biggest number that divides both exactly?</plain>
+    <formal>Which input pairs require the greatest number of divisions in Euclid’s algorithm for the highest common factor?</formal>
+  </passage>
+  <passage ref="ty-project-euclid-algorithm-investigate">
+    <plain>Try (48, 18), (55, 34), (89, 55), (144, 89) and (100, 37). Divide the larger number by the smaller. If the remainder is 0, stop. Otherwise, divide the smaller number by the remainder. Repeat until you get a remainder of 0. Count every division, including the last. Compare this with listing the factors.</plain>
+    <formal>Apply Euclid’s algorithm to (48, 18), (55, 34), (89, 55), (144, 89) and (100, 37). Count each division, including the one with zero remainder. Compare the procedure with explicit factor enumeration.</formal>
+  </passage>
+  <passage ref="ty-project-last-digits-question">
+    <plain>Can you tell what digit a huge power ends in without working out the whole number?</plain>
+    <formal>How can the units digit of a power with a very large exponent be predicted?</formal>
+  </passage>
+  <passage ref="ty-project-last-digits-investigate">
+    <plain>Start with 2. Write the last digit of each power from the first to the twentieth. Do the same for 3, 7 and 8. Count how many digits repeat in each pattern. Divide a new power’s exponent by that length. Use the remainder to predict the last digit.</plain>
+    <formal>For each base 2, 3, 7 and 8, record the units digits for integer exponents 1 to 20. Identify each minimal period and use the exponent’s remainder modulo that period to predict further units digits.</formal>
+  </passage>
+  <passage ref="ty-project-divisibility-tests-question">
+    <plain>A quick rule tells you if a number divides exactly. Can you explain why the rule works?</plain>
+    <formal>How can we justify the digit-based tests for divisibility?</formal>
+  </passage>
+  <passage ref="ty-project-divisibility-tests-investigate">
+    <plain>Choose 30 numbers with three or four digits. Include multiples and non-multiples of each divisor. For 3 and 9, add the digits. For 11, take turns subtracting and adding after the first digit. For 7, cut off the last digit. Double it and take it away from what remains. Check each test against direct division.</plain>
+    <formal>Use 30 three- or four-digit integers, including multiples and non-multiples of each divisor. Test the digit sum for 3 and 9 and the alternating digit sum for 11. For 7, subtract twice the final digit from the integer formed by the preceding digits. Verify each prediction by division.</formal>
+  </passage>
+  <passage ref="ty-project-pythagorean-triples-question">
+    <plain>Can you start with two whole numbers and make three side lengths for a right-angled triangle?</plain>
+    <formal>How can two integers generate a Pythagorean triple of positive integer side lengths?</formal>
+  </passage>
+  <passage ref="ty-project-pythagorean-triples-investigate">
+    <plain>Try each m from 2 to 14. For each m, try every n from 1 to one less than m. Work out a = m² − n², b = 2 × m × n and c = m² + n². Keep c at 200 or less. Write the shorter leg first. Remove repeated triples.</plain>
+    <formal>For all integer pairs satisfying 2 ≤ m ≤ 14 and 1 ≤ n &lt; m, calculate a = m² − n², b = 2mn and c = m² + n². Retain c ≤ 200, sort the legs in ascending order and eliminate duplicate triples.</formal>
+  </passage>
+  <passage ref="ty-project-square-triangular-question">
+    <plain>Which groups of dots can you arrange into a square and then into a triangle with rows of 1, 2, 3 dots and so on? Use every dot each time.</plain>
+    <formal>Which positive integers are simultaneously square numbers and triangular numbers?</formal>
+  </passage>
+  <passage ref="ty-project-square-triangular-investigate">
+    <plain>Try each n from 1 to 300. Multiply n by the next number and divide by 2. Can you make a square with that many dots? When you can, write down how many dots are on one side. This is the whole-number square root.</plain>
+    <formal>Compute the triangular numbers n(n + 1)/2 for all integers n from 1 to 300. Determine which are perfect squares and record their exact integer square roots.</formal>
+  </passage>
+  <passage ref="ty-project-collatz-question">
+    <plain>If you start with a small number, how many steps does it take to get to 1?</plain>
+    <formal>How many iterations of the Collatz rule are required for each small positive starting integer to reach 1?</formal>
+  </passage>
+  <passage ref="ty-project-collatz-investigate">
+    <plain>Start a new chain for every number from 1 to 100. Stop if you reach 1, even at the start. If the number is even, halve it. If it is odd, multiply by 3 and add 1. Stop after 1,000 steps even if you have yet to reach 1. Record the step count and the biggest number you saw, including the start.</plain>
+    <formal>For each integer initial value from 1 to 100, replace even n by n/2 and odd n by 3n + 1. Stop on first reaching 1 or after 1,000 iterations, whichever occurs first. Record the iteration count and the maximum value, including the initial term.</formal>
+  </passage>
+</readings>

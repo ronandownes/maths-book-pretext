@@ -28,3 +28,12 @@ Videos remain with their publishers. Links and the official film's normal embedd
 - Wes Roth, OpenAI's secret model just BROKE math...: https://www.youtube.com/watch?v=fTGIV3e8dTU (commentary on the manuscript release)
 
 Sources and video metadata checked on 17 November 2026. Mathematical and historical primary sources are also linked beside the corresponding slides.
+
+Added on 17 December 2026
+
+- Numberphile, No More Heroes, Terence Tao talks about AI and proof checking. https://www.youtube.com/watch?v=bAnwMdfcMVw
+- International Congress of Mathematicians, 2026 public lecture by Terence Tao. https://www.youtube.com/watch?v=M0--ZH1lOzg
+- Curt Jaimungal, The Last Generation of Mathematicians, interview with Jacob Tsimerman. The careers chapter starts at 1:08:50. https://www.youtube.com/watch?v=6uIJdXmB4vE
+- Jacob Tsimerman’s current roles. https://www.math.utoronto.ca/~jacobt/
+- University of Toronto, After the Fields Medal. https://srinstitute.utoronto.ca/news/jacob-tsimerman-after-the-fields-medal
+- The programme introduction follows the NCCA Transition Year Programme Statement. https://www.curriculumonline.ie/getmedia/5849acbf-0326-487a-beec-3db6b5878470/TY-Programme-Statement-ENG-INT.pdf

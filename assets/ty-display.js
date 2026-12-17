@@ -2,30 +2,138 @@
 (() => {
   "use strict";
 
+  // PreTeXt renders the everyday version. Keep its maths and links intact when
+  // switching text, even when a slide moves into the presentation dialog.
+  function readingControls() {
+    const page = document.querySelector("#ptx-content > section");
+    const variants = [...document.querySelectorAll("#ptx-content .ty-wording")];
+    if (!page || !variants.length || page.querySelector(".ty-reader")) return;
+    const choices = {plain: "Simpler", everyday: "Everyday", formal: "More formal"};
+    const key = "first-steps.ty.wording";
+    let level = "everyday";
+    try {
+      const saved = localStorage.getItem(key);
+      if (Object.hasOwn(choices, saved)) level = saved;
+    } catch { /* Private browsing can disable storage. */ }
+
+    const passages = variants.map(alt => {
+      const original = document.createElement("span");
+      original.className = "ty-original";
+      const para = alt.parentElement;
+      const label = para.querySelector(":scope > .alert");
+      // Leave the project labels and the native permalink in both versions.
+      const range = document.createRange();
+      if (label) range.setStartAfter(label);
+      else range.setStart(para, 0);
+      range.setEndBefore(alt);
+      original.append(range.extractContents());
+      alt.before(original);
+      return {alt, original, label};
+    });
+    const panel = document.createElement("div");
+    panel.className = "ty-reader";
+    const controls = [];
+    function apply(value) {
+      level = value;
+      for (const {alt, original, label} of passages) {
+        original.hidden = level !== "everyday";
+        alt.hidden = !original.hidden;
+        alt.textContent = alt.hidden ? "" : (label ? " " : "") + alt.dataset[level];
+      }
+      for (const button of controls)
+        button.setAttribute("aria-pressed", String(button.value === level));
+    }
+    function choose(value) {
+      if (value === level) return;
+      // Changing earlier paragraphs should not move the passage being read.
+      const slide = document.querySelector(".ty-display-dialog[open] .subsection");
+      const anchor = slide ? null : [...page.querySelectorAll(":scope > .subsection, .activity > .task")]
+        .find(node => node.getBoundingClientRect().bottom > panel.getBoundingClientRect().bottom + 10);
+      const top = anchor?.getBoundingClientRect().top;
+      apply(value);
+      if (anchor && top < window.innerHeight)
+        window.scrollBy({top: anchor.getBoundingClientRect().top - top, behavior: "instant"});
+      try { localStorage.setItem(key, level); } catch { /* The controls still work. */ }
+    }
+    function makeGroup() {
+      const group = document.createElement("div");
+      group.className = "ty-options";
+      group.setAttribute("role", "group");
+      group.setAttribute("aria-label", "Change the wording");
+      for (const [value, name] of Object.entries(choices)) {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.value = value;
+        button.textContent = name;
+        button.setAttribute("aria-pressed", String(value === level));
+        button.addEventListener("click", () => choose(value));
+        controls.push(button);
+        group.append(button);
+      }
+      return group;
+    }
+    panel.innerHTML = "<span>Change the wording</span>";
+    panel.append(makeGroup());
+    page.querySelector(":scope > .heading").after(panel);
+    page.classList.add("ty-reading-page");
+    const bar = document.getElementById("ptx-navbar");
+    const offsets = () => {
+      const fixed = bar && (getComputedStyle(bar).position === "sticky" ||
+        (getComputedStyle(bar).position === "fixed" && getComputedStyle(bar).top === "0px"));
+      const height = fixed ? bar.offsetHeight : 0;
+      page.style.setProperty("--ty-nav", height + "px");
+      page.style.setProperty("--ty-reader", panel.offsetHeight + "px");
+    };
+    offsets();
+    if (window.ResizeObserver) {
+      const observer = new ResizeObserver(offsets);
+      observer.observe(panel);
+      if (bar) observer.observe(bar);
+    }
+    if (page.id === "part-ty") {
+      const hint = document.createElement("p");
+      hint.className = "ty-hint";
+      hint.textContent = "Try all three. The wording changes. We’re all working on the same maths.";
+      panel.after(hint);
+    }
+    apply(level);
+    return makeGroup;
+  }
+
   function install() {
+    const makeGroup = readingControls();
+    // Enter and Escape on TY controls belong to the reader. PreTeXt also
+    // listens for these keys to restore focus in its own expandable panels.
+    document.addEventListener("keyup", event => {
+      if ((event.key === "Escape" || event.key === "Enter") &&
+          event.target.closest(".ty-reader, .ty-display-dialog, .ty-project-launch, .ty-display-launch"))
+        event.stopPropagation();
+    }, true);
     const settings = [
-      {id: "ty-news-story", title: "From Chess to Mathematical Discovery", label: "slide", expected: 18},
-      {id: "ty-number-theory-projects", title: "20 Number Theory Projects", label: "project", expected: 20}
+      {id: "ty-news-story", label: "slide"},
+      {id: "ty-number-theory-projects", label: "project"}
     ];
     for (const setting of settings) {
       const section = document.getElementById(setting.id);
       if (!section || section.dataset.tyDisplayReady) continue;
       const slides = [...section.querySelectorAll(":scope > .subsection")];
-      if (slides.length !== setting.expected) continue;
+      if (!slides.length || typeof HTMLDialogElement === "undefined") continue;
       section.dataset.tyDisplayReady = "true";
       const isStory = setting.id === "ty-news-story";
       if (isStory) {
         section.classList.add("ty-story-page");
         slides.forEach(slide => {
+          const title = slide.querySelector(":scope > .heading .title").textContent.trim();
           for (const preview of slide.querySelectorAll(".video-box > div[onclick]")) {
             preview.setAttribute("role", "button");
-            preview.setAttribute("aria-label", "Play the AlphaGo documentary");
+            preview.setAttribute("aria-label", "Show video player for " + title);
+            preview.addEventListener("click", () => slide.querySelector("iframe.video")?.focus());
             preview.tabIndex = 0;
             preview.addEventListener("keydown", event => {
               if (event.key === "Enter" || event.key === " ") { event.preventDefault(); preview.click(); }
             });
           }
-          for (const frame of slide.querySelectorAll("iframe.video")) frame.title = "AlphaGo — the official documentary";
+          for (const frame of slide.querySelectorAll("iframe.video")) frame.title = title;
           for (const paragraph of slide.querySelectorAll(":scope > .para")) {
             if (/^(Source|Sources|History|Results|Context|Background|Read further):/.test(paragraph.textContent.trim())) {
               paragraph.classList.add("ty-story-source");
@@ -43,14 +151,37 @@
       const launch = document.createElement("button");
       launch.type = "button";
       launch.className = "ty-display-launch";
-      launch.textContent = isStory ? "Start the visual classroom story" : "Display the 20 project choices";
+      launch.textContent = isStory ? "Start slides" : "Show projects";
       launch.setAttribute("aria-haspopup", "dialog");
-      const help = document.createElement("p");
-      help.textContent = "One idea at a time · arrow keys to move · Esc to return to the book";
-      toolbar.append(launch, help);
-      const firstHeading = section.querySelector(":scope > .heading");
-      if (firstHeading) firstHeading.after(toolbar);
-      else section.prepend(toolbar);
+      toolbar.append(launch);
+      if (isStory) {
+        const links = document.createElement("nav");
+        links.setAttribute("aria-label", "Go straight to a story");
+        for (const [id, label] of [["tao", "Terence Tao"], ["tsimerman", "Jacob Tsimerman"],
+                                   ["erdos", "Four dots"], ["video-choices", "Videos"]]) {
+          const a = document.createElement("a");
+          a.href = "#ty-news-" + id;
+          a.textContent = label;
+          links.append(a);
+        }
+        toolbar.append(links);
+      }
+      const home = document.createElement("a");
+      home.href = "part-ty.html";
+      home.textContent = "How we do TY Maths";
+      const goals = section.querySelector(":scope > .objectives");
+      const more = document.createElement("div");
+      more.className = "ty-more";
+      if (goals) {
+        const details = document.createElement("details");
+        details.innerHTML = "<summary>Learning intentions</summary>";
+        details.append(goals);
+        more.append(details);
+      }
+      more.append(home);
+      const intro = section.querySelector(":scope > .introduction");
+      if (isStory) intro.after(toolbar, more);
+      else intro.before(toolbar, more);
 
       const dialog = document.createElement("dialog");
       dialog.className = "ty-display-dialog";
@@ -77,7 +208,8 @@
           <button type="button" class="ty-display-next">Next →</button>
         </footer>`;
       document.body.append(dialog);
-      dialog.querySelector(".ty-display-kicker").textContent = `TY Maths · ${setting.title}`;
+      dialog.querySelector(".ty-display-kicker").textContent = section.querySelector(":scope > .heading .title").textContent;
+      if (makeGroup) dialog.querySelector(".ty-display-chooser").append(makeGroup());
       dialog.querySelector(".ty-display-chooser span").textContent = setting.label;
       const chooser = dialog.querySelector("select");
       titles.forEach((title, index) => {
@@ -90,6 +222,7 @@
       const heading = dialog.querySelector("h2");
       const viewport = dialog.querySelector(".ty-display-scroll");
       const content = dialog.querySelector(".ty-display-content");
+      chooser.setAttribute("aria-label", "Choose a " + setting.label);
       const previous = dialog.querySelector(".ty-display-previous");
       const next = dialog.querySelector(".ty-display-next");
       const fullscreen = dialog.querySelector(".ty-display-fullscreen");
@@ -130,11 +263,12 @@
       }
       launch.addEventListener("click", () => open(0, launch));
       slides.forEach((slide, index) => {
+        if (!index) return; // The main launch button is immediately above this slide.
         const button = document.createElement("button");
         button.type = "button";
         button.className = "ty-project-launch";
         button.setAttribute("aria-haspopup", "dialog");
-        button.textContent = `Display ${setting.label} ${index + 1}`;
+        button.textContent = `Show ${setting.label} ${index + 1}`;
         slide.querySelector(":scope > .heading").after(button);
         button.addEventListener("click", () => open(index, button));
       });
@@ -167,13 +301,22 @@
         returnFocus.focus();
       });
       dialog.addEventListener("keydown", event => {
+        // Keep the textbook’s own navigation and knowl shortcuts out of the dialog.
+        event.stopPropagation();
         if (event.altKey || event.ctrlKey || event.metaKey || event.target.closest("select,input,textarea")) return;
         if (event.key === "ArrowRight") { event.preventDefault(); render(position + 1); }
         if (event.key === "ArrowLeft") { event.preventDefault(); render(position - 1); }
         if (event.key === "Home") { event.preventDefault(); render(0); }
         if (event.key === "End") { event.preventDefault(); render(slides.length - 1); }
       });
-      window.addEventListener("beforeprint", () => { if (dialog.open) dialog.close(); });
+      window.addEventListener("beforeprint", () => {
+        if (dialog.open) { restore(); dialog.close(); }
+        const goalsDetails = more.querySelector("details");
+        if (goalsDetails && !goalsDetails.open) {
+          goalsDetails.open = true;
+          window.addEventListener("afterprint", () => { goalsDetails.open = false; }, {once: true});
+        }
+      });
     }
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", install, {once: true});

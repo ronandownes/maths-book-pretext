@@ -2,213 +2,216 @@
 <chapter xml:id="chapter-ty-maths-news">
   <title>Maths in the News</title>
   <introduction>
-    <p>Computers have surprised chess champions, Go players and mathematicians. Follow the people, the games and the ideas, then investigate a question for yourself.</p>
+    <p xml:id="ty-news-invite">A chess champion resigns. A computer makes a move that looks wrong. Two mathematicians face a choice about their future. What would you do?</p>
+    <p>Go straight to <xref ref="ty-news-tao" text="custom">Terence Tao</xref>, <xref ref="ty-news-tsimerman" text="custom">Jacob Tsimerman</xref> or <xref ref="ty-news-erdos" text="custom">the four-point puzzle</xref>.</p>
   </introduction>
   <section xml:id="ty-news-story">
-    <title>From Chess to Mathematical Discovery</title>
+    <title>The Changing of the Guard</title>
     <objectives>
       <title>Learning Intentions</title>
       <ul>
-        <li><p>Describe a surprising moment in chess, Go or mathematics.</p></li>
+        <li><p>Explain how a computer surprised a player or a mathematician.</p></li>
         <li><p>Count pairs of points exactly one unit apart.</p></li>
-        <li><p>Explain why a mathematical claim needs checking.</p></li>
+        <li><p>Show how one example can overturn a claim.</p></li>
       </ul>
     </objectives>
     <introduction>
-      <p><em>A visual classroom story · updated 17 November 2026.</em> Use the display button for one short slide at a time. Pictures, game diagrams and video links are included. Choose a short video excerpt during class; the full documentary is optional.</p>
+      <p xml:id="ty-news-hook">If a computer gives you the right answer, what’s left for you to do?</p>
     </introduction>
     <subsection xml:id="ty-news-opening">
-      <title>Can a Computer Surprise Us?</title>
+      <title>Who’s in charge?</title>
       <figure xml:id="ty-news-figure-route">
-        <caption>Three stages of our story.</caption>
+        <caption>From chess and Go to mathematical discovery.</caption>
         <image source="ty-news/story-route" width="100%"><shortdescription>Chess in 1997, Go in 2016 and mathematical discovery in 2026.</shortdescription></image>
       </figure>
-      <p>A chess champion loses. A Go move surprises the experts. A mathematical conjecture turns out to be false.</p>
-      <p>These are different achievements. We will look at what actually happened.</p>
-      <p><alert>Predict:</alert> Which is harder to recognise: a winning move, or a correct proof?</p>
+      <p xml:id="ty-read-opening">A changing of the guard happens when someone new takes over a job. Computers can now beat champions at chess and Go. They can even help discover new maths. Has the job of the mathematician changed?</p>
+      <p>Pick one job you would keep for yourself. Compare answers with a partner. Come back to your choice after the stories.</p>
+    </subsection>
+    <subsection xml:id="ty-news-tao">
+      <title>Terence Tao asks who will check the work</title>
+      <figure xml:id="ty-news-video-tao">
+        <caption>Terence Tao talks to Numberphile about a sudden flood of AI proofs.</caption>
+        <video youtube="bAnwMdfcMVw" width="100%" aspect="16:9" play-at="embed" preview="generic"><title>Terence Tao asks who will check the work</title></video>
+      </figure>
+      <p xml:id="ty-tao-voice">Imagine getting 722 maths papers to read in one day. In October 2026, OpenAI released that many at once. Mathematician Terence Tao spoke about what happens when artificial intelligence (AI) writes proofs faster than people can read them.</p>
+      <p><url href="https://www.youtube.com/watch?v=bAnwMdfcMVw" visual="">Terence Tao on Numberphile</url>. Watch the first two minutes. What worries him?</p>
+      <p>Suppose a classmate hands you a correct answer with three pages of working. Pick one step you’d want them to explain. Why that step?</p>
+      <p>For a longer watch, try <url href="https://www.youtube.com/watch?v=M0--ZH1lOzg" visual="">Tao’s public lecture at the 2026 International Congress of Mathematicians</url>.</p>
+    </subsection>
+    <subsection xml:id="ty-news-tsimerman">
+      <title>Jacob Tsimerman changes direction</title>
+      <figure xml:id="ty-news-video-tsimerman">
+        <caption>Jacob Tsimerman talks to Curt Jaimungal about his decision.</caption>
+        <video youtube="6uIJdXmB4vE" width="100%" aspect="16:9" play-at="embed" preview="generic"><title>Jacob Tsimerman changes direction</title></video>
+      </figure>
+      <p xml:id="ty-tsimerman-voice">In 2026, Canadian mathematician Jacob Tsimerman won the Fields Medal, one of the biggest prizes in maths. He decided to take time away from his usual research to work on making AI safer.</p>
+      <p><url href="https://www.youtube.com/watch?v=6uIJdXmB4vE&amp;t=4130s" visual="">Jacob Tsimerman on careers from 1:08:50</url>. Listen for one skill you could practise this year.</p>
+      <p>Think of a job you’d like to try on work experience. Which task would you let AI do? Which decision would you want a person to check? Give a reason.</p>
+      <p>Check <url href="https://www.math.utoronto.ca/~jacobt/" visual="">Tsimerman’s own account of his roles</url> and <url href="https://srinstitute.utoronto.ca/news/jacob-tsimerman-after-the-fields-medal" visual="">the University of Toronto’s report</url>.</p>
     </subsection>
     <subsection xml:id="ty-news-chess-first-match">
-      <title>1996: Kasparov Wins the Match</title>
+      <title>1996 · One game down</title>
       <figure xml:id="ty-news-figure-deep-blue">
-        <caption>A Deep Blue computer at the Computer History Museum. Photo: James the photographer, unchanged, <url href="https://creativecommons.org/licenses/by/2.0/" visual="CC BY 2.0"/>; <url href="https://commons.wikimedia.org/wiki/File:Deep_Blue.jpg" visual="source"/>.</caption>
+        <caption>A Deep Blue computer at the Computer History Museum. Photo: James the photographer, unchanged, <url href="https://creativecommons.org/licenses/by/2.0/" visual="">CC BY 2.0</url>; <url href="https://commons.wikimedia.org/wiki/File:Deep_Blue.jpg" visual="">source</url>.</caption>
         <image source="ty-news/deep-blue.jpg" width="65%"><shortdescription>A tall Deep Blue computer cabinet photographed in a museum, rather than at the match.</shortdescription></image>
       </figure>
-      <p>IBM’s Deep Blue won the first game against world chess champion <em>Garry Kasparov</em>.</p>
-      <p>Kasparov recovered and won the six-game match <m>4-2</m>.</p>
-      <p><alert>Notice:</alert> Winning one game is different from winning a match.</p>
-      <p>History: <url href="https://www.ibm.com/history/deep-blue" visual="IBM’s account of the matches"/>.</p>
+      <p xml:id="ty-read-chess-first-match">Garry Kasparov was world chess champion. He lost the first game to IBM’s computer, Deep Blue. There were five games left. Kasparov came back to win the match by 4 points to 2.</p>
+      <p>If you saw only the first game, what might you have predicted?</p>
+      <p>History: <url href="https://www.ibm.com/history/deep-blue" visual="">IBM’s account of the matches</url>.</p>
     </subsection>
     <subsection xml:id="ty-news-chess-rematch">
-      <title>1997: The Rematch Turns</title>
+      <title>1997 · The champion resigns</title>
       <figure xml:id="ty-news-figure-chess-rematch">
         <caption>The result of each game, shown as points.</caption>
         <image source="ty-news/chess-rematch" width="100%"><shortdescription>Kasparov wins game one; Deep Blue wins game two; games three, four and five are draws; Deep Blue wins game six and the match.</shortdescription></image>
       </figure>
-      <p>Kasparov won the opener. Deep Blue won the next game. Three draws followed.</p>
-      <p>Everything came down to the final game. Deep Blue won it, taking the match <m>3\frac12-2\frac12</m>.</p>
-      <p><url href="https://www.youtube.com/watch?v=5hRNlfAUeEE" visual="Watch: EndGame — Challenging the Chess Masters (Computer History Museum)"/>.</p>
-      <p><alert>Watch for:</alert> What changed between the two matches? How did the pressure become part of the story?</p>
-      <p>Results: <url href="https://www.ibm.com/history/deep-blue" visual="IBM match history"/>.</p>
+      <p xml:id="ty-read-chess-rematch">Kasparov won the first game of the rematch. Deep Blue won the second. Three draws left them level. After 19 moves in game six, Kasparov resigned. In chess, that means he conceded the game. Deep Blue won the match by <m>3\frac12</m> points to <m>2\frac12</m>.</p>
+      <p>A win earns one point. A draw earns half a point each. Can you use the diagram to check the final score?</p>
+      <p><url href="https://www.youtube.com/watch?v=5hRNlfAUeEE" visual="">Watch: EndGame — Challenging the Chess Masters (Computer History Museum)</url>.</p>
+      <p>Read <url href="https://www.ibm.com/history/deep-blue" visual="">IBM’s match history</url> and <url href="https://www.aps.org/apsnews/2002/02/1996-kasparov-vs-deep-blue" visual="">the account of the last game</url>.</p>
     </subsection>
     <subsection xml:id="ty-news-lee-sedol">
-      <title>2016: Lee Sedol Meets AlphaGo</title>
+      <title>2016 · Lee Sedol meets AlphaGo</title>
       <figure xml:id="ty-news-figure-lee-sedol">
-        <caption>Lee Sedol in May 2016, after the match. Photo: LG Electronics, unchanged, <url href="https://creativecommons.org/licenses/by/2.0/" visual="CC BY 2.0"/>; <url href="https://commons.wikimedia.org/wiki/File:Lee_Se-Dol.jpg" visual="source"/>.</caption>
+        <caption>Lee Sedol in May 2016, after the match. Photo: LG Electronics, unchanged, <url href="https://creativecommons.org/licenses/by/2.0/" visual="">CC BY 2.0</url>; <url href="https://commons.wikimedia.org/wiki/File:Lee_Se-Dol.jpg" visual="">source</url>.</caption>
         <image source="ty-news/lee-sedol.jpg" width="100%"><shortdescription>A portrait of Go champion Lee Sedol at a later event in 2016.</shortdescription></image>
       </figure>
-      <p>Go champion <em>Lee Sedol</em> faced Google DeepMind’s AlphaGo in Seoul.</p>
-      <p>The match lasted five games. Two particular moves became central to the story: <em>AlphaGo’s Move 37</em> and <em>Lee’s Move 78</em>.</p>
-      <p><alert>First:</alert> Learn just enough Go to follow the pictures.</p>
-      <p>Source: <url href="https://deepmind.google/research/alphago/" visual="Google DeepMind: AlphaGo"/>.</p>
+      <p xml:id="ty-read-lee-sedol">In Seoul, Go champion Lee Sedol faced a computer program called AlphaGo. Across five games, two moves made people sit up. The computer played one. Lee played the other.</p>
+      <p>What would surprise you more, a computer fooling an expert or a player fooling a computer?</p>
+      <p>Source: <url href="https://deepmind.google/research/alphago/" visual="">Google DeepMind: AlphaGo</url>.</p>
     </subsection>
     <subsection xml:id="ty-news-go-rules">
-      <title>Go: A Few Simple Rules</title>
+      <title>Where can the white stone escape?</title>
       <figure xml:id="ty-news-figure-go-rules">
         <caption>A small teaching board, separate from the match.</caption>
         <image source="ty-news/go-capture" width="100%"><shortdescription>A white stone has one remaining adjacent empty intersection; black fills it and captures the white stone.</shortdescription></image>
       </figure>
-      <p>Place black and white stones on <em>intersections</em>, taking turns. The full board has <m>19\times19</m> intersections.</p>
-      <p>An adjacent empty intersection is a <em>liberty</em>. A group with no liberties is captured. Players aim to control territory.</p>
-      <p><alert>Try:</alert> Point to the white stone’s last liberty before looking at the second board.</p>
+      <p xml:id="ty-read-go-rules">Take turns putting stones where grid lines meet. An empty spot one step up, down, left or right is a <em>liberty</em>. A stone or connected group with no liberties is captured. The full board has <m>19</m> rows and <m>19</m> columns.</p>
+      <p>Cover the second board. Where would you put a black stone to take the white one?</p>
     </subsection>
     <subsection xml:id="ty-news-move-37">
-      <title>Game 2: The Move That Looked Wrong</title>
+      <title>Game 2 · A move that looked wrong</title>
       <figure xml:id="ty-news-figure-move-37">
-        <caption>The actual position after Black 37 at P10, highlighted in red. Original drawing from the <url href="https://homepages.cwi.nl/~aeb/go/games/games/AlphaGo/LeeSedol/2.sgf" visual="game record"/>.</caption>
+        <caption>The actual position after Black 37 at P10, highlighted in red. Original drawing from the <url href="https://homepages.cwi.nl/~aeb/go/games/games/AlphaGo/LeeSedol/2.sgf" visual="">game record</url>.</caption>
         <image source="ty-news/go-move-37" width="100%"><shortdescription>The Go board after AlphaGo’s surprising move 37, a black stone at P10 on the fifth line from the right.</shortdescription></image>
       </figure>
-      <p>AlphaGo placed a black stone on the fifth line from the edge. Expert commentators were surprised; it looked like an unusual choice.</p>
-      <p>The move helped AlphaGo win Game 2.</p>
-      <p><url href="https://www.youtube.com/watch?v=JNrXgpSEEIE" visual="Watch: Move 37 — the live commentary"/>.</p>
-      <p><alert>Pause and discuss:</alert> Is an unfamiliar move necessarily a mistake?</p>
-      <p>Context: <url href="https://deepmind.google/blog/10-years-of-alphago/" visual="DeepMind’s account of Move 37"/>.</p>
+      <p xml:id="ty-read-move-37">AlphaGo put a stone five lines in from the edge. Some experts thought it looked like a mistake. That move helped AlphaGo win the game.</p>
+      <p>What would make you change your mind about a move you thought was a mistake?</p>
+      <p><url href="https://www.youtube.com/watch?v=JNrXgpSEEIE" visual="">Watch: Move 37 — the live commentary</url>.</p>
+      <p>Context: <url href="https://deepmind.google/blog/10-years-of-alphago/" visual="">DeepMind’s account of Move 37</url>.</p>
     </subsection>
     <subsection xml:id="ty-news-move-78">
-      <title>Game 4: Lee Sedol Answers</title>
+      <title>Game 4 · Lee finds an answer</title>
       <figure xml:id="ty-news-figure-move-78">
-        <caption>The actual position after White 78 at L11, highlighted in red. Original drawing from the <url href="https://homepages.cwi.nl/~aeb/go/games/games/AlphaGo/LeeSedol/4.sgf" visual="game record"/>.</caption>
+        <caption>The actual position after White 78 at L11, highlighted in red. Original drawing from the <url href="https://homepages.cwi.nl/~aeb/go/games/games/AlphaGo/LeeSedol/4.sgf" visual="">game record</url>.</caption>
         <image source="ty-news/go-move-78" width="100%"><shortdescription>The Go board after Lee Sedol’s move 78, a white stone at L11 in the central fighting.</shortdescription></image>
       </figure>
-      <p>After losing the first three games, Lee found his own surprising move: <em>White 78</em>.</p>
-      <p>It helped him win Game 4. A very strong computer opponent could still make mistakes.</p>
-      <p><alert>Discuss:</alert> What does Lee’s response add to the story?</p>
-      <p>Source: <url href="https://deepmind.google/research/alphago/" visual="DeepMind on the two famous moves"/>.</p>
+      <p xml:id="ty-read-move-78">Lee had lost three games in a row. In game four, he played the white stone marked in red. Move 78 caught AlphaGo out and helped him win.</p>
+      <p>Imagine giving Lee advice after game three. What would you have said?</p>
+      <p>Source: <url href="https://deepmind.google/research/alphago/" visual="">DeepMind on the two famous moves</url>.</p>
     </subsection>
     <subsection xml:id="ty-news-watch-alphago">
-      <title>Watch the Human Story</title>
+      <title>Watch the people around the board</title>
       <figure xml:id="ty-news-video-alphago">
         <caption>The official AlphaGo documentary, published by Google DeepMind.</caption>
         <video youtube="WXuK6gekU1Y" width="100%" aspect="16:9" play-at="embed" preview="generic"><title>AlphaGo — The Movie</title></video>
       </figure>
-      <p><url href="https://www.youtube.com/watch?v=WXuK6gekU1Y" visual="Open the official AlphaGo documentary on YouTube"/>.</p>
-      <p>Choose a short excerpt around the match. Watch the players, commentators and team members as well as the board.</p>
-      <p><alert>Watch for:</alert> Surprise, uncertainty, disappointment and recovery. What changes somebody’s mind?</p>
-      <p>The final score was <em>AlphaGo 4, Lee Sedol 1</em>. The full documentary is optional viewing beyond this lesson.</p>
+      <p xml:id="ty-read-watch-alphago">AlphaGo won four games. Lee won one. Watch a few minutes of the film with the sound off. See if you can tell who is winning from the faces in the room.</p>
+      <p>Play the same moment with sound. Which clues helped you? Did any lead you astray?</p>
+      <p><url href="https://www.youtube.com/watch?v=WXuK6gekU1Y" visual="">Open the official AlphaGo documentary on YouTube</url>.</p>
     </subsection>
     <subsection xml:id="ty-news-alphazero-stockfish">
-      <title>AlphaZero and Stockfish</title>
+      <title>How did two computers get on?</title>
       <figure xml:id="ty-news-figure-alphazero">
         <caption>The 1,000-game chess test reported in 2018. The bar is proportional to the results.</caption>
         <image source="ty-news/alphazero-stockfish" width="100%"><shortdescription>AlphaZero wins 155 games, draws 839 and loses 6 against Stockfish in the reported evaluation.</shortdescription></image>
       </figure>
-      <p>AlphaZero learned through <em>self-play</em>: play games, learn from the results, and improve.</p>
-      <p>It was tested against the chess engine <em>Stockfish</em>. Many games were draws.</p>
-      <p><alert>Check:</alert> Do the three counts add to <m>1000</m>? Why should we name the year and test conditions?</p>
-      <p>Source: <url href="https://deepmind.google/blog/alphazero-shedding-new-light-on-chess-shogi-and-go/" visual="DeepMind’s 2018 evaluation"/>. These are historical results, rather than a comparison with today’s engines.</p>
+      <p xml:id="ty-read-alphazero-stockfish">AlphaZero learnt by playing games against itself. This is called <em>self-play</em>. In a 2018 chess test against another program, Stockfish, it won 155 times, drew 839 games and lost 6.</p>
+      <p>Check the total. Someone says, <q>AlphaZero won most games.</q> How would you answer using the numbers?</p>
+      <p>Source: <url href="https://deepmind.google/blog/alphazero-shedding-new-light-on-chess-shogi-and-go/" visual="">DeepMind’s 2018 evaluation</url>. These are historical results, rather than a comparison with today’s engines.</p>
     </subsection>
     <subsection xml:id="ty-news-erdos">
-      <title>Erdős: Count the One-Unit Pairs</title>
+      <title>Paul Erdős and the four-point puzzle</title>
       <figure xml:id="ty-news-figure-unit-pairs">
-        <caption>Moving four points changes the number of pairs exactly one unit apart.</caption>
+        <caption>Four points on a flat page. Count only the pairs exactly one unit apart.</caption>
         <image source="ty-news/unit-pairs" width="100%"><shortdescription>A square has four unit pairs; a rhombus made of two equilateral triangles has five.</shortdescription></image>
       </figure>
-      <p>Put points on a flat plane. Count pairs exactly <m>1</m> unit apart.</p>
-      <p>Paul Erdős asked how large this count can become as the number of points grows.</p>
-      <p><alert>Try:</alert> Check every blue link. Where does the extra unit pair come from in the second picture?</p>
-      <p>Context: <url href="https://openai.com/index/model-disproves-discrete-geometry-conjecture/" visual="the planar unit-distance problem"/>.</p>
+      <p xml:id="ty-read-erdos">In 1946, Hungarian mathematician Paul Erdős asked a question about dots on a flat page. How many pairs can you place exactly one unit apart? Start with four dots. Count each pair once.</p>
+      <p>Keep all four sides one unit long. Can a diagonal be one unit long too? Explain it to a younger pupil. Then use the words <em>equilateral triangle</em> to explain it to a mathematician.</p>
+      <p>Context: <url href="https://openai.com/index/model-disproves-discrete-geometry-conjecture/" visual="">the planar unit-distance problem</url>.</p>
     </subsection>
     <subsection xml:id="ty-news-cube">
-      <title>Why the Cube Does Not Settle It</title>
+      <title>Could we use a cube?</title>
       <figure xml:id="ty-news-figure-cube">
         <caption>A unit cube, drawn in perspective. The picture represents a three-dimensional object.</caption>
         <image source="ty-news/cube-distances" width="100%"><shortdescription>The cube’s twelve edges have length one; a face diagonal has length square root two and a body diagonal square root three.</shortdescription></image>
       </figure>
-      <p>A cube has <m>8</m> vertices and <m>12</m> unit edges. Its face diagonals are <m>\sqrt2</m>; its body diagonals are <m>\sqrt3</m>.</p>
-      <p>But the Erdős problem keeps <em>every point on a flat plane</em>. Flattening a cube changes its distances.</p>
-      <p><alert>Remember:</alert> <m>9^3=729</m> and <m>10^3=1000</m> count points in cubic grids. They do not provide a planar counterexample.</p>
+      <p xml:id="ty-read-cube">A cube has eight corners and twelve edges. Make each edge one unit long. The diagonals across a face are <m>\sqrt{2}</m> units long and those through the centre are <m>\sqrt{3}</m> units long. The trouble is that the eight corners don’t all lie on one flat surface.</p>
+      <p>Trace the edges on the drawing. Does every edge on the page have the same length? What has the drawing changed?</p>
     </subsection>
     <subsection xml:id="ty-news-erdos-ai">
-      <title>May 2026: A Conjecture Fails</title>
+      <title>May 2026 · A prediction fails</title>
       <figure xml:id="ty-news-figure-unit-result">
-        <caption>The important distinction: a conjecture can be disproved by a checked construction.</caption>
+        <caption>A counterexample shows that a claim fails.</caption>
         <image source="ty-news/unit-distance-result" width="100%"><shortdescription>A grid-based expectation is defeated by a different construction, which mathematicians check and explain.</shortdescription></image>
       </figure>
-      <p>Mathematicians had expected grid-based constructions to be essentially best.</p>
-      <p>An AI-generated construction beat the predicted growth. On <em>20 May 2026</em>, mathematicians published a human-verified explanation of the counterexample.</p>
-      <p>The advanced construction uses number theory. Our cube is a classroom comparison, not that construction.</p>
-      <p><alert>Discuss:</alert> Why is finding a counterexample different from trying more examples?</p>
-      <p>Read further: <url href="https://arxiv.org/abs/2605.20695" visual="the mathematicians’ companion paper"/>.</p>
-      <p><url href="https://www.youtube.com/watch?v=ZJ8KThKAfbs" visual="Watch: Matt Parker — Has an AI discovered new maths?"/>. Look for the unit-distance problem and the unexpected construction.</p>
+      <p xml:id="ty-read-erdos-ai">As you add more dots, how quickly can the number of one-unit pairs grow? Mathematicians had a prediction, called a <em>conjecture</em>. An AI found a way to make that count grow faster than expected. Mathematicians checked the argument and explained why it worked.</p>
+      <p>Our four dots overturn the claim that four pairs is the most you can make. The 2026 result concerns what happens as the number of dots grows. Does it give the exact maximum for every number of dots?</p>
+      <p>Read further: <url href="https://arxiv.org/abs/2605.20695" visual="">the mathematicians’ companion paper</url>.</p>
+      <p><url href="https://www.youtube.com/watch?v=ZJ8KThKAfbs" visual="">Watch: Matt Parker — Has an AI discovered new maths?</url>. Look for the unit-distance problem and the unexpected construction.</p>
     </subsection>
     <subsection xml:id="ty-news-fluid-question">
-      <title>Air and Water Need Mathematics Too</title>
+      <title>What can you learn from a photograph?</title>
       <figure xml:id="ty-news-figure-vortex">
-        <caption>Smoke reveals an aircraft’s wake vortex. NASA Langley; edited by Fir0002; <url href="https://commons.wikimedia.org/wiki/File:Airplane_vortex_edit.jpg" visual="public-domain image and source"/>. Shown unchanged.</caption>
+        <caption>Smoke reveals an aircraft’s wake vortex. NASA Langley; edited by Fir0002; <url href="https://commons.wikimedia.org/wiki/File:Airplane_vortex_edit.jpg" visual="">public-domain image and source</url>. Shown unchanged.</caption>
         <image source="ty-news/wake-vortex.jpg" width="100%"><shortdescription>Coloured smoke makes the curling wake behind an aircraft visible.</shortdescription></image>
       </figure>
-      <p>Look at the swirling air behind the aircraft.</p>
-      <p>The Navier–Stokes equations model moving fluids, including air and water. They matter in aircraft design, weather and blood flow.</p>
-      <p><alert>Discuss:</alert> What can a photograph show us? What would we need a mathematical model to predict?</p>
-      <p>Background: <url href="https://www.claymath.org/millennium/navier-stokes-equation/" visual="Clay Mathematics Institute"/>.</p>
+      <p xml:id="ty-read-fluid-question">Smoke makes the spinning air behind this aircraft visible. Mathematicians use the Navier–Stokes equations to describe how fluids such as air and water move.</p>
+      <p>Point to something you can see. Now name something you’d need a model to predict. What might a pilot want to know?</p>
+      <p>Background: <url href="https://www.claymath.org/millennium/navier-stokes-equation/" visual="">Clay Mathematics Institute</url>.</p>
     </subsection>
     <subsection xml:id="ty-news-september-claim">
-      <title>September 2026: A Major Proof Claim</title>
+      <title>September 2026 · A claim about swirling water</title>
       <figure xml:id="ty-news-figure-fluid-question">
         <caption>A sketch of the question, not a simulation or the claimed construction.</caption>
         <image source="ty-news/fluid-question" width="100%"><shortdescription>Smooth flow and a spiral illustrate the question of whether a mathematical fluid model can develop a singularity.</shortdescription></image>
       </figure>
-      <p>Can initially smooth fluid motion develop a mathematical breakdown?</p>
-      <p>On <em>8 September 2026</em>, OpenAI announced a proof claim involving a smooth external force and a finite-time singularity.</p>
-      <p>The construction starts with fluid at rest, driven by a smooth external force. Carefully designed oscillatory pulses within the flow sustain a shrinking vortex.</p>
-      <p>The predicted maximum speed grows without bound as a finite time approaches. Total kinetic energy stays finite because the fastest motion is concentrated in a shrinking region. This signals a breakdown of the mathematical fluid model.</p>
-      <p><url href="https://www.youtube.com/watch?v=82WhfkCWU2Y" visual="Watch: Visualising the collapsing Navier–Stokes vortex — Complexity"/>. Watch the vortex become thinner and faster.</p>
-      <p><url href="https://www.youtube.com/watch?v=PsWR1rQEWYo&amp;t=478s" visual="Watch: Quanta’s explanation from 7:58 — what does blowup mean?"/>. The recent proof claim is discussed from <url href="https://www.youtube.com/watch?v=PsWR1rQEWYo&amp;t=688s" visual="11:28"/>.</p>
-      <p>A published claim still needs scrutiny. Clay’s page remains labelled <em>Active</em> when checked for this lesson.</p>
-      <p><alert>Discuss:</alert> What evidence would help us decide whether the claim is correct?</p>
-      <p>Sources: <url href="https://openai.com/index/navier-stokes-solution/" visual="the announcement"/>; <url href="https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf#page=3" visual="the paper’s physical description and diagrams, pages 3–6"/>; <url href="https://www.claymath.org/millennium/navier-stokes-equation/" visual="Clay’s problem page"/>.</p>
+      <p xml:id="ty-read-september-claim">On 8 September, OpenAI said it had found a proof about a model of fluid flow. In the model, a smooth force sets the fluid moving. A swirl gets tighter and faster. The predicted speed rises beyond any limit as a particular time approaches. This is called <em>blow-up</em>.</p>
+      <p>How could we tell the difference between a film that illustrates an idea and evidence that proves it? Who should check a claim like this?</p>
+      <p><url href="https://www.youtube.com/watch?v=82WhfkCWU2Y" visual="">Watch: Visualising the collapsing Navier–Stokes vortex — Complexity</url>. Watch the vortex become thinner and faster.</p>
+      <p><url href="https://www.youtube.com/watch?v=PsWR1rQEWYo&amp;t=478s" visual="">Watch: Quanta’s explanation from 7:58 — what does blowup mean?</url>. The recent proof claim is discussed from <url href="https://www.youtube.com/watch?v=PsWR1rQEWYo&amp;t=688s" visual="">11:28</url>.</p>
+      <p>Sources: <url href="https://openai.com/index/navier-stokes-solution/" visual="">the announcement</url>; <url href="https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf#page=3" visual="">the paper’s physical description and diagrams, pages 3–6</url>; <url href="https://www.claymath.org/millennium/navier-stokes-equation/" visual="">Clay’s problem page</url>.</p>
     </subsection>
     <subsection xml:id="ty-news-october-release">
-      <title>October 2026: 722 Papers Arrive</title>
+      <title>October 2026 · Who will read 722 papers?</title>
       <figure xml:id="ty-news-figure-722">
         <caption>Every small card represents one manuscript in the original release.</caption>
         <image source="ty-news/722-manuscripts" width="100%"><shortdescription>722 manuscript symbols arranged in 38 columns and 19 rows.</shortdescription></image>
       </figure>
-      <p>On <em>6 October 2026</em>, OpenAI released <em>722 mathematical manuscripts</em>, grouped into <em>372 related families</em>.</p>
-      <p>This was a collection of papers. Some results had computer-checked Lean proofs; others required further checking.</p>
-      <p><alert>Think:</alert> If many papers arrive at once, who checks them, explains them and spots connections?</p>
-      <p>Source: <url href="https://github.com/openai/math/tree/adc7f1241b42e322a6451854ab7e4b4c146bf78a" visual="the original collection"/>.</p>
-      <p><url href="https://www.youtube.com/watch?v=fTGIV3e8dTU" visual="Watch: Wes Roth — the reaction to 722 mathematical manuscripts"/>. Which claims need independent checking?</p>
+      <p xml:id="ty-read-october-release">On 6 October, OpenAI released 722 papers in 372 groups. Some results came with proofs checked by a computer program called Lean. Other arguments still needed checking.</p>
+      <p>Each mark stands for one paper. How could you check the total without counting every mark? What can’t the picture tell you?</p>
+      <p>Source: <url href="https://github.com/openai/math/tree/adc7f1241b42e322a6451854ab7e4b4c146bf78a" visual="">the original collection</url>.</p>
+      <p><url href="https://www.youtube.com/watch?v=fTGIV3e8dTU" visual="">Watch: Wes Roth — the reaction to 722 mathematical manuscripts</url>. Which claims need independent checking?</p>
     </subsection>
     <subsection xml:id="ty-news-corrections">
-      <title>Checking Can Change the Story</title>
+      <title>One small sign, three papers</title>
       <figure xml:id="ty-news-figure-dependencies">
         <caption>One faulty argument can affect other work that depends on it.</caption>
         <image source="ty-news/proof-dependencies" width="100%"><shortdescription>A sign error in one manuscript affects two dependent manuscripts; three are withdrawn.</shortdescription></image>
       </figure>
-      <p>On <em>7 October</em>, three manuscripts were withdrawn after a sign error affected one argument and two dependent papers.</p>
-      <p>Two further manuscripts were added on <em>26 October</em>. The catalogue checked for this lesson contains <em>721 manuscripts in 373 families</em>.</p>
-      <p><alert>Connect:</alert> If an early line in your working is wrong, which later answers must you recheck?</p>
-      <p>Source: <url href="https://github.com/openai/math/blob/main/history.md" visual="the public correction history"/>.</p>
+      <p xml:id="ty-read-corrections">On 7 October, three papers were withdrawn. One had a sign error. Two others relied on it. Two new papers appeared on 26 October. Start with the original 722.</p>
+      <p>How many papers were in the collection on 26 October? Check your answer against the record. If one line in your own work changes, which later lines must you revisit?</p>
+      <p>Source: <url href="https://github.com/openai/math/blob/main/history.md" visual="">the public correction history</url>.</p>
     </subsection>
     <subsection xml:id="ty-news-our-test">
-      <title>Our Turn to Investigate</title>
+      <title>Now it’s your turn</title>
       <figure xml:id="ty-news-figure-investigation">
         <caption>Four questions for our own work.</caption>
         <image source="ty-news/our-investigation" width="100%"><shortdescription>Ask a question, test it, explain the pattern and state what the evidence establishes.</shortdescription></image>
       </figure>
-      <p>You can investigate <em>recurring decimals, 142857, Goldbach, perfect numbers</em> and many other questions.</p>
-      <p>Keep your claim small enough to check, show your working, and invite another student to verify it.</p>
-      <p><xref ref="ty-number-theory-projects">Choose from the 20 number theory projects</xref>.</p>
+      <p xml:id="ty-read-our-test">Choose a question you’d like to investigate. Make a prediction. Try a small case. Ask a partner to find an example that would prove you wrong. If you used AI, say what it suggested and show what you checked.</p>
+      <p>Return to the job you chose at the start. Would you still keep it? Save a sketch or voice note in your TY portfolio explaining what changed your mind, or why you held your view.</p>
+      <p>Choose from our <xref ref="ty-number-theory-projects" text="custom">20 number theory projects</xref>.</p>
     </subsection>
     <subsection xml:id="ty-news-video-choices">
       <title>Choose a Video and a Question</title>
@@ -216,14 +219,17 @@
         <caption>The AlphaGo match result; the videos show the people behind the numbers.</caption>
         <image source="ty-news/go-match" width="100%"><shortdescription>AlphaGo wins games one, two, three and five; Lee Sedol wins game four.</shortdescription></image>
       </figure>
-      <p><url href="https://www.youtube.com/watch?v=5hRNlfAUeEE" visual="Chess: EndGame — Computer History Museum"/>. What changed from 1996 to 1997?</p>
-      <p><url href="https://www.youtube.com/watch?v=JNrXgpSEEIE" visual="Go: Move 37 — live commentary"/>. How do experts respond to a surprise?</p>
-      <p><url href="https://www.youtube.com/watch?v=WXuK6gekU1Y" visual="AlphaGo — the official full documentary"/>. How does Lee respond after losing?</p>
-      <p><url href="https://www.youtube.com/watch?v=qoinGjj60Fo" visual="Ten years of AlphaGo — Google DeepMind"/>. What do the researchers think changed?</p>
-      <p><url href="https://www.youtube.com/watch?v=ZJ8KThKAfbs" visual="Unit distances: Matt Parker — Has an AI discovered new maths?"/>. What changed mathematicians’ expectations?</p>
-      <p><url href="https://www.youtube.com/watch?v=82WhfkCWU2Y" visual="Navier–Stokes: visualising the collapsing vortex — Complexity"/>. How can speed increase while total energy stays finite?</p>
-      <p><url href="https://www.youtube.com/watch?v=PsWR1rQEWYo&amp;t=478s" visual="Navier–Stokes: Quanta’s explanation from 7:58"/>. What does a mathematical singularity mean?</p>
-      <p><url href="https://www.youtube.com/watch?v=fTGIV3e8dTU" visual="722 manuscripts: Wes Roth’s reaction and overview"/>. Separate the reaction from the evidence in the papers.</p>
+      <p xml:id="ty-read-video-choices">Choose one clip. Pause when someone makes a claim. What would convince you?</p>
+      <p><url href="https://www.youtube.com/watch?v=bAnwMdfcMVw" visual="">Terence Tao on Numberphile</url>. What takes longer, writing a proof or understanding it?</p>
+      <p><url href="https://www.youtube.com/watch?v=6uIJdXmB4vE&amp;t=4130s" visual="">Jacob Tsimerman on careers from 1:08:50</url>. Which skill would you like to learn?</p>
+      <p><url href="https://www.youtube.com/watch?v=5hRNlfAUeEE" visual="">Chess: EndGame — Computer History Museum</url>. What changed from 1996 to 1997?</p>
+      <p><url href="https://www.youtube.com/watch?v=JNrXgpSEEIE" visual="">Go: Move 37 — live commentary</url>. How do experts respond to a surprise?</p>
+      <p><url href="https://www.youtube.com/watch?v=WXuK6gekU1Y" visual="">AlphaGo — the official full documentary</url>. How does Lee respond after losing?</p>
+      <p><url href="https://www.youtube.com/watch?v=qoinGjj60Fo" visual="">Ten years of AlphaGo — Google DeepMind</url>. What do the researchers think changed?</p>
+      <p><url href="https://www.youtube.com/watch?v=ZJ8KThKAfbs" visual="">Unit distances: Matt Parker — Has an AI discovered new maths?</url>. What changed mathematicians’ expectations?</p>
+      <p><url href="https://www.youtube.com/watch?v=82WhfkCWU2Y" visual="">Navier–Stokes: visualising the collapsing vortex — Complexity</url>. How can speed increase while total energy stays finite?</p>
+      <p><url href="https://www.youtube.com/watch?v=PsWR1rQEWYo&amp;t=478s" visual="">Navier–Stokes: Quanta’s explanation from 7:58</url>. What does a mathematical singularity mean?</p>
+      <p><url href="https://www.youtube.com/watch?v=fTGIV3e8dTU" visual="">722 manuscripts: Wes Roth’s reaction and overview</url>. Separate the reaction from the evidence in the papers.</p>
       <p><alert>After watching:</alert> Name one claim, the evidence supporting it and one question you still have.</p>
     </subsection>
   </section>

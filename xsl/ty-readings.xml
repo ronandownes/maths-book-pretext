@@ -1,0 +1,142 @@
+<readings>
+  <passage ref="ty-welcome">
+    <plain>TY comes after Junior Cycle. You help choose what we do. Try something new. Find out what helps you learn. Join in locally. Try out a job on work experience.</plain>
+    <formal>In Transition Year, you help shape your school’s programme. You develop independence, reflect on how you learn, contribute to your community and explore careers through work experience.</formal>
+  </passage>
+  <passage ref="ty-routine">
+    <plain>Ask a question. Try it. Show someone. Ask them to check it. Where did you first get different answers? Now swap jobs.</plain>
+    <formal>Formulate a question and attempt it independently. Exchange methods with a partner. Identify the first point of disagreement and test the reasoning behind each step.</formal>
+  </passage>
+  <passage ref="ty-portfolio">
+    <plain>Keep a drawing, some words or a voice note in your TY folder. What did someone say that helped? What did you change? Why?</plain>
+    <formal>Select a diagram, a written explanation or an audio reflection for your TY portfolio. Explain how feedback influenced your reasoning and what evidence changed your initial view.</formal>
+  </passage>
+  <passage ref="ty-model-start">
+    <plain>Look at four bills. How much electricity might we use next month? Sketch your guess first.</plain>
+    <formal>Can four monthly readings support a reliable forecast of electricity consumption? Sketch a prediction before fitting a model.</formal>
+  </passage>
+  <passage ref="ty-model-method">
+    <plain>Make a guess using the numbers. Ask a partner what you might have missed. Swap jobs. Would you change your guess?</plain>
+    <formal>Construct a model, invite a partner to challenge its assumptions and reverse roles. Decide whether the criticism warrants revising your prediction.</formal>
+  </passage>
+  <passage ref="ty-model-data">
+    <plain>Here are four months of electricity use. Month one, 240 kWh. Month two, 220 kWh. Month three, 205 kWh. Month four, 195 kWh. We made up these figures.</plain>
+    <formal>Monthly electricity consumption in a hypothetical household is 240, 220, 205 and 195 kWh respectively over four consecutive months.</formal>
+  </passage>
+  <passage ref="ty-model-task-1">
+    <plain>Make a table. Draw a graph. What do you notice? Would a straight line fit the dots well?</plain>
+    <formal>Tabulate and plot the readings. Describe the trend and assess whether a linear model is appropriate.</formal>
+  </passage>
+  <passage ref="ty-model-task-2">
+    <plain>What might next month’s number be? How did you get it? Why might it be off?</plain>
+    <formal>Estimate consumption in the fifth month. Justify your extrapolation and discuss its limitations.</formal>
+  </passage>
+  <passage ref="ty-model-task-3">
+    <plain>Name one more thing you could measure to help you check.</plain>
+    <formal>Identify an additional measurement or data source that would help evaluate your forecast.</formal>
+  </passage>
+  <passage ref="ty-news-invite">
+    <plain>A chess game ends early. A move in Go shocks the experts. Two people who work in maths face a big choice. What would you do?</plain>
+    <formal>What do a chess resignation, an unconventional move in Go and two mathematicians’ responses to AI reveal about the changing role of human judgement?</formal>
+  </passage>
+  <passage ref="ty-news-hook">
+    <plain>The computer got it right. What can you do next?</plain>
+    <formal>If artificial intelligence (AI) produces a correct result, which parts of mathematical discovery still require human judgement?</formal>
+  </passage>
+  <passage ref="ty-tao-voice">
+    <plain>Imagine 722 maths papers landing on your desk in one day. OpenAI put that many online in October 2026. Terence Tao talks about a problem. AI can write proofs faster than we can read them.</plain>
+    <formal>OpenAI released 722 mathematical manuscripts in October 2026. Terence Tao discussed the pressure on researchers when AI produces arguments faster than people can verify and interpret them.</formal>
+  </passage>
+  <passage ref="ty-tsimerman-voice">
+    <plain>Jacob Tsimerman is a Canadian mathematician. In 2026 he won a top maths prize, the Fields Medal. He chose to put his usual work on hold for a while. He wanted to help make AI safer.</plain>
+    <formal>In 2026, Canadian number theorist Jacob Tsimerman received the Fields Medal. He described a temporary shift from academic research in number theory to the mathematical study of AI safety.</formal>
+  </passage>
+  <passage ref="ty-read-opening">
+    <plain>When a new guard takes over, the old guard steps aside. Computers can win games. They can help find new maths too. Has our job changed?</plain>
+    <formal>The phrase “changing of the guard” describes a transfer of responsibility. Success in chess, Go and mathematical research raises a question. Which responsibilities, if any, have passed from people to computers?</formal>
+  </passage>
+  <passage ref="ty-read-chess-first-match">
+    <plain>Deep Blue was a computer. It beat the world chess champion, Garry Kasparov, in game one. They played six games. Kasparov won the match 4 points to 2.</plain>
+    <formal>In 1996, world chess champion Garry Kasparov lost the opening game to IBM’s Deep Blue but won the six-game match by 4 points to 2.</formal>
+  </passage>
+  <passage ref="ty-read-chess-rematch">
+    <plain>Kasparov won once. Deep Blue won once. They drew three games. In the last game Kasparov stopped after 19 moves. He accepted he had lost. That’s what “resigned” means in chess. Deep Blue won 3½ to 2½.</plain>
+    <formal>After two decisive games and three draws, the score was 2½ each. Kasparov resigned the sixth game after 19 moves, conceding the game and the match. The final score was 3½ to 2½ in favour of Deep Blue.</formal>
+  </passage>
+  <passage ref="ty-read-lee-sedol">
+    <plain>Lee Sedol was a champion at Go. He played five games against AlphaGo, a computer program, in Seoul. Each of them made a move that surprised people.</plain>
+    <formal>In a five-game match in Seoul, Go champion Lee Sedol played DeepMind’s AlphaGo. Two unconventional moves stood out, one by each opponent.</formal>
+  </passage>
+  <passage ref="ty-read-go-rules">
+    <plain>Take turns. Put a stone where two lines cross. Look up, down, left and right. Each empty spot next to the stone is a liberty. A stone or group loses its last liberty and is taken off. A full board has 19 lines each way.</plain>
+    <formal>Players alternate placing stones at intersections of a 19 by 19 grid. A liberty is an unoccupied intersection horizontally or vertically adjacent to a stone or connected group. A group with zero liberties is captured.</formal>
+  </passage>
+  <passage ref="ty-read-move-37">
+    <plain>AlphaGo put a stone on the fifth line from the edge. It looked odd to the experts. It helped AlphaGo win.</plain>
+    <formal>AlphaGo’s 37th move at P10 challenged expert judgement about playing on the fifth line. The move contributed to its victory in the second game.</formal>
+  </passage>
+  <passage ref="ty-read-move-78">
+    <plain>Lee lost three games. Then he tried something new. Find the white stone inside the red mark. Move 78 helped Lee win game four.</plain>
+    <formal>After three consecutive defeats, Lee Sedol played White 78 at L11. His unexpected move exposed a weakness in AlphaGo’s response and helped secure his victory in game four.</formal>
+  </passage>
+  <passage ref="ty-read-watch-alphago">
+    <plain>AlphaGo won four games. Lee won one. Turn off the sound for a moment. Look at the faces. Who seems to be winning?</plain>
+    <formal>AlphaGo won the match by four games to one. Watch a short sequence without sound and infer the state of play from the reactions of players and spectators.</formal>
+  </passage>
+  <passage ref="ty-read-alphazero-stockfish">
+    <plain>AlphaZero played itself to learn chess. In 2018 it played Stockfish, another program. It won 155 games. It drew 839. It lost 6.</plain>
+    <formal>AlphaZero trained through self-play. In a 2018 evaluation against Stockfish, it recorded 155 wins, 839 draws and 6 losses. These results apply to the versions and test conditions used then.</formal>
+  </passage>
+  <passage ref="ty-read-erdos">
+    <plain>Paul Erdős was a Hungarian mathematician. In 1946 he asked about dots on a flat page. Try four dots. How many pairs can you get exactly one unit apart? Count each pair once.</plain>
+    <formal>In 1946, Hungarian mathematician Paul Erdős asked for the maximum number of unordered pairs at distance one among a given number of distinct points in a plane. Investigate four points first.</formal>
+  </passage>
+  <passage ref="ty-read-cube">
+    <plain>A cube has eight corners. Its twelve edges can each be one unit long. Its diagonals are longer. You can’t put all eight corners on a flat page and keep all the distances the same.</plain>
+    <formal>A unit cube has eight vertices and twelve unit edges. Its face and space diagonals have lengths √2 and √3 respectively. Its vertices are not coplanar, so this configuration cannot resolve the planar problem.</formal>
+  </passage>
+  <passage ref="ty-read-erdos-ai">
+    <plain>Add more dots. How fast can the number of pairs one unit apart grow? Experts made a prediction. AI found a way to beat it. People checked how it worked.</plain>
+    <formal>The conjecture concerned the growth rate of the maximum number of unit distances in the plane. An AI-generated family of configurations exceeded the predicted rate. Mathematicians verified and explained this counterexample in May 2026.</formal>
+  </passage>
+  <passage ref="ty-read-fluid-question">
+    <plain>Look at the smoke. It shows the air turning behind the plane. A set of maths rules called the Navier–Stokes equations helps us describe how air and water move.</plain>
+    <formal>Smoke reveals the wake vortex of an aircraft. The Navier–Stokes equations model the motion of fluids, including air and water.</formal>
+  </passage>
+  <passage ref="ty-read-september-claim">
+    <plain>On 8 September OpenAI said it had found a proof. In a maths model, a force makes a fluid swirl. The swirl gets smaller. Its speed rises without a limit as the clock nears a certain time. People call this blow-up.</plain>
+    <formal>On 8 September, OpenAI announced a proposed proof of finite-time blow-up for the three-dimensional Navier–Stokes equations with smooth external forcing. The maximum speed becomes unbounded as the critical time approaches, while total kinetic energy remains finite.</formal>
+  </passage>
+  <passage ref="ty-read-october-release">
+    <plain>On 6 October OpenAI shared 722 papers. It sorted them into 372 groups. A program called Lean checked some proofs. Others still needed checking.</plain>
+    <formal>On 6 October, OpenAI released 722 manuscripts in 372 families. Some results included formal proofs checked by Lean. The release also contained arguments requiring further scrutiny.</formal>
+  </passage>
+  <passage ref="ty-read-corrections">
+    <plain>One paper had a wrong sign. Two others used that paper. On 7 October all three were taken out. On 26 October two new papers went in. Start with 722.</plain>
+    <formal>One sign error invalidated an argument and affected two dependent manuscripts. Three of the original 722 were withdrawn on 7 October, and two were added on 26 October.</formal>
+  </passage>
+  <passage ref="ty-read-our-test">
+    <plain>Pick a question. Make a guess. Try it out. Ask someone to find a case where your guess fails. Did AI help? Say what it said. Show what you checked.</plain>
+    <formal>Formulate a conjecture, test a manageable case and invite a peer to seek a counterexample. Acknowledge any AI contribution and identify the steps you verified independently.</formal>
+  </passage>
+  <passage ref="ty-read-video-choices">
+    <plain>Pick a clip. Stop at one big idea. How could you check it?</plain>
+    <formal>Identify a claim in one extract. What evidence would support or refute it?</formal>
+  </passage>
+  <passage ref="ty-choose-project">
+    <plain>Pick a question you like. Try every number the project asks you to check. Can a partner follow your steps and get the same answer?</plain>
+    <formal>Select an investigation, test every case in the specified range and document a method that a peer can reproduce independently.</formal>
+  </passage>
+  <passage ref="ty-plan">
+    <plain>Use four lessons. Pick and plan. Try it. Check with a partner. Share what you found. The stretch question is up to you.</plain>
+    <formal>Allow one lesson each for planning, investigation, peer review and presentation. The extension problem is optional.</formal>
+  </passage>
+  <passage ref="ty-evidence">
+    <plain>Guess first. Try to prove yourself wrong. You can use a calculator, a spreadsheet or code. Keep your work. If you use AI, say what it told you and how you checked it.</plain>
+    <formal>Make a prediction and seek a counterexample. Retain all calculations, spreadsheet formulae or code needed to reproduce your results. Acknowledge any AI assistance and specify your independent checks.</formal>
+  </passage>
+  <passage ref="ty-project-display">
+    <plain>Use one poster or four slides. Show the question. Add a table or picture. Show two checks. Say where you got your ideas. Take two minutes to say what you found and what you still can’t be sure of.</plain>
+    <formal>Prepare a two-minute presentation using one poster or four slides. Include the question, a table or diagram, two worked verifications and your sources. State your conclusion and its limitations.</formal>
+  </passage>
+</readings>
