@@ -50,6 +50,11 @@
           <p>Our <url href="https://ronandownes.github.io/learning-outcomes/">learning outcomes index</url> follows you from Junior Cycle (strands 1–5) into Leaving Certificate (strands 6–10). For example, you meet Statistics and Probability in <url href="https://ronandownes.github.io/learning-outcomes/?subject=jc-maths#statistics-and-probability-strand">strand 5</url> and return to it in <url href="https://ronandownes.github.io/learning-outcomes/?subject=lc-maths#statistics-and-probability">strand 6</url>.</p>
           <p>For more examples, open the <url href="https://ronandownes.github.io/gallery/">Maths Gallery</url>.</p>
         </paragraphs>
+        <paragraphs xml:id="preface-words">
+          <title>What does the word mean?</title>
+          <p>Start with something you can touch. In <xref ref="number-multiples-foundations" text="title"/>, put twelve counters into groups of three. Draw your groups. Where can you see the 4 in <m>4\times3=12</m>?</p>
+          <p>Say it both ways. <q>Three is a <xref ref="glossary-factor" text="custom">factor</xref> of twelve.</q> <q>Twelve is a <xref ref="glossary-multiple" text="custom">multiple</xref> of three.</q> Add one counter. Which sentences could you write about thirteen?</p>
+        </paragraphs>
         <paragraphs xml:id="preface-digital-learning">
           <title>What can you try in an app?</title>
           <p>Suppose you toss a coin and spin a spinner. Would you rather win on heads <em>and</em> a 3, or on heads <em>or</em> a 3? Make a prediction. In <xref ref="jc-sp-chance" text="title"/> you can play both games and see the difference one word makes.</p>

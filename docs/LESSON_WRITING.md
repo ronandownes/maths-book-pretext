@@ -2,6 +2,29 @@
 
 Give each lesson the same title, example and starting values in the book and Maths Apps. A pupil should be able to move between them without starting the problem again.
 
+## From the first word to an independent explanation
+
+Apply this check across the book and its apps, including the glossary, captions, controls, quizzes, hints, worked solutions and print pages. Plan one learning sequence across them. A short activity can do one part well. Keep the next step easy to find.
+
+| What pupils do | What the book and app need to show |
+| --- | --- |
+| Make a prediction | Open with a question pupils can try with objects or a familiar situation. Say what a successful explanation will show. |
+| Learn the words before using them | Introduce each essential term in plain language beside something pupils can point to. Say it in a sentence. Pair a correct example with a near miss. Use the same word and meaning throughout. Link the shared glossary where it helps. |
+| Make it, draw it and write it | Match real objects to the same groups, labels and numbers in the diagram, symbols and app. Ask what each number represents. Provide a clear description and a printable diagram. |
+| Follow the reasoning | Model one decision at a time in the first person. Explain why. Invite pupils to predict the next step, check it and then work without the model. |
+| Talk, read and write | Ask pupils to read a number sentence aloud, point or draw, correct a claim, then explain it to a partner or write a sentence using the new word. Allow a sentence starter and another way to respond. |
+| Use the digital model | Ask pupils to change one thing, compare the representations and explain what stayed the same. Keep the first view simple. Allow touch and keyboard use. |
+| Check and improve | Design quiz options around likely misunderstandings. Give a specific hint, allow a correction and ask a fresh question. Include a reasoned answer and an independent task away from the screen. |
+
+### What to listen for in [Recognising Multiples](../source/jc-number-factors-multiples-primes.ptx)
+
+In [the matching app](https://ronandownes.github.io/apps/apps/number/skip-counting-lcm/groups.html), pupils build four groups of three. They connect a physical arrangement, its picture and a multiplication sentence (N.1a, N.1d and U.4).
+
+* **“Three is a multiple of twelve.”** Ask the pupil to point to a group, then the total. Read the fact in both directions. Recheck with three groups of five.
+* **“Thirteen works because I can make four groups.”** Ask the pupil to account for every counter. Have them complete the fifth group, then test fourteen without your help.
+* **“Zero cannot be a multiple.”** Clear the counters. Ask about zero groups and one group. Recheck by asking for the first two *positive* multiples of four.
+* **Ready to go further.** Ask the pupil to justify a new case with a picture and a sentence. If the pupil can do both, change the group size while keeping the total fixed.
+
 ## Book writer
 
 Model the page on [List the outcomes](../source/jc-sp-spaces.ptx). Read it aloud. Keep questions short and allow time to think.

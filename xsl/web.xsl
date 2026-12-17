@@ -294,4 +294,11 @@
     </div>
     <xsl:apply-imports/>
   </xsl:template>
+  <!-- N20.1 uses the same diagram on paper, offline and while the counters load. -->
+  <xsl:template match="image[@xml:id='multiples-counters']">
+    <div id="groups-in-book">
+      <div class="groups-on-paper"><xsl:apply-imports/></div>
+    </div>
+    <script defer="defer" src="external/interactives/multiples.js"></script>
+  </xsl:template>
 </xsl:stylesheet>

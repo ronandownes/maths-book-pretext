@@ -625,3 +625,55 @@
 
 /* The caption links straight to the activity and its entry in Maths Apps. */
 #looking-multiples .interactive-iframe-container:has(#looking-multiples-app) + .interactive-iframe-container__opener { display: none; }
+
+/* Keep the diagram available if the live counters are unavailable. */
+@media screen { #groups-in-book.groups-ready .groups-on-paper { display: none; } }
+@media print { #groups-in-book iframe { display: none !important; } }
+
+.ptx-content nav.lesson-words {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  column-gap: .9em;
+  margin-block: .6rem 1rem;
+  font: .93em/1.6 system-ui, sans-serif;
+}
+.ptx-content .lesson-words strong { font-weight: 600; }
+.ptx-content .lesson-words a { text-decoration: underline dotted; text-underline-offset: .23em; }
+@media print { .ptx-content nav.lesson-words { display: none; } }
+
+/* Keep the introductory task near its counters, including when the
+   optional Learning Intentions reader adds its own presentation styles. */
+#number-multiples-foundations > .objectives {
+  margin-block: .85rem .55rem !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+#number-multiples-foundations > .objectives > .heading {
+  display: inline !important;
+  font: 600 1em/1.45 system-ui, sans-serif !important;
+  margin: 0 .4em 0 0 !important;
+}
+#number-multiples-foundations > .objectives > .heading::before,
+#number-multiples-foundations > .objectives > .heading::after,
+#number-multiples-foundations > .objectives li::before { content: none !important; }
+#number-multiples-foundations > .objectives :is(ul,li,li > .para) {
+  display: inline !important;
+  padding: 0;
+  margin: 0;
+}
+#number-multiples-foundations > .lesson-words { margin-block: .45rem .8rem; }
+.ptx-content :is(#number-divisibility-foundations, #number-square-free-almost-primes) figure.table {
+  max-width: 100%;
+  overflow-x: auto;
+}
+.ptx-content :is(#number-divisibility-foundations, #number-square-free-almost-primes) .tabular :is(th,td) {
+  white-space: normal;
+  vertical-align: top;
+}
+@media (max-width: 540px) {
+  .ptx-content :is(#number-divisibility-foundations, #number-square-free-almost-primes) .tabular :is(th,td) {
+    padding: .3em;
+    font-size: .92em;
+  }
+}

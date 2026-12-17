@@ -1,130 +1,427 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="chapter-factors-multiples-primes">
   <title>Factors and Multiples</title>
-  <objectives xml:id="li-factors-multiples"><title>Learning Intentions</title><introduction><p>After completing this chapter, you should be able to:</p></introduction><ol>
-      <li><p>Recognise factors, multiples, primes and composite numbers.</p></li>
-      <li><p>Find the prime factorisation of a positive integer.</p></li>
-      <li><p>Calculate the highest common factor and lowest common multiple.</p></li>
-    </ol></objectives>
-  <introduction><p>Factors and multiples reveal the multiplicative structure of integers. Prime factorisation allows systematic calculations.</p></introduction>
-
-  
-<section xml:id="number-multiples-foundations"><title>Recognising Multiples</title>
-<p>Multiplication is a way of counting equal groups. Four groups of three contain twelve objects. We write <m>4\times3=12</m>. Twelve is a multiple of both three and four.</p>
-<definition xml:id="definition-positive-multiple"><statement><p>A positive multiple of a positive whole number is obtained by multiplying it by a positive whole number. Zero is also a multiple, since multiplying by zero gives zero.</p></statement></definition>
-<example><title>Multiples of Four</title><p>Count in fours: <m>4,8,12,16,20,24,28,32,36,40</m>. These are the first ten positive multiples of four.</p></example>
-<exercise><statement><p>Write the first six positive multiples of three. Which are also multiples of two?</p></statement><answer><p>3, 6, 9, 12, 15, 18. The multiples of two are 6, 12 and 18.</p></answer></exercise>
-<warning><title>Make This Mistake for the Last Time</title><p>Do not confuse a factor with a multiple. Since <m>4\times6=24</m>, four is a factor of twenty-four, and twenty-four is a multiple of four.</p></warning>
+  <objectives xml:id="li-factors-multiples">
+    <title>Learning Intentions</title>
+    <ul>
+      <li><p>I can use equal groups to explain how factors and multiples are connected.</p></li>
+      <li><p>I can recognise prime and composite numbers and write a whole number greater than one as a product of primes.</p></li>
+      <li><p>I can decide when to use the highest common factor or the lowest common multiple and find it.</p></li>
+    </ul>
+  </objectives>
+  <introduction>
+    <p>Take twelve counters. How many different rectangles can you make? Add one more counter and try again. Why does one extra counter make such a difference?</p>
+  </introduction>
+<section xml:id="number-multiples-foundations">
+  <title>Recognising Multiples</title>
+  <objectives><title>Learning Intentions</title><ul><li>I can show why 12 is a multiple of 3 and 13 is not.</li></ul></objectives>
+  <p>Make four <xref ref="glossary-equal-groups" text="custom">equal groups</xref> with three counters in each. Point as you count. <q>Three, six, nine, twelve.</q> What happens if you add just one counter?</p>
+  <image xml:id="multiples-counters" source="diagrams/groups-of-three" width="72%">
+    <shortdescription>Four columns of three dots. The totals beneath the columns are 3, 6, 9 and 12.</shortdescription>
+  </image>
+  <p xml:id="multiples-activity"><url href="https://ronandownes.github.io/apps/apps/number/skip-counting-lcm/groups.html" visual="">Open Recognising Multiples</url>. Choose <em>Show me</em> to build the groups one at a time.</p>
+  <paragraphs xml:id="multiples-reading">
+    <title>Read the picture</title>
+    <p>I count four groups with three counters in each. I can add four threes or multiply.</p>
+    <p><md number="no">3+3+3+3=12 \qquad 4\times3=12</md></p>
+    <p>Point to the <m>4</m>. Where can you see it in the picture? Now point to the <m>3</m>.</p>
+    <p>The numbers I multiply, 4 and 3, are <xref ref="glossary-factor" text="custom">factors</xref> of 12. The answer, 12, is the <xref ref="glossary-product" text="custom">product</xref>.</p>
+    <p>All twelve counters fit into groups of three. I can say <q>Twelve is a <xref ref="glossary-multiple" text="custom">multiple</xref> of three.</q> I can also say <q>Three is a factor of twelve.</q></p>
+  </paragraphs>
+  <exercise xml:id="multiples-one-more">
+    <title>What about thirteen?</title>
+    <statement><p>Add one counter. Is 13 a multiple of 3? Show your partner. How many more counters would complete the next group?</p></statement>
+    <hint><p>Keep the four groups together. How many counters are in the new group? How many do you need?</p></hint>
+    <answer><p>One counter is left over, so 13 is not a multiple of 3. Two more counters complete the fifth group. Now <m>5\times3=15</m>.</p></answer>
+  </exercise>
+  <definition xml:id="definition-positive-multiple">
+    <title>Does zero count?</title>
+    <statement>
+      <p>Clear the counters. Zero groups of three give <m>0\times3=0</m>. So zero is a multiple of three.</p>
+      <p><term>Positive</term> means greater than zero. To list the positive multiples of three, start with one group and add a full group each time. You get <m>3,6,9,12,15,\ldots</m></p>
+      <p>More generally, multiply a positive whole number by <m>1,2,3,\ldots</m> to get its <term>positive multiples</term>.</p>
+    </statement>
+  </definition>
+  <example xml:id="multiples-of-four">
+    <title>Keep the twelve counters</title>
+    <p>Make groups of four instead. Count <m>4,8,12</m>. Three groups of four also make twelve. What stayed the same? What changed?</p>
+    <p>Predict the next total before adding a group. Each new group adds four, so I get <m>12+4=16</m>. Keep going to find the first ten positive multiples of four.</p>
+    <p><md number="no">4,8,12,16,20,24,28,32,36,40</md></p>
+  </example>
+  <exercise xml:id="multiples-say-it">
+    <title>Which word fits?</title>
+    <statement><p>Someone writes <q>Four is a multiple of twenty-four.</q> Use <m>6\times4=24</m> to fix the sentence in two different ways. First change just one word. Then keep <em>multiple</em> and swap the numbers.</p></statement>
+    <hint><p>Which number tells you the size of one group? Which tells you the total?</p></hint>
+    <answer><p>Four is a <em>factor</em> of twenty-four. Twenty-four is a <em>multiple</em> of four. Both sentences describe six groups of four.</p></answer>
+  </exercise>
+  <exercise xml:id="multiples-shared">
+    <title>Try it yourself</title>
+    <statement>
+      <p>Write the first six positive multiples of three. Which are also multiples of two? These are <term>common multiples</term>, numbers in both lists.</p>
+      <p>Check in <url href="https://ronandownes.github.io/apps/apps/number/skip-counting-lcm/?mode=common&amp;a=2&amp;b=3&amp;steps=6" visual="">Common multiples</url>. Use the slider to extend both lists until the twos reach your last multiple of three.</p>
+    </statement>
+    <hint><p>Pair up the counters in each total. Which totals leave none over?</p></hint>
+    <answer><p>The six totals are <m>3,6,9,12,15,18</m>. The totals 6, 12 and 18 also make complete pairs. For example, 18 makes six groups of three or nine pairs.</p></answer>
+  </exercise>
+  <exercise xml:id="multiples-exit">
+    <title>Before you finish</title>
+    <statement>
+      <p>Try <em>Quick quiz</em> in the app. If a hint changes your mind, tell a partner what you changed and why.</p>
+      <p>Now work without the app. Can you pack 22 pencils into full boxes of five with none left over? Draw the boxes. Finish <q>Twenty-two is … because …</q> using the word <em>multiple</em>. How many more pencils would fill the last box?</p>
+    </statement>
+    <answer><p>Four full boxes hold 20 pencils. Two are left over, so 22 is not a multiple of 5. Three more pencils fill the fifth box. Check with <m>5\times5=25</m>.</p></answer>
+  </exercise>
 </section>
-<section xml:id="number-divisibility-foundations"><title>Recognising Divisibility</title>
-<definition xml:id="definition-divisibility-foundations"><statement><p>A whole number is divisible by a positive whole number if the division leaves no remainder.</p></statement></definition>
-<example><title>Exact Division</title><p><m>24\div4=6</m>, so 24 is divisible by 4. But <m>25=4\times6+1</m>, so 25 is not divisible by 4.</p></example>
-<p>We can often recognise divisibility without carrying out the division.</p>
-<table><title>Useful divisibility rules</title><tabular>
-<row><cell>Divisor</cell><cell>Test</cell><cell>Example</cell></row>
-<row><cell>2</cell><cell>Last digit is even.</cell><cell>138</cell></row>
-<row><cell>3</cell><cell>Sum of digits is divisible by 3.</cell><cell>123: 1+2+3=6.</cell></row>
-<row><cell>4</cell><cell>Number formed by the last two digits is divisible by 4.</cell><cell>316: 16 is divisible by 4.</cell></row>
-<row><cell>5</cell><cell>Last digit is 0 or 5.</cell><cell>145</cell></row>
-<row><cell>6</cell><cell>Divisible by both 2 and 3.</cell><cell>138</cell></row>
-<row><cell>8</cell><cell>Number formed by the last three digits is divisible by 8.</cell><cell>1328: 328 is divisible by 8.</cell></row>
-<row><cell>9</cell><cell>Sum of digits is divisible by 9.</cell><cell>729: 7+2+9=18.</cell></row>
-<row><cell>10</cell><cell>Last digit is 0.</cell><cell>270</cell></row>
-<row><cell>11</cell><cell>Alternating digit sum is a multiple of 11, including zero.</cell><cell>1001: 1−0+0−1=0.</cell></row>
-</tabular></table>
+<section xml:id="number-divisibility-foundations">
+  <title>Recognising Divisibility</title>
+  <objectives><title>Learning Intentions</title><ul><li>I can show why one number divides another exactly, or show what is left over.</li></ul></objectives>
+  <p>Make four groups of three counters. Add one more counter. Can you fit it into a complete group of three?</p>
+  <p><md number="no">\boxed{\begin{matrix}\bullet\\\bullet\\\bullet\end{matrix}}\quad\boxed{\begin{matrix}\bullet\\\bullet\\\bullet\end{matrix}}\quad\boxed{\begin{matrix}\bullet\\\bullet\\\bullet\end{matrix}}\quad\boxed{\begin{matrix}\bullet\\\bullet\\\bullet\end{matrix}}\quad\bullet</md></p>
+  <p>Point to one group. Its size, <m>3</m>, is the <term>divisor</term>, the number we divide by. Point to the spare counter. The number left over, <m>1</m>, is the <term>remainder</term>.</p>
+  <p>Read <m>13=4\times3+1</m> aloud. <q>Thirteen makes four groups of three with one left over.</q> Take away the spare counter. What changes?</p>
+  <definition xml:id="definition-divisibility-foundations">
+    <statement><p>A whole number is <term>divisible by</term> a positive whole number if the remainder is zero. Twelve is divisible by three because <m>12\div3=4</m> exactly.</p></statement>
+  </definition>
+  <example><title>Exact division</title>
+    <p>Six groups of four use all 24 counters. A 25th counter starts a new group. Since <m>25=6\times4+1</m>, 25 is one more than a multiple of four.</p>
+  </example>
+  <exercise xml:id="divisibility-say-it">
+    <statement><p>Draw 14 dots. Circle groups of three. Finish the sentence <q>Fourteen is … because …</q> using the words <em>divisible by</em> and <em>remainder</em>. How many more dots would complete the last group?</p></statement>
+    <hint><p>Count the uncircled dots. How many spaces are still empty in the last group?</p></hint>
+    <answer><p>Fourteen is not divisible by three because the remainder is two. One more dot gives <m>15=5\times3</m>.</p></answer>
+  </exercise>
+  <p>For larger numbers, use this table to choose a test. A <term>digit sum</term> is what you get when you add the digits. If a number has fewer digits than the test asks for, use the whole number.</p>
+  <table><title>Useful divisibility rules</title><tabular>
+    <row header="yes"><cell>Divisor</cell><cell>What to check</cell><cell>Example</cell></row>
+    <row><cell>2</cell><cell>Last digit is even.</cell><cell>138</cell></row>
+    <row><cell>3</cell><cell>Digit sum is a multiple of 3.</cell><cell><m>123</m> gives <m>1+2+3=6</m>.</cell></row>
+    <row><cell>4</cell><cell>Last two digits form a multiple of 4.</cell><cell>316 ends in 16.</cell></row>
+    <row><cell>5</cell><cell>Last digit is 0 or 5.</cell><cell>145</cell></row>
+    <row><cell>6</cell><cell>Passes the tests for both 2 and 3.</cell><cell>138</cell></row>
+    <row><cell>8</cell><cell>Last three digits form a multiple of 8.</cell><cell>1328 ends in 328.</cell></row>
+    <row><cell>9</cell><cell>Digit sum is a multiple of 9.</cell><cell><m>729</m> gives <m>7+2+9=18</m>.</cell></row>
+    <row><cell>10</cell><cell>Last digit is 0.</cell><cell>270</cell></row>
+    <row><cell>11</cell><cell>Subtract then add in turn. Look for a multiple of 11.</cell><cell><m>1001</m> gives <m>1-0+0-1=0</m>.</cell></row>
+  </tabular></table>
 </section>
-<section xml:id="number-divisibility-by-two-five-ten"><title>Divisibility by 2, 5 and 10</title>
-<p>Look at the units digit: 0, 2, 4, 6 or 8 for divisibility by two; 0 or 5 for divisibility by five; 0 for divisibility by ten.</p>
-<example><title>Large Numbers</title><p>34 670 is divisible by all three. 84 315 is divisible by five but not by two or ten. 12 348 is divisible by two but not by five or ten.</p></example>
-<exercise xml:id="quiz-divisibility-five-choice"><title>Easy — Which Number Is Not Divisible by 5?</title><statement><p>Choose the number that is not divisible by five.</p></statement><choices><choice><statement><p>23 450</p></statement><feedback><p>The last digit is zero.</p></feedback></choice><choice correct="yes"><statement><p>84 312</p></statement><feedback><p>The units digit is two, not zero or five.</p></feedback></choice><choice><statement><p>67 895</p></statement><feedback><p>The last digit is five.</p></feedback></choice><choice><statement><p>102 005</p></statement><feedback><p>The last digit is five.</p></feedback></choice></choices></exercise>
+<section xml:id="number-divisibility-by-two-five-ten">
+  <title>Divisibility by 2, 5 and 10</title>
+  <objectives><title>Learning Intentions</title><ul><li>I can use the last digit to decide which of 2, 5 and 10 divide a number exactly.</li></ul></objectives>
+  <p>Make a bundle of ten counters. Split it into pairs. Now split it into fives. Each time, every counter belongs to a complete group.</p>
+  <p>Put five loose counters beside the bundle. In <m>15</m>, the last digit, <m>5</m>, is the <term>units digit</term>. It tells me how many loose counters I have. Every bundle of ten divides exactly into groups of 2, 5 or 10, so I only need to check the loose counters.</p>
+  <example><title>Which groups will fit?</title>
+    <p>Look at the last digit of each number.</p>
+    <p><md number="no">34\,67\boxed{0}\qquad84\,31\boxed{5}\qquad12\,34\boxed{8}</md></p>
+    <p>34 670 passes all three tests. 84 315 passes only the test for 5. 12 348 passes only the test for 2.</p>
+    <p>For 2, look for 0, 2, 4, 6 or 8. For 5, look for 0 or 5. For 10, look for 0.</p>
+  </example>
+  <exercise xml:id="quiz-divisibility-five-choice">
+    <statement><p>Which number is <em>not</em> divisible by five?</p></statement>
+    <choices>
+      <choice><statement><p>23 450</p></statement><feedback><p>Every ten makes two fives. A final zero means there are no loose counters. Look for a different ending.</p></feedback></choice>
+      <choice correct="yes"><statement><p>84 312</p></statement><feedback><p>Two counters are left after the last group of five. How many would you add to complete it?</p></feedback></choice>
+      <choice><statement><p>67 895</p></statement><feedback><p>The final five makes one more complete group. Which ending leaves a group unfinished?</p></feedback></choice>
+      <choice><statement><p>102 005</p></statement><feedback><p>The final five makes a complete group. Check the last digit of each other number.</p></feedback></choice>
+    </choices>
+  </exercise>
+  <exercise xml:id="recheck-divisibility-five">
+    <statement><p>Change only the last digit of 372 to make it divisible by five but still leave a remainder when you divide by two. Explain your choice.</p></statement>
+    <answer><p>375 works. Both 370 and 375 are multiples of five, but only 375 is odd.</p></answer>
+  </exercise>
 </section>
-<section xml:id="number-divisibility-by-three"><title>Divisibility by 3</title>
-<theorem xml:id="theorem-divisibility-three"><title>Divisibility by 3</title><statement><p><idx>Divisibility by 3</idx>A whole number is divisible by three if and only if the sum of its digits is divisible by three.</p></statement></theorem>
-<insight xml:id="heuristic-divisibility-three"><title>Heuristic — Crossing Out Digits</title><p><idx>Crossing-out method</idx>Simplify the digit sum by crossing out digits or groups of digits whose sum is a multiple of three. First remove 0, 3, 6 and 9. Next look for pairs such as 1 and 8, 2 and 7, or 4 and 5. Add the remaining digits. If nothing remains, the sum is zero and the number is divisible by three.</p></insight>
-<example xml:id="example-divisibility-three-pairs"><title>Testing 7245 for Divisibility by 3</title><p>Both pairs sum to nine. Cross them out.</p><me>\underbrace{\cancel{7}\quad\cancel{2}}_{9}\qquad\underbrace{\cancel{4}\quad\cancel{5}}_{9}</me><p>Nothing remains. Therefore 7245 is divisible by three. Check using your calculator: <m>7245\div3=2415</m>.</p></example>
-<example xml:id="example-divisibility-three-large"><title>Testing a Larger Number</title><p>Test 73920645. Cross out 3, 9, 0 and 6 first. Then pair 7 with 2, and 4 with 5.</p><me>\cancel{7}\ \cancel{3}\ \cancel{9}\ \cancel{2}\ \cancel{0}\ \cancel{6}\ \cancel{4}\ \cancel{5}</me><p>Nothing remains, so the number is divisible by three.</p></example>
-<example xml:id="example-divisibility-three-remainder"><title>When Digits Remain</title><p>Test 72458. Cross out the pairs 7 and 2, and 4 and 5.</p><me>\underbrace{\cancel{7}\quad\cancel{2}}_{9}\qquad\underbrace{\cancel{4}\quad\cancel{5}}_{9}\qquad 8</me><p>Eight remains. It is not divisible by three, so neither is 72458.</p></example>
-<warning xml:id="warning-divisibility-three"><title>Make This Mistake for the Last Time</title><p>Checking only the final digit is insufficient. For example, 13 ends in 3 but is not divisible by 3. The crossing-out method simplifies a digit sum; it does not mean that deleting digits preserves the original number.</p></warning>
-<exercise xml:id="practice-divisibility-three-easy"><title>Easy — Recognise Multiples</title><statement><p>Without a calculator, identify which of 45, 52, 81, 103 and 126 are divisible by three. Then verify by division on your calculator.</p></statement><answer><p>45, 81 and 126.</p></answer></exercise>
-<exercise xml:id="practice-divisibility-three-medium"><title>Intermediate — Cross Out Digits</title><statement><p>Use the crossing-out method on 72945, 804217, 632718 and 9245708. Record the remaining digit sum.</p></statement><solution><p>The remaining sums can be 0, 4, 0 and 8 respectively. The first and third numbers are divisible by three. For 804217, remove 0, pair 8 with 1 and 2 with 7, leaving 4. For 9245708, remove 9 and 0, pair 2 with 7 and 4 with 5, leaving 8.</p></solution></exercise>
-<exercise xml:id="practice-divisibility-three-hard"><title>Challenging — Find the Missing Digit</title><statement><p>Find every possible digit that can replace the box in <m>72\Box45</m> so that the number is divisible by three. Explain how you know your list is complete.</p></statement><solution><p>The known digits form two pairs summing to nine. The missing digit must itself be divisible by three, so the possibilities are 0, 3, 6 and 9.</p></solution></exercise>
-<exercise xml:id="quiz-divisibility-three-choice"><title>Check Your Understanding</title><statement><p>Which number is not divisible by three?</p></statement><choices><choice><statement><p>7245</p></statement><feedback><p>Both pairs sum to nine.</p></feedback></choice><choice correct="yes"><statement><p>72458</p></statement><feedback><p>The pairs sum to nine, but eight remains.</p></feedback></choice><choice><statement><p>9306</p></statement><feedback><p>Every digit is divisible by three.</p></feedback></choice><choice><statement><p>8127</p></statement><feedback><p>Pair 8 with 1 and 2 with 7.</p></feedback></choice></choices></exercise>
+<section xml:id="number-divisibility-by-three">
+  <title>Divisibility by 3</title>
+  <objectives><title>Learning Intentions</title><ul><li>I can test a number using its digit sum and explain which digits I can cross out.</li></ul></objectives>
+  <p>Both 13 and 33 end in three. Can you make complete groups of three with each number of counters?</p>
+  <p>Add the digits of a number to find its <term>digit sum</term>. For 13, I get <m>1+3=4</m>. For 33, I get <m>3+3=6</m>. Of these two sums, only six is divisible by three.</p>
+  <theorem xml:id="theorem-divisibility-three"><title>Divisibility by 3</title><statement><p><idx>Divisibility by 3</idx>A whole number is divisible by three if and only if its digit sum is divisible by three.</p></statement></theorem>
+  <insight xml:id="heuristic-divisibility-three"><title>Crossing out digits</title>
+    <p><idx>Crossing-out method</idx>To shorten the sum, cross out any digits that add up to a multiple of three. Start with 0, 3, 6 and 9. Look for pairs such as 1 and 8, 2 and 7, or 4 and 5. Add the digits still visible. If none are left, the sum is zero.</p>
+  </insight>
+  <example xml:id="example-divisibility-three-pairs"><title>Is 7245 divisible by three?</title>
+    <p>I can see two pairs that each add up to nine. I cross out both pairs because nine makes three complete groups of three.</p>
+    <p><md number="no">\underbrace{\cancel{7}\quad\cancel{2}}_{9}\qquad\underbrace{\cancel{4}\quad\cancel{5}}_{9}</md></p>
+    <p>Nothing remains, so 7245 is divisible by three. Check on a calculator. You should get <m>7245\div3=2415</m>.</p>
+  </example>
+  <example xml:id="example-divisibility-three-large"><title>Try a longer number</title>
+    <p>Test 73920645. Cross out 3, 9, 0 and 6. Which pairs can you see now?</p>
+    <p><md number="no">\cancel{7}\ \cancel{3}\ \cancel{9}\ \cancel{2}\ \cancel{0}\ \cancel{6}\ \cancel{4}\ \cancel{5}</md></p>
+    <p>Pair 7 with 2 and 4 with 5. No digits remain. The number is divisible by three.</p>
+  </example>
+  <example xml:id="example-divisibility-three-remainder"><title>What if a digit remains?</title>
+    <p>Try 72458. Cross out the same two pairs as in 7245.</p>
+    <p><md number="no">\underbrace{\cancel{7}\quad\cancel{2}}_{9}\qquad\underbrace{\cancel{4}\quad\cancel{5}}_{9}\qquad8</md></p>
+    <p>The remaining digit is eight. Since <m>8=2\times3+2</m>, the remainder is two. So 72458 is not divisible by three.</p>
+  </example>
+  <warning xml:id="warning-divisibility-three"><title>What stays the same?</title>
+    <p>Crossing out changes the digit sum. It keeps the same remainder on division by three. Checking the last digit alone would miss the difference between 13 and 33.</p>
+  </warning>
+  <exercise xml:id="practice-divisibility-three-easy"><title>Recognise multiples</title>
+    <statement><p>Which of 45, 52, 81, 103 and 126 are divisible by three? Predict first. Then check by division on a calculator.</p></statement>
+    <answer><p>The digit sums are 9, 7, 9, 4 and 9 in order. So 45, 81 and 126 are divisible by three.</p></answer>
+  </exercise>
+  <exercise xml:id="practice-divisibility-three-medium"><title>Cross out digits</title>
+    <statement><p>Try 72945, 804217, 632718 and 9245708. Record the remaining digit sum after crossing out. Tell a partner why you crossed out one particular pair.</p></statement>
+    <solution><p>One set of sums is 0, 4, 0 and 8. The first and third numbers are divisible by three. For 804217, remove 0, pair 8 with 1 and 2 with 7, leaving 4. For 9245708, remove 9 and 0, pair 2 with 7 and 4 with 5, leaving 8.</p></solution>
+  </exercise>
+  <exercise xml:id="practice-divisibility-three-hard"><title>Find the missing digit</title>
+    <statement><p>Find every digit that can replace the box in <m>72\Box45</m> so that the number is divisible by three. How do you know your list is complete?</p></statement>
+    <solution><p>The known digits form two pairs summing to nine. The missing digit must itself be divisible by three. The only possible digits are 0, 3, 6 and 9.</p></solution>
+  </exercise>
+  <exercise xml:id="quiz-divisibility-three-choice">
+    <statement><p>Which number is <em>not</em> divisible by three?</p></statement>
+    <choices>
+      <choice><statement><p>7245</p></statement><feedback><p>Both pairs sum to nine. Look for a number with one more digit after these pairs.</p></feedback></choice>
+      <choice correct="yes"><statement><p>72458</p></statement><feedback><p>Eight remains after crossing out. It leaves a remainder of two on division by three.</p></feedback></choice>
+      <choice><statement><p>9306</p></statement><feedback><p>Each digit is a multiple of three. You can cross out all four digits.</p></feedback></choice>
+      <choice><statement><p>8127</p></statement><feedback><p>Pair 8 with 1 and 2 with 7. Both pairs make nine. Which number leaves an unpaired eight?</p></feedback></choice>
+    </choices>
+  </exercise>
+  <exercise xml:id="recheck-divisibility-three">
+    <statement><p>A friend says <q>143 ends in three, so it must be divisible by three.</q> Correct the explanation. How much would you add to reach the next multiple?</p></statement>
+    <answer><p>The digit sum is <m>1+4+3=8</m>. Eight leaves a remainder of two. Add one to get <m>144=48\times3</m>.</p></answer>
+  </exercise>
 </section>
-<section xml:id="number-divisibility-by-four"><title>Divisibility by 4</title>
-<example><title>Is 732 Divisible by Three and Four?</title><p>The sum of its digits is <m>7+3+2=12</m>, a multiple of three. The last two digits form 32, a multiple of four. Therefore 732 is divisible by both three and four.</p></example>
-<warning><title>Make This Mistake for the Last Time</title><p>A number ending in four need not be divisible by four. For example, 14 is not divisible by four. Check the last two digits, not just the last digit.</p></warning>
-<exercise><title>Which Statement Is Wrong?</title><statement><p>Exactly one statement below is false. Identify it, explain the error and correct it.</p><ol><li><p>126 is divisible by 3.</p></li><li><p>234 is divisible by 4.</p></li><li><p>175 is divisible by 5.</p></li></ol></statement><solution><p>The second statement is false: 34 is not divisible by four. For instance, 236 is divisible by four because 36 is.</p></solution></exercise>
-<exercise><title>Independent Practice</title><statement><p>For each number, identify which of 2, 3, 4, 5, 9 and 10 divide it exactly: 48, 75, 108, 130, 243, 360.</p></statement><answer><p>48: 2, 3, 4. 75: 3, 5. 108: 2, 3, 4, 9. 130: 2, 5, 10. 243: 3, 9. 360: all six.</p></answer></exercise>
-
-<aside xml:id="explore-further-divisibility-four"><title>Explore Further (Optional): Why Check the Last Two Digits?</title><p>Every whole number can be written as <m>100q+r</m>, where <m>r</m> is the number formed by its last two digits. Since 100 is divisible by four, only the remainder <m>r</m> matters. This explains the divisibility rule for four.</p></aside>
+<section xml:id="number-divisibility-by-four">
+  <title>Divisibility by 4</title>
+  <objectives><title>Learning Intentions</title><ul><li>I can explain why the last two digits are enough to test for divisibility by four.</li></ul></objectives>
+  <p>Imagine 732 counters packed in bags of 100. How many bags are full? How many counters are loose?</p>
+  <p><md number="no">732=\underbrace{7\times100}_{\text{seven bags}}+\underbrace{32}_{\text{loose}}</md></p>
+  <p>Every full bag makes 25 groups of four. I only need to test the number formed by the last two digits. The 32 loose counters make eight more groups, so 732 is divisible by four.</p>
+  <example><title>Does 732 also pass the test for three?</title>
+    <p>For three I need the <term>digit sum</term>. I get <m>7+3+2=12</m>, a multiple of three. So 732 passes both tests.</p>
+  </example>
+  <warning><title>Is a final four enough?</title><p>Compare 14 and 24. Three groups of four leave two counters over from 14. Six groups use all 24. Explain why the tens digit matters.</p></warning>
+  <exercise><title>Which statement needs fixing?</title>
+    <statement><p>One statement is false. Use the correct test and rewrite the statement.<ol>
+      <li><p>126 is divisible by 3.</p></li>
+      <li><p>234 is divisible by 4.</p></li>
+      <li><p>175 is divisible by 5.</p></li>
+    </ol></p></statement>
+    <hint><p>For the second statement, compare 34 with the nearest multiples of four.</p></hint>
+    <solution><p>Since <m>34=8\times4+2</m>, 234 is not divisible by four. Adding two gives 236, which is divisible by four.</p></solution>
+  </exercise>
+  <exercise><title>Independent practice</title>
+    <statement><p>Try 48, 75, 108, 130, 243 and 360. Which of 2, 3, 4, 5, 9 and 10 divide each number exactly?</p></statement>
+    <answer><p>For 48 choose 2, 3 and 4. For 75 choose 3 and 5. For 108 choose 2, 3, 4 and 9. For 130 choose 2, 5 and 10. For 243 choose 3 and 9. All six divide 360.</p></answer>
+  </exercise>
+  <aside xml:id="explore-further-divisibility-four"><title>Why it always works</title>
+    <p>Write any whole number as <m>100q+r</m>. Here <m>q</m> counts the hundreds and <m>r</m> counts the loose units, from 0 to 99. Because <m>100q=4\times25q</m>, dividing by four leaves the same remainder as dividing <m>r</m> by four.</p>
+  </aside>
 </section>
-
-  <section xml:id="number-divisibility-by-nine"><title>Divisibility by 9</title><p>A number is divisible by nine if its digit sum is divisible by nine. Cross out zero, nine and groups summing to nine or another multiple of nine. Unlike the test for three, do not discard a single three or six.</p><example><p>For 7245, both pairs sum to nine, so the number is divisible by nine. For 72453, three remains, so it is divisible by three but not by nine.</p></example><exercise><statement><p>Which of 918, 936, 732 and 72 453 are divisible by nine?</p></statement><answer><p>918 and 936.</p></answer></exercise><example><title>Divisibility by 3 Does Not Imply Divisibility by 9</title><p>For 246, the digit sum is <m>2+4+6=12</m>. Since 12 is divisible by 3 but not by 9, so is 246.</p><p>For 729, the digit sum is <m>7+2+9=18</m>, so 729 is divisible by both 3 and 9.</p></example>
-<aside xml:id="why-digit-sum-tests-work"><title>Explore Further: Why Both Digit-Sum Tests Work</title><p>Every power of ten differs from 1 by a multiple of 9, and therefore also by a multiple of 3. For example, <m>100=99+1</m> and <m>10=9+1</m>.</p><me>729=7(99+1)+2(9+1)+9</me><me>729=7\times99+2\times9+(7+2+9)</me><p>The first two terms are divisible by 9 and by 3. Thus the original number and its digit sum have the same remainder upon division by 9 or by 3. This also explains why crossing out groups whose sum is a multiple of the divisor is valid.</p></aside>
-<exercise><title>Compare the Two Tests</title><statement><p>Classify 123, 234, 345, 729, 1001 and 72453 as divisible by 3 only, divisible by both 3 and 9, or divisible by neither.</p></statement><answer><p>3 only: 123, 345, 72453. Both: 234, 729. Neither: 1001.</p></answer></exercise></section>
-<section xml:id="number-divisibility-by-six-eight-eleven"><title>Divisibility by 6, 8 and 11</title>
-<p>A number is divisible by 6 exactly when it is divisible by both 2 and 3. To test for 8, check the last three digits (or the whole number if it has fewer than three digits).</p>
-<example><title>Testing 1328 and 138</title><p>Since <m>328=8\times41</m>, 1328 is divisible by 8. The number 138 is even and its digit sum is 12, so it is divisible by 6.</p></example>
-<p>For 11, alternately add and subtract the digits. The result must be a multiple of 11, including zero.</p>
-<example><title>Testing 1001 and 121</title><me>1-0+0-1=0\qquad 1-2+1=0</me><p>Both numbers are divisible by 11.</p></example>
-<exercise><statement><p>For each of 132, 216, 1001 and 1456, determine which of 6, 8 and 11 divide it exactly.</p></statement><answer><p>132: 6 and 11. 216: 6 and 8. 1001: 11. 1456: 8.</p></answer></exercise>
+<section xml:id="number-divisibility-by-nine">
+  <title>Divisibility by 9</title>
+  <objectives><title>Learning Intentions</title><ul><li>I can use the digit sum to decide whether a number is divisible by three, by nine or by both.</li></ul></objectives>
+  <p>Make three rows of three counters. Push the rows together to make one group of nine. Would two rows of three make a complete group of nine?</p>
+  <p>A whole number is divisible by nine exactly when its <term>digit sum</term>, the sum of its digits, is divisible by nine. Cross out 0, 9 or groups that add up to a multiple of nine. Keep a single 3 or 6.</p>
+  <example><title>One more digit</title>
+    <p>In 7245, both pairs add up to nine. The digit sum is 18. In 72453, the extra three brings the sum to 21. That makes two nines with three left over.</p>
+  </example>
+  <exercise>
+    <statement><p>Which of 918, 936, 732 and 72 453 are divisible by nine?</p></statement>
+    <hint><p>The 3 and 6 in 936 make one whole group of nine together.</p></hint>
+    <answer><p>The sums are 18, 18, 12 and 21 in order. Only 918 and 936 are divisible by nine.</p></answer>
+  </exercise>
+  <example><title>Can we reverse the claim?</title>
+    <p>Every multiple of nine is a multiple of three. Each group of nine splits into three groups of three. For example, 729 has digit sum 18 and passes both tests.</p>
+    <p>What about <q>Every multiple of three is a multiple of nine</q>? For 246, the digit sum is <m>2+4+6=12</m>. It passes the test for three and fails the test for nine. One example that disproves a claim is a <term>counterexample</term>.</p>
+  </example>
+  <aside xml:id="why-digit-sum-tests-work"><title>Why both digit sum tests work</title>
+    <p>Each place value in a whole number is one more than a multiple of nine. For instance, <m>100=99+1</m> and <m>10=9+1</m>.</p>
+    <p><md number="no">729=7(99+1)+2(9+1)+9</md></p>
+    <p><md number="no">729=7\times99+2\times9+(7+2+9)</md></p>
+    <p>The first two terms are multiples of both nine and three. The part in brackets is the digit sum. It gives the same remainder as 729 when we divide by nine or by three.</p>
+  </aside>
+  <exercise><title>Compare the two tests</title>
+    <statement><p>Sort 123, 234, 345, 729, 1001 and 72453 into three groups. Which pass only the test for three? Which pass both? Which pass neither? Choose a fresh counterexample to the reversed claim.</p></statement>
+    <answer><p>The numbers 123, 345 and 72453 pass only the test for three. Each is a counterexample. The numbers 234 and 729 pass both tests. The digit sum of 1001 is two, so it passes neither.</p></answer>
+  </exercise>
 </section>
-<section xml:id="number-divisibility-optional"><title>Further Divisibility Rules (Optional)</title><aside xml:id="explore-further-divisibility-seven"><title>Explore Further (Optional): Divisibility by Seven</title><p>Double the last digit and subtract it from the remaining number. Repeat if necessary. The original number is divisible by seven exactly when the result is divisible by seven.</p><p>For 91, calculate <m>9-2(1)=7</m>. For 1729, calculate <m>172-18=154</m>, then <m>15-8=7</m>. Both numbers are divisible by seven.</p><p>Try 203, 245, 319 and 1001. Predict first, then check using your calculator. The answers are yes, yes, no and yes respectively.</p><p><em>Why does it work?</em> Write the original number as <m>N=10a+b</m>. Then <m>N=10(a-2b)+21b</m>. Since 21 is divisible by seven and 10 has no common factor with seven other than 1, <m>N</m> is divisible by seven exactly when <m>a-2b</m> is divisible by seven.</p></aside></section>
+<section xml:id="number-divisibility-by-six-eight-eleven">
+  <title>Divisibility by 6, 8 and 11</title>
+  <objectives><title>Learning Intentions</title><ul><li>I can choose the right test for 6, 8 or 11 and show the steps.</li></ul></objectives>
+  <p><em>Six.</em> A number is divisible by six exactly when it passes <em>both</em> the test for two and the test for three. The number 138 is even and its digit sum is 12. It passes both. Which test does 135 fail?</p>
+  <p><em>Eight.</em> A thousand makes 125 groups of eight. Check the last three digits, or the whole number if it is shorter. For 1328, I test <m>328=8\times41</m>. That leaves no remainder, so 1328 is divisible by eight.</p>
+  <p><em>Eleven.</em> To <term>alternate</term> means to take turns. Start with the first digit, then subtract, add, subtract and keep taking turns. Check whether the result is a multiple of eleven. Zero and negative multiples count too.</p>
+  <example><title>Testing 1001 and 121</title>
+    <p><md number="no">1-0+0-1=0\qquad 1-2+1=0</md></p>
+    <p>Both numbers pass because <m>0=0\times11</m>. For 121 you can check by multiplying <m>11\times11</m>.</p>
+  </example>
+  <exercise>
+    <statement><p>Try 132, 216, 1001 and 1456. Which of 6, 8 and 11 divide each exactly? Explain one choice to a partner.</p></statement>
+    <hint><p>For 1456, cover the 1 to test for eight. Uncover it before testing for eleven.</p></hint>
+    <answer><p>For 132 choose 6 and 11. For 216 choose 6 and 8. For 1001 choose 11 alone. Only 8 divides 1456, since <m>456=8\times57</m>, the digit sum is 16 and <m>1-4+5-6=-4</m>.</p></answer>
+  </exercise>
+</section>
+<section xml:id="number-divisibility-optional">
+  <title>Further Divisibility Rules (Optional)</title>
+  <aside xml:id="explore-further-divisibility-seven"><title>Divisibility by seven</title>
+    <p>Cover the last digit of 91. You can see 9. Now double the hidden digit, 1, and subtract the result from 9. You get <m>9-2\times1=7</m>. So 91 is divisible by seven.</p>
+    <p>For longer numbers, repeat the same step. The original number is divisible by seven exactly when the result is divisible by seven.</p>
+    <p><md number="no">1729\ \longrightarrow\ 172-18=154\ \longrightarrow\ 15-8=7</md></p>
+    <p><em>Why does it work?</em> Let <m>b</m> be the last digit and <m>a</m> the number you can see when you cover it. The original number is</p>
+    <p><md number="no">N=10a+b=10(a-2b)+21b.</md></p>
+    <p>The term <m>21b</m> is divisible by seven. Since 10 and 7 share no positive factor other than 1, <m>10(a-2b)</m> is divisible by seven exactly when <m>a-2b</m> is.</p>
+  </aside>
+  <exercise xml:id="recheck-divisibility-seven">
+    <statement><p>Try 203, 245, 319 and 1001. Predict which are divisible by seven. Explain one step aloud, then check by division on a calculator.</p></statement>
+    <hint><p>For 319, the visible part is 31 and the hidden digit is 9. Subtract twice 9 from 31.</p></hint>
+    <answer><p>The first steps give 14, 14, 13 and 98 in order. Only 319 fails. For 98 a further step gives <m>9-16=-7</m>, still a multiple of seven.</p></answer>
+  </exercise>
+</section>
 <section xml:id="factors-intro">
-    <title>Introduction</title>
-    <introduction><p>A factor divides a whole number without a remainder; a multiple is obtained by multiplying it by an integer. A prime number greater than one has exactly two positive factors, 1 and itself.</p></introduction>
-    <p>Prime factorisation reveals the structure of positive integers. The <term>highest common factor</term> (HCF) uses the prime factors shared by the numbers, each with the lower power; the <term>lowest common multiple</term> (LCM) uses every prime factor needed, each with the higher power.</p>
-    <p>For example, <m>12=2^2\cdot3</m> and <m>18=2\cdot3^2</m>. Their HCF is <m>2\cdot3=6</m>; their LCM is <m>2^2\cdot3^2=36</m>. The two ideas answer different questions: what divides both, and what is divisible by both?</p>
-  </section>
-  <section xml:id="factors-multiples-primes-practice">
-    <title>Worked Example and Practice</title>
-    <example xml:id="example-factors-multiples-primes">
-      <title>Worked example</title>
-      <statement><p>Express 60 as a product of prime factors.</p></statement>
-      <solution><p>60=2×2×3×5, or 2²×3×5.</p></solution>
-    </example>
-    <exercise xml:id="exercise-factors-multiples-primes">
-      <statement><p>Find the HCF of 12 and 18.</p></statement>
-      <answer><p>The common factors are 1, 2, 3 and 6, so the HCF is 6.</p></answer>
-    </exercise>
-  <aside xml:id="explore-further-divisor-functions"><title>Explore Further — Counting Prime Factors and Divisors (Optional)</title><p>This enrichment is not required for the examination or compulsory assessment.</p><p>For <m>n=p_1^{a_1}\cdots p_r^{a_r}</m>, the function <m>\Omega(n)=a_1+\cdots+a_r</m> counts prime factors with multiplicity, while <m>\omega(n)=r</m> counts distinct primes. The divisor function is <m>\tau(n)=(a_1+1)\cdots(a_r+1)</m>, because each exponent in a divisor can be chosen independently from zero to its maximum value.</p><p>For example, <m>72=2^3\cdot3^2</m> gives <m>\Omega(72)=5</m>, <m>\omega(72)=2</m> and <m>\tau(72)=12</m>. A sphenic number is the product of three distinct primes, such as <m>30=2\cdot3\cdot5</m>. It has eight positive divisors.</p></aside>
+  <title>Which Group Sizes Fit?</title>
+  <p>Take 12 counters. Make four columns of three. Now rearrange them into six columns of two. Did you use every counter both times?</p>
+  <p><md number="no">\begin{array}{cccc}
+    \bullet&amp;\bullet&amp;\bullet&amp;\bullet\\
+    \bullet&amp;\bullet&amp;\bullet&amp;\bullet\\
+    \bullet&amp;\bullet&amp;\bullet&amp;\bullet
+  \end{array}
+  \qquad
+  \begin{array}{cccccc}
+    \bullet&amp;\bullet&amp;\bullet&amp;\bullet&amp;\bullet&amp;\bullet\\
+    \bullet&amp;\bullet&amp;\bullet&amp;\bullet&amp;\bullet&amp;\bullet
+  \end{array}</md></p>
+  <p>Read the pictures from left to right. I can see <m>4\times3=12</m> and <m>6\times2=12</m>. Each pair of numbers I multiply is a <term>factor pair</term> of 12. What happens when you turn each picture on its side?</p>
+  <p>One row of twelve gives the remaining pair, 1 and 12. The positive factors of 12 are <m>1,2,3,4,6,12</m>.</p>
+  <p>A whole number greater than 1 is <term>prime</term> if it has exactly two positive factors, 1 and itself. It is <term>composite</term> if it has more than two. The number 1 has just one positive factor, so it is neither.</p>
+  <p>In <url href="https://ronandownes.github.io/apps/number/dot-studies/?n=12">Dot studies</url>, choose <em>Equal groups</em>. Set <em>Dots per group</em> to 3, then to 5. Tell a partner why 3 is a factor of 12 and 5 is not. Use the words <em>left over</em>.</p>
+  <exercise xml:id="factors-thirteen">
+    <title>One more counter</title>
+    <statement><p>Is 13 prime? Test groups of two and three. Why can you stop there? Try 15 next. It is odd too. Does it have the same number of factors?</p></statement>
+    <hint><p>What is the smallest rectangle you could build if both sides had at least four counters?</p></hint>
+    <answer><p>For 13, both tests leave one counter over. Four rows of four would need 16 counters. Any other rectangle with 13 counters would need a side shorter than four. Only 1 and 13 fit, so 13 is prime.</p><p>Three rows of five use all 15 counters. The positive factors are 1, 3, 5 and 15, so 15 is composite.</p></answer>
+  </exercise>
 </section>
-<section xml:id="number-square-free-almost-primes"><title>Square-Free Numbers, Almost Primes and Prime Powers</title>
-<objectives><title>Learning Intentions</title><ol><li><p>Recognise numbers built from distinct primes.</p></li><li><p>Distinguish square-free numbers from numbers with repeated prime factors.</p></li><li><p>Calculate HCF and LCM first without repeated primes and then with prime powers.</p></li></ol></objectives>
-<p>We can simplify the study of HCF and LCM by initially using only numbers whose prime factors are distinct. We then remove that restriction and allow prime powers. This is a special case of the general prime factorisation method, not a different rule.</p>
-<definition xml:id="definition-square-free"><statement><p><idx>Square-free number</idx>A positive integer is <term>square-free</term> if no square of a prime divides it. Equivalently, every prime in its prime factorisation has exponent one. The number 1 is also square-free.</p></statement></definition>
-<definition xml:id="definition-almost-prime"><statement><p><idx>Almost prime</idx>A <term><m>k</m>-almost prime</term> is a positive integer with exactly <m>k</m> prime factors, counting repetitions. If the factors must also be distinct, it is a square-free <m>k</m>-almost prime.</p></statement></definition>
-<table><title>Building numbers from distinct primes</title><tabular><row><cell>Number family</cell><cell>Structure</cell><cell>Example</cell></row><row><cell>Prime</cell><cell><m>p</m></cell><cell><m>7</m></cell></row><row><cell>Square-free semiprime</cell><cell><m>pq</m></cell><cell><m>15=3\times5</m></cell></row><row><cell>Sphenic number</cell><cell><m>pqr</m></cell><cell><m>30=2\times3\times5</m></cell></row><row><cell>Square-free 4-almost prime</cell><cell><m>pqrs</m></cell><cell><m>210=2\times3\times5\times7</m></cell></row></tabular></table>
-<example><title>No Repeated Primes</title><p>Find the HCF and LCM of 30 and 42.</p><me>30=2\times3\times5\qquad42=2\times3\times7</me><p>For the HCF, multiply the primes in both numbers. For the LCM, multiply every distinct prime appearing in either number, once.</p><me>\operatorname{HCF}(30,42)=2\times3=6</me><me>\operatorname{LCM}(30,42)=2\times3\times5\times7=210</me></example>
-<example><title>Allowing Prime Powers</title><p>Now compare 12 and 18.</p><me>12=2^2\times3\qquad18=2\times3^2</me><p>Choose the minimum exponent for the HCF and the maximum exponent for the LCM. A missing prime has exponent zero. This rule also covers square-free numbers, where the exponents are only zero or one.</p><me>\operatorname{HCF}(12,18)=2\times3=6</me><me>\operatorname{LCM}(12,18)=2^2\times3^2=36</me></example>
-<exercise><title>Square-Free Practice</title><statement><p>Find the HCF and LCM of each pair, then check the product identity.</p><ol><li><p>15 and 21</p></li><li><p>30 and 70</p></li><li><p>42 and 66</p></li><li><p>30 and 105</p></li></ol></statement><answer><p>HCF and LCM respectively: (3, 105), (10, 210), (6, 462), (15, 210).</p></answer></exercise>
-<exercise><title>Prime Powers Practice</title><statement><p>Find the HCF and LCM of each pair.</p><ol><li><p>12 and 20</p></li><li><p>18 and 24</p></li><li><p>36 and 72</p></li><li><p>45 and 75</p></li></ol></statement><answer><p>HCF and LCM respectively: (4, 60), (6, 72), (36, 72), (15, 225).</p></answer></exercise>
-<aside xml:id="number-powerful-definition"><title>Explore Further: Powerful Numbers</title><p><idx>Powerful number</idx>A positive integer is powerful if every prime dividing it occurs with exponent at least two. For example, <m>72=2^3\times3^2</m> is powerful, whereas <m>12=2^2\times3</m> has a repeated prime but is not powerful. A semiprime may have two equal prime factors, for example <m>49=7^2</m>; a sphenic number always has three distinct prime factors.</p></aside>
-<p><url href="https://ronandownes.github.io/book/interactives/prime-factor-lab.html">Open the Prime Factor Lab</url> to generate new questions. Start with Square-free mode, then move on to Prime Powers Allowed. You can practise prime factorisation or HCF and LCM with two or three numbers. Work out the answer before revealing the solution.</p>
+<section xml:id="factors-multiples-primes-practice">
+  <title>Prime Factors and Common Factors</title>
+  <p>A <term>prime factor</term> is a factor that is prime. Start with <m>12=4\times3</m>. Keep the 3 because it is prime. Split 4 into <m>2\times2</m>. Now every factor is prime.</p>
+  <p><md number="no">12=2\times2\times3=2^2\times3</md></p>
+  <p>This is the <term>prime factorisation</term> of 12. The small raised 2 is an <term>exponent</term>. It tells us to use two copies of 2 in the product.</p>
+  <example xml:id="example-factors-multiples-primes">
+    <title>Where do I stop?</title>
+    <statement><p>Express 60 as a product of prime factors.</p></statement>
+    <solution>
+      <p>I know <m>6\times10=60</m>. Both factors are composite, so I split each one.</p>
+      <p><md number="no">60=\underbrace{2\times3}_{6}\times\underbrace{2\times5}_{10}</md></p>
+      <p>All four factors are prime. I can write the two 2s as a power.</p><p><md number="no">60=2^2\times3\times5</md></p><p> Check by multiplying back. Can you reach the same primes starting with <m>12\times5</m>?</p>
+    </solution>
+  </example>
+  <exercise xml:id="factors-repeated-prime">
+    <title>What went missing?</title>
+    <statement><p>Someone writes <m>18=2\times3</m>. Explain the mistake. Write the correct prime factorisation of 18, then try 20.</p></statement>
+    <hint><p>Start with <m>18=2\times9</m>. How many 3s make up the product 9?</p></hint>
+    <answer><p>One 3 is missing. We need <m>18=2\times3\times3=2\times3^2</m>. For 20, <m>4\times5=2^2\times5</m>. Multiply each product out to check.</p></answer>
+  </exercise>
+  <p><term>Common</term> means shared. A common factor divides both numbers exactly. The largest one is the <term>highest common factor</term> (HCF).</p>
+  <exercise xml:id="exercise-factors-multiples-primes">
+    <title>How many identical packs?</title>
+    <statement><p>You have 12 red counters and 18 blue counters. Make as many identical packs as possible. Use every counter. Why does the number of packs have to be a factor of both 12 and 18?</p></statement>
+    <hint><p>List the factors of 12 and 18. Circle the numbers that appear in both lists.</p></hint>
+    <answer><p>Each pack must have the same number of red counters and the same number of blue counters. The common factors are 1, 2, 3 and 6. The HCF is 6, so we can make six packs, each with two red and three blue counters.</p></answer>
+  </exercise>
+  <p>A red light flashes every 12 seconds and a blue light every 18 seconds. They flash together now. When will they next flash together?</p>
+  <p><md number="no">\begin{array}{rcccc}
+    \text{Red}&amp;12&amp;24&amp;\boxed{36}&amp;48\\
+    \text{Blue}&amp;18&amp;\boxed{36}&amp;54&amp;72
+  \end{array}</md></p>
+  <p>The first positive number in both lists is 36. We call it the <term>lowest common multiple</term> (LCM). Explain to a partner why 6 seconds cannot work, even though 6 was the right answer for the packs.</p>
+<aside xml:id="explore-further-divisor-functions"><title>Go further · Counting prime factors and divisors</title><p>This enrichment is not required for the examination or compulsory assessment.</p><p>For distinct primes <m>p_1,\ldots,p_r</m> and positive exponents, write <m>n=p_1^{a_1}\cdots p_r^{a_r}</m>. The function <m>\Omega(n)=a_1+\cdots+a_r</m> counts prime factors with multiplicity, while <m>\omega(n)=r</m> counts distinct primes. The divisor function is <m>\tau(n)=(a_1+1)\cdots(a_r+1)</m>, because each exponent in a divisor can be chosen independently from zero to its maximum value.</p><p>For example, <m>72=2^3\cdot3^2</m> gives <m>\Omega(72)=5</m>, <m>\omega(72)=2</m> and <m>\tau(72)=12</m>. A sphenic number is the product of three distinct primes, such as <m>30=2\cdot3\cdot5</m>. It has eight positive divisors.</p></aside>
+</section>
+<section xml:id="number-square-free-almost-primes">
+  <title>Square-Free Numbers, Almost Primes and Prime Powers</title>
+  <objectives><title>Learning Intentions</title><ul>
+    <li><p>I can spot a repeated prime and explain how many copies I need for the HCF and LCM.</p></li>
+  </ul></objectives>
+  <p>Make number cards. Write one <xref ref="glossary-prime" text="custom">prime</xref> on each card. Lay out <m>30=2\times3\times5</m> and <m>12=2\times2\times3</m>. Which row has a repeated prime? Can you see why 4 divides 12?</p>
+  <definition xml:id="definition-square-free"><statement>
+    <p><idx>Square-free number</idx>A positive integer is <term>square-free</term> if no prime occurs twice or more in its prime factorisation. In other words, no square of a prime divides it. The number 1 is also square-free.</p>
+  </statement></definition>
+  <p>Two primes are <term>distinct</term> if they are different. Both rows contain three prime factors when we count repeats. Only the row for 30 contains three distinct primes.</p>
+  <definition xml:id="definition-almost-prime"><statement>
+    <p><idx>Almost prime</idx>A <term><m>k</m>-almost prime</term> is a positive integer with exactly <m>k</m> prime factors, counting repeats. If all <m>k</m> primes are distinct, it is a square-free <m>k</m>-almost prime.</p>
+  </statement></definition>
+  <table><title>Building numbers from distinct primes</title><tabular>
+    <row header="yes"><cell>Primes</cell><cell>Name</cell><cell>Example</cell></row>
+    <row><cell>1</cell><cell>Prime</cell><cell><m>7</m></cell></row>
+    <row><cell>2</cell><cell>Square-free semiprime</cell><cell><m>15=3\times5</m></cell></row>
+    <row><cell>3</cell><cell>Sphenic number</cell><cell><m>30=2\times3\times5</m></cell></row>
+    <row><cell>4</cell><cell>Square-free 4-almost prime</cell><cell><m>210=2\times3\times5\times7</m></cell></row>
+  </tabular></table>
+  <example><title>Match the primes</title>
+    <p>Make rows for 30 and 42. Line up matching primes.</p>
+    <p><md number="no">\begin{array}{r|cccc}
+      30&amp;\boxed{2}&amp;\boxed{3}&amp;5&amp;\\
+      42&amp;\boxed{2}&amp;\boxed{3}&amp;&amp;7
+    \end{array}</md></p>
+    <p>For the HCF, take one prime from each matched pair. Both rows contain a 2 and a 3, so the HCF is <m>2\times3=6</m>.</p>
+    <p>For the LCM, keep those two primes and include the unmatched 5 and 7. We need <m>2\times3\times5\times7=210</m>. Check that <m>210=7\times30=5\times42</m>.</p>
+  </example>
+  <example><title>What if a prime repeats?</title>
+    <p>Now match the primes for 12 and 18. Which cards are left unpaired?</p>
+    <p><md number="no">\begin{array}{r|cccc}
+      12&amp;\boxed{2}&amp;\boxed{3}&amp;2&amp;\\
+      18&amp;\boxed{2}&amp;\boxed{3}&amp;&amp;3
+    \end{array}</md></p>
+    <p>The matched 2 and 3 give <m>\operatorname{HCF}(12,18)=6</m>. The LCM needs the extra 2 from 12 and the extra 3 from 18. That gives <m>2^2\times3^2=36</m>.</p>
+    <p>For each prime, the HCF uses the smaller exponent and the LCM uses the larger. If the exponents are equal, use that exponent for both. A missing prime has exponent zero.</p>
+  </example>
+  <p>For two positive whole numbers, check that the HCF times the LCM equals their product. Here <m>6\times36=12\times18</m>. Each pair of matching cards contributes one card to each answer. Each unmatched card goes to the LCM.</p>
+<exercise><title>Square-Free Practice</title><statement><p>Find the HCF and LCM of each pair, then check that the two answers multiply to the product of the original numbers.</p><p><ol><li><p>15 and 21</p></li><li><p>30 and 70</p></li><li><p>42 and 66</p></li><li><p>30 and 105</p></li></ol></p></statement><answer><p>Each pair gives the HCF first and the LCM second. (3, 105), (10, 210), (6, 462), (15, 210).</p></answer></exercise>
+<exercise><title>Prime Powers Practice</title><statement><p>Find the HCF and LCM of each pair.</p><p><ol><li><p>12 and 20</p></li><li><p>18 and 24</p></li><li><p>36 and 72</p></li><li><p>45 and 75</p></li></ol></p></statement><answer><p>Each pair gives the HCF first and the LCM second. (4, 60), (6, 72), (36, 72), (15, 225).</p></answer></exercise>
+<aside xml:id="number-powerful-definition"><title>Go further · Powerful numbers</title><p><idx>Powerful number</idx>A positive integer is powerful if every prime dividing it occurs with exponent at least two. For example, <m>72=2^3\times3^2</m> is powerful, whereas <m>12=2^2\times3</m> is not powerful because 3 occurs only once. A semiprime may have two equal prime factors, for example <m>49=7^2</m>. A sphenic number always has three distinct prime factors.</p></aside>
+  <p>In the <url href="https://ronandownes.github.io/maths-book-pretext/interactives/prime-factor-lab.html">Prime Factor Lab</url>, choose <em>Square-free</em> and <em>HCF and LCM</em>. Match the primes on paper before choosing <em>Check answers</em>. Then try <em>Prime powers allowed</em>. If you get stuck, choose <em>Show worked solution</em>. Point to the first prime where the number of copies differs from yours. Explain your correction and try again.</p>
 </section>
 <section xml:id="number-hcf-lcm"><title>Highest Common Factor and Lowest Common Multiple</title>
 <objectives><title>Learning Intentions</title><ol><li><p>Calculate the HCF and LCM of two positive whole numbers by reducing a fraction.</p></li><li><p>Verify the product relationship for two numbers.</p></li><li><p>Calculate the HCF and LCM of three numbers using prime factorisation.</p></li></ol></objectives>
-<example xml:id="example-hcf-lcm-fraction"><title>Two Numbers — The Fraction Method</title>
-<statement><p>Find the HCF and LCM of 12 and 18.</p></statement>
-<solution><p>Reduce the fraction to its simplest form.</p><me>\frac{12}{18}=\frac{2}{3}</me>
-<p><em>HCF:</em> Divide the numerators or divide the denominators. Both give the same result.</p><me>12\div2=18\div3=6</me>
-<p><em>LCM:</em> Multiply along either diagonal. Both give the same result.</p><me>12\times3=18\times2=36</me>
-<p><em>Check:</em> Multiply the HCF by the LCM and compare with the product of the original numbers.</p><me>6\times36=12\times18=216</me></solution></example>
+<p>Think back to the packs and the flashing lights. Which problem needed the <xref ref="glossary-highest-common-factor" text="custom">highest common factor</xref> (HCF)? Which needed the <xref ref="glossary-lowest-common-multiple" text="custom">lowest common multiple</xref> (LCM)?</p>
+<example xml:id="example-hcf-lcm-fraction"><title>Two numbers from a fraction</title>
+  <statement><p>Find the HCF and LCM of 12 and 18 by simplifying a fraction.</p></statement>
+  <solution>
+    <p>Divide the top number (the numerator) and the bottom number (the denominator) by the same factor. Keep going until no common factor greater than 1 remains.</p>
+    <p><md number="no">\frac{12}{18}=\frac{6}{9}=\frac{2}{3}</md></p>
+    <p>I divided by 2, then by 3. Altogether I divided by <m>2\times3=6</m>. Because I reached simplest form, that is the HCF. Either row gives the same answer.</p>
+    <p><md number="no">12\div2=18\div3=6</md></p>
+    <p>Now think of 12 as two sixes and 18 as three sixes. The first shared positive count is six lots of six. I need three lots of 12, or two lots of 18. The two diagonal products show this.</p>
+    <p><md number="no">12\times3=18\times2=36</md></p>
+    <p>The LCM is 36. Check that <m>6\times36=12\times18=216</m>.</p>
+  </solution>
+</example>
+<exercise xml:id="fraction-check-simplest">
+  <title>Did we stop too soon?</title>
+  <statement><p>Sam stops at <m>\frac{6}{9}</m> and gets <m>12\times9=108</m>. Is 108 a common multiple? Is it the lowest? Explain.</p></statement>
+  <answer><p>Yes, <m>108=12\times9=18\times6</m>. But 6 and 9 still share a factor of 3. Divide both by 3 and the common multiple falls to <m>108\div3=36</m>.</p></answer>
+</exercise>
 <insight xml:id="insight-hcf-lcm-fraction"><title>Why the Fraction Method Works</title>
-<p>Suppose <m>a</m> and <m>b</m> are positive whole numbers. If <m>\frac{a}{b}=\frac{u}{v}</m> in simplest form, then <m>u</m> and <m>v</m> have no common factor other than 1. The original numbers are <m>a=hu</m> and <m>b=hv</m>, where <m>h</m> is their HCF. Their LCM is <m>huv</m>.</p>
-<me>\operatorname{HCF}(a,b)=\frac{a}{u}=\frac{b}{v}</me>
-<me>\operatorname{LCM}(a,b)=av=bu</me>
+<p>Suppose <m>a</m> and <m>b</m> are positive whole numbers. If <m>\frac{a}{b}=\frac{u}{v}</m> in simplest form, then <m>u</m> and <m>v</m> have no common factor other than 1. The original numbers are <m>a=hu</m> and <m>b=hv</m>, where <m>h</m> is their HCF. Every common multiple contains a factor of <m>h</m>. After dividing by <m>h</m>, we need a multiple of both <m>u</m> and <m>v</m>. Since they share no prime factors, their smallest positive common multiple is <m>uv</m>. Multiply by <m>h</m> again to get <m>huv</m>.</p>
+<p><md number="no">\operatorname{HCF}(a,b)=\frac{a}{u}=\frac{b}{v}</md></p>
+<p><md number="no">\operatorname{LCM}(a,b)=av=bu</md></p>
 <p>Multiplying the two results gives the product of the original numbers.</p>
-<me>\operatorname{HCF}(a,b)\times\operatorname{LCM}(a,b)=ab</me>
-<p>This explains why either horizontal division and either diagonal multiplication gives the same answer.</p></insight>
-<exercise xml:id="practice-hcf-lcm-two"><title>Independent Practice — Two Numbers</title><statement><p>Reduce each fraction. Find the HCF using both divisions and the LCM using both diagonal products. Check that the product of your answers equals the product of the original numbers.</p><ol>
-<li><p><m>\frac{14}{35}</m></p></li><li><p><m>\frac{24}{40}</m></p></li><li><p><m>\frac{27}{36}</m></p></li><li><p><m>\frac{45}{63}</m></p></li><li><p><m>\frac{56}{72}</m></p></li><li><p><m>\frac{42}{66}</m></p></li></ol></statement>
-<answer><ol><li><p><m>\frac25</m>; HCF 7, LCM 70; product 490.</p></li><li><p><m>\frac35</m>; HCF 8, LCM 120; product 960.</p></li><li><p><m>\frac34</m>; HCF 9, LCM 108; product 972.</p></li><li><p><m>\frac57</m>; HCF 9, LCM 315; product 2835.</p></li><li><p><m>\frac79</m>; HCF 8, LCM 504; product 4032.</p></li><li><p><m>\frac7{11}</m>; HCF 6, LCM 462; product 2772.</p></li></ol></answer></exercise>
-<example xml:id="example-hcf-lcm-three"><title>Three Numbers — Prime Factorisation</title><statement><p>Find the HCF and LCM of 8, 12 and 20.</p></statement><solution><p>Express each number as a product of prime powers.</p><p>Stack the prime powers so that the same prime base always appears in the same column. Leave an empty space when a prime is absent.</p><me>\begin{array}{rclcccc}8&amp;=&amp;2^3&amp;&amp;&amp;&amp;\\12&amp;=&amp;2^2&amp;\times&amp;3&amp;&amp;\\20&amp;=&amp;2^2&amp;&amp;&amp;\times&amp;5\\\hline\mathrm{HCF}&amp;=&amp;2^2&amp;&amp;&amp;&amp;\\\mathrm{LCM}&amp;=&amp;2^3&amp;\times&amp;3&amp;\times&amp;5\end{array}</me>
-<p><em>HCF:</em> Use the lowest power of each prime common to all three numbers.</p><me>\operatorname{HCF}(8,12,20)=2^2=4</me>
-<p><em>LCM:</em> Use the highest power of every prime present.</p><me>\operatorname{LCM}(8,12,20)=2^3\times3\times5=120</me></solution></example>
-<exercise xml:id="practice-hcf-lcm-three"><title>Independent Practice — Three Numbers</title><statement><p>Find the HCF and LCM of each set using prime factorisation.</p><ol><li><p>12, 18 and 30</p></li><li><p>15, 25 and 35</p></li><li><p>16, 24 and 36</p></li><li><p>18, 27 and 45</p></li><li><p>24, 40 and 56</p></li><li><p>12, 20 and 30</p></li></ol></statement><answer><ol><li><p>HCF 6, LCM 180.</p></li><li><p>HCF 5, LCM 525.</p></li><li><p>HCF 4, LCM 144.</p></li><li><p>HCF 9, LCM 270.</p></li><li><p>HCF 8, LCM 840.</p></li><li><p>HCF 2, LCM 60.</p></li></ol></answer></exercise>
-<warning><title>Make This Mistake for the Last Time</title><p>The product check for two numbers does not generally extend to three numbers. For example, for 8, 12 and 20 the HCF is 4 and the LCM is 120, but <m>4\times120\ne8\times12\times20</m>.</p></warning>
+<p><md number="no">\operatorname{HCF}(a,b)\times\operatorname{LCM}(a,b)=ab</md></p>
+<p>Both divisions give the HCF. Both diagonal products give the LCM.</p></insight>
+<exercise xml:id="practice-hcf-lcm-two"><title>Independent Practice — Two Numbers</title><statement><p>Reduce each fraction. Find the HCF using both divisions and the LCM using both diagonal products. Check that the product of your answers equals the product of the original numbers.</p><p><ol>
+<li><p><m>\frac{14}{35}</m></p></li><li><p><m>\frac{24}{40}</m></p></li><li><p><m>\frac{27}{36}</m></p></li><li><p><m>\frac{45}{63}</m></p></li><li><p><m>\frac{56}{72}</m></p></li><li><p><m>\frac{42}{66}</m></p></li></ol></p></statement>
+<answer><p><ol><li><p><m>\frac25</m>, HCF 7, LCM 70, product 490.</p></li><li><p><m>\frac35</m>, HCF 8, LCM 120, product 960.</p></li><li><p><m>\frac34</m>, HCF 9, LCM 108, product 972.</p></li><li><p><m>\frac57</m>, HCF 9, LCM 315, product 2835.</p></li><li><p><m>\frac79</m>, HCF 8, LCM 504, product 4032.</p></li><li><p><m>\frac7{11}</m>, HCF 6, LCM 462, product 2772.</p></li></ol></p></answer></exercise>
+<example xml:id="example-hcf-lcm-three"><title>Three Numbers — Prime Factorisation</title><statement><p>Find the HCF and LCM of 8, 12 and 20.</p></statement><solution><p>Express each number as a product of prime powers.</p><p>Give each prime its own column. A blank means the exponent is zero.</p><p><md number="no">\begin{array}{rclcccc}8&amp;=&amp;2^3&amp;&amp;&amp;&amp;\\12&amp;=&amp;2^2&amp;\times&amp;3&amp;&amp;\\20&amp;=&amp;2^2&amp;&amp;&amp;\times&amp;5\\\hline\mathrm{HCF}&amp;=&amp;2^2&amp;&amp;&amp;&amp;\\\mathrm{LCM}&amp;=&amp;2^3&amp;\times&amp;3&amp;\times&amp;5\end{array}</md></p>
+<p>Only 2 appears in all three numbers. I can take two copies from every row, but 12 has no third copy.</p><p><md number="no">\operatorname{HCF}(8,12,20)=2^2=4</md></p>
+<p>For the LCM I need three copies of 2 for 8, a 3 for 12 and a 5 for 20.</p><p><md number="no">\operatorname{LCM}(8,12,20)=2^3\times3\times5=120</md></p></solution></example>
+<exercise xml:id="practice-hcf-lcm-three"><title>Independent Practice — Three Numbers</title><statement><p>Find the HCF and LCM of each set using prime factorisation.</p><p><ol><li><p>12, 18 and 30</p></li><li><p>15, 25 and 35</p></li><li><p>16, 24 and 36</p></li><li><p>18, 27 and 45</p></li><li><p>24, 40 and 56</p></li><li><p>12, 20 and 30</p></li></ol></p></statement><answer><p><ol><li><p>HCF 6, LCM 180.</p></li><li><p>HCF 5, LCM 525.</p></li><li><p>HCF 4, LCM 144.</p></li><li><p>HCF 9, LCM 270.</p></li><li><p>HCF 8, LCM 840.</p></li><li><p>HCF 2, LCM 60.</p></li></ol></p></answer></exercise>
+<warning><title>Does the product check still work?</title><p>The product check for two numbers does not generally extend to three numbers. For example, for 8, 12 and 20 the HCF is 4 and the LCM is 120. Compare the products.</p><p><md number="no">4\times120\ne8\times12\times20</md></p></warning>
+<p>Open <url href="https://ronandownes.github.io/apps/apps/number/hcf-lcm/">HCF and LCM</url> and choose <em>Your turn</em>. Select the example with 24, 36 and 60. Choose the exponents, enter your answers and press <em>Check powers and answers</em>. If a power needs changing, compare all three entries in that row. Check again.</p>
+<exercise xml:id="hcf-lcm-exit">
+  <title>Before you finish</title>
+  <statement><p>You have 8 red counters and 12 blue counters. How many identical packs can you make at most, using every counter? Two lights flash together. One flashes every 8 seconds, the other every 12 seconds. When will they next flash together? Explain why the two answers differ.</p></statement>
+  <hint><p>Which answer must divide both 8 and 12? Which must appear when you count in eights and in twelves?</p></hint>
+  <answer><p>The HCF is 4. Four packs each hold two red and three blue counters. The LCM is 24. Three intervals of 8 seconds and two intervals of 12 seconds bring both lights to 24 seconds for the first time.</p></answer>
+</exercise>
 </section>
-<outcomes><title>Review Your Learning</title><introduction><p>Can you now do each of the following independently?</p></introduction><ol><li><p>Recognise multiples, factors and prime numbers.</p></li><li><p>Test divisibility by 2, 3, 4, 5, 9 and 10.</p></li><li><p>Express a positive integer as a product of prime factors.</p></li><li><p>Calculate the HCF and LCM.</p></li></ol></outcomes>
+<outcomes><title>Review Your Learning</title>
+  <introduction><p>Close the worked examples. Show a partner how you can do each of these.</p></introduction>
+  <ol>
+    <li><p>Use a rectangle of counters to explain <em>factor</em> and <em>multiple</em>. Show how you recognise a prime.</p></li>
+    <li><p>Test divisibility by 2, 3, 4, 5, 9 and 10. Explain one test.</p></li>
+    <li><p>Write a whole number greater than 1 as a product of primes. Multiply back to check.</p></li>
+    <li><p>Decide whether a problem needs the HCF or the LCM, calculate it and explain what the answer means.</p></li>
+  </ol>
+</outcomes>
 </chapter>

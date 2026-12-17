@@ -1,0 +1,28 @@
+<svg width="328" height="154" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four columns of three dots. The totals so far are 3, 6, 9 and 12. Four times three is twelve." viewBox="0 0 328 154">
+<rect width="328" height="154" fill="white"/>
+<g fill="#096867" text-anchor="middle" font-family="Arial, sans-serif" font-size="16">
+<text x="44" y="52">Groups</text>
+<text x="44" y="111">Total</text>
+<rect x="86" y="5" width="42" height="83" rx="21" stroke="#48908e" stroke-width="1.5" fill="#e3f3ef"/>
+<circle cx="107" cy="22" r="7"/>
+<circle cx="107" cy="46" r="7"/>
+<circle cx="107" cy="70" r="7"/>
+<text x="107" y="111" font-weight="bold">3</text>
+<rect x="149" y="5" width="42" height="83" rx="21" stroke="#48908e" stroke-width="1.5" fill="#e3f3ef"/>
+<circle cx="170" cy="22" r="7"/>
+<circle cx="170" cy="46" r="7"/>
+<circle cx="170" cy="70" r="7"/>
+<text x="170" y="111" font-weight="bold">6</text>
+<rect x="212" y="5" width="42" height="83" rx="21" stroke="#48908e" stroke-width="1.5" fill="#e3f3ef"/>
+<circle cx="233" cy="22" r="7"/>
+<circle cx="233" cy="46" r="7"/>
+<circle cx="233" cy="70" r="7"/>
+<text x="233" y="111" font-weight="bold">9</text>
+<rect x="275" y="5" width="42" height="83" rx="21" stroke="#48908e" stroke-width="1.5" fill="#e3f3ef"/>
+<circle cx="296" cy="22" r="7"/>
+<circle cx="296" cy="46" r="7"/>
+<circle cx="296" cy="70" r="7"/>
+<text x="296" y="111" font-weight="bold">12</text>
+<text x="164" y="146" font-size="20">4 × 3 = 12</text>
+</g>
+</svg>

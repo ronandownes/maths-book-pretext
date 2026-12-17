@@ -23,13 +23,51 @@
     "degree":["For a multivariable term, add the variable exponents; the zero polynomial is a special case.",["x⁴ + 1 has degree 4","2x²y³ has total degree 5","Non-zero constant 7 has degree 0"],["1/x is not a polynomial","√x is not a polynomial in x","Calling x²y³ degree 3 ignores the total degree"]],
     "denominator":["Divisor below the fraction bar; cannot equal zero.",["3/5: denominator 5","(x + 1)/(x − 2): denominator x − 2","1/x: denominator x, where x ≠ 0"],["3 is the numerator in 3/5","The fraction bar is not the denominator","4/0 is undefined; zero cannot be a valid denominator"]],
     "distributive-law":["Multiply every term inside the brackets. Keep the plus or minus sign.",["3(4 + 5) = 3 × 4 + 3 × 5","2(7 − 3) = 2 × 7 − 2 × 3","2(x + 3) = 2x + 6","−3(a − b) = −3a + 3b"],["3(4 + 5) ≠ 3 × 4 + 5","2(7 − 3) ≠ 2 × 7 − 3","2(x + 3) is not always equal to 2x + 3"]],
+    "composite":["Can you make a rectangle with at least two rows and two columns, using every counter?", ["4 makes two rows of two", "9 makes three rows of three", "15 makes three rows of five"], ["1 has only one positive factor", "2 has just two positive factors", "13 makes only a single row or column"]],
+    "digit-sum":["Say each digit separately as you add it. A digit sum can have more than one digit.", ["The digit sum of 20 is 2", "The digit sum of 45 is 9", "The digit sum of 99 is 18"], ["For 23, multiplying 2 by 3 gives 6", "For 34, adding 30 and 4 gives 34", "For 18, reading just the last digit gives 8"]],
+    "divisible-by":["Make equal groups. Can you use every counter?", ["12 is divisible by 4", "21 is divisible by 7", "0 is divisible by 3"], ["13 leaves 1 over in groups of 3", "14 leaves 2 over in groups of 4", "Division by zero is undefined"]],
+    "divisor":["In the grouping model the divisor tells us how many counters go in each group.", ["In 12 ÷ 3 the divisor is 3", "In 12 ÷ 4 the divisor is 4", "In 17 ÷ 5 the divisor is 5"], ["In 13 ÷ 3, 13 is the number being divided", "In 12 ÷ 3, 4 is the answer", "In 13 ÷ 3, 1 is left over"]],
+    "factor-pair":["Make a rectangle. How many rows? How many counters in each row?", ["1 and 12 make 12", "2 and 6 make 12", "3 and 4 make 12"], ["2 × 5 gives 10, not 12", "3 × 5 gives 15, not 12", "6 + 6 gives 12 by addition"]],
+    "highest-common-factor":["Find a group size that works for both totals. Could a larger size work too?", ["The HCF of 8 and 12 is 4", "The HCF of 3 and 5 is 1", "The HCF of 6 and 12 is 6"], ["2 divides 8 and 12, but 4 also works", "12 divides 12 but leaves 6 over in 18", "36 is a multiple of 12 and 18"]],
+    "lowest-common-multiple":["Start each list with one group. Circle the first number that appears in every list.", ["The LCM of 2 and 3 is 6", "The LCM of 4 and 8 is 8", "The LCM of 12 and 18 is 36"], ["0 is a common multiple but is not positive", "24 is a common multiple of 4 and 6, but 12 comes first", "2 is a factor of 4 and 6"]],
+    "prime":["Try making equal rows with no counters left over. A prime gives only one row or one column.", ["2 is the only even prime", "3 has the factors 1 and 3", "7 has the factors 1 and 7"], ["1 has only one positive factor", "9 has 3 as a factor too", "15 is odd but 3 × 5 = 15"]],
+    "prime-factor":["Check two things. Does the number divide the total exactly? Is the number prime?", ["2 is a prime factor of 12", "3 is a prime factor of 15", "7 is a prime factor of 49"], ["1 divides 12 but is not prime", "4 divides 12 but is composite", "5 is prime but does not divide 12"]],
+    "prime-factorisation":["Split any composite factors. Stop when every factor is prime. Multiply back to check.", ["12 = 2² × 3", "18 = 2 × 3²", "30 = 2 × 3 × 5"], ["12 = 4 × 3 still contains a composite factor", "For 18, the product 2 × 3 is missing a 3", "5 + 7 gives 12 by addition"]],
+    "remainder":["The remainder must be smaller than the group size. Otherwise you can make another group.", ["12 in threes leaves 0", "13 in threes leaves 1", "14 in threes leaves 2"], ["Three left over would make another group of three", "Four groups are the count of full groups in 13 ÷ 3", "Thirteen is the starting total in 13 ÷ 3"]],
+    "units-digit":["Cover all the digits except the last one. How many loose counters are there?", ["The units digit of 15 is 5", "In 407 it is 7", "In 230 it is 0"], ["The 1 in 15 counts tens", "The 4 in 407 counts hundreds", "The 3 in 230 counts tens"]],
+    "equal-groups":[
+      "Point to one group and count its dots. Check each of the other groups. What stays the same?",
+      [
+        "Four columns of three dots",
+        "Three rows of four dots",
+        "Two bags with six counters in each"
+      ],
+      [
+        "Columns of 3, 3, 3 and 2 dots",
+        "Rows of 3, 4 and 5 dots",
+        "One bag with five counters and one with seven"
+      ]
+    ],
     "equation":["Statement asserting equality of two expressions.",["x + 4 = 9","2y = 10","x² − 4 = 0"],["x + 4 is an expression","x > 3 is an inequality","x ∈ A is a membership relation"]],
     "equivalence":["Identical values on their shared permitted domain.",["2(x + 1) and 2x + 2","(x + 1)² and x² + 2x + 1","x² − 4 and (x − 2)(x + 2)"],["2x + 2 and 2x + 3","(x + 1)² and x² + 1","3(x + 2) and 3x + 2"]],
     "estimate":["Reasoned approximation, not necessarily exact.",["49 × 21 is about 1,000","π is approximately 3.14","A room is roughly 8 m long"],["3 + 4 = 7 is exact","A random guess with no estimation method","Writing π = 3.14 as an exact equality"]],
     "event":["Subset of a sample space.",["Even result on a die: {2,4,6}","Heads from a coin toss: {H}","Any result of a die roll: {1,2,3,4,5,6}"],["Rolling a die is the experiment, not the event","1/6 is a probability, not an event","A bare outcome label 4 is not a set of outcomes"]],
     "expand":["Uses distribution to rewrite a product.",["2(x + 3) → 2x + 6","(x + 1)(x − 1) → x² − 1","−3(2y − 1) → −6y + 3"],["2x + 6 → 2(x + 3) is factorising","x + x → 2x is collecting terms","x + 2 = 5 → x = 3 is solving"]],
     "expression":["Represents a mathematical value; asserts no relation.",["7","x + 4","sin θ"],["x + 4 = 9 is an equation","x < 2 is an inequality","x ∈ A is a membership statement"]],
-    "factor":["A quantity in a multiplication.",["2 and 6 are factors in 2 × 6","x + 3 and x − 1 are factors in (x + 3)(x − 1)","5 and x are factors of 5x"],["5 and x in 5 + x are addends","7 in x + 7 is an additive term","The + symbol does not denote multiplication"]],
+    "factor":[
+      "With whole numbers, try making groups. Three is a factor of twelve because twelve counters fit exactly into groups of three.",
+      [
+        "2 and 6 are factors of 12",
+        "1 and 12 are factors of 12",
+        "x + 3 and x − 1 are factors in (x + 3)(x − 1)",
+        "5 and x are factors of 5x"
+      ],
+      [
+        "12 cannot divide 3 exactly",
+        "5 is not a factor of 12. Two groups of five leave two counters over.",
+        "5 and x in 5 + x are addends"
+      ]
+    ],
     "factorisation":["Expressing a quantity as a product.",["x² − 9 → (x − 3)(x + 3)","6x + 9 → 3(2x + 3)","x² + 5x + 6 → (x + 2)(x + 3)"],["2(x + 3) → 2x + 6 is expansion","3x + 2x → 5x is collecting terms","x + 2 = 5 → x = 3 is solving"]],
     "function":["Each allowed input has exactly one output.",["f(x) = x² for real x","f(x) = x + 1 for integer x","1 ↦ 3 and 2 ↦ 5 under f(x) = 2x + 1"],["Input 1 assigned both outputs 2 and 3","x² + y² = 1 does not give one y for each x","y = ±√x is not single-valued for x > 0"]],
     "generalisation":["Claim extending beyond observed examples.",["Even + even is even","n(n + 1) is even for every integer n","a + b = b + a for real numbers"],["Only checking 2 + 4 = 6","Only checking 3 + 5 = 8","A conjecture based on a single case without broader justification"]],
@@ -44,6 +82,19 @@
     "mean":["For n numerical observations, add all n values and divide by n, with n>0.",["2, 4, 9 have mean 5","4, 4, 4 have mean 4","1, 2, 3, 10 have mean 4"],["The median of 1, 2, 9 is 2 (the mean is 4)","The mode of 2, 2, 5 is 2 (the mean is 3)","Adding observations but not dividing by their count"]],
     "median":["Middle value after ordering; average two central values if even.",["1, 3, 9 have median 3","1, 2, 8, 10 have median 5","5, 5, 5 have median 5"],["The mean need not be the median","The largest value is not generally the median","The mode need not be the median"]],
     "mode":["A data set may have two or more most-frequent values. The mode is not necessarily the mean.",["1, 2, 2, 3 have mode 2","1, 1, 2, 2 have two modes, 1 and 2","Red, blue, red has mode red"],["1, 1, 1, 9 has mean 3 but mode 1","1, 2, 3 has median 2 but no unique mode","1, 1, 9 has largest value 9 but mode 1"]],
+    "multiple":[
+      "Count from zero in threes. Each step takes you to another multiple of three. Three is a factor of every number you reach.",
+      [
+        "6 is a multiple of 3 because 2 × 3 = 6",
+        "12 is also a multiple of 4 because 3 × 4 = 12",
+        "0 is a multiple of 4 because 0 × 4 = 0. It is neither positive nor negative."
+      ],
+      [
+        "3 is not a multiple of 12. The first positive multiple of 12 is 12.",
+        "13 leaves one over when you group in threes",
+        "12 falls between two multiples of 5, namely 10 and 15"
+      ]
+    ],
     "numerator":["Part of a fraction above the bar.",["3 in 3/5","x + 1 in (x + 1)/4","0 in 0/7"],["5 in 3/5 is the denominator","The fraction bar is not a numerator","7 in 2/7 is the divisor"]],
     "outcome":["One possible result of a trial.",["Rolling a 4 on a die","Getting heads on one coin toss","Drawing a heart when classifying card suit"],["Even roll {2,4,6} is an event containing multiple outcomes","The whole sample space is not one outcome","P(4) = 1/6 is a probability, not an outcome"]],
     "parameter":["Fixed in one model, variable across models.",["m in y = mx + c for a chosen line","r in C = 2πr for a particular circle","p in a binomial probability model"],["x as the variable input to y = mx + c","n as a sequence position index","y as the variable output of a function"]],
@@ -51,6 +102,19 @@
     "probability":["Between 0 and 1 inclusive; measures likelihood.",["P(A) = 0 for an impossible event","P(heads) = 1/2 for a fair coin","P(S) = 1 for the sample space"],["P(A) = 1.4 is impossible","P(A) = −0.2 is impossible","P(A) = 120% is impossible"]],
     "procedural-fluency":["Accurate, flexible, efficient method selection and execution.",["Solve 2x + 3 = 9 accurately","Calculate 25 × 4 mentally","Check a solution by substitution"],["Remembering rules but unable to apply them","Repeated avoidable calculation errors","Always selecting a cumbersome method without judgement"]],
     "procedure":["Ordered actions to complete a task.",["Sum and divide to calculate a mean","Long multiplication","Constructing a perpendicular bisector"],["An isolated final answer","A random guess","A drawing without an organised set of steps"]],
+    "product":[
+      "Point to the four groups. Count the three dots in each. The two factors tell you about the groups. The product gives the total.",
+      [
+        "2 × 6 gives a product of 12",
+        "0 × 3 gives a product of 0",
+        "The product of 5 and x is 5x"
+      ],
+      [
+        "4 + 3 gives the sum, 7",
+        "4 − 3 gives the difference, 1",
+        "12 ÷ 3 gives the quotient, 4"
+      ]
+    ],
     "proof":["Logical argument covering every case under assumptions.",["Prove even + even is even using 2m + 2n","Derive (a + b)² by distribution","Prove the sum of the angles of a triangle is 180° in Euclidean geometry"],["Testing 100 numerical cases","A diagram that merely looks correct","An unsupported assertion"]],
     "representation":["Mathematical idea shown in varied forms.",["A Venn diagram of two sets","A graph of y = 2x + 1","A table of corresponding x and y values"],["An unrelated doodle","A decorative icon with no mathematical meaning","An unlabelled picture that misrepresents the quantities"]],
     "sample-space":["Set of all possible outcomes.",["One coin: {H,T}","One die: {1,2,3,4,5,6}","Two coins: {HH,HT,TH,TT}"],["{2,4,6} omits odd die outcomes","{H} omits tails in a coin toss","{1,2,3,4,5} omits 6 from a standard die"]],
@@ -96,6 +160,14 @@
       if (event.key === "Escape" || event.key === "Enter") event.stopPropagation();
     });
   }
+  // Escape restores focus to the glossary link before keyup fires.
+  // Keep the textbook's separate knowl navigation from also consuming that key.
+  document.addEventListener("keyup", event => {
+    if (!["Escape", "Enter"].includes(event.key)) return;
+    if (event.target.closest?.(".lesson-words, .glossary-term-inline, .frayer-clickable-title, a[href*='chapter-glossary.html#glossary-']")) {
+      event.stopImmediatePropagation();
+    }
+  }, true);
   const closeButton = dialog.querySelector(".frayer-close");
   let lastTrigger = null;
   closeButton.addEventListener("click",()=>dialog.close());
@@ -170,7 +242,7 @@
   "constant": "<figure class=\"glossary-venn wc-line-art\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"The number five stays unchanged while x changes\" viewBox=\"0 0 400 170\"><rect width=\"400\" height=\"170\" fill=\"white\"/><g fill=\"none\" stroke=\"#202020\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><text x=\"200\" y=\"28\" font-family=\"Arial, sans-serif\" font-size=\"25\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">x + 5</text><text x=\"70\" y=\"75\" font-family=\"Arial, sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">1 + 5</text><line x1=\"85\" y1=\"83\" x2=\"103\" y2=\"83\" /><text x=\"200\" y=\"75\" font-family=\"Arial, sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">3 + 5</text><line x1=\"215\" y1=\"83\" x2=\"233\" y2=\"83\" /><text x=\"330\" y=\"75\" font-family=\"Arial, sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">7 + 5</text><line x1=\"345\" y1=\"83\" x2=\"363\" y2=\"83\" /><text x=\"200\" y=\"120\" font-family=\"Arial, sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">5 stays fixed</text></g></svg><figcaption>The constant does not vary in this expression.</figcaption></figure>",
   "denominator": "<figure class=\"glossary-venn wc-line-art\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Four equal pieces; three shaded\" viewBox=\"0 0 400 170\"><rect width=\"400\" height=\"170\" fill=\"white\"/><g fill=\"none\" stroke=\"#202020\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"30\" y=\"48\" width=\"85\" height=\"50\" rx=\"3\" fill=\"#d9d9d9\"/><rect x=\"115\" y=\"48\" width=\"85\" height=\"50\" rx=\"3\" fill=\"#d9d9d9\"/><rect x=\"200\" y=\"48\" width=\"85\" height=\"50\" rx=\"3\" fill=\"#d9d9d9\"/><rect x=\"285\" y=\"48\" width=\"85\" height=\"50\" rx=\"3\" fill=\"white\"/><text x=\"200\" y=\"28\" font-family=\"Arial, sans-serif\" font-size=\"23\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">3/4</text><text x=\"200\" y=\"125\" font-family=\"Arial, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">4 equal parts in the whole</text></g></svg><figcaption>The denominator specifies the number of equal parts in a fraction of a whole.</figcaption></figure>",
   "numerator": "<figure class=\"glossary-venn wc-line-art\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Three of four equal pieces are shaded\" viewBox=\"0 0 400 170\"><rect width=\"400\" height=\"170\" fill=\"white\"/><g fill=\"none\" stroke=\"#202020\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"30\" y=\"48\" width=\"85\" height=\"50\" rx=\"3\" fill=\"#d9d9d9\"/><rect x=\"115\" y=\"48\" width=\"85\" height=\"50\" rx=\"3\" fill=\"#d9d9d9\"/><rect x=\"200\" y=\"48\" width=\"85\" height=\"50\" rx=\"3\" fill=\"#d9d9d9\"/><rect x=\"285\" y=\"48\" width=\"85\" height=\"50\" rx=\"3\" fill=\"white\"/><text x=\"200\" y=\"28\" font-family=\"Arial, sans-serif\" font-size=\"23\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">3/4</text><text x=\"200\" y=\"125\" font-family=\"Arial, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">3 parts selected</text></g></svg><figcaption>The numerator counts the selected equal parts.</figcaption></figure>",
-  "factor": "<figure class=\"glossary-venn wc-line-art\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A rectangular array of twelve dots arranged in three rows of four\" viewBox=\"0 0 400 170\"><rect width=\"400\" height=\"170\" fill=\"white\"/><g fill=\"none\" stroke=\"#202020\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"125\" cy=\"38\" r=\"7\" fill=\"#202020\"/><circle cx=\"173\" cy=\"38\" r=\"7\" fill=\"#202020\"/><circle cx=\"221\" cy=\"38\" r=\"7\" fill=\"#202020\"/><circle cx=\"269\" cy=\"38\" r=\"7\" fill=\"#202020\"/><circle cx=\"125\" cy=\"72\" r=\"7\" fill=\"#202020\"/><circle cx=\"173\" cy=\"72\" r=\"7\" fill=\"#202020\"/><circle cx=\"221\" cy=\"72\" r=\"7\" fill=\"#202020\"/><circle cx=\"269\" cy=\"72\" r=\"7\" fill=\"#202020\"/><circle cx=\"125\" cy=\"106\" r=\"7\" fill=\"#202020\"/><circle cx=\"173\" cy=\"106\" r=\"7\" fill=\"#202020\"/><circle cx=\"221\" cy=\"106\" r=\"7\" fill=\"#202020\"/><circle cx=\"269\" cy=\"106\" r=\"7\" fill=\"#202020\"/><text x=\"200\" y=\"16\" font-family=\"Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">4 columns</text><text x=\"60\" y=\"77\" font-family=\"Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">3 rows</text><text x=\"200\" y=\"152\" font-family=\"Arial, sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">3 × 4 = 12</text></g></svg><figcaption>Three and four are factors of twelve.</figcaption></figure>",
+  "factor": "<figure class=\"glossary-venn wc-line-art\"><img src=\"external/diagrams/groups-of-three.svg\" alt=\"Four groups of three dots. The totals are 3, 6, 9 and 12.\" style=\"display:block;width:100%;height:auto;max-height:200px;object-fit:contain\"><figcaption>Each column adds three dots. The numbers below show the total so far.</figcaption></figure>",
   "factorisation": "<figure class=\"glossary-venn wc-line-art\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A rectangle of area six x plus nine split into two parts\" viewBox=\"0 0 400 170\"><rect width=\"400\" height=\"170\" fill=\"white\"/><g fill=\"none\" stroke=\"#202020\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"34\" y=\"40\" width=\"330\" height=\"75\" rx=\"3\" /><line x1=\"254\" y1=\"40\" x2=\"254\" y2=\"115\" /><text x=\"144\" y=\"83\" font-family=\"Arial, sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">6x</text><text x=\"309\" y=\"83\" font-family=\"Arial, sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">9</text><text x=\"144\" y=\"29\" font-family=\"Arial, sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">2x</text><text x=\"309\" y=\"29\" font-family=\"Arial, sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">3</text><text x=\"18\" y=\"82\" font-family=\"Arial, sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">3</text><text x=\"200\" y=\"146\" font-family=\"Arial, sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">6x + 9 = 3(2x + 3)</text></g></svg><figcaption>Factorising reveals a common factor.</figcaption></figure>",
   "expand": "<figure class=\"glossary-venn wc-line-art\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A rectangle with side three split into x and two\" viewBox=\"0 0 400 170\"><rect width=\"400\" height=\"170\" fill=\"white\"/><g fill=\"none\" stroke=\"#202020\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"36\" y=\"40\" width=\"330\" height=\"75\" rx=\"3\" /><line x1=\"256\" y1=\"40\" x2=\"256\" y2=\"115\" /><text x=\"145\" y=\"83\" font-family=\"Arial, sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">3x</text><text x=\"312\" y=\"83\" font-family=\"Arial, sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">6</text><text x=\"145\" y=\"29\" font-family=\"Arial, sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">x</text><text x=\"312\" y=\"29\" font-family=\"Arial, sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">2</text><text x=\"17\" y=\"82\" font-family=\"Arial, sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">3</text><text x=\"200\" y=\"146\" font-family=\"Arial, sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">3(x + 2) = 3x + 6</text></g></svg><figcaption>Expansion distributes multiplication over addition.</figcaption></figure>",
   "like-terms": "<figure class=\"glossary-venn wc-line-art\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Combine two x blocks and three x blocks\" viewBox=\"0 0 400 170\"><rect width=\"400\" height=\"170\" fill=\"white\"/><g fill=\"none\" stroke=\"#202020\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"24\" y=\"42\" width=\"53\" height=\"53\" rx=\"3\" /><text x=\"50\" y=\"76\" font-family=\"Arial, sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">x</text><rect x=\"94\" y=\"42\" width=\"53\" height=\"53\" rx=\"3\" /><text x=\"120\" y=\"76\" font-family=\"Arial, sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">x</text><rect x=\"179\" y=\"42\" width=\"53\" height=\"53\" rx=\"3\" /><text x=\"205\" y=\"76\" font-family=\"Arial, sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">x</text><rect x=\"249\" y=\"42\" width=\"53\" height=\"53\" rx=\"3\" /><text x=\"275\" y=\"76\" font-family=\"Arial, sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">x</text><rect x=\"319\" y=\"42\" width=\"53\" height=\"53\" rx=\"3\" /><text x=\"345\" y=\"76\" font-family=\"Arial, sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">x</text><text x=\"200\" y=\"125\" font-family=\"Arial, sans-serif\" font-size=\"23\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">2x + 3x = 5x</text></g></svg><figcaption>Like terms have the same variable part.</figcaption></figure>",
@@ -188,7 +260,11 @@
   "counterexample": "<figure class=\"glossary-venn wc-line-art\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"The number two is prime and even\" viewBox=\"0 0 400 170\"><rect width=\"400\" height=\"170\" fill=\"white\"/><g fill=\"none\" stroke=\"#202020\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"200\" cy=\"75\" r=\"46\" /><text x=\"200\" y=\"84\" font-family=\"Arial, sans-serif\" font-size=\"40\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">2</text><text x=\"200\" y=\"140\" font-family=\"Arial, sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">Prime AND even</text></g></svg><figcaption>One counterexample disproves 'all prime numbers are odd'.</figcaption></figure>",
   "solution-set": "<figure class=\"glossary-venn wc-line-art\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Number line showing the two solutions of x squared equals four\" viewBox=\"0 0 400 170\"><rect width=\"400\" height=\"170\" fill=\"white\"/><g fill=\"none\" stroke=\"#202020\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"20\" y1=\"80\" x2=\"380\" y2=\"80\" /><line x1=\"50\" y1=\"74\" x2=\"50\" y2=\"86\" /><text x=\"50\" y=\"106\" font-family=\"Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">-3</text><line x1=\"100\" y1=\"74\" x2=\"100\" y2=\"86\" /><text x=\"100\" y=\"106\" font-family=\"Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">-2</text><line x1=\"150\" y1=\"74\" x2=\"150\" y2=\"86\" /><text x=\"150\" y=\"106\" font-family=\"Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">-1</text><line x1=\"200\" y1=\"74\" x2=\"200\" y2=\"86\" /><text x=\"200\" y=\"106\" font-family=\"Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">0</text><line x1=\"250\" y1=\"74\" x2=\"250\" y2=\"86\" /><text x=\"250\" y=\"106\" font-family=\"Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">1</text><line x1=\"300\" y1=\"74\" x2=\"300\" y2=\"86\" /><text x=\"300\" y=\"106\" font-family=\"Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">2</text><line x1=\"350\" y1=\"74\" x2=\"350\" y2=\"86\" /><text x=\"350\" y=\"106\" font-family=\"Arial, sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">3</text><circle cx=\"100\" cy=\"80\" r=\"6\" fill=\"#202020\"/><circle cx=\"300\" cy=\"80\" r=\"6\" fill=\"#202020\"/><text x=\"200\" y=\"32\" font-family=\"Arial, sans-serif\" font-size=\"23\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">x² = 4</text><text x=\"200\" y=\"148\" font-family=\"Arial, sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#202020\" stroke=\"none\">Solution set: {−2, 2}</text></g></svg><figcaption>The solution set contains all permitted values that satisfy the equation.</figcaption></figure>"
 };
-  function diagramFor(slug){ return glossaryVisuals[slug] || ""; }
+  function diagramFor(slug){
+    // Use the same four groups of three when reading the fact in either direction.
+    if (["equal-groups", "product", "multiple"].includes(slug)) return glossaryVisuals.factor;
+    return glossaryVisuals[slug] || "";
+  }
   function showPopup(slug,entry,trigger) {
     const panels=data[slug];
     if(!panels)return;
@@ -249,10 +325,24 @@
     fullLink.href="chapter-glossary.html#glossary-"+slug;
     closeButton.focus();
   }
+  // Use the print artwork in the glossary too. An ordinary image remains
+  // available when the browser cannot fetch the vector for copying.
+  let countersArt;
+  async function loadCountersArt(slug) {
+    if (!["factor", "equal-groups", "product", "multiple"].includes(slug)) return;
+    if (!countersArt) countersArt = fetch("external/diagrams/groups-of-three.svg")
+      .then(response => response.ok ? response.text() : "")
+      .then(source => {
+        if (source.startsWith("<svg ") && source.trimEnd().endsWith("</svg>")) {
+          glossaryVisuals.factor = glossaryVisuals.factor.replace(/<img [^>]+>/, source);
+        }
+      }).catch(() => { countersArt = null; });
+    await countersArt;
+  }
   async function openTerm(slug,trigger,fallbackUrl) {
     if(!Object.hasOwn(data,slug))return;
     try {
-      const entry=await getEntry(slug);
+      const [entry]=await Promise.all([getEntry(slug), loadCountersArt(slug)]);
       if(!entry)throw Error("Definition not found: "+slug);
       showPopup(slug,entry,trigger);
     }catch(error) {
@@ -297,11 +387,13 @@
   });
   // Only explicitly marked terminology, not incidental words, becomes clickable.
   const titleToSlug=new Map(Object.keys(data).map(slug=>[slug.replace(/-/g," "),slug]));
+  for (const word of ["factor", "multiple", "product"]) titleToSlug.set(word+"s",word);
   document.querySelectorAll("dfn.terminology, em.terminology, span.terminology, em.term, span.term").forEach(node=>{
     if(node.closest("a, button, dialog, .glossary, .frayer-dialog"))return;
     const title=node.textContent.trim().toLowerCase().replace(/[.,;:]+$/,"");
     const slug=titleToSlug.get(title) || titleToSlug.get(title.replace(/-/g," "));
     if(!slug)return;
+    node.dataset.glossarySlug=slug;
     node.classList.add("glossary-term-inline");
     node.tabIndex=0;
     node.setAttribute("role","button");
@@ -311,5 +403,36 @@
       if(e.key==="Enter"||e.key===" "){e.preventDefault();openTerm(slug,node);}
     });
   });
+  // Preview only words deliberately identified in the lesson. Never pull
+  // terms from a question, hidden solution, a navigation link or another page.
+  const lesson = document.querySelector("main .ptx-content > section:is(.section,.subsection,.subsubsection)");
+  if (lesson) {
+    const terms = new Map();
+    for (const word of lesson.querySelectorAll('[data-glossary-slug], a.xref[href*="chapter-glossary.html#glossary-"]')) {
+      if (word.closest("article.exercise, .exercise-like, .solution, .answer, .hint, details, [hidden], nav, .autopermalink")) continue;
+      const slug = word.dataset.glossarySlug || word.hash.slice("#glossary-".length);
+      if (!Object.hasOwn(data, slug)) continue;
+      const text = word.textContent.trim();
+      if (!text || text.length > 35 || terms.has(slug)) continue;
+      terms.set(slug, text);
+      if (terms.size === 4) break;
+    }
+    const start = lesson.querySelector(":scope > .objectives") || lesson.querySelector(":scope > h1, :scope > h2");
+    if (start && terms.size) {
+      const row = document.createElement("nav");
+      row.className = "lesson-words";
+      row.setAttribute("aria-label", "Words to know");
+      const title = document.createElement("strong");
+      title.textContent = "Words to know";
+      row.append(title);
+      for (const [slug, text] of terms) {
+        const a = document.createElement("a");
+        a.href = "chapter-glossary.html#glossary-" + slug;
+        a.textContent = text;
+        row.append(a);
+      }
+      start.after(row);
+    }
+  }
   document.documentElement.dataset.frayerMounted=String(mounted);
 })();
