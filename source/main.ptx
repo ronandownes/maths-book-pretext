@@ -274,7 +274,15 @@
 
               <section xml:id="functions-jsx-linear">
                 <title>Linear Functions</title>
-                <p><m>y=ax+b</m></p>
+                <p>Start from the algebra you know. Solve <m>2x-y=-3</m> for <m>y</m>. You get <m>y=2x+3</m>. Now choose an <m>x</m>, find its <m>y</m>, and plot the pair. An <term>explicit equation</term> gives <m>y</m> directly in terms of <m>x</m>.</p>
+                <table><title>Three points on the same line</title><tabular>
+                  <row><cell><m>x</m></cell><cell>0</cell><cell>1</cell><cell>2</cell></row>
+                  <row><cell><m>y</m></cell><cell>3</cell><cell>5</cell><cell>7</cell></row>
+                </tabular></table>
+                <p>Read the graph aloud: “For every one unit to the right, go up two units.” From <m>(0,3)</m> to <m>(1,5)</m> the rise is 2 and the run is 1. From <m>(0,3)</m> to <m>(2,7)</m> the rise is 4 and the run is 2. Both give the same <term>slope</term>, the change in <m>y</m> per unit change in <m>x</m>.</p>
+                <me>m=\dfrac{\text{change in }y}{\text{change in }x}=\dfrac{y_2-y_1}{x_2-x_1},\qquad x_2\ne x_1</me>
+                <p>In <m>y=mx+c</m>, <m>m</m> tells you how fast the line rises or falls and <m>c</m> gives the value at <m>x=0</m>. A horizontal line has slope zero; a vertical line has undefined slope and cannot be written in this explicit form. In the slider below, <m>a</m> plays the role of <m>m</m>, and <m>b</m> plays the role of <m>c</m>.</p>
+                <exercise><statement><p>Plot <m>(0,4)</m> and <m>(2,1)</m>. Say what happens as you go right, then find the slope. If you start from the other point, what happens to both differences?</p></statement><answer><p>Go right 2 and down 3, giving <m>-\dfrac32</m>. In reverse, go left 2 and up 3. Both differences change sign; their ratio stays <m>-\dfrac32</m>.</p></answer></exercise>
                 <figure xml:id="figure-jsx-linear">
                   <caption>Explore the slope and the y-intercept of a straight line.</caption>
                   <interactive xml:id="interactive-jsx-linear" platform="jsxgraph" width="85%" aspect="1:1">
@@ -286,6 +294,15 @@
                     <instructions><p>Change a and b separately. What happens when a is zero? What happens when b is zero? Return to a = 1 and b = 0.</p></instructions>
                   </interactive>
                 </figure>
+              </section>
+              <section xml:id="combine-straight-line-rules">
+                <title>Combine two straight-line rules</title>
+                <p>At the <em>same</em> input <m>x</m>, one rule gives <m>f(x)=2x+3</m> and another gives <m>g(x)=-x+4</m>. At <m>x=1</m>, the outputs are 5 and 3. Add the outputs to get 8, so <m>(1,8)</m> lies on the new graph. We are not adding the horizontal coordinates.</p>
+                <me>f(x)+g(x)=(2x+3)+(-x+4)=x+7</me>
+                <p>Say it before doing the algebra: “Each step right adds 2 to the first output and takes 1 from the second. The total goes up by 1. At zero, the starting values add to 7.”</p>
+                <p>A <term>linear combination</term> scales the outputs by fixed numbers and adds them. If <m>f(x)=mx+c</m> and <m>g(x)=nx+d</m>, then <m>af(x)+bg(x)=(am+bn)x+(ac+bd)</m>. It is still an explicit straight-line rule, and it can be constant if the slopes cancel.</p>
+                <exercise><statement><p>Using the same two lines, predict the slope and intercept of <m>f(x)+2g(x)</m> before simplifying. Plot two points to check.</p></statement><answer><p>Every step right changes the total by <m>2+2(-1)=0</m>. The intercept is <m>3+2(4)=11</m>. The points <m>(0,11)</m> and <m>(1,11)</m> lie on the horizontal line <m>y=11</m>.</p></answer></exercise>
+                <exercise><statement><p>Suppose <m>p(x)=3x-2</m> and <m>q(x)=x+1</m>. Write <m>p(x)-q(x)</m> explicitly. Give its slope in words and check one point by using the two original rules separately.</p></statement><answer><p>The new rule is <m>2x-3</m>: one step right gives two steps up. At <m>x=2</m>, the original outputs are 4 and 3, so their difference is 1. The new rule also gives 1.</p></answer></exercise>
               </section>
               <section xml:id="functions-jsx-quadratic">
                 <title>Quadratic Functions</title>
