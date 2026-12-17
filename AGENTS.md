@@ -28,7 +28,8 @@ Use the canonical learning-outcomes index and official syllabus. Audit SEC past 
 4. Literacy/book: vocabulary and alternate registers, verify identical mathematical challenge.
 5. Digital learning: accessible interactive representations, touch/keyboard support, consistent navigation.
 6. Independent mathematics and QA: verify results, examples, scoring, edge cases, register equivalence, mobile layouts, book/app links and regressions.
-7. Coordinator: combine contributions, resolve contradictions, preserve one authoritative source, test proportionately, commit and verify deployment. Disclose incomplete gates.
+7. Style reviewer: independently check the visual roles, notation, working space, diagrams, spoken cues and grayscale legibility against the style and interaction review below.
+8. Coordinator: combine contributions, resolve contradictions, preserve one authoritative source, test proportionately, commit and verify deployment. Disclose incomplete gates.
 
 ## Style and interaction review
 - Black for questions and original notation; grey for supporting grids and layout; bright blue for worked maths; green for labelled cues and, on assessed sheets, possible marks or marking codes with room to circle; red only for earned ticks and teacher corrections. Use grey with enough contrast. Label every meaning that colour conveys and check grayscale. Use full-size stacked fractions and one operation per line.
