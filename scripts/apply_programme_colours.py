@@ -5,6 +5,7 @@ Derive all chapter links from the resolved PreTeXt source: new chapters inherit
 their programme palette automatically without hand-updating JavaScript.
 """
 from __future__ import annotations
+import hashlib
 import json
 from pathlib import Path
 from lxml import etree
@@ -65,11 +66,15 @@ def main() -> None:
     # Asset version changed to invalidate previously cached CSS and JavaScript.
     style_tag = '<link rel="stylesheet" href="programme-colours.css?v=6" data-maths-programme="colour"/>'
     script_tag = '<script defer src="programme-colours.js?v=5" data-maths-programme="colour"></script>'
+    # Readers returning to the book must see the latest title-page artwork.
+    style_version = hashlib.sha256((ASSETS / "custom-styles.css").read_bytes()).hexdigest()[:12]
     changed = 0
     for page in ROOT.glob("*.html"):
         text = page.read_text(encoding="utf-8")
         if "</head>" not in text or "</body>" not in text:
             continue
+        text = text.replace('href="external/custom-styles.css"',
+                            f'href="external/custom-styles.css?v={style_version}"')
         # Remove any earlier version without affecting unrelated app scripts.
         import re
         text = re.sub(r'<link[^>]+data-maths-programme="colour"[^>]*>', "", text)
