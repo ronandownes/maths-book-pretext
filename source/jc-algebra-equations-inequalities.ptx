@@ -235,6 +235,64 @@
       <answer><p>Dividing by <m>-2</m> reverses the inequality, so <m>x&gt;-3</m>.</p></answer>
     </exercise>
   </section>
+  <section xml:id="algebra-linear-inequalities">
+    <title>Linear Inequalities: Choose Your First Move</title>
+    <p>An equation asks when two expressions are equal. An inequality asks when one is smaller or larger than the other. The answer may be a whole range of numbers, not one number.</p>
+    <paragraphs xml:id="inequalities-say-picture-write">
+      <title>Say it, picture it, write it</title>
+      <p>Read <m>x&lt;7</m> aloud: “<m>x</m> is less than seven.” Say it from the other side: “Seven is greater than <m>x</m>.” On the number line, mark seven with an open circle and draw the ray to the left. An open circle excludes the endpoint. A filled circle includes it: <m>x\leq 7</m> means “at most seven.”</p>
+      <p>A <term>constant term</term> has no <m>x</m>. A <term>coefficient</term> is the factor multiplying <m>x</m>: the coefficient of <m>-2x</m> is <m>-2</m>, even when the value of <m>x</m> is positive. To <term>isolate</term> the <m>x</m>-term is to get it on its own. “Transpose” is shorthand, not magic: name what you add or subtract on <em>both</em> sides.</p>
+      <exercise><statement><p>Which of <m>-2</m>, <m>7</m> and <m>8</m> satisfy <m>x&lt;7</m>? How would you change the picture to include seven?</p></statement><answer><p>Only <m>-2</m>. Fill in the circle at 7 to show <m>x\leq 7</m>. Keep the ray pointing left.</p></answer></exercise>
+    </paragraphs>
+    <paragraphs xml:id="inequalities-positive-coefficient">
+      <title>Keep the positive coefficient</title>
+      <p>Read <m>3x+2&lt;14</m> as “three times <m>x</m>, plus two, is less than fourteen.” We already have a positive coefficient. Subtract 2 from both sides to isolate <m>3x</m>. Then divide both sides by positive 3. The order stays the same.</p>
+      <me>3x+2&lt;14</me>
+      <me>3x&lt;12</me>
+      <me>x&lt;4</me>
+      <exercise><statement><p>For <m>4x-3\geq9</m>, say the first move and why before writing anything. Solve it and test <m>x=3</m> in the original.</p></statement><answer><p>Add 3 to both sides to cancel the <m>-3</m>. Divide by positive 4: <m>x\geq3</m>. At <m>x=3</m>, both sides are 9, so the endpoint is included.</p></answer></exercise>
+    </paragraphs>
+    <paragraphs xml:id="inequalities-reflect-order">
+      <title>The mirror reverses order</title>
+      <p>Put two counters at 2 and 7. The counter at 2 is left of the one at 7. Now move each counter to its opposite across zero. The first is at <m>-2</m>, now <em>right</em> of <m>-7</m>. So <m>2&lt;7</m> becomes <m>-2&gt;-7</m>. Reflect the whole ray for <m>x&lt;7</m>: the open circle moves to <m>-7</m> and the ray points right. That is why <m>-x&gt;-7</m>.</p>
+      <figure xml:id="inequalities-reflection-picture">
+        <caption>The same two markers, reflected across zero. Follow the markers and see their order reverse.</caption>
+        <image width="95%"><description><p>On the top line, 2 is to the left of 7 and the open-ended ray goes left from 7. On the lower line, negative 2 is to the right of negative 7 and the reflected ray goes right from negative 7.</p></description>
+          <latex-image-code><![CDATA[
+\begin{tikzpicture}[x=.42cm,y=1cm]
+\foreach \y in {0,2} {
+  \draw[<->] (-9,\y)--(9,\y);
+  \draw (0,\y-.12)--(0,\y+.12) node[above=2pt] {$0$};
+}
+\draw[blue,very thick,->] (7,2)--(-8.6,2);
+\draw[blue,very thick,->] (-7,0)--(8.6,0);
+\draw[blue,thick,fill=white] (7,2) circle (2.5pt) node[below=4pt] {$7$};
+\draw[blue,thick,fill=white] (-7,0) circle (2.5pt) node[below=4pt] {$-7$};
+\fill[green!45!black] (2,2) circle (2.5pt) node[below=4pt] {$2$};
+\fill[green!45!black] (-2,0) circle (2.5pt) node[below=4pt] {$-2$};
+\draw[dashed] (0,.25)--(0,1.8);
+\node at (0,2.7) {$x<7$};
+\node at (0,-.8) {$-x>-7$};
+\end{tikzpicture}
+]]></latex-image-code>
+        </image>
+      </figure>
+      <exercise><statement><p>Start with <m>-3&lt;1</m>. Predict where both counters will land when reflected. Write the new comparison. Did it matter that one starting number was already negative?</p></statement><answer><p><m>-3</m> becomes 3 and 1 becomes <m>-1</m>, so <m>3&gt;-1</m>. Reflection reverses order regardless of the signs of the starting numbers.</p></answer></exercise>
+    </paragraphs>
+    <paragraphs xml:id="inequalities-negative-coefficient">
+      <title>Two cases, one reason</title>
+      <p>For <m>9-2x&lt;3</m>, subtract 9 from both sides: <m>-2x&lt;-6</m>. Divide by <m>-2</m>: <m>x&gt;3</m>. For <m>9-2x&lt;15</m>, the same first move gives <m>-2x&lt;6</m>. Divide by <m>-2</m>: <m>x&gt;-3</m>. The boundary changes sign between examples. The operation that reverses the order is the same in both.</p>
+      <p>Say the first one aloud another way: “Add <m>2x</m> to both sides, then subtract 3.” That gives <m>6&lt;2x</m> and then <m>3&lt;x</m>. Reading that as <m>x&gt;3</m> just swaps which side you say first. There was no multiplication or division by a negative on this route.</p>
+      <exercise><statement><p>Try <m>x=0</m> in both original inequalities. Which one does it satisfy? Explain why that checks the direction, not just the boundary.</p></statement><answer><p>At 0, the left side is 9 in both. It is not less than 3, but it is less than 15. So 0 belongs to <m>x&gt;-3</m> but not <m>x&gt;3</m>.</p></answer></exercise>
+    </paragraphs>
+    <paragraphs xml:id="inequalities-unknowns-both-sides">
+      <title>Both sides have an x-term: choose before you move</title>
+      <p>For <m>2x+9&lt;5x-3</m>, ask: “Which <m>x</m>-term could I subtract from both sides to leave a positive coefficient?” Subtracting <m>2x</m> leaves <m>9&lt;3x-3</m>. Add 3, then divide by positive 3: <m>4&lt;x</m>. Subtracting <m>5x</m> first also works, but leaves <m>-3x</m>, so you must reason through a reversal. Look back: which route would you choose and why?</p>
+      <exercise><statement><p>Two pupils start <m>7x+1\geq3x-11</m>. One subtracts <m>3x</m>; the other subtracts <m>7x</m>. Predict the remaining coefficient in each route. Follow both routes and compare.</p></statement><answer><p>The coefficients are 4 and <m>-4</m>. Both routes give <m>x\geq-3</m>. The second route requires dividing by a negative. The first avoids it.</p></answer></exercise>
+      <exercise><statement><p>A pupil goes from <m>5-3x\leq11</m> to <m>x\leq-2</m>. Name the precise mistake, repair the answer and check one value on each side of the endpoint in the original.</p></statement><answer><p>After subtracting 5, divide <m>-3x\leq6</m> by <m>-3</m> and reverse the order. The solution is <m>x\geq-2</m>. At <m>x=0</m>, <m>5\leq11</m> is true; at <m>x=-3</m>, <m>14\leq11</m> is false.</p></answer></exercise>
+      <exercise xml:id="inequalities-independent-exit"><title>Exit check: justify your first move</title><statement><p>Solve <m>3x-5&gt;6x+4</m>. Explain your first move before you solve. Say the result in words, draw it on a number line and test the boundary and one value on either side in the original.</p></statement><answer><p>Subtract <m>3x</m> to keep the coefficient positive. Subtract 4 and divide by 3: <m>-3&gt;x</m>, or “<m>x</m> is strictly less than negative three.” Draw an open circle at <m>-3</m> with a ray left. At <m>-3</m> both sides are <m>-14</m>; at <m>-4</m>, <m>-17&gt;-20</m> is true; at <m>-2</m>, <m>-11&gt;-8</m> is false.</p></answer></exercise>
+    </paragraphs>
+  </section>
   <section xml:id="simultaneous-equations-chipper">
     <title>Simultaneous Equations: Two Orders at the Chipper</title>
     <introduction>
