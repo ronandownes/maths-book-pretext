@@ -89,6 +89,13 @@
   dialog.setAttribute("aria-label","Mathematical glossary");
   dialog.innerHTML = '<div class="frayer-inner"><div class="frayer-top"><span>GLOSSARY</span><button class="frayer-close" type="button" aria-label="Close definition">×</button></div><h2 class="frayer-title"></h2><div class="frayer-definition"><h3>Definition</h3><div class="frayer-definition-content"></div></div><div class="glossary-visual" hidden></div><div class="frayer-grid"><section class="frayer-cell"><h3>Characteristics</h3><div class="glossary-panel-content"></div></section><section class="frayer-cell"><h3>Examples</h3><div class="glossary-panel-content"></div></section><section class="frayer-cell"><h3>Non-examples</h3><div class="glossary-panel-content"></div></section></div></div>';
   document.body.append(dialog);
+  // These keys belong to the glossary dialog, not the book’s separate
+  // expandable examples. Escape restores focus to the original tile.
+  for (const owner of [dialog, ...document.querySelectorAll(".wc-preface-grid")]) {
+    owner.addEventListener("keyup", event => {
+      if (event.key === "Escape" || event.key === "Enter") event.stopPropagation();
+    });
+  }
   const closeButton = dialog.querySelector(".frayer-close");
   let lastTrigger = null;
   closeButton.addEventListener("click",()=>dialog.close());
@@ -111,7 +118,9 @@
     }
     if(!paragraph)return null;
     const heading=dt || root.querySelector(".heading .title, .title, dt, h3, h4, strong, b");
-    const title=(heading?.textContent || slug.replace(/-/g," ")).trim().replace(/\.$/,"");
+    const label=heading?.cloneNode(true);
+    label?.querySelectorAll(".autopermalink").forEach(node=>node.remove());
+    const title=(label?.textContent || slug.replace(/-/g," ")).trim().replace(/\.$/,"");
     return {title, paragraph, heading};
   }
 
@@ -186,7 +195,9 @@
     lastTrigger=trigger || document.activeElement;
     dialog.querySelector(".frayer-title").textContent=entry.title;
     const definition=dialog.querySelector(".frayer-definition-content");
-    definition.replaceChildren(entry.paragraph.cloneNode(true));
+    const description=entry.paragraph.cloneNode(true);
+    description.querySelectorAll(".autopermalink").forEach(node=>node.remove());
+    definition.replaceChildren(description);
     dialog.querySelectorAll(".frayer-cell").forEach((cell,i)=>{
       const slot=cell.querySelector(".glossary-panel-content");
       slot.replaceChildren();
@@ -273,25 +284,6 @@
     mounted++;
   }
 
-  // Enhance native preface links; without JavaScript they still navigate to the glossary.
-  const prefaceIcons={"care":"♡","respect":"◇","community":"◎","equality-of-opportunity":"=","problem-solving":"?","formative-assessment":"✓","immediate-feedback":"↻","individuality":"◉","language-accessibility":"Aa","learning-gradients":"↗","scaffolding":"▤","low-floor-high-ceiling":"⇧","multimodal-learning":"◫","digital-learning":"▣","resource-design":"✎","professional-oversight":"⊙"};
-  for(const id of ["preface-values","preface-principles"]){
-    const group=document.getElementById(id);
-    if(!group)continue;
-    const links=[...group.querySelectorAll("a[href]")].filter(link=>{
-      const url=new URL(link.href,document.baseURI);
-      return url.origin===location.origin && url.pathname.endsWith("/chapter-glossary.html") && url.hash.startsWith("#glossary-");
-    });
-    if(!links.length)continue;
-    group.classList.add("wc-preface-grid");
-    group.replaceChildren(...links.map(link=>{
-      const slug=new URL(link.href,document.baseURI).hash.replace("#glossary-","");
-      const label=link.textContent.trim();
-      const icon=document.createElement("span");icon.className="wc-preface-icon";icon.setAttribute("aria-hidden","true");icon.textContent=prefaceIcons[slug]||"•";
-      const text=document.createElement("span");text.textContent=label;
-      link.replaceChildren(icon,text);link.classList.add("wc-preface-tile");return link;
-    }));
-  }
   // Links to definitions from chapters also open in place, without changing page.
   document.addEventListener("click",e=>{
     const link=e.target.closest("a[href]");

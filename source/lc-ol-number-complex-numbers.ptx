@@ -12,7 +12,8 @@
       <p><em>Solve <m>z^2=-1</m>.</em> No real number works. What if we extend our number system? We give one new number the name <m>i</m>, the <term>imaginary unit</term>, and define it by
         <me>i^2=-1.</me>
       </p>
-      <p>We have just solved an equation that no real number could solve. And we have a second solution. Try the opposite of <m>i</m>.
+      <p><em>Stop for a moment. We’ve just done something extraordinary.</em> We’ve found a solution to an equation that no real number can solve.</p>
+      <p>Is <m>i</m> the only solution? Try its opposite.
         <me>(-i)^2=(-1)^2i^2=1(-1)=-1.</me>
         So <m>z=i</m> or <m>z=-i</m>. The graph hasn’t changed. We have changed which numbers we can use.</p>
       <p><em>Where can we put them?</em> The real number line is full. Every point already represents a real number, even between two marks. Keep the line and draw a second axis through zero at right angles. Use the same unit on both axes.</p>

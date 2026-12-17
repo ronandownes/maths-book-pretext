@@ -3,6 +3,45 @@
   <xsl:import href="core/pretext-html.xsl"/>
   <xsl:include href="year-numbers.xsl"/>
 
+  <!-- The preface pictures are links from the first paint. The glossary script
+       adds in-place definitions. The same xrefs work on paper and without JS. -->
+  <xsl:template match="preface/p[@xml:id='preface-values-heading' or @xml:id='preface-principles-heading']">
+    <h2 class="preface-label" id="{@xml:id}"><xsl:value-of select="."/></h2>
+  </xsl:template>
+  <xsl:template match="preface/p[@xml:id='preface-values' or @xml:id='preface-principles']">
+    <nav class="wc-preface-grid" id="{@xml:id}" aria-labelledby="{@xml:id}-heading">
+      <xsl:for-each select="xref">
+        <a href="chapter-glossary.html#{@ref}">
+          <span class="wc-preface-icon" aria-hidden="true">
+            <xsl:choose>
+              <xsl:when test="@ref='glossary-care'">♡</xsl:when>
+              <xsl:when test="@ref='glossary-respect'">◇</xsl:when>
+              <xsl:when test="@ref='glossary-community'">◎</xsl:when>
+              <xsl:when test="@ref='glossary-equality-of-opportunity'">=</xsl:when>
+              <xsl:when test="@ref='glossary-problem-solving'">?</xsl:when>
+              <xsl:when test="@ref='glossary-formative-assessment'">✓</xsl:when>
+              <xsl:when test="@ref='glossary-immediate-feedback'">↻</xsl:when>
+              <xsl:when test="@ref='glossary-individuality'">◉</xsl:when>
+              <xsl:when test="@ref='glossary-language-accessibility'">Aa</xsl:when>
+              <xsl:when test="@ref='glossary-learning-gradients'">
+                <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" style="display:block">
+                  <path d="M2 19H9V12H16V5H22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+                </svg>
+              </xsl:when>
+              <xsl:when test="@ref='glossary-scaffolding'">▤</xsl:when>
+              <xsl:when test="@ref='glossary-low-floor-high-ceiling'">⇧</xsl:when>
+              <xsl:when test="@ref='glossary-multimodal-learning'">◫</xsl:when>
+              <xsl:when test="@ref='glossary-digital-learning'">▣</xsl:when>
+              <xsl:when test="@ref='glossary-resource-design'">✎</xsl:when>
+              <xsl:when test="@ref='glossary-professional-oversight'">⊙</xsl:when>
+            </xsl:choose>
+          </span>
+          <span><xsl:value-of select="."/></span>
+        </a>
+      </xsl:for-each>
+    </nav>
+  </xsl:template>
+
   <!-- Use the same year list in the main contents and the native drawer. -->
   <xsl:template match="part" mode="toc-item">
     <xsl:variable name="part" select="."/>

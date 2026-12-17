@@ -18,13 +18,18 @@
 
       <preface xml:id="welcome">
         <title>Preface</title>
+        <p xml:id="preface-values-heading"><em>What matters to us</em></p>
+        <p xml:id="preface-values"><xref ref="glossary-care" text="custom">Care</xref> · <xref ref="glossary-respect" text="custom">Respect</xref> · <xref ref="glossary-community" text="custom">Community</xref> · <xref ref="glossary-equality-of-opportunity" text="custom">A fair chance for everyone</xref></p>
+        <p xml:id="preface-principles-heading"><em>How we learn maths</em></p>
+        <p xml:id="preface-principles"><xref ref="glossary-problem-solving" text="custom">Solve problems</xref> · <xref ref="glossary-formative-assessment" text="custom">Check what you know</xref> · <xref ref="glossary-immediate-feedback" text="custom">Get feedback right away</xref> · <xref ref="glossary-individuality" text="custom">Your learning path</xref> · <xref ref="glossary-language-accessibility" text="custom">Clear language</xref> · <xref ref="glossary-learning-gradients" text="custom">Small steps</xref> · <xref ref="glossary-scaffolding" text="custom">Help as you learn</xref> · <xref ref="glossary-low-floor-high-ceiling" text="custom">Start simply and go further</xref> · <xref ref="glossary-multimodal-learning" text="custom">Learn in different ways</xref> · <xref ref="glossary-digital-learning" text="custom">Use digital tools</xref> · <xref ref="glossary-resource-design" text="custom">Resources made for learning</xref> · <xref ref="glossary-professional-oversight" text="custom">Teacher checks</xref></p>
+        <p xml:id="preface-start"><em>It all starts with Number.</em> <xref ref="looking-dot-studies" text="custom">How many ways can you group four dots?</xref></p>
         <paragraphs xml:id="preface-promise">
           <title>My promise to you</title>
           <p>I believe every pupil can reach their full potential in maths. My hope is that you’ll enjoy it along the way.</p>
           <p>One of the pleasures of maths is spotting something for yourself. You see a pattern, you wonder if it always works and, after a bit of exploring, you can explain why. I want you to experience that feeling often.</p>
           <p>My promise to you is to explain each idea as clearly as I can, to show you what it looks like and to give you time to try it for yourself. You might see the answer in a picture before you have the words for it. Start with your own words. Together we’ll build the mathematical language to say exactly what you mean.</p>
           <p>I’ll draw on evidence about how pupils learn maths and keep improving the explanations and activities. If you get stuck, try a smaller example, draw it or talk it through. Finding the point where you got stuck is often the first step towards understanding.</p>
-          <p>Ronan Downes</p>
+          <p>Mr Ronan Downes</p>
         </paragraphs>
         <paragraphs xml:id="preface-programmes">
           <title>Programmes and levels</title>
@@ -71,11 +76,6 @@
           <title>Visual and spatial organisers</title>
           <p>Tools such as the rainbow, frame, chicane, margin and helper triangle help you organise your mathematical working and get started on a task. You can often draw the organiser before you know how to complete the calculation. These visual structures make relationships and steps more visible. As your understanding develops, you can choose which supports you need and work increasingly independently.</p>
         </paragraphs>
-        <p xml:id="preface-values-heading"><em>What matters to us</em></p>
-        <p xml:id="preface-values"><url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-care" visual="Care"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-respect" visual="Respect"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-community" visual="Community"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-equality-of-opportunity" visual="A fair chance for everyone"/></p>
-        <p xml:id="preface-principles-heading"><em>Choose a topic and explore it</em></p>
-        <p xml:id="preface-principles"><url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-problem-solving" visual="Solve problems"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-formative-assessment" visual="Check what you know"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-immediate-feedback" visual="Get feedback right away"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-individuality" visual="Your learning path"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-language-accessibility" visual="Clear language"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-learning-gradients" visual="Small steps"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-scaffolding" visual="Help as you learn"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-low-floor-high-ceiling" visual="Start simply and go further"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-multimodal-learning" visual="Learn in different ways"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-digital-learning" visual="Use digital tools"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-resource-design" visual="Resources made for learning"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-professional-oversight" visual="Teacher checks"/></p>
-
       </preface>
       <xi:include href="./jc-learning-paths.ptx"/>
     </frontmatter>

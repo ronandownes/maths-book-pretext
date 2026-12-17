@@ -6,7 +6,6 @@
 <p><em>One, two, three, four, five …</em></p>
 <p>Did you ever wonder what came before one? Probably not. Why would you need zero or negative numbers to count your toys? Even some great mathematicians found these numbers difficult to accept.</p>
 <p>In this chapter, we are going to learn to count all over again, play with numbers and discover some of their secrets.</p>
-<p>We will even meet prime numbers — but not until we discover why we need them.</p>
 </introduction>
 <section xml:id="looking-counting">
 <title>Counting objects</title>
@@ -48,6 +47,43 @@
 <p>Now we need zero. The numeral <m>0</m> can represent an empty collection. It also lets us hold an empty place in a written number, as in <m>204</m>. We need zero to tell us how many counters are left when we take them all away.</p>
 <p>We can learn to write numerals just as we learn to write letters. Practise each digit from a clear starting point and follow a consistent stroke direction. I cross my sevens to help distinguish <m>7</m> from <m>1</m>. Do you? The handwritten numeral <m>4</m> has common open-top and closed-top forms; both represent four.</p>
 <exercise xml:id="exercise-writing-numerals"><title>Practise Writing the Digits</title><statement><p>Write each digit from <m>0</m> to <m>9</m>. Say its name as you write it. Write a crossed <m>7</m> beside <m>1</m>, then compare the open-top and closed-top forms of <m>4</m>. Which forms do you use?</p></statement></exercise>
+<paragraphs xml:id="looking-first-digits">
+  <title>Go further · Which digit comes first?</title>
+  <p>Start both lists at one. Count on by one in the first list. Double each time in the second.</p>
+  <p><md number="no">1,2,3,4,5,6,7,8,\ldots</md></p>
+  <p><md number="no">1,2,4,8,16,32,64,128,\ldots</md></p>
+  <p>Circle the first digit of each number shown. Which row has more 1s circled? Predict what you’ll see after 100 numbers.</p>
+  <p>Open <url href="https://ronandownes.github.io/apps/number/first-digits/">First digits</url>. Try 99, then 100. Which count changes in the first list? Try 1,000 and select <em>Compare with Benford’s law</em>. Which list comes closer to the prediction for a first digit of 1?</p>
+</paragraphs>
+</section>
+<section xml:id="looking-dot-studies">
+  <title>Dot studies</title>
+  <objectives><title>Learning Intentions</title><ul><li>I can show four with counters, a drawing and a number sentence, and explain how they match.</li></ul></objectives>
+  <p><em>How do you see four?</em> Make the picture on the left with four counters. Move just one counter to make the picture on the right.</p>
+  <image source="diagrams/four-dots" width="93%">
+    <shortdescription>On the left, three dots together and one on its own. On the right, two dots together and another two together.</shortdescription>
+  </image>
+  <p>What changed? What stayed the same?</p>
+  <p>Open <url href="https://ronandownes.github.io/apps/number/dot-studies/?n=4">Dot studies</url>. Tap a gap to split the dots. Tap a plus sign to join them. Say what you see, then draw it.</p>
+  <paragraphs xml:id="looking-parts">
+    <title>How many ways?</title>
+    <p>“Three and one” gives <m>4=3+1</m>. The 3 and the 1 are the <term>parts</term>. Together, these parts make one <term>partition</term> of four.</p>
+    <p>Use every counter. Leave the four together for one way. Now try two groups, three groups and four groups. If you swap the groups in <m>3+1</m>, have you found a new partition?</p>
+    <p>Open <em>How many partitions are there?</em> to check. We count <m>3+1</m> and <m>1+3</m> just once. The parts are the same.</p>
+  </paragraphs>
+  <paragraphs xml:id="looking-equal-groups">
+    <title>When the groups match</title>
+    <p>Make <m>2+2</m>. Choose <em>Equal groups</em>. Point to the two rows. Now count the dots in each row.</p>
+    <p><md number="no">4=2+2 \qquad 4=2\times2</md></p>
+    <p>Can you make four rows of one? Turn the array to see one row of four. Which number in <m>4\times1</m> tells you how many rows you made?</p>
+    <p>Try five, then six. Can you make at least two equal rows with at least two dots in each row and none left over? Show a partner how you know. We’ll use this idea again when we meet <xref ref="looking-factors" text="custom">factors</xref>.</p>
+  </paragraphs>
+  <exercise xml:id="looking-partitions-check">
+    <title>Check your thinking</title>
+    <statement><p>Cover one group in the first picture. If <m>3+x=4</m>, what is hidden? Which way splits four into exactly two equal groups?</p></statement>
+    <answer><p>One dot is hidden, so <m>x=1</m>. The five partitions are <m>4</m>, <m>3+1</m>, <m>2+2</m>, <m>2+1+1</m> and <m>1+1+1+1</m>. Only <m>2+2</m> splits four into exactly two equal groups.</p></answer>
+  </exercise>
+  <p><url href="https://ronandownes.github.io/learning-outcomes/?subject=jc-maths#U.4">1.4 · Representing mathematics (U.4)</url></p>
 </section>
 <section xml:id="looking-multiples">
 <title>Skip counting and multiples</title>
@@ -64,8 +100,8 @@
 </section>
 <section xml:id="looking-zero"><title>Zero and the number line</title><p>We have met zero as the numeral for an empty collection. Now place zero on the number line. Moving one unit to the right increases the number by one. Moving left reverses the process.</p><p><m>0\ \longrightarrow\ 1\ \longrightarrow\ 2\ \longrightarrow\ 3\ \longrightarrow\ 4\ \longrightarrow\ 5</m></p><p>Counting backwards in twos gives 8, 6, 4, 2, 0. We can reach zero by subtracting one more two. Zero is a multiple of two, and indeed of every positive whole number: it represents zero groups of that number.</p><p>Zero is a number. Here we call 0, 1, 2, 3 and so on whole numbers. The positive counting numbers are often called natural numbers; some conventions include zero. The name does not change the mathematics.</p><exercise><statement><p>Is zero even? Explain without using a last-digit rule.</p></statement><answer><p>Yes: zero groups of two leave no remainder.</p></answer></exercise></section>
 <section xml:id="looking-remainders"><title>Remainders, even and odd numbers</title><p>Make complete groups of three. With six counters nothing remains; with seven one remains; with eight two remain. Nine completes another group.</p><me>7=3\cdot2+1,\qquad8=3\cdot2+2</me><definition><title>Remainder</title><statement><p>The number left over after making as many complete equal groups as possible.</p></statement></definition><p>For groups of two, the only possible remainders are zero and one. Even numbers have remainder zero; odd numbers have remainder one. Zero is even.</p><me>n=dq+r,\qquad 0\leq r&lt;d</me><p>Literacy: dividend, divisor, quotient, remainder. Looking ahead — modular arithmetic classifies numbers by their remainders. Numbers leaving the same remainder are congruent modulo the divisor.</p><exercise><statement><p>What are the possible remainders when dividing by 5? Classify 22 and 37.</p></statement><answer><p>0, 1, 2, 3, 4. Both leave remainder 2.</p></answer></exercise><exercise><statement><p>Challenge: explain why the sum of two odd numbers is even.</p></statement><answer><p>(2a+1)+(2b+1)=2(a+b+1).</p></answer></exercise></section>
-<section xml:id="looking-factors"><title>Factors and divisibility</title><p>Look backwards from the multiples. If 12 is a multiple of 3, then 3 is a factor of 12. We can say that 12 is divisible by 3. The relationship is the same; the language changes.</p><me>12=1\cdot12=2\cdot6=3\cdot4</me><definition><title>Factor</title><statement><p>A positive whole number is a factor of a whole number if it divides that number with no remainder.</p></statement></definition><p>Rectangular arrays show factor pairs. The terms factor, multiple and divisible describe relationships between numbers.</p><exercise><statement><p>List all positive factors of 24.</p></statement><answer><p>1, 2, 3, 4, 6, 8, 12, 24.</p></answer></exercise><exercise><statement><p>Challenge: does a positive number always have an even number of positive factors?</p></statement><answer><p>No. Perfect squares have an unpaired square-root factor, so they have an odd number.</p></answer></exercise></section>
-<section xml:id="looking-primes"><title>Why do we need prime numbers?</title><p>Try arranging 12 counters in rectangles. Now try 13, then 14 and 15. Some numbers can be broken into products of smaller numbers; others cannot. What distinguishes them? We need a name for these numbers that cannot be broken into two smaller positive factors greater than one.</p><definition><title>Prime number</title><statement><p>A whole number greater than one with exactly two positive factors, one and itself.</p></statement></definition><p>One is neither prime nor composite. Two is the only even prime. Starting with a number grid, cross out multiples of successive primes to construct the sieve of Eratosthenes.</p><exercise><statement><p>List the prime numbers below 20.</p></statement><answer><p>2, 3, 5, 7, 11, 13, 17, 19.</p></answer></exercise><exercise><statement><p>Challenge: why is it sufficient to test divisibility by primes up to the square root of a number?</p></statement><answer><p>If a number is composite it has a factor pair with at least one factor no greater than its square root. That factor has a prime divisor.</p></answer></exercise></section>
+<section xml:id="looking-factors"><title>Factors and divisibility</title><p>Remember the <xref ref="looking-dot-studies" text="custom">four dots</xref>? Two rows of two gave <m>4=2\times2</m>. The number of rows and the number in each row are both <term>factors</term> of four.</p><p>Look backwards from the multiples. If 12 is a multiple of 3, then 3 is a factor of 12. We can say that 12 is divisible by 3. The relationship is the same; the language changes.</p><me>12=1\cdot12=2\cdot6=3\cdot4</me><definition><title>Factor</title><statement><p>A positive whole number is a factor of a whole number if it divides that number with no remainder.</p></statement></definition><p>Rectangular arrays show factor pairs. The terms factor, multiple and divisible describe relationships between numbers.</p><exercise><statement><p>List all positive factors of 24.</p></statement><answer><p>1, 2, 3, 4, 6, 8, 12, 24.</p></answer></exercise><exercise><statement><p>Challenge: does a positive number always have an even number of positive factors?</p></statement><answer><p>No. Perfect squares have an unpaired square-root factor, so they have an odd number.</p></answer></exercise></section>
+<section xml:id="looking-primes"><title>Why do we need prime numbers?</title><p>Five dots can make <m>3+2</m>. But the only equal rows that use all five dots are one row of five or five rows of one. Six dots can also make two rows of three.</p><p>Try arranging 12 counters in rectangles. Now try 13, then 14 and 15. Some numbers can be broken into products of smaller numbers; others cannot. What distinguishes them? We need a name for these numbers that cannot be broken into two smaller positive factors greater than one.</p><definition><title>Prime number</title><statement><p>A whole number greater than one with exactly two positive factors, one and itself.</p></statement></definition><p>One is neither prime nor composite. Two is the only even prime. Starting with a number grid, cross out multiples of successive primes to construct the sieve of Eratosthenes.</p><exercise><statement><p>List the prime numbers below 20.</p></statement><answer><p>2, 3, 5, 7, 11, 13, 17, 19.</p></answer></exercise><exercise><statement><p>Challenge: why is it sufficient to test divisibility by primes up to the square root of a number?</p></statement><answer><p>If a number is composite it has a factor pair with at least one factor no greater than its square root. That factor has a prime divisor.</p></answer></exercise></section>
 <section xml:id="looking-common"><title>Common multiples and common factors</title><p>Highlight multiples of two and three. Their overlap is precisely the multiples of six. Compare multiples of two and four: all multiples of four already belong to the multiples of two. Compare four and six: the first positive overlap is 12.</p><definition><title>Lowest common multiple</title><statement><p>The smallest positive number that is a multiple of both numbers.</p></statement></definition>
 <exercise xml:id="task-lcm-christmas-lights">
   <title>Christmas Lights</title>

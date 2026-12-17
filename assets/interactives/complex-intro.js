@@ -161,7 +161,7 @@
           <div class="reveal"><strong>The imaginary unit</strong>
           <div class="big" aria-label="i squared equals negative one"><i>i</i>² = −1</div>
           <div class="math"><i>i</i> × <i>i</i> = −1</div></div>
-          <p><strong>We’ve just solved an equation that no real number could solve.</strong></p>
+          <p><strong>Stop for a moment. We’ve just done something extraordinary.</strong> We’ve found a solution to an equation that no real number can solve.</p>
           <p>When we squared 1 and −1 we got the same answer. Predict what happens if we square −<i>i</i>.</p>`;
         break;
       case 3:
