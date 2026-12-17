@@ -24,20 +24,27 @@ These are editorial choices. [Looking at Our School 2022, updated January 2024, 
 
 ## Curriculum reviewer
 
-Use **1, 2 and 3** for flexible teaching sequences roughly aligned with first, second and third year. Give each a descriptive subtitle, such as **Algebra 1 · Patterns and expressions**. Keep official codes separate. [Junior Cycle outcomes span three years](https://www.curriculumonline.ie/junior-cycle/junior-cycle-subjects/mathematics/expectations-for-students/). Revisit ideas as needed.
+The years suggest a teaching order. [Junior Cycle outcomes span three years](https://www.curriculumonline.ie/junior-cycle/junior-cycle-subjects/mathematics/expectations-for-students/). Use N10, N20 and N31 for the opening Number chapters in First, Second and Third Year. The 40s are for TY. Use 50s for Fifth Year and 60s for Sixth Year, with the level in front. Keep official outcome codes such as SP.1a separate.
+
+### Writing the next Number lesson
+
+1. Open [Number 10](../source/jc-looking-at-numbers.ptx) alongside the [Gallery’s Natural Numbers chapter](https://ronandownes.github.io/gallery/am1/viewer.html#page=28) and [Junior Cycle Number outcomes](https://ronandownes.github.io/learning-outcomes/?subject=jc-maths#number-strand).
+2. Pick one thing pupils should be able to explain. In “What counts as one?” ask how the same picture can show three, six or twelve. Look for an answer that names boxes, pairs and dots.
+3. Check what is already in Number 10 and [Number 11](../source/jc-working-with-numbers.ptx). Keep one clear explanation. Link back to it when a later problem reuses the idea. Add a fresh example where the pupil needs a new step.
+4. Use the Gallery to spot gaps. Write an original problem and check which outcome it helps pupils demonstrate.
 
 ### Statistics and Probability
 
 Pair each strand outcome (SP) with a skill from the Unifying strand (U). The last column points ahead to further study.
 
-| Sequence | Book and app | Junior Cycle focus | Evidence to look for | Leaving Cert connection |
+| Book reference | Book and app | Junior Cycle focus | Evidence to look for | Leaving Cert connection |
 | --- | --- | --- | --- | --- |
-| 1 · Outcomes and chance | List the outcomes | SP.1a–b, U.4 | Matches tree and table and explains the count | 1.1–1.2 Counting and sample spaces |
-| 1 · Outcomes and chance | Measure chance | SP.2a–c, U.13 | Explains why an estimate may move away from the probability | 1.2–1.3 Events and repeated trials |
-| 2 · Collecting and displaying data | Plan an investigation | SP.3a–c, U.6 | Identifies whom a method misses and checks the frequency total | 1.4–1.5 Populations and samples |
-| 2 · Collecting and displaying data | Choose a display | SP.3d and SP.3f, U.4 | Draws a display and explains what another would obscure | 1.6 Graphical summaries |
-| 3 · Summaries and claims | Summarise the data | SP.3e, U.9 | Chooses a measure and interprets it in minutes | 1.6 Centre and spread |
-| 3 · Summaries and claims | Question a claim | SP.3g–h, U.10 | Revises a headline using a count and limits it to the sample | 1.4, 1.7 Conclusions and inference |
+| SP11 · Outcomes and chance | List the outcomes | SP.1a–b, U.4 | Matches tree and table and explains the count | 1.1–1.2 Counting and sample spaces |
+| SP11 · Outcomes and chance | Measure chance | SP.2a–c, U.13 | Explains why an estimate may move away from the probability | 1.2–1.3 Events and repeated trials |
+| SP20 · Collecting and displaying data | Plan an investigation | SP.3a–c, U.6 | Identifies whom a method misses and checks the frequency total | 1.4–1.5 Populations and samples |
+| SP20 · Collecting and displaying data | Choose a display | SP.3d and SP.3f, U.4 | Draws a display and explains what another would obscure | 1.6 Graphical summaries |
+| SP31 · Summaries and claims | Summarise the data | SP.3e, U.9 | Chooses a measure and interprets it in minutes | 1.6 Centre and spread |
+| SP31 · Summaries and claims | Question a claim | SP.3g–h, U.10 | Revises a headline using a count and limits it to the sample | 1.4, 1.7 Conclusions and inference |
 
 Check the [Junior Cycle specification, pp. 14 and 20](https://curriculumonline.ie/getmedia/6a7f1ff5-9b9e-4d71-8e1f-6d4f932191db/JC_Mathematics_Specification.pdf#page=20). Use a thin rule and a Higher Level label for ordered back-to-back stem-and-leaf plots (SP.3d) and the mean of a grouped frequency distribution (SP.3e). Check the [Leaving Certificate syllabus, pp. 17, 19 and 21](https://curriculumonline.ie/getmedia/f6f2e822-2b0c-461e-bcd4-dfcde6decc0c/SCSEC25_Maths_syllabus_examination-2015_English.pdf#page=17) for progression. Keep consultation drafts separate.
 

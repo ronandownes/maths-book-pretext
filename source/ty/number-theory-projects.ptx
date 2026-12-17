@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="chapter-ty-number-theory">
   <title>20 Number Theory Projects</title>
-  <introduction>
+  <shorttitle>Number Theory Projects</shorttitle>
+  <introduction xml:id="chapter-ty-number-theory-2">
     <p>Choose a question that makes you curious. Each project has a finite investigation that you can finish and another student can verify. Some connect to famous conjectures; your project is to investigate the stated range and explain your evidence.</p>
   </introduction>
   <section xml:id="ty-number-theory-projects">

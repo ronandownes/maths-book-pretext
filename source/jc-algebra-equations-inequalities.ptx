@@ -202,7 +202,7 @@
       <answer><p><m>2,3,4</m>; <m>5,6,7</m>; <m>6,5,4</m>.</p></answer>
     </exercise>
     <p>In the <url href="https://ronandownes.github.io/apps/algebra/equation-reasoning/">digital practice and printable worksheets</url>, the first question has its initial working supplied. Students complete the cancellation and calculation; the digital model can reveal the cancellation one click at a time. Every set includes a literal equation as a natural extension.</p>
-    <remark xml:id="algebra-spiral-teacher-note"><title>Algebra as a spiral</title><p>Revisit algebra in successive passes. Algebra 1 establishes mathematical language, equality and one-step solving. Algebra 2 revisits these ideas and combines operations. Algebra 3 revisits and extends the same ideas in more complex equations, literal solutions and modelling. Generalisation is introduced at every stage rather than postponed to Algebra 3. Subsequent passes revisit familiar procedures while increasing the level of challenge.</p></remark>
+    <remark xml:id="algebra-spiral-teacher-note"><title>Algebra as a spiral</title><p>In First Year, introduce the language of algebra, equality and one-step equations. In Second Year, combine operations. In Third Year, revisit these ideas in more complex equations, literal solutions and modelling. Ask pupils to generalise in every year.</p></remark>
   </section>
   <section xml:id="algebra-equations-inequalities-practice">
     <title>Preserving Equality: Worked Example and Practice</title>

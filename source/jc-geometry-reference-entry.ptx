@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="jc-geometry-reference-entry">
-  <title>Geometry Reference — Appendix B</title>
+  <title>Points, Lines and Angles</title>
   <introduction>
-    <p>Geometry has a formal language. The shared reference for the definitions, axioms and theorems is <xref ref="geometry-appendix-b" text="title"/> in the appendices of this book. Consult it whenever a lesson calls for a precise definition or result.</p>
-    <p><em>Current status:</em> Appendix B is being transcribed and checked; only its opening material is available so far.</p>
+    <p>Draw two straight lines that cross. Mark one angle <m>65^\circ</m>. Which other angle must be the same size? How do you know?</p>
+    <p>Two angles beside each other on a straight line add to <m>180^\circ</m>. The next angle is <m>180^\circ-65^\circ=115^\circ</m>. Repeat the subtraction as you go around the point. What do you notice about opposite angles?</p>
+    <p>For definitions, axioms and theorems, see <xref ref="geometry-appendix-b" text="title"/> in Appendix B.</p>
   </introduction>
   <section xml:id="jc-geometry-reference-start">
     <title>Definitions and axioms</title>

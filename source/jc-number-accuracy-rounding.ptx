@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="chapter-accuracy-standard-form">
   <title>Accuracy, Precision, Truncation and Rounding</title>
+  <shorttitle>Accuracy and Rounding</shorttitle>
   <objectives xml:id="li-number-accuracy"><title>Learning Intentions</title><introduction><p>After completing this chapter, you should be able to:</p></introduction><ol>
       <li><p>Explain the difference between exact and approximate quantities.</p></li>
       <li><p>Round to decimal places or significant figures.</p></li>
       <li><p>Distinguish rounding from truncation and interpret measurement precision.</p></li>
     </ol></objectives>
-  <introduction><p>Accuracy, precision, truncation and rounding must be distinguished whenever we report an approximation.</p></introduction>
+  <introduction xml:id="chapter-accuracy-standard-form-3"><p>Accuracy, precision, truncation and rounding must be distinguished whenever we report an approximation.</p></introduction>
   <section xml:id="accuracy-intro">
     <title>Introduction</title>
     <introduction><p>Measurements and calculations should be reported to a degree of accuracy appropriate to the context. Decimal places, significant figures and rounding describe different kinds of precision.</p></introduction>

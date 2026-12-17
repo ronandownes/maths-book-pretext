@@ -16,21 +16,17 @@ strand and topic. Existing TY chapter files remain under `source/ty/`.
 | `shared-` | Shared reference material and teaching source not assigned to a course |
 | `draft-` | Future draft material |
 
-For example, edit `source/jc-algebra-factorisation.ptx` for Factorisation,
-`source/jc-number-fractions.ptx` for Fractions, and
-`source/lc-ol-number-complex-numbers.ptx` for Complex Numbers.
+Start with [N10, Looking at Numbers](../source/jc-looking-at-numbers.ptx). Its opening sections are “Counting objects” and “What counts as one?”. Continue in [N11, Working with Numbers](../source/jc-working-with-numbers.ptx).
 
-`source/main.ptx` assembles the book and sets its order. The Functions and
-Graphs and Events and Counting chapters currently have their text in that file.
-Source filenames do not set printed chapter numbers or public page addresses:
-preserve the existing `xml:id` values when editing.
+## Years and learning outcomes
 
-## Learning outcomes and publishing
+Edit the lesson in its PreTeXt source. Keep its `xml:id` so bookmarks continue to work. A new section in an existing chapter needs no entry in the year list.
 
-The numbered official outcome files are regenerated during the build by
-`scripts/build_intro_outcomes.py` and `scripts/build_outcome_pages.py`.
-Corrections to that generated material belong in those generators.
-The chapter files above are edited directly.
+[main.ptx](../source/main.ptx) assembles the chapters in reading order. [years.xml](../xsl/years.xml) assigns the book codes and groups chapters by year for the web and PDF. When adding a chapter to a year, put its ID in the corresponding group in the same order as the book. Titles come directly from the chapter. The reading guide is a preface in [jc-learning-paths.ptx](../source/jc-learning-paths.ptx).
+
+Check coverage against the [learning outcomes index](https://ronandownes.github.io/learning-outcomes/). Keep the separate syllabus codes intact. The glossary, geometry appendix and bibliography belong in the back matter.
+
+## Publishing
 
 Saving changes to `main` starts the Build and publish PreTeXt book workflow.
 Check that its build and deployment both succeed before refreshing the live book.

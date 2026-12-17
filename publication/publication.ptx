@@ -7,8 +7,8 @@
     <cover front="well-connected-maths-cover.pdf"/>
   </latex>
   <common>
-    <!-- Show Parts, chapters and sections in the contents panel. -->
-    <tableofcontents level="3"/>
+    <!-- Show Parts, years, chapters and sections in the contents panel. -->
+    <tableofcontents level="4"/>
   </common>
   <html favicon="simple">
     <!-- Focus navigation on the current page; visitors can expand/collapse branches. -->

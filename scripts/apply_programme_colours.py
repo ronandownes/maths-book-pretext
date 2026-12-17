@@ -29,6 +29,24 @@ XML_ID = "{http://www.w3.org/XML/1998/namespace}id"
 def main() -> None:
     doc = etree.parse(str(SOURCE))
     doc.xinclude()
+    # A missing entry would hide a chapter in the year view. Also check the
+    # order, since PreTeXt uses document order for Previous, Next and print.
+    years = etree.parse("xsl/years.xml")
+    codes = years.xpath("//unit/@code")
+    if len(codes) != len(set(codes)):
+        raise ValueError("Duplicate chapter code in xsl/years.xml")
+    for programme in years.findall("programme"):
+        part_id = programme.get("ref")
+        part = doc.find(f".//part[@{XML_ID}='{part_id}']")
+        planned = programme.xpath(".//unit/@ref")
+        if part is None or planned != [chapter.get(XML_ID) for chapter in part.findall("chapter")]:
+            raise ValueError(f"Check chapter IDs and order for {part_id} in xsl/years.xml and source/main.ptx")
+        if len(programme.findall("year")) > 1:
+            page = etree.HTML((ROOT / f"{part_id}.html").read_bytes())
+            links = page.xpath("//div[@class='year-topics']//li/a/@href")
+            if links != [f"{ref}.html" for ref in planned]:
+                raise ValueError(f"Missing or misplaced links in {part_id}.html")
+
     chapters: dict[str, str] = {}
     missing = []
     for part in doc.getroot().iter("part"):

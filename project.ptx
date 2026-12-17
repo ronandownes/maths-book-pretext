@@ -5,11 +5,11 @@
       <stringparams html.css.extra="external/custom-styles.css"/>
     </target>
     <!-- Preserve spaces in descriptive link labels in the printed editions. -->
-    <target name="print-latex" format="latex" output-dir="print-latex" output-filename="main.tex">
+    <target name="print-latex" format="latex" xsl="print.xsl" output-dir="print-latex" output-filename="main.tex">
       <stringparams latex.preamble.early="\PassOptionsToPackage{obeyspaces,spaces}{url}"
                     latex.preamble.late="\urlstyle{same}"/>
     </target>
-    <target name="print" format="pdf" output-filename="well-connected-maths.pdf" deploy-dir="downloads">
+    <target name="print" format="pdf" xsl="print.xsl" output-filename="well-connected-maths.pdf" deploy-dir="downloads">
       <stringparams latex.preamble.early="\PassOptionsToPackage{obeyspaces,spaces}{url}"
                     latex.preamble.late="\urlstyle{same}"/>
     </target>

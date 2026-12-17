@@ -1,10 +1,96 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
   <xsl:import href="core/pretext-html.xsl"/>
+  <xsl:include href="year-numbers.xsl"/>
+
+  <!-- Use the same year list in the main contents and the native drawer. -->
+  <xsl:template match="part" mode="toc-item">
+    <xsl:variable name="part" select="."/>
+    <xsl:variable name="years" select="$programmes[@ref=$part/@xml:id]/year"/>
+    <xsl:choose>
+      <xsl:when test="count($years) &gt; 1">
+        <li>
+          <xsl:apply-templates select="." mode="toc-item-properties"/>
+          <ul class="structural toc-item-list" id="ptx-toc-group-{@xml:id}" uid="{@xml:id}">
+            <xsl:for-each select="$years">
+              <xsl:variable name="id" select="concat($part/@xml:id, '-', @id)"/>
+              <li class="toc-item toc-year" uid="{$id}">
+                <div class="toc-title-box">
+                  <a class="internal" href="{$part/@xml:id}.html#{@id}"><span class="title"><xsl:value-of select="@name"/></span></a>
+                </div>
+                <ul class="structural toc-item-list" id="ptx-toc-group-{$id}" uid="{$id}">
+                  <xsl:apply-templates select="$part/chapter[@xml:id=current()/group/unit/@ref]" mode="toc-item"/>
+                </ul>
+              </li>
+            </xsl:for-each>
+          </ul>
+        </li>
+      </xsl:when>
+      <xsl:otherwise><xsl:apply-imports/></xsl:otherwise>
+    </xsl:choose>
+  </xsl:template>
+
+  <xsl:template match="chapter" mode="up-url">
+    <xsl:apply-imports/>
+    <xsl:variable name="year" select="$units[@ref=current()/@xml:id]/../.."/>
+    <xsl:if test="count($year/../year) &gt; 1">#<xsl:value-of select="$year/@id"/></xsl:if>
+  </xsl:template>
+
+  <xsl:template match="part" mode="intermediate">
+    <xsl:variable name="part" select="."/>
+    <xsl:variable name="years" select="$programmes[@ref=$part/@xml:id]/year"/>
+    <xsl:choose>
+      <xsl:when test="count($years) &gt; 1">
+        <xsl:apply-templates select="." mode="file-wrap">
+          <xsl:with-param name="content">
+            <section class="part" id="{@xml:id}">
+              <h1 class="heading"><span class="title"><xsl:apply-templates select="." mode="title-short"/></span></h1>
+              <nav class="school-years" aria-label="Lessons by year">
+                <div class="year-nav">
+                  <xsl:for-each select="$years">
+                    <a href="#{@id}" id="{@id}" aria-controls="topics-{@id}"><xsl:value-of select="@name"/></a>
+                  </xsl:for-each>
+                </div>
+                <xsl:for-each select="$years">
+                  <div class="year-topics" id="topics-{@id}" aria-labelledby="{@id}" role="group">
+                    <h2><xsl:value-of select="@name"/></h2>
+                    <xsl:for-each select="group">
+                      <details>
+                        <xsl:if test="position()=1 or $part/@xml:id!='part-jc'"><xsl:attribute name="open">open</xsl:attribute></xsl:if>
+                        <summary><xsl:value-of select="@name"/></summary>
+                        <ul>
+                          <xsl:for-each select="unit">
+                            <xsl:variable name="chapter" select="$part/chapter[@xml:id=current()/@ref]"/>
+                            <li>
+                              <a class="internal" href="{@ref}.html">
+                                <span class="unit-code"><xsl:value-of select="@code"/></span>
+                                <span><xsl:apply-templates select="$chapter" mode="title-short"/></span>
+                              </a>
+                            </li>
+                          </xsl:for-each>
+                        </ul>
+                      </details>
+                    </xsl:for-each>
+                  </div>
+                </xsl:for-each>
+              </nav>
+              <xsl:apply-templates select="." mode="permalink"/>
+            </section>
+          </xsl:with-param>
+        </xsl:apply-templates>
+      </xsl:when>
+      <xsl:otherwise><xsl:apply-imports/></xsl:otherwise>
+    </xsl:choose>
+  </xsl:template>
+
+  <!-- The glossary and its terms are rendered together on Appendix A. -->
+  <xsl:template match="appendix[@xml:id='chapter-glossary']/glossary" mode="containing-filename">
+    <xsl:apply-templates select=".." mode="containing-filename"/>
+  </xsl:template>
 
   <!-- Name the destinations on the contents page and in the sidebar. -->
-  <xsl:template match="book/frontmatter" mode="title-short">Cover and preface</xsl:template>
-  <xsl:template match="book/backmatter" mode="title-short">Glossary, geometry and bibliography</xsl:template>
+  <xsl:template match="book/frontmatter" mode="title-short">Preface and reading guide</xsl:template>
+  <xsl:template match="book/backmatter" mode="title-short">Reference</xsl:template>
 
   <!-- Show the same student introduction above the chapter link on the LCA Part page. -->
   <xsl:template match="part[@xml:id='part-lca']" mode="author-byline">

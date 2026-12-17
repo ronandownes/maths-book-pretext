@@ -16,8 +16,6 @@
         <titlepage-items/>
       </titlepage>
 
-      
-
       <preface xml:id="welcome">
         <title>Preface</title>
         <paragraphs xml:id="preface-promise">
@@ -29,7 +27,7 @@
           <p>Ronan Downes</p>
         </paragraphs>
         <paragraphs xml:id="preface-programmes">
-          <title>Where do I start?</title>
+          <title>Programmes and levels</title>
           <p>For Junior Cert maths, open <xref ref="part-jc" text="title"/>. For Leaving Cert maths, choose your level.
           <ul>
             <li><p><xref ref="part-fl" text="title"/> (FL)</p></li>
@@ -41,10 +39,11 @@
           <p>There are also sections for <xref ref="part-ty" text="title"/> (TY), <xref ref="part-lca" text="title"/> (LCA), <xref ref="part-l2lp" text="title"/> (L2LP) and <xref ref="part-l1lp" text="title"/> (L1LP).</p>
         </paragraphs>
         <paragraphs xml:id="preface-individual-progression">
-          <title>Your own learning path</title>
-          <p><xref ref="jc-learning-paths" text="title"/>. Algebra 1, 2 and 3 roughly follow first, second and third year. The words beside the number tell you what you’ll learn. You can move ahead in one topic and take more time with another.</p>
+          <title>Finding a lesson</title>
+          <p>In <xref ref="part-jc" text="title"/>, open your year and look under Number. Start with <xref ref="jc-looking-at-numbers" text="title"/> or pick up where you left off. You can visit any year.</p>
+          <p>Try the questions in <xref ref="jc-learning-paths" text="title"/> if you’re unsure where to begin.</p>
           <p>Our <url href="https://ronandownes.github.io/learning-outcomes/">learning outcomes index</url> follows you from Junior Cycle (strands 1–5) into Leaving Certificate (strands 6–10). For example, you meet Statistics and Probability in <url href="https://ronandownes.github.io/learning-outcomes/?subject=jc-maths#statistics-and-probability-strand">strand 5</url> and return to it in <url href="https://ronandownes.github.io/learning-outcomes/?subject=lc-maths#statistics-and-probability">strand 6</url>.</p>
-          <p>You can also go straight to <xref ref="jc-second-year-practice" text="title"/>.</p>
+          <p>For more examples, open the <url href="https://ronandownes.github.io/gallery/">Maths Gallery</url>.</p>
         </paragraphs>
         <paragraphs xml:id="preface-digital-learning">
           <title>What can you try in an app?</title>
@@ -68,129 +67,26 @@
         <p xml:id="preface-values"><url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-care" visual="Care"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-respect" visual="Respect"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-community" visual="Community"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-equality-of-opportunity" visual="A fair chance for everyone"/></p>
         <p xml:id="preface-principles-heading"><em>Choose a topic and explore it</em></p>
         <p xml:id="preface-principles"><url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-problem-solving" visual="Solve problems"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-formative-assessment" visual="Check what you know"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-immediate-feedback" visual="Get feedback right away"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-individuality" visual="Your learning path"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-language-accessibility" visual="Clear language"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-learning-gradients" visual="Small steps"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-scaffolding" visual="Help as you learn"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-low-floor-high-ceiling" visual="Start simply and go further"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-multimodal-learning" visual="Learn in different ways"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-digital-learning" visual="Use digital tools"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-resource-design" visual="Resources made for learning"/> · <url href="https://ronandownes.github.io/maths-book-pretext/chapter-glossary.html#glossary-professional-oversight" visual="Teacher checks"/></p>
-        
+
       </preface>
+      <xi:include href="./jc-learning-paths.ptx"/>
     </frontmatter>
-
-
 
     <part xml:id="part-jc">
       <title>Junior Cycle</title>
-      <xi:include href="./jc-learning-paths.ptx"/>
+
+      <!-- First Year -->
       <xi:include href="./jc-looking-at-numbers.ptx" />
       <xi:include href="./jc-working-with-numbers.ptx" />
       <xi:include href="./jc-number-representation.ptx" />
       <xi:include href="./jc-number-operations.ptx" />
-      <xi:include href="./jc-number-powers-roots.ptx" />
-      <xi:include href="./jc-number-index-laws.ptx" />
       <xi:include href="./jc-number-order-of-operations.ptx" />
-      <xi:include href="./jc-number-factors-multiples-primes.ptx" />
-      <xi:include href="./jc-number-accuracy-rounding.ptx" />
-      <xi:include href="./jc-number-scientific-notation.ptx" />
-      <xi:include href="./jc-number-fractions.ptx" />
-      <xi:include href="./jc-number-ratio-proportion.ptx" />
-      <xi:include href="./jc-number-sequences.ptx" />
-      <xi:include href="./jc-number-graphs.ptx" />
       <xi:include href="./jc-number-sets.ptx" />
-      <xi:include href="./jc-number-rich-investigations.ptx"/>
-      <xi:include href="./jc-geometry-reference-entry.ptx" />
-      <xi:include href="./jc-trigonometry-ratios-triangles.ptx"/>
-      <xi:include href="./jc-algebra-patterns.ptx" />
       <xi:include href="./jc-algebra-language.ptx" />
       <xi:include href="./jc-algebra-substitution.ptx" />
       <xi:include href="./jc-algebra-simplifying.ptx" />
-      <xi:include href="./jc-algebra-expanding-brackets.ptx" />
-      <xi:include href="./jc-algebra-factorisation.ptx" />
-      <xi:include href="./jc-algebra-division-fractions.ptx" />
-      <xi:include href="./jc-algebra-equations-inequalities.ptx" />
-      <xi:include href="./jc-algebra-changing-subject.ptx" />
-
-      <chapter xml:id="chapter-functions"><title>Functions and Graphs</title><objectives><title>Learning Intentions</title><introduction><p>After completing this chapter, you should be able to:</p></introduction><ol><li><p>Define a function using an input-output rule.</p></li><li><p>Distinguish data points from a mathematical model.</p></li></ol></objectives><introduction><p>Functions describe relationships between quantities and help us investigate real data.</p></introduction>
-              <section xml:id="functions-intro"><title>Introduction</title>
-                <p>Do countries with higher female literacy rates tend to have fewer births per woman? We can explore this question using real data.</p>
-                <p>Each point on the graph represents a country. Select a point to see its name, its measurements and the year. The blue line models the general trend.</p>
-                <figure xml:id="figure-literacy-fertility">
-                  <caption>Female literacy and fertility: explore country-level World Bank data.</caption>
-                  <interactive xml:id="interactive-literacy-fertility" iframe="https://ronandownes.github.io/maths-book-pretext/interactives/fertility-literacy.html" width="100%" aspect="3:4"/>
-                </figure>
-                <p><url href="https://ronandownes.github.io/maths-book-pretext/interactives/fertility-literacy.html" visual="Open the interactive graph full screen"/> for classroom projection.</p>
-                <p><em>Investigate.</em> Describe the general pattern. Find two countries with similar literacy rates but different fertility rates. Click a country with fertility below 2 births per woman, and then try to find one below 1. Why might these thresholds matter? Is either threshold necessarily critical?</p>
-                <p><em>Think further.</em> Does this graph demonstrate that literacy causes fertility to fall? What other factors could influence the relationship?</p>
-                <p>The red points are observations, not necessarily the graph of a function. The fitted blue line <em>is</em> a function: it gives a modelled output for each literacy-rate input.</p>
-                <p>Source: <url href="https://data.worldbank.org/indicator/SE.ADT.LITR.FE.ZS" visual="World Bank/UNESCO female adult literacy"/> and <url href="https://data.worldbank.org/indicator/SP.DYN.TFRT.IN" visual="World Bank total fertility"/>. The app pairs both measurements for the most recent shared year available for each country from 2015 onwards. Years differ between countries.</p>
-                <p>A function assigns exactly one output to each input in its domain.</p>
-                <paragraphs xml:id="meet-descartes"><title>Meet the Mathematician — René Descartes</title>
-                  <p>In <xref ref="ref-descartes"/> (1637), Descartes developed a powerful connection between algebra and geometry. Pierre de Fermat also developed analytic geometry independently. For a historical account, see <xref ref="ref-descartes-history"/>.</p>
-                  <p>Here is a modern illustration of that connection. The equation <m>x^2+y^2=r^2</m> describes all points at distance <m>r</m> from the origin. Geometry supplies the idea of distance; algebra expresses the relationship; a graph shows the resulting circle. This is a modern example, not a quotation of Descartes's original notation.</p>
-                  <p><em>Five things to remember:</em> Descartes was a French mathematician and philosopher; he published his geometry in 1637; he connected algebra with geometry; we encounter his name in Cartesian coordinates; and an equation can describe a geometrical object. Try explaining these connections aloud without reading this paragraph.</p>
-                  <idx>Descartes, René</idx><idx>Cartesian coordinates</idx><idx>analytic geometry</idx>
-                </paragraphs>
-              </section>
-
-              <section xml:id="functions-jsx-linear">
-                <title>Linear Functions</title>
-                <p><m>y=ax+b</m></p>
-                <figure xml:id="figure-jsx-linear">
-                  <caption>Explore the slope and the y-intercept of a straight line.</caption>
-                  <interactive xml:id="interactive-jsx-linear" platform="jsxgraph" width="85%" aspect="1:1">
-                    <slate xml:id="board-jsx-linear" surface="jessiecode" axis="true" grid="true" boundingbox="-6,6,6,-6">
-                      a = slider([-5,5], [-2,5], [-3,1,3]) &lt;&lt; name:"a", snapWidth:0.5, point1: &lt;&lt; frozen:true &gt;&gt;, point2: &lt;&lt; frozen:true &gt;&gt; &gt;&gt;;
-                      b = slider([-5,4], [-2,4], [-4,0,4]) &lt;&lt; name:"b", snapWidth:0.5, point1: &lt;&lt; frozen:true &gt;&gt;, point2: &lt;&lt; frozen:true &gt;&gt; &gt;&gt;;
-                      fGraph = functiongraph(function(x) { return a.Value()*x+b.Value(); }) &lt;&lt; strokeColor:"#2368a2", strokeWidth:2 &gt;&gt;;
-                    </slate>
-                    <instructions><p>Change a and b separately. What happens when a is zero? What happens when b is zero? Return to a = 1 and b = 0.</p></instructions>
-                  </interactive>
-                </figure>
-              </section>
-              <section xml:id="functions-jsx-quadratic">
-                <title>Quadratic Functions</title>
-                <p>Start with <m>y=x^2+2x-3</m>. Then use the sliders to explore <m>y=ax^2+bx+c</m>. Move one slider at a time.</p>
-                <figure xml:id="figure-jsx-quadratic">
-                  <caption>Explore how the coefficients change the shape and position of a parabola.</caption>
-                  <interactive xml:id="interactive-jsx-quadratic" platform="jsxgraph" width="85%" aspect="1:1">
-                    <slate xml:id="board-jsx-quadratic" surface="jessiecode" axis="true" grid="true" boundingbox="-7,8,7,-8">
-                      a = slider([-6,7], [-2,7], [-3,1,3]) &lt;&lt; name:"a", snapWidth:0.5, point1: &lt;&lt; frozen:true &gt;&gt;, point2: &lt;&lt; frozen:true &gt;&gt; &gt;&gt;;
-                      b = slider([-6,6], [-2,6], [-5,2,5]) &lt;&lt; name:"b", snapWidth:0.5, point1: &lt;&lt; frozen:true &gt;&gt;, point2: &lt;&lt; frozen:true &gt;&gt; &gt;&gt;;
-                      c = slider([-6,5], [-2,5], [-6,-3,6]) &lt;&lt; name:"c", snapWidth:0.5, point1: &lt;&lt; frozen:true &gt;&gt;, point2: &lt;&lt; frozen:true &gt;&gt; &gt;&gt;;
-                      f = function(x) { return a.Value()*x*x+b.Value()*x+c.Value(); };
-                      disc = function() { return b.Value()*b.Value()-4*a.Value()*c.Value(); };
-                      turnX = function() { if (a.Value() == 0) { return 0; } return -b.Value()/(2*a.Value()); };
-                      firstRootX = function() {
-                        if (a.Value() == 0) {
-                          if (b.Value() == 0) { return 0; }
-                          return -c.Value()/b.Value();
-                        }
-                        if (disc() &lt; 0) { return 0; }
-                        return (-b.Value()-sqrt(disc()))/(2*a.Value());
-                      };
-                      secondRootX = function() {
-                        if (a.Value() == 0) { return 0; }
-                        if (disc() &lt;= 0) { return 0; }
-                        return (-b.Value()+sqrt(disc()))/(2*a.Value());
-                      };
-                      fGraph = functiongraph(f) &lt;&lt; strokeColor:"#334155", strokeWidth:3 &gt;&gt;;
-                      yCut = point(0, function() { return c.Value(); }) &lt;&lt; name:"y-intercept", fixed:true, size:4, fillColor:"#2563eb", strokeColor:"#1d4ed8", label: &lt;&lt; offset:[9,-13] &gt;&gt; &gt;&gt;;
-                      root1 = point(firstRootX, 0) &lt;&lt; name:"root", fixed:true, size:4, fillColor:"#168343", strokeColor:"#166534", visible:function() { if (a.Value() == 0) { if (b.Value() == 0) { return false; } return true; } return disc() &gt;= 0; }, label: &lt;&lt; offset:[-22,-15] &gt;&gt; &gt;&gt;;
-                      root2 = point(secondRootX, 0) &lt;&lt; name:"root", fixed:true, size:4, fillColor:"#168343", strokeColor:"#166534", visible:function() { if (a.Value() == 0) { return false; } return disc() &gt; 0; }, label: &lt;&lt; offset:[9,-15] &gt;&gt; &gt;&gt;;
-                      turning = point(turnX, function() { return f(turnX()); }) &lt;&lt; name:"turning point", fixed:true, size:4, fillColor:"#dc2626", strokeColor:"#b91c1c", visible:function() { if (a.Value() == 0) { return false; } return true; }, label: &lt;&lt; offset:[-65,-15] &gt;&gt; &gt;&gt;;
-                    </slate>
-                    <instructions><p><em>Predict:</em> If you increase <m>c</m> from <m>-3</m> to <m>-1</m>, which marked points move and how? Then move the slider and explain what you see.</p></instructions>
-                  </interactive>
-                </figure>
-                <p><em>Read the graph.</em> Blue marks the <m>y</m>-intercept, green marks real roots and red marks the turning point. At the starting settings, predict where each marker belongs before you look.</p>
-                <p><em>Extend.</em> Keep <m>a=1</m> and <m>b=2</m>. Find a value of <m>c</m> that gives exactly one root and a value that gives no real roots. Explain why. Then try <m>a=0</m>. Why does the red turning-point marker disappear?</p>
-              </section>
-            </chapter>
-
-    
-      <chapter xml:id="jc-cba1-mathematical-investigation">
-    <title>CBA 1 — Mathematical Investigation</title>
-    <p>This investigation is placed here for convenience; it may draw on mathematics from any strand. </p>
-    <p>Begin with a mathematical question worth exploring. Define the problem, make assumptions where necessary, break it into manageable parts, and use mathematical reasoning to investigate possible solutions. Interpret the result in its original context and communicate the choices made along the way.</p>
-    <p>A strong investigation records not only an answer but also the reasoning, representations, difficulties and refinements that led to it.</p>
-  </chapter>
-      <xi:include href="./jc-second-year-practice.ptx" />
-<chapter xml:id="chapter-probability">
+      <xi:include href="./jc-geometry-reference-entry.ptx" />
+      <chapter xml:id="chapter-probability">
       <title>Sample Spaces</title>
       <introduction>
         <p><em>What can happen?</em> Before calculating probabilities, we need to identify the possible outcomes of an experiment.</p>
@@ -297,20 +193,129 @@
         <exercise xml:id="exercise-sample-spaces-two-dice"><statement><p>Draw a two-way table for rolling two standard dice. How many ordered outcomes are possible?</p></statement><answer><p>Six rows and six columns give 36 ordered outcomes.</p></answer></exercise>
       </section>
     </chapter>
-    
       <chapter xml:id="jc-statistics-probability">
-        <title>Statistics and Probability</title>
+        <title>Outcomes and Chance</title>
         <introduction>
           <p>How can you describe a game before you play it? What can 12 journeys tell you about a whole school? Make a prediction first, then use the evidence to decide whether to change your mind.</p>
-          <p><em>1 · Outcomes and chance</em>   <xref ref="jc-sp-spaces" text="title"/> and <xref ref="jc-sp-chance" text="title"/>.</p>
-          <p><em>2 · Collecting and displaying data</em>   <xref ref="jc-sp-survey" text="title"/> and <xref ref="jc-sp-displays" text="title"/>.</p>
-          <p><em>3 · Summaries and claims</em>   <xref ref="jc-sp-summary" text="title"/> and <xref ref="jc-sp-claims" text="title"/>.</p>
+          <p><em>First Year · Outcomes and chance</em>   <xref ref="jc-sp-spaces" text="title"/> and <xref ref="jc-sp-chance" text="title"/>.</p>
+          <p><em>Second Year · Collecting and displaying data</em>   <xref ref="jc-sp-survey" text="title"/> and <xref ref="jc-sp-displays" text="title"/>.</p>
+          <p><em>Third Year · Summaries and claims</em>   <xref ref="jc-sp-summary" text="title"/> and <xref ref="jc-sp-claims" text="title"/>.</p>
           <p><url href="https://ronandownes.github.io/apps/?topic=Statistics%20and%20Probability">Open the matching lessons in Maths Apps</url>.</p>
         </introduction>
         <xi:include href="./jc-sp-spaces.ptx"/>
         <xi:include href="./jc-sp-chance.ptx"/>
+      </chapter>
+
+      <!-- Second Year -->
+      <xi:include href="./jc-number-factors-multiples-primes.ptx" />
+      <xi:include href="./jc-number-fractions.ptx" />
+      <xi:include href="./jc-number-ratio-proportion.ptx" />
+      <xi:include href="./jc-number-powers-roots.ptx" />
+      <xi:include href="./jc-number-accuracy-rounding.ptx" />
+      <xi:include href="./jc-algebra-patterns.ptx" />
+      <xi:include href="./jc-algebra-expanding-brackets.ptx" />
+      <xi:include href="./jc-algebra-equations-inequalities.ptx" />
+      <xi:include href="./jc-second-year-practice.ptx" />
+      <chapter xml:id="jc-data-investigation">
+        <title>Collecting and Displaying Data</title>
         <xi:include href="./jc-sp-survey.ptx"/>
         <xi:include href="./jc-sp-displays.ptx"/>
+      </chapter>
+      <xi:include href="./jc-number-rich-investigations.ptx"/>
+      <chapter xml:id="jc-cba1-mathematical-investigation">
+    <title>CBA 1 — Mathematical Investigation</title>
+    <p>This investigation is placed here for convenience; it may draw on mathematics from any strand. </p>
+    <p>Begin with a mathematical question worth exploring. Define the problem, make assumptions where necessary, break it into manageable parts, and use mathematical reasoning to investigate possible solutions. Interpret the result in its original context and communicate the choices made along the way.</p>
+    <p>A strong investigation records not only an answer but also the reasoning, representations, difficulties and refinements that led to it.</p>
+  </chapter>
+
+      <!-- Third Year -->
+      <xi:include href="./jc-number-index-laws.ptx" />
+      <xi:include href="./jc-number-scientific-notation.ptx" />
+      <xi:include href="./jc-number-sequences.ptx" />
+      <xi:include href="./jc-number-graphs.ptx" />
+      <xi:include href="./jc-algebra-factorisation.ptx" />
+      <xi:include href="./jc-algebra-division-fractions.ptx" />
+      <xi:include href="./jc-algebra-changing-subject.ptx" />
+      <chapter xml:id="chapter-functions"><title>Functions and Graphs</title><objectives><title>Learning Intentions</title><introduction><p>After completing this chapter, you should be able to:</p></introduction><ol><li><p>Define a function using an input-output rule.</p></li><li><p>Distinguish data points from a mathematical model.</p></li></ol></objectives><introduction><p>Functions describe relationships between quantities and help us investigate real data.</p></introduction>
+              <section xml:id="functions-intro"><title>Introduction</title>
+                <p>Do countries with higher female literacy rates tend to have fewer births per woman? We can explore this question using real data.</p>
+                <p>Each point on the graph represents a country. Select a point to see its name, its measurements and the year. The blue line models the general trend.</p>
+                <figure xml:id="figure-literacy-fertility">
+                  <caption>Female literacy and fertility: explore country-level World Bank data.</caption>
+                  <interactive xml:id="interactive-literacy-fertility" iframe="https://ronandownes.github.io/maths-book-pretext/interactives/fertility-literacy.html" width="100%" aspect="3:4"/>
+                </figure>
+                <p><url href="https://ronandownes.github.io/maths-book-pretext/interactives/fertility-literacy.html" visual="Open the interactive graph full screen"/> for classroom projection.</p>
+                <p><em>Investigate.</em> Describe the general pattern. Find two countries with similar literacy rates but different fertility rates. Click a country with fertility below 2 births per woman, and then try to find one below 1. Why might these thresholds matter? Is either threshold necessarily critical?</p>
+                <p><em>Think further.</em> Does this graph demonstrate that literacy causes fertility to fall? What other factors could influence the relationship?</p>
+                <p>The red points are observations, not necessarily the graph of a function. The fitted blue line <em>is</em> a function: it gives a modelled output for each literacy-rate input.</p>
+                <p>Source: <url href="https://data.worldbank.org/indicator/SE.ADT.LITR.FE.ZS" visual="World Bank/UNESCO female adult literacy"/> and <url href="https://data.worldbank.org/indicator/SP.DYN.TFRT.IN" visual="World Bank total fertility"/>. The app pairs both measurements for the most recent shared year available for each country from 2015 onwards. Years differ between countries.</p>
+                <p>A function assigns exactly one output to each input in its domain.</p>
+                <paragraphs xml:id="meet-descartes"><title>Meet the Mathematician — René Descartes</title>
+                  <p>In <xref ref="ref-descartes"/> (1637), Descartes developed a powerful connection between algebra and geometry. Pierre de Fermat also developed analytic geometry independently. For a historical account, see <xref ref="ref-descartes-history"/>.</p>
+                  <p>Here is a modern illustration of that connection. The equation <m>x^2+y^2=r^2</m> describes all points at distance <m>r</m> from the origin. Geometry supplies the idea of distance; algebra expresses the relationship; a graph shows the resulting circle. This is a modern example, not a quotation of Descartes's original notation.</p>
+                  <p><em>Five things to remember:</em> Descartes was a French mathematician and philosopher; he published his geometry in 1637; he connected algebra with geometry; we encounter his name in Cartesian coordinates; and an equation can describe a geometrical object. Try explaining these connections aloud without reading this paragraph.</p>
+                  <idx>Descartes, René</idx><idx>Cartesian coordinates</idx><idx>analytic geometry</idx>
+                </paragraphs>
+              </section>
+
+              <section xml:id="functions-jsx-linear">
+                <title>Linear Functions</title>
+                <p><m>y=ax+b</m></p>
+                <figure xml:id="figure-jsx-linear">
+                  <caption>Explore the slope and the y-intercept of a straight line.</caption>
+                  <interactive xml:id="interactive-jsx-linear" platform="jsxgraph" width="85%" aspect="1:1">
+                    <slate xml:id="board-jsx-linear" surface="jessiecode" axis="true" grid="true" boundingbox="-6,6,6,-6">
+                      a = slider([-5,5], [-2,5], [-3,1,3]) &lt;&lt; name:"a", snapWidth:0.5, point1: &lt;&lt; frozen:true &gt;&gt;, point2: &lt;&lt; frozen:true &gt;&gt; &gt;&gt;;
+                      b = slider([-5,4], [-2,4], [-4,0,4]) &lt;&lt; name:"b", snapWidth:0.5, point1: &lt;&lt; frozen:true &gt;&gt;, point2: &lt;&lt; frozen:true &gt;&gt; &gt;&gt;;
+                      fGraph = functiongraph(function(x) { return a.Value()*x+b.Value(); }) &lt;&lt; strokeColor:"#2368a2", strokeWidth:2 &gt;&gt;;
+                    </slate>
+                    <instructions><p>Change a and b separately. What happens when a is zero? What happens when b is zero? Return to a = 1 and b = 0.</p></instructions>
+                  </interactive>
+                </figure>
+              </section>
+              <section xml:id="functions-jsx-quadratic">
+                <title>Quadratic Functions</title>
+                <p>Start with <m>y=x^2+2x-3</m>. Then use the sliders to explore <m>y=ax^2+bx+c</m>. Move one slider at a time.</p>
+                <figure xml:id="figure-jsx-quadratic">
+                  <caption>Explore how the coefficients change the shape and position of a parabola.</caption>
+                  <interactive xml:id="interactive-jsx-quadratic" platform="jsxgraph" width="85%" aspect="1:1">
+                    <slate xml:id="board-jsx-quadratic" surface="jessiecode" axis="true" grid="true" boundingbox="-7,8,7,-8">
+                      a = slider([-6,7], [-2,7], [-3,1,3]) &lt;&lt; name:"a", snapWidth:0.5, point1: &lt;&lt; frozen:true &gt;&gt;, point2: &lt;&lt; frozen:true &gt;&gt; &gt;&gt;;
+                      b = slider([-6,6], [-2,6], [-5,2,5]) &lt;&lt; name:"b", snapWidth:0.5, point1: &lt;&lt; frozen:true &gt;&gt;, point2: &lt;&lt; frozen:true &gt;&gt; &gt;&gt;;
+                      c = slider([-6,5], [-2,5], [-6,-3,6]) &lt;&lt; name:"c", snapWidth:0.5, point1: &lt;&lt; frozen:true &gt;&gt;, point2: &lt;&lt; frozen:true &gt;&gt; &gt;&gt;;
+                      f = function(x) { return a.Value()*x*x+b.Value()*x+c.Value(); };
+                      disc = function() { return b.Value()*b.Value()-4*a.Value()*c.Value(); };
+                      turnX = function() { if (a.Value() == 0) { return 0; } return -b.Value()/(2*a.Value()); };
+                      firstRootX = function() {
+                        if (a.Value() == 0) {
+                          if (b.Value() == 0) { return 0; }
+                          return -c.Value()/b.Value();
+                        }
+                        if (disc() &lt; 0) { return 0; }
+                        return (-b.Value()-sqrt(disc()))/(2*a.Value());
+                      };
+                      secondRootX = function() {
+                        if (a.Value() == 0) { return 0; }
+                        if (disc() &lt;= 0) { return 0; }
+                        return (-b.Value()+sqrt(disc()))/(2*a.Value());
+                      };
+                      fGraph = functiongraph(f) &lt;&lt; strokeColor:"#334155", strokeWidth:3 &gt;&gt;;
+                      yCut = point(0, function() { return c.Value(); }) &lt;&lt; name:"y-intercept", fixed:true, size:4, fillColor:"#2563eb", strokeColor:"#1d4ed8", label: &lt;&lt; offset:[9,-13] &gt;&gt; &gt;&gt;;
+                      root1 = point(firstRootX, 0) &lt;&lt; name:"root", fixed:true, size:4, fillColor:"#168343", strokeColor:"#166534", visible:function() { if (a.Value() == 0) { if (b.Value() == 0) { return false; } return true; } return disc() &gt;= 0; }, label: &lt;&lt; offset:[-22,-15] &gt;&gt; &gt;&gt;;
+                      root2 = point(secondRootX, 0) &lt;&lt; name:"root", fixed:true, size:4, fillColor:"#168343", strokeColor:"#166534", visible:function() { if (a.Value() == 0) { return false; } return disc() &gt; 0; }, label: &lt;&lt; offset:[9,-15] &gt;&gt; &gt;&gt;;
+                      turning = point(turnX, function() { return f(turnX()); }) &lt;&lt; name:"turning point", fixed:true, size:4, fillColor:"#dc2626", strokeColor:"#b91c1c", visible:function() { if (a.Value() == 0) { return false; } return true; }, label: &lt;&lt; offset:[-65,-15] &gt;&gt; &gt;&gt;;
+                    </slate>
+                    <instructions><p><em>Predict:</em> If you increase <m>c</m> from <m>-3</m> to <m>-1</m>, which marked points move and how? Then move the slider and explain what you see.</p></instructions>
+                  </interactive>
+                </figure>
+                <p><em>Read the graph.</em> Blue marks the <m>y</m>-intercept, green marks real roots and red marks the turning point. At the starting settings, predict where each marker belongs before you look.</p>
+                <p><em>Extend.</em> Keep <m>a=1</m> and <m>b=2</m>. Find a value of <m>c</m> that gives exactly one root and a value that gives no real roots. Explain why. Then try <m>a=0</m>. Why does the red turning-point marker disappear?</p>
+              </section>
+            </chapter>
+      <xi:include href="./jc-trigonometry-ratios-triangles.ptx"/>
+      <chapter xml:id="jc-data-claims">
+        <title>Summaries and Claims</title>
         <xi:include href="./jc-sp-summary.ptx"/>
         <xi:include href="./jc-sp-claims.ptx"/>
       </chapter>
@@ -325,16 +330,20 @@
 
     <part xml:id="part-ty">
       <title>Transition Year</title>
+
+      <!-- Transition Year -->
+      <xi:include href="./ty/number-theory-projects.ptx"/>
       <xi:include href="./ty-maths-introduction.ptx"/>
       <xi:include href="./ty/maths-in-the-news.ptx"/>
-      <xi:include href="./ty/number-theory-projects.ptx"/>
     </part>
 
     <part xml:id="part-fl">
       <title>Leaving Certificate Foundation Level</title>
       <shorttitle>Leaving Cert Foundation Level</shorttitle>
+
+      <!-- Fifth Year -->
       <chapter xml:id="fl-money">
-        <title>Foundation Level Maths — Shopping and change</title>
+        <title>Shopping and change</title>
         <p>You have €20. You buy three notebooks at €2.50 each and a pen for €1.20. How much change should you get?</p>
         <p>Three notebooks cost <m>3 \times 2.50 = 7.50</m> euro. Add €1.20 for the pen. The total is €8.70.</p>
         <p>Count up from €8.70 to €10, then to €20. Your change is €1.30 plus €10, which is €11.30.</p>
@@ -345,9 +354,17 @@
     <part xml:id="part-ol">
       <title>Leaving Certificate Ordinary Level</title>
       <shorttitle>Leaving Cert Ordinary Level</shorttitle>
+
+      <!-- Fifth Year -->
+      <xi:include href="./lc-ol-number-complex-numbers.ptx"/>
+      <xi:include href="./lc-ol-number-sequences-series.ptx"/>
+      <xi:include href="./lc-ol-algebra-fundamentals.ptx"/>
+      <xi:include href="./lc-ol-geometry-chapter.ptx"/>
+
+      <!-- Sixth Year -->
       <xi:include href="./lc-ol-statistics-counting.ptx"/>
       <chapter xml:id="lc-statistical-reasoning">
-        <title>Statistical reasoning</title>
+        <title>Statistical Reasoning</title>
         <introduction><p>How much trust can we place in a sample? Start with a school where we know the answer. That lets us test our sampling method.</p></introduction>
         <xi:include href="./lc-sp-sampling.ptx"/>
       </chapter>
@@ -359,17 +376,39 @@
                   <exercise xml:id="lc-normal-check-rule"><statement><p>Journey times follow a normal model with mean <m>40</m> minutes and standard deviation <m>5</m> minutes. Using the empirical rule, approximately what percentage of journeys take between <m>30</m> and <m>50</m> minutes?</p></statement><solution><p>Both boundaries are two standard deviations from the mean, so the estimate is <m>95\%</m>.</p></solution></exercise>
         </section>
       </chapter>
-      <xi:include href="./lc-ol-geometry-chapter.ptx"/>
-      <xi:include href="./lc-ol-number-complex-numbers.ptx"/>
-      <xi:include href="./lc-ol-number-sequences-series.ptx"/>
-      <xi:include href="./lc-ol-algebra-fundamentals.ptx"/>
       <xi:include href="./lc-ol-functions-stationary-points.ptx"/>
     </part>
 
     <part xml:id="part-hl">
       <title>Leaving Certificate Higher Level</title>
       <shorttitle>Leaving Cert Higher Level</shorttitle>
-      <chapter xml:id="lc-hl-counting-extension"><title>Counting: Selections and Binomial Coefficients</title>
+
+      <!-- Fifth Year -->
+      <chapter xml:id="lc-hl-number-introduction"><title>Extending Number</title>
+        <p>Develop the Ordinary Level number topics further, including complex numbers, sequences and series.</p>
+        <p>Revise <xref ref="chapter-complex"/> and the Ordinary Level <xref ref="chapter-sequences" text="title"/> as needed.</p>
+        <section xml:id="lc-hl-geometric-series"><title>Geometric series</title>
+          <p>Recall the geometric sequence and its common ratio. Here we extend that work to sums of geometric sequences.</p>
+          <paragraphs xml:id="sequences-geometric-extension"><title>Finite and infinite geometric sums</title>
+<p>For a geometric sequence of first term <m>a</m> and ratio <m>r\ne1</m>, the finite geometric sum is</p>
+<me>S_n=a\dfrac{1-r^n}{1-r}.</me>
+<p>When <m>|r|&lt;1</m>, powers of <m>r</m> tend to zero, giving the infinite geometric sum <m>S_{\infty}=\frac{a}{1-r}</m>. This extension is distinct from the arithmetic sum formula developed earlier.</p>
+</paragraphs>
+          <example><statement><p>Find the sum of the first five terms of the geometric sequence <m>2,6,18,\ldots</m>.</p></statement><solution><me>S_5=2\frac{1-3^5}{1-3}=242</me></solution></example>
+          <exercise><statement><p>Find the sum to infinity for <m>8,4,2,\ldots</m>.</p></statement><answer><p><m>16</m>.</p></answer></exercise>
+        </section>
+      </chapter>
+      <chapter xml:id="lc-hl-algebra-introduction"><title>Extending Algebra</title>
+        <p>Extend algebraic reasoning, equations, inequalities and manipulation of expressions.</p>
+        <p>Revise <xref ref="lc-ol-algebra-fundamentals"/> as needed. Higher Level teaching chapters for this strand are in development.</p>
+      </chapter>
+
+      <!-- Sixth Year -->
+      <chapter xml:id="lc-hl-geometry-introduction"><title>Extending Geometry and Trigonometry</title>
+        <p>Build on Ordinary Level geometry and trigonometry with further proofs, relationships and applications.</p>
+        <p>Revise <xref ref="jc-geometry-reference-entry"/> as needed. Higher Level teaching chapters for this strand are in development.</p>
+      </chapter>
+      <chapter xml:id="lc-hl-counting-extension"><title>Selections and Binomial Coefficients</title>
         <p>Revise <xref ref="lc-ol-counting" text="title"/>: arrangements distinguish the order of the objects. A selection does not.</p>
         <section xml:id="lc-hl-counting-selections"><title>Combinations</title>
           <example>
@@ -399,7 +438,7 @@
           </exercise>
         </section>
       </chapter>
-      <chapter xml:id="lc-hl-statistics-introduction"><title>Statistics and Probability: The Normal Distribution</title>
+      <chapter xml:id="lc-hl-statistics-introduction"><title>The Normal Distribution</title>
         <p>Higher Level builds on every Ordinary Level learning outcome. The common material is in <xref ref="part-ol" text="title"/>; the Higher Level part adds the additional concepts, greater mathematical depth and more demanding applications. Revisit the Ordinary Level sections as needed.</p>
         <p>Extend your work on probability and data to more advanced models and statistical inference.</p>
         <p>Revisit <xref ref="lc-ol-counting" text="title"/> or try <xref ref="lc-sp-sampling" text="title"/>. In the Higher Level task, compare three ways of choosing pupils from five classes. Which methods involve random selection?</p>
@@ -418,28 +457,6 @@
         <xi:include href="./statistics/normal-inverse.ptx"/>
         <xi:include href="./statistics/normal-symmetry.ptx"/>
         <xi:include href="./statistics/normal-practice.ptx"/>
-      </chapter>
-      <chapter xml:id="lc-hl-geometry-introduction"><title>Extending Geometry and Trigonometry</title>
-        <p>Build on Ordinary Level geometry and trigonometry with further proofs, relationships and applications.</p>
-        <p>Revise <xref ref="jc-geometry-reference-entry"/> as needed. Higher Level teaching chapters for this strand are in development.</p>
-      </chapter>
-      <chapter xml:id="lc-hl-number-introduction"><title>Extending Number</title>
-        <p>Develop the Ordinary Level number topics further, including complex numbers, sequences and series.</p>
-        <p>Revise <xref ref="chapter-complex"/> and the Ordinary Level <xref ref="chapter-sequences" text="title"/> as needed.</p>
-        <section xml:id="lc-hl-geometric-series"><title>Geometric series</title>
-          <p>Recall the geometric sequence and its common ratio. Here we extend that work to sums of geometric sequences.</p>
-          <paragraphs xml:id="sequences-geometric-extension"><title>Finite and infinite geometric sums</title>
-<p>For a geometric sequence of first term <m>a</m> and ratio <m>r\ne1</m>, the finite geometric sum is</p>
-<me>S_n=a\dfrac{1-r^n}{1-r}.</me>
-<p>When <m>|r|&lt;1</m>, powers of <m>r</m> tend to zero, giving the infinite geometric sum <m>S_{\infty}=\frac{a}{1-r}</m>. This extension is distinct from the arithmetic sum formula developed earlier.</p>
-</paragraphs>
-          <example><statement><p>Find the sum of the first five terms of the geometric sequence <m>2,6,18,\ldots</m>.</p></statement><solution><me>S_5=2\frac{1-3^5}{1-3}=242</me></solution></example>
-          <exercise><statement><p>Find the sum to infinity for <m>8,4,2,\ldots</m>.</p></statement><answer><p><m>16</m>.</p></answer></exercise>
-        </section>
-      </chapter>
-      <chapter xml:id="lc-hl-algebra-introduction"><title>Extending Algebra</title>
-        <p>Extend algebraic reasoning, equations, inequalities and manipulation of expressions.</p>
-        <p>Revise <xref ref="lc-ol-algebra-fundamentals"/> as needed. Higher Level teaching chapters for this strand are in development.</p>
       </chapter>
       <xi:include href="./lc-hl-functions-calculus.ptx"/>
     </part>
@@ -527,34 +544,29 @@
 <xi:include href="./shared-glossary.ptx"/>
 <xi:include href="./appendix-b-geometry.ptx"/>
 
-      
-      
-
-      
-
       <references xml:id="book-bibliography">
         <title>Bibliography</title>
-        <biblio type="raw" xml:id="ref-l1lp-numeracy">National Council for Curriculum and Assessment. <title>Junior Cycle Level 1. Priority Learning Unit 2. Numeracy.</title> Outcomes 2.13, 2.16, 2.17 and 2.19. <url href="https://www.curriculumonline.ie/getmedia/1b42bfa5-3a89-45b7-a721-00fb5a446bc1/JC-L1-PLU2-ENG-p1.pdf" visual="Numeracy"/>.</biblio>
-        <biblio type="raw" xml:id="ref-jc-maths-sp">National Council for Curriculum and Assessment. <title>Junior Cycle Mathematics</title>, pp. 13–14 and 20. <url href="https://www.curriculumonline.ie/getmedia/6a7f1ff5-9b9e-4d71-8e1f-6d4f932191db/JC_Mathematics_Specification.pdf" visual="Specification"/>.</biblio>
-        <biblio type="raw" xml:id="ref-lc-maths-sp">National Council for Curriculum and Assessment. <title>Leaving Certificate Mathematics Syllabus</title>, pp. 15–21. <url href="https://www.curriculumonline.ie/getmedia/f6f2e822-2b0c-461e-bcd4-dfcde6decc0c/SCSEC25_Maths_syllabus_examination-2015_English.pdf" visual="Syllabus"/>.</biblio>
-        <biblio type="raw" xml:id="ref-laos-post-primary">Department of Education, Inspectorate. <title>Looking at Our School 2022</title>. A Quality Framework for Post-Primary Schools, pp. 30–31. <url href="https://oide.ie/wp-content/uploads/2023/10/looking-at-our-school-2022-a-quality-framework-for-post-primary-schools-209e3a3a-19fd-.pdf" visual="Teaching and learning"/>.</biblio>
-        <biblio type="raw" xml:id="ref-tao-genius">Tao, T. (2024). <title>Does One Have to be a Genius to Do Maths?</title> Notices of the American Mathematical Society, 71(1), 30–32. <url href="https://terrytao.wordpress.com/career-advice/does-one-have-to-be-a-genius-to-do-maths/" visual="Read the original online essay"/>.</biblio>
-        <biblio type="raw" xml:id="ref-tao-problems">Tao, T. (2006). <title>Solving Mathematical Problems: A Personal Perspective.</title> Second edition. Oxford University Press. <url href="https://academic.oup.com/book/52922" visual="Publisher and contents"/>.</biblio>
-        <biblio type="raw" xml:id="ref-descartes">Descartes, R. (1637). <title>La Géométrie.</title> Published with Discours de la méthode. <url href="https://mathshistory.st-andrews.ac.uk/Extras/Descartes_La_Geometrie/" visual="Translated extracts at MacTutor"/>.</biblio>
-        <biblio type="raw" xml:id="ref-descartes-history"><title>Descartes’ Mathematics.</title> Stanford Encyclopedia of Philosophy. <url href="https://plato.stanford.edu/entries/descartes-mathematics/" visual="Historical account"/>.</biblio>
-        <biblio type="raw" xml:id="ref-bruner">Bruner, J. S. (1960). <title>The Process of Education.</title> Harvard University Press. <url href="https://www.hup.harvard.edu/books/9780674710016" visual="Publisher (revised edition)"/>.</biblio>
-        <biblio type="raw" xml:id="ref-baddeley-hitch">Baddeley, A. D., and Hitch, G. J. (1974). <title>Working Memory.</title> In G. H. Bower (ed.), The Psychology of Learning and Motivation, 8, 47–89. <url href="https://doi.org/10.1016/S0079-7421(08)60452-1" visual="Read or find this work"/>.</biblio>
-        <biblio type="raw" xml:id="ref-baddeley-2012">Baddeley, A. (2012). <title>Working Memory: Theories, Models, and Controversies.</title> Annual Review of Psychology, 63, 1–29. <url href="https://doi.org/10.1146/annurev-psych-120710-100422" visual="Read or find this work"/>.</biblio>
-        <biblio type="raw" xml:id="ref-sweller-1998">Sweller, J., van Merriënboer, J. J. G., and Paas, F. G. W. C. (1998). <title>Cognitive Architecture and Instructional Design.</title> Educational Psychology Review, 10, 251–296. <url href="https://doi.org/10.1023/A:1022193728205" visual="Read or find this work"/>.</biblio>
-        <biblio type="raw" xml:id="ref-sweller-2019">Sweller, J., van Merriënboer, J. J. G., and Paas, F. (2019). <title>Cognitive Architecture and Instructional Design: 20 Years Later.</title> Educational Psychology Review, 31, 261–292. <url href="https://doi.org/10.1007/s10648-019-09465-5" visual="Read or find this work"/>.</biblio>
-        <biblio type="raw" xml:id="ref-polya">Pólya, G. (1945). <title>How to Solve It.</title> Princeton University Press. <url href="https://press.princeton.edu/books/paperback/9780691164076/how-to-solve-it" visual="Read or find this work"/>.</biblio>
-        <biblio type="raw" xml:id="ref-adding-it-up">National Research Council (2001). Kilpatrick, J., Swafford, J., and Findell, B. (eds.). <title>Adding It Up: Helping Children Learn Mathematics.</title> National Academies Press. <url href="https://doi.org/10.17226/9822" visual="Read or find this work"/>.</biblio>
-        <biblio type="raw" xml:id="ref-dunlosky">Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., and Willingham, D. T. (2013). <title>Improving Students' Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology.</title> Psychological Science in the Public Interest, 14(1), 4–58. <url href="https://doi.org/10.1177/1529100612453266" visual="Read or find this work"/>.</biblio>
-        <biblio type="raw" xml:id="ref-mayer">Mayer, R. E. (2021). <title>Multimedia Learning.</title> 3rd edition. Cambridge University Press. <url href="https://doi.org/10.1017/9781316941355" visual="Read or find this work"/>.</biblio>
-        <biblio type="raw" xml:id="ref-cast">CAST (2024). <title>Universal Design for Learning Guidelines version 3.0.</title> CAST. <url href="https://udlguidelines.cast.org/" visual="Read or find this work"/>.</biblio>
-        <biblio type="raw" xml:id="ref-euler">Euler, L. (1770). <title>Elements of Algebra.</title> Originally published in German as Vollständige Anleitung zur Algebra. <url href="https://link.springer.com/book/10.1007/978-1-4613-8511-0" visual="Read or find this work"/>.</biblio>
-        <biblio type="raw" xml:id="ref-wentworth">Wentworth, G. A. (1894). <title>The First Steps in Algebra.</title> Ginn and Company. <url href="https://www.gutenberg.org/ebooks/36670" visual="Read or find this work"/>.</biblio>
-        <biblio type="raw" xml:id="ref-boyden">Boyden, W. C. (1895). <title>A First Book in Algebra.</title> Silver, Burdett and Company. <url href="https://textbookequity.org/Textbooks/Boyden_Algebra.pdf" visual="Read or find this work"/>.</biblio>
+        <biblio type="raw" xml:id="ref-l1lp-numeracy">National Council for Curriculum and Assessment. <title>Junior Cycle Level 1. Priority Learning Unit 2. Numeracy.</title> Outcomes 2.13, 2.16, 2.17 and 2.19. <url href="https://www.curriculumonline.ie/getmedia/1b42bfa5-3a89-45b7-a721-00fb5a446bc1/JC-L1-PLU2-ENG-p1.pdf" visual="">Numeracy outcomes (PDF)</url>.</biblio>
+        <biblio type="raw" xml:id="ref-jc-maths-sp">National Council for Curriculum and Assessment. <title>Junior Cycle Mathematics</title>, pp. 13–14 and 20. <url href="https://www.curriculumonline.ie/getmedia/6a7f1ff5-9b9e-4d71-8e1f-6d4f932191db/JC_Mathematics_Specification.pdf" visual="">Junior Cycle specification (PDF)</url>.</biblio>
+        <biblio type="raw" xml:id="ref-lc-maths-sp">National Council for Curriculum and Assessment. <title>Leaving Certificate Mathematics Syllabus</title>, pp. 15–21. <url href="https://www.curriculumonline.ie/getmedia/f6f2e822-2b0c-461e-bcd4-dfcde6decc0c/SCSEC25_Maths_syllabus_examination-2015_English.pdf" visual="">Leaving Certificate syllabus (PDF)</url>.</biblio>
+        <biblio type="raw" xml:id="ref-laos-post-primary">Department of Education, Inspectorate. <title>Looking at Our School 2022</title>. A Quality Framework for Post-Primary Schools, pp. 30–31. <url href="https://oide.ie/wp-content/uploads/2023/10/looking-at-our-school-2022-a-quality-framework-for-post-primary-schools-209e3a3a-19fd-.pdf" visual="">School quality framework (PDF)</url>.</biblio>
+        <biblio type="raw" xml:id="ref-tao-genius">Tao, T. (2024). <title>Does One Have to be a Genius to Do Maths?</title> Notices of the American Mathematical Society, 71(1), 30–32. <url href="https://terrytao.wordpress.com/career-advice/does-one-have-to-be-a-genius-to-do-maths/" visual="">Tao’s original essay</url>.</biblio>
+        <biblio type="raw" xml:id="ref-tao-problems">Tao, T. (2006). <title>Solving Mathematical Problems: A Personal Perspective.</title> Second edition. <url href="https://academic.oup.com/book/52922" visual="">Oxford University Press</url>.</biblio>
+        <biblio type="raw" xml:id="ref-descartes">Descartes, R. (1637). <title>La Géométrie.</title> Published with Discours de la méthode. <url href="https://mathshistory.st-andrews.ac.uk/Extras/Descartes_La_Geometrie/" visual="">Translated extracts at MacTutor</url>.</biblio>
+        <biblio type="raw" xml:id="ref-descartes-history"><title>Descartes’ Mathematics.</title> <url href="https://plato.stanford.edu/entries/descartes-mathematics/" visual="">Stanford Encyclopedia of Philosophy</url>.</biblio>
+        <biblio type="raw" xml:id="ref-bruner">Bruner, J. S. (1960). <title>The Process of Education.</title> Harvard University Press. <url href="https://www.hup.harvard.edu/books/9780674710016" visual="">Revised edition</url>.</biblio>
+        <biblio type="raw" xml:id="ref-baddeley-hitch">Baddeley, A. D., and Hitch, G. J. (1974). <title>Working Memory.</title> In G. H. Bower (ed.), <url href="https://doi.org/10.1016/S0079-7421(08)60452-1" visual="">The Psychology of Learning and Motivation, 8</url>, 47–89.</biblio>
+        <biblio type="raw" xml:id="ref-baddeley-2012">Baddeley, A. (2012). <title>Working Memory: Theories, Models, and Controversies.</title> <url href="https://doi.org/10.1146/annurev-psych-120710-100422" visual="">Annual Review of Psychology, 63</url>, 1–29.</biblio>
+        <biblio type="raw" xml:id="ref-sweller-1998">Sweller, J., van Merriënboer, J. J. G., and Paas, F. G. W. C. (1998). <title>Cognitive Architecture and Instructional Design.</title> <url href="https://doi.org/10.1023/A:1022193728205" visual="">Educational Psychology Review, 10</url>, 251–296.</biblio>
+        <biblio type="raw" xml:id="ref-sweller-2019">Sweller, J., van Merriënboer, J. J. G., and Paas, F. (2019). <title>Cognitive Architecture and Instructional Design: 20 Years Later.</title> <url href="https://doi.org/10.1007/s10648-019-09465-5" visual="">Educational Psychology Review, 31</url>, 261–292.</biblio>
+        <biblio type="raw" xml:id="ref-polya">Pólya, G. (1945). <title>How to Solve It.</title> <url href="https://press.princeton.edu/books/paperback/9780691164076/how-to-solve-it" visual="">Princeton University Press</url>.</biblio>
+        <biblio type="raw" xml:id="ref-adding-it-up">National Research Council (2001). Kilpatrick, J., Swafford, J., and Findell, B. (eds.). <title>Adding It Up: Helping Children Learn Mathematics.</title> <url href="https://doi.org/10.17226/9822" visual="">National Academies Press</url>.</biblio>
+        <biblio type="raw" xml:id="ref-dunlosky">Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., and Willingham, D. T. (2013). <title>Improving Students' Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology.</title> <url href="https://doi.org/10.1177/1529100612453266" visual="">Psychological Science in the Public Interest, 14(1)</url>, 4–58.</biblio>
+        <biblio type="raw" xml:id="ref-mayer">Mayer, R. E. (2021). <title>Multimedia Learning.</title> 3rd edition. <url href="https://doi.org/10.1017/9781316941355" visual="">Cambridge University Press</url>.</biblio>
+        <biblio type="raw" xml:id="ref-cast">CAST (2024). <title>Universal Design for Learning Guidelines version 3.0.</title> <url href="https://udlguidelines.cast.org/" visual="">CAST</url>.</biblio>
+        <biblio type="raw" xml:id="ref-euler">Euler, L. (1770). <title>Elements of Algebra.</title> Originally published in German as Vollständige Anleitung zur Algebra. <url href="https://link.springer.com/book/10.1007/978-1-4613-8511-0" visual="">Springer edition</url>.</biblio>
+        <biblio type="raw" xml:id="ref-wentworth">Wentworth, G. A. (1894). <title>The First Steps in Algebra.</title> Ginn and Company. <url href="https://www.gutenberg.org/ebooks/36670" visual="">Project Gutenberg edition</url>.</biblio>
+        <biblio type="raw" xml:id="ref-boyden">Boyden, W. C. (1895). <title>A First Book in Algebra.</title> Silver, Burdett and Company. <url href="https://textbookequity.org/Textbooks/Boyden_Algebra.pdf" visual="">Boyden’s textbook (PDF)</url>.</biblio>
       </references>
     </backmatter>
   </book>

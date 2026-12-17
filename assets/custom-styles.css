@@ -472,3 +472,193 @@
   font: 600 1rem/1.4 system-ui, sans-serif;
   margin: 1.25em 0 .25em;
 }
+
+/* Let the bibliography numbers keep a column even on narrow screens. */
+#book-bibliography .bib {
+  display: grid;
+  grid-template-columns: 2em minmax(0, 1fr);
+  column-gap: .7em;
+  padding-block: .7em;
+  margin: 0;
+  break-inside: avoid;
+}
+#book-bibliography .bib + .bib {
+  border-top: 1px solid color-mix(in srgb, currentColor 14%, transparent);
+}
+#book-bibliography .bibitem {
+  width: auto;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+#book-bibliography .bibentry {
+  width: auto;
+  overflow-wrap: anywhere;
+}
+#book-bibliography .bibentry a {
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+
+/* Each year is a real fragment, so bookmarks, Up and browser history agree. */
+.school-years {
+  --year-ink: color-mix(in srgb, #197496 70%, var(--body-text-color));
+  --year-line: color-mix(in srgb, currentColor 16%, transparent);
+  --year-wash: color-mix(in srgb, #6ea7ac 10%, var(--page-color));
+  font-size: 1em;
+}
+:root.dark-mode .school-years { --year-ink: #9cdae3; }
+.school-years .year-nav {
+  display: flex;
+  gap: .4em;
+  margin: 0 0 .65em;
+  border-bottom: 1px solid var(--year-line);
+}
+.school-years .year-nav a {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  min-height: 46px;
+  padding: .5em .1em;
+  font: 500 1.03em/1.35 system-ui, sans-serif;
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+  scroll-margin-block-start: 14rem;
+}
+.school-years .year-nav a:target,
+.school-years .year-nav:not(:has(:target)) a:first-child {
+  color: var(--year-ink);
+  font-weight: 700;
+  border-bottom-color: currentColor;
+}
+@supports selector(:has(*)) {
+  @media screen {
+    .school-years .year-topics > h2, .year-topics {display: none}
+    .year-nav:not(:has(:target)) + .year-topics,
+    .year-nav:has(a:first-child:target) + .year-topics,
+    .year-nav:has(a:nth-child(2):target) + .year-topics + .year-topics,
+    .year-nav:has(a:nth-child(3):target) + .year-topics + .year-topics + .year-topics {display: block}
+  }
+}
+.school-years details {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--year-line);
+  background: none;
+}
+.school-years summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  min-height: 48px;
+  padding: .52em .6em;
+  font-size: 1.12em;
+  font-weight: 600;
+  line-height: 1.3;
+  list-style: none;
+}
+.school-years summary::-webkit-details-marker {display: none}
+.school-years summary::after {
+  content: "";
+  margin: 0 .25em 0 1em;
+  flex: none;
+  width: .42em;
+  height: .42em;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+.school-years details[open] > summary {color: var(--year-ink)}
+.school-years details[open] > summary::after {transform: rotate(225deg)}
+.school-years .year-topics ul, .school-years .year-topics li {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.school-years .year-topics ul {padding-bottom: .48em}
+.school-years .year-topics li::before {content: none}
+.school-years .year-topics li a {
+  display: flex;
+  align-items: baseline;
+  padding: .53em .75em;
+  gap: .7em;
+  min-height: 44px;
+  font-weight: 400;
+  font-size: 1em;
+  line-height: 1.35;
+  text-decoration: none;
+  background: var(--page-color);
+  color: var(--body-text-color);
+  border: 0;
+}
+.school-years .unit-code {
+  flex: 0 0 2.8em;
+  font: 500 .8em/1.4 system-ui, sans-serif;
+  color: var(--year-ink);
+  font-variant-numeric: tabular-nums;
+}
+.school-years li a::after {
+  content: "";
+  margin: 0 .25em 0 auto;
+  flex: none;
+  width: .36em;
+  height: .36em;
+  border: solid currentColor;
+  border-width: 1px 1px 0 0;
+  transform: translateY(-.1em) rotate(45deg);
+  opacity: .65;
+}
+.school-years :is(.year-nav, .year-topics) a:hover,
+.school-years summary:hover { background: var(--year-wash); }
+.school-years :is(a,summary):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
+}
+.ptx-toc .toc-year > .toc-title-box > a {font-weight: 600}
+.ptx-toc .toc-year .codenumber {white-space: nowrap; flex-shrink: 0}
+@media (max-width: 480px) {
+  .school-years .year-nav {gap: .1em}
+  .school-years .year-nav a {font-size: clamp(.85em, 3.8vw, 1em)}
+  .school-years .year-topics li a {padding-inline: .35em; gap: .45em}
+  .school-years summary {padding-inline: .35em}
+}
+@media print {
+  .school-years .year-nav, .school-years summary::after, .school-years li a::after { display: none; }
+  .school-years details::details-content {content-visibility: visible}
+  .school-years summary {break-after: avoid}
+}
+
+/* Keep the same light rhythm inside chapters and reference pages. */
+.ptx-content :is(.chapter, .backmatter, .frontmatter) > .summary-links {
+  --summary-link-text-color: var(--body-text-color);
+  --summary-link-background: var(--page-color);
+  --summary-link-hover-text-color: var(--body-text-color);
+  --summary-link-hover-background: color-mix(in srgb, #6ea7ac 10%, var(--page-color));
+}
+.ptx-content :is(.chapter, .backmatter, .frontmatter) > .summary-links li {margin: 0}
+.ptx-content :is(.chapter, .backmatter, .frontmatter) > .summary-links a {
+  display: flex;
+  align-items: baseline;
+  padding: .6em 1.75em .6em .5em;
+  border-radius: 0;
+  border-bottom: 1px solid var(--page-border-color);
+  font: 400 1em/1.4 var(--font-body);
+  min-height: 44px;
+}
+.ptx-content :is(.chapter, .backmatter, .frontmatter) > .summary-links .codenumber {
+  font: 500 .83em/1.4 system-ui, sans-serif;
+  flex: 0 0 4.5em;
+  color: color-mix(in srgb, #197496 65%, currentColor);
+}
+.ptx-content :is(.chapter, .backmatter, .frontmatter) > .summary-links a::after {
+  width: .36em;
+  height: .36em;
+  margin-top: -.25em;
+  border: solid currentColor;
+  border-width: 1px 1px 0 0;
+  transform: rotate(45deg);
+  opacity: .7;
+}

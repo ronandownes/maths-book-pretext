@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Book references only. Chapter titles and lesson content come from PreTeXt. -->
+<programmes>
+  <programme ref="part-jc">
+    <year id="first-year" name="First Year">
+      <group name="Number">
+        <unit code="N10" ref="jc-looking-at-numbers"/>
+        <unit code="N11" ref="jc-working-with-numbers"/>
+        <unit code="N12" ref="chapter-number-introduction"/>
+        <unit code="N13" ref="chapter-arithmetic"/>
+        <unit code="N14" ref="chapter-order-operations"/>
+        <unit code="N15" ref="chapter-sets"/>
+      </group>
+      <group name="Algebra">
+        <unit code="A10" ref="algebra-vocabulary"/>
+        <unit code="A11" ref="chapter-algebra-substitution"/>
+        <unit code="A12" ref="chapter-algebra-simplifying"/>
+      </group>
+      <group name="Geometry">
+        <unit code="G10" ref="jc-geometry-reference-entry"/>
+      </group>
+      <group name="Statistics and Probability">
+        <unit code="SP10" ref="chapter-probability"/>
+        <unit code="SP11" ref="jc-statistics-probability"/>
+      </group>
+    </year>
+    <year id="second-year" name="Second Year">
+      <group name="Number">
+        <unit code="N20" ref="chapter-factors-multiples-primes"/>
+        <unit code="N21" ref="chapter-fractions"/>
+        <unit code="N22" ref="chapter-ratio-proportion"/>
+        <unit code="N23" ref="chapter-indices-roots"/>
+        <unit code="N24" ref="chapter-accuracy-standard-form"/>
+      </group>
+      <group name="Algebra">
+        <unit code="A20" ref="chapter-algebra-patterns"/>
+        <unit code="A21" ref="chapter-expanding"/>
+        <unit code="A22" ref="chapter-algebra-equations-inequalities"/>
+      </group>
+      <group name="Geometry and measurement">
+        <unit code="G20" ref="jc-second-year-practice"/>
+      </group>
+      <group name="Statistics and Probability">
+        <unit code="SP20" ref="jc-data-investigation"/>
+      </group>
+      <group name="Investigations">
+        <unit code="I20" ref="jc-number-rich-investigations"/>
+        <unit code="I21" ref="jc-cba1-mathematical-investigation"/>
+      </group>
+    </year>
+    <year id="third-year" name="Third Year">
+      <group name="Number">
+        <unit code="N31" ref="chapter-index-laws"/>
+        <unit code="N32" ref="chapter-scientific-notation"/>
+        <unit code="N33" ref="chapter-number-patterns"/>
+        <unit code="N34" ref="chapter-number-graphs"/>
+      </group>
+      <group name="Algebra">
+        <unit code="A31" ref="chapter-algebra-factorisation"/>
+        <unit code="A32" ref="chapter-algebra-division-fractions"/>
+        <unit code="A33" ref="chapter-algebra-changing-subject"/>
+        <unit code="A34" ref="chapter-functions"/>
+      </group>
+      <group name="Geometry">
+        <unit code="G31" ref="chapter-trigonometry"/>
+      </group>
+      <group name="Statistics and Probability">
+        <unit code="SP31" ref="jc-data-claims"/>
+        <unit code="SP32" ref="jc-cba2-statistical-investigation"/>
+      </group>
+    </year>
+  </programme>
+  <programme ref="part-ty">
+    <year id="transition-year" name="Transition Year">
+      <group name="Investigations">
+        <unit code="40" ref="chapter-ty-number-theory"/>
+        <unit code="41" ref="chapter-ty-programme"/>
+        <unit code="42" ref="chapter-ty-maths-news"/>
+      </group>
+    </year>
+  </programme>
+  <programme ref="part-fl">
+    <year id="fifth-year" name="Fifth Year">
+      <group name="Number">
+        <unit code="FL50" ref="fl-money"/>
+      </group>
+    </year>
+  </programme>
+  <programme ref="part-ol">
+    <year id="fifth-year" name="Fifth Year">
+      <group name="Number">
+        <unit code="OL50" ref="chapter-complex"/>
+        <unit code="OL51" ref="chapter-sequences"/>
+      </group>
+      <group name="Algebra and geometry">
+        <unit code="OL52" ref="lc-ol-algebra-fundamentals"/>
+        <unit code="OL53" ref="lc-ol-geometry-introduction"/>
+      </group>
+    </year>
+    <year id="sixth-year" name="Sixth Year">
+      <group name="Statistics and Probability">
+        <unit code="OL61" ref="lc-ol-counting"/>
+        <unit code="OL62" ref="lc-statistical-reasoning"/>
+        <unit code="OL63" ref="lc-ol-empirical-rule"/>
+      </group>
+      <group name="Calculus">
+        <unit code="OL64" ref="lc-ol-stationary-points"/>
+      </group>
+    </year>
+  </programme>
+  <programme ref="part-hl">
+    <year id="fifth-year" name="Fifth Year">
+      <group name="Number and algebra">
+        <unit code="HL50" ref="lc-hl-number-introduction"/>
+        <unit code="HL51" ref="lc-hl-algebra-introduction"/>
+      </group>
+    </year>
+    <year id="sixth-year" name="Sixth Year">
+      <group name="Geometry and trigonometry">
+        <unit code="HL61" ref="lc-hl-geometry-introduction"/>
+      </group>
+      <group name="Statistics and Probability">
+        <unit code="HL62" ref="lc-hl-counting-extension"/>
+        <unit code="HL63" ref="lc-hl-statistics-introduction"/>
+      </group>
+      <group name="Calculus">
+        <unit code="HL64" ref="lc-hl-calculus"/>
+      </group>
+    </year>
+  </programme>
+</programmes>

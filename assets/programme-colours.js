@@ -50,3 +50,20 @@
     paint();
   }
 })();
+
+/* The links also work without scripting, via CSS :target. */
+(() => {
+  const links = document.querySelectorAll(".school-years .year-nav a");
+  if (!links.length) return;
+  function showCurrentYear() {
+    const current = Array.from(links).find(a => a.hash === location.hash) || links[0];
+    const first = document.getElementById(current.getAttribute("aria-controls")).querySelector("a");
+    document.querySelectorAll("a.next-button").forEach(next => next.href = first.href);
+    for (const link of links) {
+      if (link === current) link.setAttribute("aria-current", "location");
+      else link.removeAttribute("aria-current");
+    }
+  }
+  showCurrentYear();
+  window.addEventListener("hashchange", showCurrentYear);
+})();
