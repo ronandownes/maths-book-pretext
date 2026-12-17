@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="270" viewBox="0 0 600 270"><title>Reflect a number line across zero</title><desc>Top: 2 is left of 7 and the solution ray extends left from an open circle at 7. Bottom: minus 2 is right of minus 7 and the reflected ray extends right from an open circle at minus 7.</desc>
+<rect width="600" height="270" rx="8" fill="white"/>
+<g font-family="sans-serif" fill="#222" font-size="21"><text x="30" y="35" font-weight="bold">Before: x &lt; 7</text><text x="30" y="154" font-weight="bold">After reflecting: −x &gt; −7</text>
+<g text-anchor="middle"><text x="300" y="112">0</text><text x="356" y="112">2</text><text x="496" y="112">7</text><text x="104" y="232">−7</text><text x="244" y="232">−2</text><text x="300" y="232">0</text></g></g>
+<path d="M37 78H563 M37 198H563 M300 70v16 M300 190v16" stroke="#222" stroke-width="2"/>
+<path d="M300 117V182" stroke="#444" stroke-width="2" stroke-dasharray="4 5"/>
+<path d="M496 78H44 M104 198H556 M56 70L44 78 56 86 M544 190L556 198 544 206" stroke="#0000dd" stroke-width="4" fill="none"/>
+<g fill="white" stroke="#0000dd" stroke-width="3"><circle cx="496" cy="78" r="6"/><circle cx="104" cy="198" r="6"/></g>
+<g fill="#00832d"><circle cx="356" cy="78" r="6"/><circle cx="244" cy="198" r="6"/></g></svg>
