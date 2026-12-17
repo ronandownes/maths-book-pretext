@@ -215,8 +215,8 @@
     <script defer="defer" src="external/interactives/complex-intro.js"></script>
   </xsl:template>
 
-  <!-- The counting app reports its content height as pupils change modes and open controls. -->
-  <xsl:template match="interactive[@xml:id='looking-counting-app']" mode="iframe-interactive">
+  <!-- Fit both counting activities to their content, including narrow phone screens. -->
+  <xsl:template match="interactive[@xml:id='looking-counting-app' or @xml:id='looking-multiples-app']" mode="iframe-interactive">
     <xsl:apply-imports/>
     <script>
       (() => {
@@ -225,6 +225,15 @@
         window.addEventListener("message", (event) => {
           if (event.origin !== origin || event.source !== frame.contentWindow) return;
           const size = event.data;
+          if (frame.id === "looking-multiples-app" &amp;&amp; size?.type === "wcm-skip-count") {
+            const link = frame.closest("figure")?.querySelector("figcaption a.external");
+            if (link &amp;&amp; [size.step, size.shown].every(n => Number.isInteger(n) &amp;&amp; n >= 1 &amp;&amp; n &lt;= 12)) {
+              const url = new URL(link.href);
+              url.search = new URLSearchParams({step: size.step, shown: size.shown});
+              link.href = url.href;
+            }
+            return;
+          }
           if (size?.type !== "wcm-count-height" || !Number.isFinite(size.height) || size.height &lt; 1) return;
           frame.style.height = Math.ceil(size.height) + "px";
         });

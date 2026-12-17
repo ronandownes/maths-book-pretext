@@ -622,3 +622,6 @@
     break-inside: avoid;
   }
 }
+
+/* The caption links straight to the activity and its entry in Maths Apps. */
+#looking-multiples .interactive-iframe-container:has(#looking-multiples-app) + .interactive-iframe-container__opener { display: none; }

@@ -87,15 +87,21 @@
 </section>
 <section xml:id="looking-multiples">
 <title>Skip counting and multiples</title>
-<p>Let us start by counting in twos.</p>
+<p>Count in twos. What comes next?</p>
 <me>2,\quad 4,\quad 6,\quad 8,\quad 10,\quad 12,\ldots</me>
-<p>These are the positive multiples of two.</p>
-<definition><title>Multiples</title><statement><p>When we skip count in steps of a number, starting with that number, we get its positive multiples.</p></statement></definition>
-<p>Most of us know our multiples of two. In this course, we are also going to develop our mental arithmetic. Can you count as confidently in sixes or sevens? How quickly can you work out nine sixes?</p>
-<figure><caption>Practise skip counting. Choose a number and work out what comes next.</caption><interactive xml:id="looking-multiples-app" iframe="https://ronandownes.github.io/apps/apps/number/number-investigations/index.html?mode=skip-counting&amp;embed=1" width="100%" aspect="4:5"/></figure>
-<p><url href="https://ronandownes.github.io/apps/apps/number/number-investigations/index.html?mode=skip-counting" visual="Open full screen"/></p>
+<p>Counting in equal steps is called <term>skip counting</term>.</p>
+<definition><title>Multiples</title><statement><p>Start with a positive whole number. Keep adding that same number to get its <term>positive multiples</term>.</p></statement></definition>
+<p>Try sixes. Can you say each number before it appears?</p>
+<figure>
+  <caption><url href="https://ronandownes.github.io/apps/number/skip-counting/">Open Skip counting</url> · <url href="https://ronandownes.github.io/apps/#skip-counting">Find it in Maths Apps</url></caption>
+  <interactive xml:id="looking-multiples-app"
+               iframe="https://ronandownes.github.io/apps/number/skip-counting/?embed=1"
+               width="100%" aspect="2:1" resize-behavior="responsive">
+    <shortdescription>Choose a number from 1 to 12. Count along as equal groups of dots appear. The numbers below show the running total.</shortdescription>
+  </interactive>
+</figure>
 <exercise><statement><p>Count in sixes as far as 60. Then try counting in sevens as far as 70.</p></statement><answer><p>6, 12, 18, 24, 30, 36, 42, 48, 54, 60. Then 7, 14, 21, 28, 35, 42, 49, 56, 63, 70.</p></answer></exercise>
-<exercise><statement><p>Challenge: You know that ten sevens make 70. How could you use this to calculate nine sevens and eleven sevens without skip counting from the beginning?</p></statement><answer><p>Subtract seven from 70 to get 63; add seven to 70 to get 77.</p></answer></exercise>
+<exercise><statement><p>Ten sevens make 70. How can you use that to find nine sevens and eleven sevens?</p></statement><answer><p>Take seven from 70 to get 63. Add seven to 70 to get 77.</p></answer></exercise>
 <p>Can we extend our lists backwards? We will investigate that next.</p>
 </section>
 <section xml:id="looking-zero"><title>Zero and the number line</title><p>We have met zero as the numeral for an empty collection. Now place zero on the number line. Moving one unit to the right increases the number by one. Moving left reverses the process.</p><p><m>0\ \longrightarrow\ 1\ \longrightarrow\ 2\ \longrightarrow\ 3\ \longrightarrow\ 4\ \longrightarrow\ 5</m></p><p>Counting backwards in twos gives 8, 6, 4, 2, 0. We can reach zero by subtracting one more two. Zero is a multiple of two, and indeed of every positive whole number: it represents zero groups of that number.</p><p>Zero is a number. Here we call 0, 1, 2, 3 and so on whole numbers. The positive counting numbers are often called natural numbers; some conventions include zero. The name does not change the mathematics.</p><exercise><statement><p>Is zero even? Explain without using a last-digit rule.</p></statement><answer><p>Yes: zero groups of two leave no remainder.</p></answer></exercise></section>
