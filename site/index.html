@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Well Connected Maths by Ronan Downes. Junior Cycle · TY · Leaving Certificate (FL, OL, HL) · LCA · L2LP. Read online or download the PDF.">
+  <meta name="description" content="First Steps in Maths by Ronan Downes. An Irish School Maths Programme from Well Connected. Junior Cycle, TY, Leaving Certificate (FL, OL, HL), LCA, L2LP and L1LP.">
   <meta name="theme-color" content="#ffffff">
-  <title>Well Connected Maths</title>
+  <title>First Steps in Maths | Well Connected</title>
   <link rel="icon" href="well-connected-favicon.svg" type="image/svg+xml">
   <style>
     :root{color-scheme:light;--ink:#1d2b34;--muted:#596971;--blue:#174b68;--line:#dce4e6}
@@ -28,8 +28,8 @@
     .book-figure{margin:0;justify-self:center;width:min(100%,290px)}
     .cover-link{display:block;border-radius:4px}
     .book-cover{display:block;width:100%;height:auto;border-radius:3px;box-shadow:0 12px 30px #1d2b3424}
-    .eyebrow{margin:0 0 .7rem;color:var(--muted);font-size:.9rem;font-weight:650}
-    h1{margin:0 0 .6rem;font:700 clamp(2.4rem,4.7vw,4rem)/1.02 Georgia,"Times New Roman",serif;letter-spacing:-.04em}
+    .subtitle{margin:0 0 .65rem;color:var(--blue);font-size:clamp(1.05rem,2vw,1.35rem);font-weight:550;text-wrap:balance}
+    h1{margin:0 0 .8rem;font:700 clamp(2.35rem,4.65vw,3.8rem)/1.05 Georgia,"Times New Roman",serif;letter-spacing:-.04em;text-wrap:balance}
     .author{margin:0 0 1.8rem;color:var(--muted)}
     .actions{display:flex;flex-wrap:wrap;gap:.7rem}
     .button{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:48px;padding:.65rem 1rem;border:1.5px solid var(--blue);border-radius:5px;font-weight:700;text-decoration:none}
@@ -37,10 +37,11 @@
     .button-primary:hover{background:#123a50}
     .button-secondary{background:#fff}
     .button-secondary:hover{background:#edf4f7}
-    .reader-note{max-width:39ch;margin:1.1rem 0 0;color:var(--muted)}
     .topics{padding:1.3rem 0 2rem;border-top:1px solid var(--line)}
     .topics h2{margin:0 0 .75rem;font-size:1rem;font-weight:650}
-    .topic-links{display:flex;flex-wrap:wrap;gap:.65rem 1.7rem}
+    .topic-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.15rem 1.5rem}
+    @media(max-width:940px){.topic-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:630px){.topic-links{grid-template-columns:1fr}}
     .topic-links a{min-height:44px;display:inline-flex;align-items:center;font-size:1rem}
     .site-footer{border-top:1px solid var(--line);padding:.8rem 0;color:var(--muted)}
     .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
@@ -50,7 +51,6 @@
       .book-figure{width:min(58vw,230px)}
       .hero-copy{text-align:center}
       .actions{justify-content:center}
-      .reader-note{margin-inline:auto}
       .header-inner{flex-wrap:wrap;justify-content:center;gap:.2rem;padding:.65rem 0}
       .main-nav{justify-content:space-between;width:100%;gap:.6rem}
       .author{margin-bottom:1.3rem}
@@ -83,13 +83,13 @@
   <main class="wrap" id="main">
     <section class="hero" aria-labelledby="book-title">
       <figure class="book-figure">
-        <a class="cover-link" href="mathematics-book.html" aria-label="Open the Maths book">
-          <img class="book-cover" src="external/well-connected-maths-cover-current.webp" alt="Well Connected Maths by Ronan Downes — Junior Cycle · TY · Leaving Certificate (FL, OL, HL) · LCA · L2LP" width="1024" height="1536" fetchpriority="high">
+        <a class="cover-link" href="mathematics-book.html" aria-label="Open First Steps in Maths">
+          <img class="book-cover" src="external/well-connected-maths-cover-current.webp?v=8" alt="First Steps in Maths by Ronan Downes" width="1024" height="1536" fetchpriority="high">
         </a>
       </figure>
       <div class="hero-copy">
-        <p class="eyebrow">Junior Cycle · TY · Leaving Certificate (FL, OL, HL) · LCA · L2LP</p>
-        <h1 id="book-title">Well Connected Maths</h1>
+        <h1 id="book-title">First Steps in Maths</h1>
+        <p class="subtitle">An Irish School Maths Programme</p>
         <p class="author">Ronan Downes</p>
         <div class="actions">
           <a class="button button-primary" href="mathematics-book.html">
@@ -98,21 +98,21 @@
           </a>
           <a class="button button-secondary" href="downloads/well-connected-maths.pdf" download>Download PDF</a>
         </div>
-        <p class="reader-note">Choose a topic from the contents, search the book or explore an activity.</p>
       </div>
     </section>
     <section class="topics" aria-labelledby="topics-heading">
-      <h2 id="topics-heading">Choose your programme</h2>
+      <h2 id="topics-heading">Choose your programme or level</h2>
       <nav class="topic-links" aria-label="Programmes">
         <a href="part-jc.html">JC · Junior Cycle</a>
         <a href="part-ty.html">TY · Transition Year</a>
+        <a href="part-lca.html">LCA · Leaving Certificate Applied</a>
         <a href="part-fl.html">FL · Foundation Level</a>
         <a href="part-ol.html">OL · Ordinary Level</a>
         <a href="part-hl.html">HL · Higher Level</a>
-        <a href="part-lca.html">LCA · Leaving Certificate Applied</a>
         <a href="part-l2lp.html">L2LP · Level 2 Learning Programmes</a>
+        <a href="part-l1lp.html">L1LP · Level 1 Learning Programmes</a>
+        <a href="mathematics-book.html"><strong>All book contents</strong></a>
       </nav>
-      <a class="direction-link" href="mathematics-book.html">All book contents</a>
     </section>
   </main>
   <footer class="site-footer">

@@ -4,8 +4,8 @@
     <math-package latex-name="cancel" mathjax-name="cancel"/>
   </docinfo>
   <book xml:id="mathematics-book">
-    <title>Well Connected Maths</title>
-    <subtitle>Junior Cycle · TY · Leaving Certificate (FL, OL, HL) · LCA · L2LP</subtitle>
+    <title>First Steps in Maths</title>
+    <subtitle>An Irish School Maths Programme</subtitle>
     <frontmatter>
       <bibinfo>
         <author>
@@ -471,6 +471,19 @@
       </chapter>
     </part>
 
+    <part xml:id="part-l1lp">
+      <title>L1LP</title>
+      <chapter xml:id="l1lp-one-more">
+        <title>Numeracy — One more block</title>
+        <p>Put two blocks beside an empty mat. Use your hand or a model bulldozer to move them. You can also guide a partner by looking, pointing, signing or speaking.</p>
+        <p><em>On.</em> Push one block onto the mat. Show me the block on the mat.</p>
+        <p><em>One more.</em> Push the other block onto the mat. Touch or look at each block as we count together. One, two.</p>
+        <p><em>Off.</em> Move one block off the mat. How many are still on it?</p>
+        <p><em>Empty.</em> Move the last block off. Show me the empty mat.</p>
+        <p>Swap roles. Ask your partner to move one block onto the mat. If they move both, show them what to change.</p>
+      </chapter>
+    </part>
+
     <backmatter>
 <xi:include href="./shared-glossary.ptx"/>
 <xi:include href="./appendix-b-geometry.ptx"/>
@@ -482,6 +495,7 @@
 
       <references xml:id="book-bibliography">
         <title>Bibliography</title>
+        <biblio type="raw" xml:id="ref-l1lp-numeracy">National Council for Curriculum and Assessment. <title>Junior Cycle Level 1. Priority Learning Unit 2. Numeracy.</title> Outcomes 2.13, 2.16, 2.17 and 2.19. <url href="https://www.curriculumonline.ie/getmedia/1b42bfa5-3a89-45b7-a721-00fb5a446bc1/JC-L1-PLU2-ENG-p1.pdf" visual="Numeracy"/>.</biblio>
         <biblio type="raw" xml:id="ref-jc-maths-sp">National Council for Curriculum and Assessment. <title>Junior Cycle Mathematics</title>, pp. 13–14 and 20. <url href="https://www.curriculumonline.ie/getmedia/6a7f1ff5-9b9e-4d71-8e1f-6d4f932191db/JC_Mathematics_Specification.pdf" visual="Specification"/>.</biblio>
         <biblio type="raw" xml:id="ref-lc-maths-sp">National Council for Curriculum and Assessment. <title>Leaving Certificate Mathematics Syllabus</title>, pp. 15–21. <url href="https://www.curriculumonline.ie/getmedia/f6f2e822-2b0c-461e-bcd4-dfcde6decc0c/SCSEC25_Maths_syllabus_examination-2015_English.pdf" visual="Syllabus"/>.</biblio>
         <biblio type="raw" xml:id="ref-laos-post-primary">Department of Education, Inspectorate. <title>Looking at Our School 2022</title>. A Quality Framework for Post-Primary Schools, pp. 30–31. <url href="https://oide.ie/wp-content/uploads/2023/10/looking-at-our-school-2022-a-quality-framework-for-post-primary-schools-209e3a3a-19fd-.pdf" visual="Teaching and learning"/>.</biblio>

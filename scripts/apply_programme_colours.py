@@ -20,7 +20,8 @@ PARTS = {
     "part-ol": "statistics",
     "part-hl": "algebra",
     "part-lca": "geometry",
-    "part-l2lp": "statistics"
+    "part-l2lp": "statistics",
+    "part-l1lp": "number"
 }
 XML_ID = "{http://www.w3.org/XML/1998/namespace}id"
 
@@ -47,12 +48,13 @@ def main() -> None:
         raise RuntimeError("Expected chapter HTML files not built: " + ", ".join(missing))
     built_parts = {part.get(XML_ID) for part in doc.getroot().iter("part")}
     if built_parts != set(PARTS):
-        raise RuntimeError(f"Expected the seven programme Parts, found: {sorted(built_parts)}")
+        raise RuntimeError(f"Expected {len(PARTS)} programme Parts, found: {sorted(built_parts)}")
     if len(chapters) < 10:
         raise RuntimeError(f"Unexpectedly few published teaching chapters: {len(chapters)}")
 
     css = (ASSETS / "programme-colours.css").read_text(encoding="utf-8")
     js = (ASSETS / "programme-colours.js").read_text(encoding="utf-8")
+    js = js.replace("__MATHS_PARTS__", json.dumps({f"{part}.html": colour for part, colour in PARTS.items()}))
     marker = "__MATHS_CHAPTERS__"
     if js.count(marker) != 1:
         raise RuntimeError("Missing or repeated chapter manifest placeholder.")
@@ -62,7 +64,7 @@ def main() -> None:
     (ROOT / "programme-colours.js").write_text(js, encoding="utf-8")
     # Asset version changed to invalidate previously cached CSS and JavaScript.
     style_tag = '<link rel="stylesheet" href="programme-colours.css?v=6" data-maths-programme="colour"/>'
-    script_tag = '<script defer src="programme-colours.js?v=4" data-maths-programme="colour"></script>'
+    script_tag = '<script defer src="programme-colours.js?v=5" data-maths-programme="colour"></script>'
     changed = 0
     for page in ROOT.glob("*.html"):
         text = page.read_text(encoding="utf-8")

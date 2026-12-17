@@ -2,15 +2,7 @@
    Chapter-to-programme mapping is generated from source/main.ptx at build time. */
 (() => {
   "use strict";
-  const partTargets = {
-    "part-jc.html": "number",
-    "part-ty.html": "assessment",
-    "part-fl.html": "geometry",
-    "part-ol.html": "statistics",
-    "part-hl.html": "algebra",
-    "part-lca.html": "geometry",
-    "part-l2lp.html": "statistics"
-};
+  const partTargets = __MATHS_PARTS__;
   const chapterTargets = __MATHS_CHAPTERS__;
   const tocSelector = "nav, .toc, .ptx-toc, .toc-container, #toc, .toc-items, .toc-item-list, [role='navigation']";
   const rowSelector = ".toc-title-box, .toc-item-title, .tocitem-title, .tocitem-heading";

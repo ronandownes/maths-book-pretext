@@ -166,7 +166,7 @@ jobs:
           python - <<'PY'
           from pathlib import Path
           root=Path("output/web")
-          tag='<script defer src="quick-links.js?v=5" data-maths-quick-links="abcd"></script>'
+          tag='<script defer src="quick-links.js?v=6" data-maths-quick-links="abcd"></script>'
           updated=0
           for page in root.glob("*.html"):
               html=page.read_text(encoding="utf-8")
@@ -227,7 +227,7 @@ jobs:
           from lxml import etree
           xmlid="{http://www.w3.org/XML/1998/namespace}id"
           doc=etree.parse("source/main.ptx")
-          expected=["part-jc", "part-ty", "part-fl", "part-ol", "part-hl", "part-lca", "part-l2lp"]
+          expected=["part-jc", "part-ty", "part-fl", "part-ol", "part-hl", "part-lca", "part-l2lp", "part-l1lp"]
           parts=[p.get(xmlid) for p in doc.findall(".//part")]
           if parts!=expected: raise SystemExit("Wrong Part order: "+str(parts))
           doc.xinclude()
@@ -245,13 +245,13 @@ jobs:
           if all_parts!=found: raise SystemExit("Incorrect published Parts: "+str(sorted(found)))
           required=["sets-domain-codomain.html","chapter-functions.html","chapter-glossary.html",
              "geometry-appendix-b.html","chapter-complex.html","chapter-sequences.html",
-             "lc-hl-calculus.html"]
+             "lc-hl-calculus.html","l1lp-one-more.html"]
           missing=[x for x in required if not (site/x).is_file()]
           if missing: raise SystemExit("Missing pages: "+str(missing))
           for x in all_parts:
               if 'data-maths-programme="colour"' not in (site/x).read_text(encoding="utf-8"):
                   raise SystemExit("Missing colour design on "+x)
-          print("Verified the seven programme Parts and required reference pages.")
+          print(f"Verified the {len(expected)} programme Parts and required reference pages.")
           PY
       - name: Enable one-click mathematical glossary popups
         run: |

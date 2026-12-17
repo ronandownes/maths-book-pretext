@@ -21,6 +21,6 @@ for old, new in links.items():
     target = Path("output/stage") / (new + ".html")
     assert target.is_file(), target
     target.with_name(old + ".html").write_text(
-        f'<!doctype html><meta charset="utf-8"><title>Well Connected Maths</title>'
+        f'<!doctype html><meta charset="utf-8"><title>First Steps in Maths | Well Connected</title>'
         f'<meta http-equiv="refresh" content="0;url={new}.html">'
         f'<a href="{new}.html">Open chapter</a>', encoding="utf-8")

@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Prepare the Well Connected Maths cover and SVG artwork for PDF output."""
+"""Prepare the book cover and SVG artwork for PDF output."""
 
+from io import BytesIO
 from pathlib import Path
 import shutil
 
 import pymupdf
 from lxml import etree
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "source" / "main.ptx"
@@ -17,61 +18,58 @@ COVER_WEB = ASSETS / "well-connected-maths-cover-current.webp"
 
 
 def prepare_cover() -> None:
-    """Typeset the programme list using the original title and artwork.
+    """Typeset one cover for print and render the same page for the web."""
+    book = etree.parse(str(SOURCE)).find("book")
+    title = book.findtext("title")
+    subtitle = book.findtext("subtitle")
+    author = book.findtext("frontmatter/bibinfo/author/personname")
+    codes = [part.findtext("title") for part in book.findall("part")]
 
-    The original illustration is retained as a source asset. Both published
-    editions receive the same newly composed cover, without the old slogan.
-    """
+    # Reuse the two illustrations from the original cover at their natural
+    # proportions. The source file stays intact. Only the text is typeset.
     with Image.open(COVER) as original:
-        original = original.convert("RGB")
-    if original.size != (1024, 1536):
-        raise SystemExit("Unexpected source cover dimensions; review the cover layout.")
+        if original.size != (1024, 1536):
+            raise SystemExit("Check the artwork positions on the source cover.")
+        artwork = BytesIO()
+        original.save(artwork, "PNG")
 
-    # Keep the existing title, logo, illustrations and author unchanged.
-    # Compose the new editable text band between the title and artwork.
-    top, bottom = 520, 690
-    composed = Image.new("RGB", original.size, original.getpixel((16, top)))
-    composed.paste(original.crop((0, 0, 1024, top)), (0, 0))
-    composed.paste(original.crop((0, bottom, 1024, 1536)), (0, bottom))
-    draw = ImageDraw.Draw(composed)
-    for y in range(top, bottom):
-        left = original.getpixel((12, y))
-        right = original.getpixel((1012, y))
-        fill = tuple((a + b) // 2 for a, b in zip(left, right))
-        draw.line((0, y, 1023, y), fill=fill)
+    source = pymupdf.open()
+    originals = source.new_page(width=1024, height=1536)
+    originals.insert_image(originals.rect, stream=artwork.getvalue())
+    cover = pymupdf.open()
+    page = cover.new_page(width=1024, height=1536)
+    page.draw_rect(page.rect, color=None, fill=(0.989, 0.984, 0.969))
+    navy = (0.015, 0.15, 0.275)
+    blue = (0.07, 0.30, 0.43)
 
-    font_names = (
-        "DejaVuSerif-Bold.ttf",
-        "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf",
-        "C:/Windows/Fonts/georgiab.ttf",
-        "C:/Windows/Fonts/timesbd.ttf",
+    def label(text, baseline, size, face="tibo", colour=navy, centre=512, width=900):
+        font = pymupdf.Font(face)
+        size = min(size, width / font.text_length(text, fontsize=1))
+        x = centre - font.text_length(text, fontsize=size) / 2
+        page.insert_font(fontname="wc" + face, fontbuffer=font.buffer)
+        page.insert_text((x, baseline), text, fontsize=size, fontname="wc" + face, color=colour)
+
+    page.show_pdf_page(pymupdf.Rect(260, 41, 356, 131), source, 0, clip=pymupdf.Rect(667, 29, 879, 226))
+    label("Well Connected", 103, 50, "hebo", centre=570)
+    first, join, subject = title.partition(" in ")
+    if join:
+        label(first, 291, 182)
+        label(join.strip() + " " + subject, 461, 190)
+    else:
+        label(title, 375, 190)
+    label(subtitle, 541, 51, "hebo", blue)
+    label("Junior Cycle  ·  Transition Year  ·  Leaving Certificate", 612, 38, "helv")
+    label("   ·   ".join(codes[2:]), 665, 38, "hebo")
+    page.show_pdf_page(pymupdf.Rect(96, 698, 928, 1418), source, 0, clip=pymupdf.Rect(58, 690, 966, 1451))
+    label(author, 1483, 80)
+    cover.set_metadata({"title": title, "subject": subtitle, "author": author})
+    cover.save(COVER_PDF, garbage=4, deflate=True)
+    pixels = page.get_pixmap()
+    Image.frombytes("RGB", (pixels.width, pixels.height), pixels.samples).save(
+        COVER_WEB, "WEBP", quality=96, method=6
     )
-
-    def load_font(size: int):
-        for name in font_names:
-            try:
-                return ImageFont.truetype(name, size)
-            except OSError:
-                continue
-        raise SystemExit("A supported bold serif font is required for the cover.")
-
-    lines = (
-        ("Junior Cycle · Transition Year", 551),
-        ("Leaving Certificate · FL · OL · HL", 605),
-        ("LCA · L2LP", 659),
-    )
-    for wording, centre_y in lines:
-        size = 43
-        font = load_font(size)
-        while draw.textlength(wording, font=font) > 940 and size > 30:
-            size -= 1
-            font = load_font(size)
-        if draw.textlength(wording, font=font) > 940:
-            raise SystemExit("Cover programme label does not fit.")
-        draw.text((512, centre_y), wording, font=font, fill=(8, 46, 80), anchor="mm")
-
-    composed.save(COVER_WEB, "WEBP", quality=96, method=6)
-    composed.save(COVER_PDF, "PDF", resolution=300.0)
+    cover.close()
+    source.close()
 
     # CI builds the web edition before preparing the print assets.
     web_output = ROOT / "output" / "web"
