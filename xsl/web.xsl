@@ -127,6 +127,12 @@
     </script>
   </xsl:template>
 
+  <!-- Enhance only OL50.1. The illustrated lesson remains usable without scripts and in print. -->
+  <xsl:template match="section[@xml:id='complex-intro']" mode="permalink">
+    <xsl:apply-imports/>
+    <script defer="defer" src="external/interactives/complex-intro.js"></script>
+  </xsl:template>
+
   <!-- The counting app reports its content height as pupils change modes and open controls. -->
   <xsl:template match="interactive[@xml:id='looking-counting-app']" mode="iframe-interactive">
     <xsl:apply-imports/>

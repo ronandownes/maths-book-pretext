@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-labelledby="title description">
+  <title id="title">An Argand diagram with equal scales</title>
+  <desc id="description">From zero, i and 2i lie one and two units up, and minus i and minus 2i lie one and two units down. Dashed lines connect the point 2 plus i to 2 on the real axis and to i on the imaginary axis.</desc>
+  <rect width="600" height="340" fill="#fff"/>
+  <!-- The origin is (250,170), with 64 units of drawing space per unit on both axes. -->
+  <g fill="none" stroke="#c7d5da" stroke-width="1.5">
+    <path d="M58 42H442V298H58Z M122 42V170 M122 209V298 M186 42V170 M186 209V298 M314 42V170 M314 209V298 M378 42V170 M378 209V298 M58 106H442 M58 234H442"/>
+  </g>
+  <path d="M250 320V16 M36 170H473" fill="none" stroke="#1b364c" stroke-width="3"/>
+  <path d="M250 9l-7 14h14z M477 170l-14 -7v14z" fill="#1b364c"/>
+  <path d="M122 164V176 M186 164V176 M314 164V176 M378 164V176" stroke="#1b364c" stroke-width="3"/>
+  <g fill="#1b364c" font-family="Helvetica, sans-serif" font-size="23">
+    <text x="268" y="27">Imaginary</text>
+    <text x="486" y="178">Real</text>
+    <g>
+      <text x="109" y="201">−2</text>
+      <text x="173" y="201">−1</text>
+      <text x="224" y="201">0</text>
+      <text x="308" y="201">1</text>
+      <text x="372" y="201">2</text>
+    </g>
+  </g>
+  <path d="M250 106H258 M263 106H271 M276 106H284 M289 106H297 M302 106H310 M315 106H323 M328 106H336 M341 106H349 M354 106H362 M367 106H375 M378 106V114 M378 119V127 M378 132V140 M378 145V153 M378 158V166" fill="none" stroke="#a63d1e" stroke-width="3"/>
+  <g fill="#007466" stroke="#fff" stroke-width="2.5">
+    <circle cx="250" cy="106" r="9"/>
+    <circle cx="250" cy="234" r="9"/>
+  </g>
+  <g fill="#fff" stroke="#007466" stroke-width="4">
+    <circle cx="250" cy="42" r="7"/>
+    <circle cx="250" cy="298" r="7"/>
+  </g>
+  <path d="M378 94l12 12-12 12-12-12z" fill="#a63d1e" stroke="#fff" stroke-width="2"/>
+  <g fill="#007466" font-family="Times New Roman, serif" font-style="italic" font-size="29">
+    <text x="205" y="37">2i</text>
+    <text x="223" y="101">i</text>
+    <text x="205" y="229">−i</text>
+    <text x="190" y="293">−2i</text>
+    <text x="392" y="94" fill="#a63d1e">2 + i</text>
+  </g>
+</svg>

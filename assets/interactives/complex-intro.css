@@ -1,0 +1,104 @@
+/* These rules live inside the lesson's shadow root. */
+:host {
+  --ink:#15344b; --teal:#006b62; --rust:#a1391e; --muted:#486476;
+  --line:#cbdade; --pale:#edf6f5; --paper:#fff;
+  display:block; font:1rem/1.45 system-ui,sans-serif; color:var(--ink);
+  margin:1.1rem 0; scroll-margin-top:6rem; color-scheme:light;
+}
+* { box-sizing:border-box }
+main { background:var(--paper); border:1px solid var(--line); border-radius:12px;
+       overflow:hidden; padding:0 clamp(10px,3%,22px); container-type:inline-size }
+:host(:fullscreen), :host([data-wide]) {
+  position:fixed; inset:0; z-index:2147483647; background:#fff; margin:0;
+  overflow:auto; padding:1vh 2vw; width:100%; height:100%; font-size:clamp(1rem,2.1vh,1.5rem)
+}
+:host(:fullscreen) main, :host([data-wide]) main {
+  max-width:min(100%, max(650px,102vh)); margin:auto; border:0
+}
+header,footer,.row {display:flex; align-items:center; flex-wrap:wrap; gap:.45em}
+header,footer {justify-content:space-between}
+header {margin-top:4px; color:var(--muted); font-size:.88em}
+header div {display:flex; gap:.4em}
+footer {padding:.72em 0; margin-top:.8em; border-top:1px solid var(--line)}
+.row {justify-content:center; margin:.55em auto}
+h2,.big,.math { font-family:Georgia,"Times New Roman",serif }
+h2 { font-size:1.55em; line-height:1.16; margin:.22em 0 .28em; text-wrap:balance }
+h2:focus {outline:0}
+p {margin:.3em 0 .6em; text-wrap:pretty}
+button,summary {font:inherit; font-weight:600; color:var(--ink); cursor:pointer}
+button {border:1px solid #97aeb9; border-radius:.45em; background:#fff;
+        min-width:44px; min-height:44px; padding:.45em .82em; line-height:1.25}
+button:hover,summary:hover {background:#f0f6f7}
+button[aria-pressed=true] {border-color:var(--teal); box-shadow:inset 0 0 0 1px var(--teal);
+                          background:#ddf0eb; color:#005750}
+button.primary {background:var(--teal); color:white; border-color:var(--teal)}
+button.primary:hover {background:#004d48}
+button.plain {border:0; text-decoration:underline; text-underline-offset:.2em; padding:0 .28em}
+button:focus-visible,summary:focus-visible,input:focus-visible,a:focus-visible {
+  outline:3px solid #135fae; outline-offset:2px
+}
+[data-plot] {max-width:100%; margin:.5em auto; color:var(--ink)}
+svg {width:100%; height:auto; display:block; overflow:visible; font:17px system-ui,sans-serif}
+[data-drag] {touch-action:none; user-select:none; cursor:crosshair}
+[data-drag="level"] {cursor:ns-resize}
+[data-drag="real"] {cursor:ew-resize}
+svg text {fill:currentColor; paint-order:stroke; stroke:white; stroke-width:4; stroke-linejoin:round}
+.grid {stroke:#dbe5e8;stroke-width:1}
+.axis {stroke:var(--ink);stroke-width:1.9;fill:none}
+.curve {stroke:var(--teal); fill:none; stroke-width:4;stroke-linecap:round}
+.hot {color:var(--rust)}
+.cool {color:var(--teal)}
+.quad {color:var(--muted);font-size:16px}
+.math {font-size:1.28em}
+svg .math {font-size:21px;font-weight:bold}
+.big {color:var(--teal);font-size:clamp(2.4em,12cqi,4.6em);text-align:center;line-height:1.2}
+.reveal {padding:1em .6em; text-align:center; margin:1em 0;
+         border-block:1px solid var(--line); background:linear-gradient(90deg,white,#f3f9f8,white)}
+.reveal .math {font-size:1.65em}
+.note {padding:.62em .85em; background:var(--pale); border-left:4px solid var(--teal)}
+.note p:last-child {margin:0}
+.note strong {display:block}
+label {display:flex; gap:.6em; align-items:center; line-height:1.2; min-height:44px}
+label span {min-width:5.4em}
+label b {min-width:1.5em; text-align:right}
+input[type=range] {min-width:0;width:100%;height:34px;accent-color:var(--teal); cursor:pointer}
+details {margin-top:.6em}
+summary {padding:.6em 0; color:var(--teal)}
+img {max-width:100%;display:block}
+a {color:#06588b}
+@container(max-width:390px) {
+  h2 {font-size:1.35em}
+  .row {gap:.3em}
+  button {padding:.46em .58em}
+  header {font-size:.82em}
+  svg {font-size:21px}
+  svg .math {font-size:23px}
+  .quad {font-size:19px}
+  footer button {font-size:.94em}
+}
+@media (forced-colors:active) {
+  .curve,.axis {stroke:CanvasText}
+  svg text {stroke:Canvas}
+  button[aria-pressed=true] {outline:2px solid Highlight}
+}
+@media print {:host {display:none!important}}
+:host([hidden]) {display:none}
+/* Let the class see the graph, controls and answers together on a projector. */
+@media (min-width:880px) and (orientation:landscape) {
+  :host(:fullscreen) main, :host([data-wide]) main {
+    max-width:min(96vw,172vh); font-size:clamp(18px,2.55vh,32px)
+  }
+  :host(:fullscreen) #body:has([data-plot]), :host([data-wide]) #body:has([data-plot]) {
+    display:grid; grid-template-columns:58% minmax(0,1fr);
+    gap:.4em 1em; align-items:center; align-content:center; min-height:60vh
+  }
+  :host(:fullscreen) [data-plot], :host([data-wide]) [data-plot] {
+    grid-column:1; grid-row:1 / span 6; width:100%;
+  }
+  :host(:fullscreen) #body > :not([data-plot]), :host([data-wide]) #body > :not([data-plot]) {
+    grid-column:2; margin-block:.2em
+  }
+  :host(:fullscreen) #body:not(:has([data-plot])), :host([data-wide]) #body:not(:has([data-plot])) {
+    max-width:42em; margin:4vh auto
+  }
+}

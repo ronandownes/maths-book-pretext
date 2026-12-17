@@ -1,12 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="chapter-complex"><title>Complex Numbers</title>
-              <section xml:id="complex-intro"><title>Beyond the real numbers</title>
-                <p>We define <m>i</m> by <m>i^2=-1</m>. A complex number has the form <m>a+bi</m>, where <m>a</m> and <m>b</m> are real.</p>
-                <p>On the Argand diagram, <m>a+bi</m> is represented by the point <m>(a,b)</m>. The horizontal axis shows the real part and the vertical axis shows the imaginary part.</p>
-                <p>Multiplication by <m>i</m> sends <m>a+bi</m> to <m>-b+ai</m>: a quarter-turn anticlockwise about the origin. Division by <m>i</m> produces a quarter-turn clockwise.</p>
-                <p>For classroom exploration and step-by-step calculations, <url href="https://ronandownes.github.io/apps/apps/complex-numbers/operations.html" visual="open the standalone Complex Number Calculations app full screen"/>.</p>
-              </section>
-              
+  <section xml:id="complex-intro">
+    <title>Beyond the real numbers</title>
+    <paragraphs xml:id="complex-paper">
+      <title>Can a square be negative?</title>
+      <p>Sketch <m>y=x^2</m>. Put a ruler across the graph at <m>y=1</m>. Where does it meet the curve? Slide it down to <m>y=0</m>, then to <m>y=-1</m>.</p>
+      <image source="complex/squares" width="95%">
+        <shortdescription>The horizontal line at height one meets the parabola twice, at minus one and one. At height zero it touches the origin. At minus one it misses the curve.</shortdescription>
+      </image>
+      <p>Both <m>(-1)^2</m> and <m>1^2</m> give <m>1</m>. Only <m>0</m> squares to <m>0</m>. Every real square is at least zero, so the curve never enters Quadrant III or IV.</p>
+      <p><em>Solve <m>z^2=-1</m>.</em> No real number works. What if we extend our number system? We give one new number the name <m>i</m>, the <term>imaginary unit</term>, and define it by
+        <me>i^2=-1.</me>
+      </p>
+      <p>We have just solved an equation that no real number could solve. And we have a second solution. Try the opposite of <m>i</m>.
+        <me>(-i)^2=(-1)^2i^2=1(-1)=-1.</me>
+        So <m>z=i</m> or <m>z=-i</m>. The graph hasn’t changed. We have changed which numbers we can use.</p>
+      <p><em>Where can we put them?</em> The real number line is full. Every point already represents a real number, even between two marks. Keep the line and draw a second axis through zero at right angles. Use the same unit on both axes.</p>
+      <image source="complex/argand" width="85%">
+        <shortdescription>On the Argand diagram i is one unit above zero and minus i is one below. Twice as far away are 2i and minus 2i. Two units right and one up gives the point 2 plus i.</shortdescription>
+      </image>
+      <p>One step up takes us to <m>i</m>. One step down from zero takes us to <m>-i</m>. What happens when we double those distances?
+        <me>(2i)^2=4i^2=-4,\qquad (-2i)^2=-4.</me>
+        Both solve <m>z^2=-4</m>. For any real <m>k&gt;0</m>, the two solutions of <m>z^2=-k</m> are <m>z=\pm\sqrt{k}\,i</m>.</p>
+      <p>Now go two units right and one up. You reach <m>2+i</m>. On this <term>Argand diagram</term>, the complex number <m>a+bi</m> is the point <m>(a,b)</m>. Its real part is <m>a</m> and its imaginary part is <m>b</m>. Both are real numbers.</p>
+    </paragraphs>
+    <exercise xml:id="complex-exit">
+      <title>Show it your way</title>
+      <statement><p>Solve <m>z^2=-16</m>. Mark both solutions on a sketch, explain where they go to a partner or check them by squaring. Why can neither point lie on the real axis?</p></statement>
+      <answer><p>Mark <m>4i</m> four units above zero and <m>-4i</m> four below. Both squares equal <m>16i^2=-16</m>. A real square cannot be negative.</p></answer>
+    </exercise>
+    <p>Look back at the <xref ref="sets-number-families" text="custom">Junior Cycle number sets diagram</xref> or try <xref ref="functions-jsx-quadratic" text="custom">quadratic graphs</xref> again.</p>
+    <p>For more practice, open <url href="https://ronandownes.github.io/apps/apps/complex-numbers/operations.html">Complex Number Calculations</url>.</p>
+  </section>
 <section xml:id="complex-notation"><title>Reading complex-number notation</title>
 <p>The bar above a complex number denotes its conjugate. The vertical bars on either side denote its modulus. These are different operations.</p>
 <example><title>Read the symbols directly</title><p><me>\overline{2+3i}=2-3i</me><me>|2+3i|=\sqrt{2^2+3^2}=\sqrt{13}</me></p></example>
@@ -14,7 +39,7 @@
 <exercise><statement><p>Let <m>z_1=-4+3i</m> and <m>z_2=-6i</m>. Find <m>\overline{z_1}</m>, <m>|z_1|</m>, <m>\overline{z_2}</m> and <m>|z_2|</m>.</p></statement><answer><p><m>-4-3i,\ 5,\ 6i,\ 6</m>.</p></answer></exercise>
 </section>
 <section xml:id="complex-powers-i"><title>Powers of the imaginary unit</title>
-<p>Multiplying by <m>i</m> repeatedly produces a cycle of length four. On the Argand diagram each multiplication is an anticlockwise quarter-turn.</p>
+<p>Multiplying by <m>i</m> sends <m>a+bi</m> to <m>-b+ai</m>. On the Argand diagram this is a quarter-turn anticlockwise about the origin. Division by <m>i</m> gives a quarter-turn clockwise. After four quarter-turns we are back where we started.</p>
 <p><me>i^0=1,\qquad i^1=i,\qquad i^2=-1,\qquad i^3=-i,\qquad i^4=1.</me></p>
 <p>Since <m>i^4=1</m>, write a non-negative integer exponent as <m>n=4q+r</m>, where <m>r</m> is the remainder on division by four, one of <m>0,1,2,3</m>.</p>
 <p><me>i^n=(i^4)^qi^r=i^r.</me></p>
@@ -25,7 +50,7 @@
 <section xml:id="complex-imaginary-products"><title>Multiplying purely imaginary terms</title>
 <p>Multiply the real coefficients, then replace <m>i^2</m> by <m>-1</m>. Thus <m>(ai)(bi)=-ab</m>.</p>
 <example><title>Four sign combinations</title><p><md><mrow>(3i)(4i)&amp;=12i^2=-12</mrow><mrow>(-3i)(-4i)&amp;=12i^2=-12</mrow><mrow>(3i)(-4i)&amp;=-12i^2=12</mrow><mrow>(-3i)(4i)&amp;=-12i^2=12.</mrow></md></p></example>
-<p><em>Same-sign non-zero imaginary terms give a negative real product.</em> Positive times positive is negative; negative times negative is negative. <em>Opposite-sign non-zero imaginary terms give a positive real product.</em> Positive times negative and negative times positive are both positive. A zero factor gives zero.</p>
+<p>Look at the real coefficients <m>a</m> and <m>b</m>. If they have the same sign, <m>ab</m> is positive and <m>-ab</m> is negative. If they have opposite signs, <m>ab</m> is negative and <m>-ab</m> is positive. A zero factor gives zero.</p>
 <p>Do not confuse these rules with the ordinary multiplication of real numbers. The extra minus sign comes from <m>i^2=-1</m>.</p>
 <exercise><statement><p>Calculate <m>(5i)(2i)</m>, <m>(-5i)(-2i)</m>, <m>(5i)(-2i)</m> and <m>(-5i)(2i)</m>.</p></statement><answer><p><m>-10,-10,10,10</m>.</p></answer></exercise>
 </section>

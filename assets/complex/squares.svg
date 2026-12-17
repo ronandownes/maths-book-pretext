@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-labelledby="title description">
+  <title id="title">Where does the parabola meet each horizontal line?</title>
+  <desc id="description">The graph of y equals x squared lies in quadrants one and two and touches the origin. At height one it meets the line at x equals minus one and one. At height zero there is one meeting point, the origin. At height minus one the line misses the graph entirely.</desc>
+  <rect width="600" height="340" fill="#fff"/>
+  <!-- The origin is (243,200). A unit is 105 horizontally and 77 vertically. -->
+  <g stroke="#c7d5da" stroke-width="1.5">
+    <path d="M33 46H453 M33 316V25 M138 194V46 M348 194V46 M453 316V25"/>
+  </g>
+  <g font-family="Helvetica, sans-serif" font-size="21" fill="#526573">
+    <text x="40" y="89">Q2</text>
+    <text x="417" y="89">Q1</text>
+    <text x="40" y="250">Q3</text>
+    <text x="417" y="250">Q4</text>
+  </g>
+  <g fill="none" stroke-width="3">
+    <path d="M243 316V16" stroke="#1b364c"/>
+    <path d="M22 123H36 M43 123H57 M64 123H78 M85 123H99 M106 123H120 M127 123H141 M148 123H162 M169 123H183 M190 123H204 M211 123H225 M232 123H246 M253 123H267 M274 123H288 M295 123H309 M316 123H330 M337 123H351 M358 123H372 M379 123H393 M400 123H414 M421 123H435 M442 123H456 M463 123H465" stroke="#007466"/>
+    <path d="M22 200H32 M37 200H47 M52 200H62 M67 200H77 M82 200H92 M97 200H107 M112 200H122 M127 200H137 M142 200H152 M157 200H167 M172 200H182 M187 200H197 M202 200H212 M217 200H227 M232 200H242 M247 200H257 M262 200H272 M277 200H287 M292 200H302 M307 200H317 M322 200H332 M337 200H347 M352 200H362 M367 200H377 M382 200H392 M397 200H407 M412 200H422 M427 200H437 M442 200H452 M457 200H465" stroke="#1b364c"/>
+    <path d="M22 277H28 M34 277H40 M46 277H52 M58 277H64 M70 277H76 M82 277H88 M94 277H100 M106 277H112 M118 277H124 M130 277H136 M142 277H148 M154 277H160 M166 277H172 M178 277H184 M190 277H196 M202 277H208 M214 277H220 M226 277H232 M238 277H244 M250 277H256 M262 277H268 M274 277H280 M286 277H292 M298 277H304 M310 277H316 M322 277H328 M334 277H340 M346 277H352 M358 277H364 M370 277H376 M382 277H388 M394 277H400 M406 277H412 M418 277H424 M430 277H436 M442 277H448 M454 277H460" stroke="#a63d1e"/>
+    <path d="M138 123V128 M138 133V138 M138 143V148 M138 153V158 M138 163V168 M138 173V178 M138 183V188 M138 193V198 M348 123V128 M348 133V138 M348 143V148 M348 153V158 M348 163V168 M348 173V178 M348 183V188 M348 193V198" stroke="#007466" stroke-width="2.5"/>
+  </g>
+  <path d="M243 9l-7 14h14z M474 200l-14 -7v14z" fill="#1b364c"/>
+  <g font-family="Times New Roman, serif" font-style="italic" font-size="28">
+    <text x="258" y="26" fill="#1b364c">y</text>
+    <text x="462" y="184" fill="#1b364c">x</text>
+    <text x="116" y="35" fill="#1b364c">y = x²</text>
+    <text x="490" y="131" fill="#007466">y = 1</text>
+    <text x="490" y="208" fill="#1b364c">y = 0</text>
+    <text x="490" y="285" fill="#a63d1e">y = −1</text>
+  </g>
+  <g fill="#1b364c" font-family="Helvetica, sans-serif" font-size="24">
+    <text x="125" y="232">−1</text>
+    <text x="216" y="232">0</text>
+    <text x="341" y="232">1</text>
+  </g>
+  <path d="M138 194V206 M348 194V206" stroke="#1b364c" stroke-width="3"/>
+  <!-- Exact quadratic Bezier for x from -1.5 to 1.5. -->
+  <path d="M85.5 26.75 Q243 373.25 400.5 26.75" fill="none" stroke="#1b364c" stroke-width="5.5" stroke-linecap="round"/>
+  <g fill="#007466" stroke="#fff" stroke-width="2.5">
+    <circle cx="138" cy="123" r="9"/>
+    <circle cx="348" cy="123" r="9"/>
+    <circle cx="243" cy="200" r="9" fill="#1b364c"/>
+  </g>
+</svg>
