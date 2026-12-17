@@ -130,6 +130,7 @@
       <group strand="SP">
         <unit ref="lc-hl-counting-extension"/>
         <unit ref="lc-hl-statistics-introduction" example="yes"/>
+        <unit ref="lc-hl-p-values"/>
       </group>
       <group strand="C">
         <unit ref="lc-hl-calculus"/>
