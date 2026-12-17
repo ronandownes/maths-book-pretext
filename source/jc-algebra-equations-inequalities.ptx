@@ -254,6 +254,7 @@
     </paragraphs>
     <paragraphs xml:id="inequalities-reflect-order">
       <title>The mirror reverses order</title>
+      <p>Use this pair of sentences as you move the counters: “Slide both points the same distance in the same direction. The left point is still left.” Then: “Reflect each point across zero. The point that was farther right is now farther left.” To check that it's the same idea in both cases, reflect <m>2&lt;7</m> and <m>-7&lt;-2</m>. One starts positive and the other negative; both reverse the order.</p>
       <p>Put two counters at 2 and 7. The counter at 2 is left of the one at 7. Now move each counter to its opposite across zero. The first is at <m>-2</m>, now <em>right</em> of <m>-7</m>. So <m>2&lt;7</m> becomes <m>-2&gt;-7</m>. Reflect the whole ray for <m>x&lt;7</m>: the open circle moves to <m>-7</m> and the ray points right. That is why <m>-x&gt;-7</m>.</p>
       <figure xml:id="inequalities-reflection-picture">
         <caption>The same two markers, reflected across zero. Follow the markers and see their order reverse.</caption>
@@ -287,6 +288,9 @@
     </paragraphs>
     <paragraphs xml:id="inequalities-unknowns-both-sides">
       <title>Both sides have an x-term: choose before you move</title>
+      <assemblage xml:id="inequalities-first-move-box"><title>Big take-home: simplify, then choose</title><p>Simplify each side first. Then subtract the smaller <em>coefficient’s x-term</em> from both sides to leave a positive coefficient. Subtracting the same term from both sides never reverses the order. If the coefficients match, the <m>x</m>-terms cancel: check the resulting number statement.</p></assemblage>
+      <p>Say “combine like terms” before “move a term.” Adding or subtracting linear expressions leaves a linear expression or a constant. For example, <m>(5x+1)-(3x-2)=2x+3</m>. A product of two expressions with nonzero <m>x</m>-coefficients is different: <m>(x+1)(x-1)=x^2-1</m>.</p>
+      <exercise><statement><p>First simplify each side of <m>5x+2-x&lt;3x+7+3x</m>. Then name the <m>x</m>-term you would subtract and explain why.</p></statement><answer><p>After combining like terms, <m>4x+2&lt;6x+7</m>. Subtract <m>4x</m> from both sides, leaving positive <m>2x</m>. Then <m>-5&lt;2x</m>, so <m>x&gt;-\dfrac52</m>.</p></answer></exercise>
       <p>For <m>2x+9&lt;5x-3</m>, ask: “Which <m>x</m>-term could I subtract from both sides to leave a positive coefficient?” Subtracting <m>2x</m> leaves <m>9&lt;3x-3</m>. Add 3, then divide by positive 3: <m>4&lt;x</m>. Subtracting <m>5x</m> first also works, but leaves <m>-3x</m>, so you must reason through a reversal. Look back: which route would you choose and why?</p>
       <exercise><statement><p>Two pupils start <m>7x+1\geq3x-11</m>. One subtracts <m>3x</m>; the other subtracts <m>7x</m>. Predict the remaining coefficient in each route. Follow both routes and compare.</p></statement><answer><p>The coefficients are 4 and <m>-4</m>. Both routes give <m>x\geq-3</m>. The second route requires dividing by a negative. The first avoids it.</p></answer></exercise>
       <exercise><statement><p>A pupil goes from <m>5-3x\leq11</m> to <m>x\leq-2</m>. Name the precise mistake, repair the answer and check one value on each side of the endpoint in the original.</p></statement><answer><p>After subtracting 5, divide <m>-3x\leq6</m> by <m>-3</m> and reverse the order. The solution is <m>x\geq-2</m>. At <m>x=0</m>, <m>5\leq11</m> is true; at <m>x=-3</m>, <m>14\leq11</m> is false.</p></answer></exercise>
