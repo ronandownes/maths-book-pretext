@@ -101,17 +101,17 @@
     <objectives><ul><li><p>Count ordered arrangements of <m>r</m> objects from <m>n</m> distinct objects.</p></li><li><p>Connect descending multiplication to the permutation formula and calculator function.</p></li></ul></objectives>
     <example xml:id="lc-ol-permutation-example">
       <statement><p>Eight students are available for three different roles: captain, vice-captain and secretary. How many appointments are possible if no student may hold two roles?</p></statement>
-      <solution><p>There are three positions, so we need three factors.</p><me>\boxed{8}\times\boxed{7}\times\boxed{6}=336.</me></solution>
+      <solution><p>There are three positions, so we need three factors.</p><p><md number="no">\boxed{8}\times\boxed{7}\times\boxed{6}=336.</md></p></solution>
     </example>
     <p>For <m>1\leq r\leq n</m>, start with <m>n</m> and write exactly <m>r</m> descending factors.</p>
-    <me>\underbrace{n(n-1)(n-2)\cdots(n-r+1)}_{r\text{ factors}}.</me>
+    <p><md number="no">\underbrace{n(n-1)(n-2)\cdots(n-r+1)}_{r\text{ factors}}.</md></p>
     <definition xml:id="lc-ol-permutation-definition">
       <title>Permutation</title>
       <idx>permutation</idx>
-      <statement><p>A permutation is an ordered arrangement. The number of arrangements of <m>r</m> objects from <m>n</m> distinct objects, without repetition, is denoted by <m>{}^{n}P_r</m> or <m>nPr</m>, where <m>0\leq r\leq n</m>.</p><me>{}^{n}P_r=\dfrac{n!}{(n-r)!}.</me></statement>
+      <statement><p>A permutation is an ordered arrangement. The number of arrangements of <m>r</m> objects from <m>n</m> distinct objects, without repetition, is denoted by <m>{}^{n}P_r</m> or <m>nPr</m>, where <m>0\leq r\leq n</m>.</p><p><md number="no">{}^{n}P_r=\dfrac{n!}{(n-r)!}.</md></p></statement>
     </definition>
     <p>For example, the factors from 5 down to 1 cancel in the following calculation:</p>
-    <me>{}^{8}P_3=\dfrac{8!}{5!}=\dfrac{8\times7\times6\times5!}{5!}=8\times7\times6=336.</me>
+    <p><md number="no">{}^{8}P_3=\dfrac{8!}{5!}=\dfrac{8\times7\times6\times5!}{5!}=8\times7\times6=336.</md></p>
     <p>On the fx-83GT CW or fx-85GT CW, enter 8, open CATALOG, choose Probability, choose Permutation(P), enter 3, and press EXE.</p>
     <remark>
       <title>Choosing a method</title>

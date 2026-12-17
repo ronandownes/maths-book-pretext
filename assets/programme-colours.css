@@ -1,83 +1,152 @@
-/* Four consistent strand colours: grey, pink, green and blue. Non-strand parts are neutral.
-   Dark labels maintain readable contrast against pastel headings. */
-.maths-programme-intro{--maths-part-bg:#E9F2FB;--maths-part-ink:#264B68;--maths-part-accent:#82A9C7;--maths-chapter-bg:#F5F9FE;--maths-chapter-ink:#264B68;--maths-chapter-edge:#B8CEDF;}
-.maths-programme-number{--maths-part-bg:#475569;--maths-part-ink:#fff;--maths-part-accent:#475569;--maths-chapter-bg:#e9edf0;--maths-chapter-ink:#293640;--maths-chapter-edge:#a9b4c0;}
-.maths-programme-geometry{--maths-part-bg:#285e8a;--maths-part-ink:#fff;--maths-part-accent:#285e8a;--maths-chapter-bg:#e6eff8;--maths-chapter-ink:#173f60;--maths-chapter-edge:#a7bed5;}
-.maths-programme-trigonometry{--maths-part-bg:#E9F2FB;--maths-part-ink:#264B68;--maths-part-accent:#82A9C7;--maths-chapter-bg:#F5F9FE;--maths-chapter-ink:#264B68;--maths-chapter-edge:#B8CEDF;}
-.maths-programme-algebra{--maths-part-bg:#963f60;--maths-part-ink:#fff;--maths-part-accent:#963f60;--maths-chapter-bg:#f9e6ed;--maths-chapter-ink:#64283f;--maths-chapter-edge:#d8a8ba;}
-.maths-programme-functions{--maths-part-bg:#FAE9EE;--maths-part-ink:#683A4C;--maths-part-accent:#C88FA3;--maths-chapter-bg:#FDF5F7;--maths-chapter-ink:#683A4C;--maths-chapter-edge:#E3C0CC;}
-.maths-programme-statistics{--maths-part-bg:#326b49;--maths-part-ink:#fff;--maths-part-accent:#326b49;--maths-chapter-bg:#e5f2e9;--maths-chapter-ink:#214c36;--maths-chapter-edge:#a9c9b4;}
-.maths-programme-assessment{--maths-part-bg:#e9e7e3;--maths-part-ink:#292b30;--maths-part-accent:#c5c3bf;--maths-chapter-bg:#f3f2ef;--maths-chapter-ink:#292b30;--maths-chapter-edge:#a3a19c;}
-.maths-programme-ty{--maths-part-bg:#FAE9EE;--maths-part-ink:#683A4C;--maths-part-accent:#C88FA3;--maths-chapter-bg:#FDF5F7;--maths-chapter-ink:#683A4C;--maths-chapter-edge:#E3C0CC;}
-.maths-programme-lc-statistics{--maths-part-bg:#E8F4ED;--maths-part-ink:#28513D;--maths-part-accent:#88B79C;--maths-chapter-bg:#F5FAF7;--maths-chapter-ink:#28513D;--maths-chapter-edge:#B9D8C6;}
-.maths-programme-lc-geometry{--maths-part-bg:#E9F2FB;--maths-part-ink:#264B68;--maths-part-accent:#82A9C7;--maths-chapter-bg:#F5F9FE;--maths-chapter-ink:#264B68;--maths-chapter-edge:#B8CEDF;}
-.maths-programme-lc-number{--maths-part-bg:#E8F4ED;--maths-part-ink:#28513D;--maths-part-accent:#88B79C;--maths-chapter-bg:#F5FAF7;--maths-chapter-ink:#28513D;--maths-chapter-edge:#B9D8C6;}
-.maths-programme-lc-algebra{--maths-part-bg:#FAE9EE;--maths-part-ink:#683A4C;--maths-part-accent:#C88FA3;--maths-chapter-bg:#FDF5F7;--maths-chapter-ink:#683A4C;--maths-chapter-edge:#E3C0CC;}
-.maths-programme-lc-functions{--maths-part-bg:#FAE9EE;--maths-part-ink:#683A4C;--maths-part-accent:#C88FA3;--maths-chapter-bg:#FDF5F7;--maths-chapter-ink:#683A4C;--maths-chapter-edge:#E3C0CC;}
-/* Programme headings stay pastel; chapters use still lighter shades. */
-a.maths-programme-link {
-  display:block;
-  padding:.42em .5em !important;
-  background:var(--maths-part-bg) !important;
-  color:var(--maths-part-ink) !important;
-  border-left:4px solid var(--maths-part-accent) !important;
-  border-radius:0;
-  text-decoration:none !important;
-  font-weight:650 !important;
+/* Quiet paper tints. All three Leaving Cert levels have equal prominence. */
+.maths-programme-jc   { --wash:#f2f6f7; --edge:#b3c9cf; }
+.maths-programme-ty   { --wash:#faf7f1; --edge:#dcccb2; }
+.maths-programme-lc   { --wash:#f2f6fb; --edge:#baccdf; }
+.maths-programme-lca  { --wash:#f2f7f4; --edge:#b6d0c0; }
+.maths-programme-lp   { --wash:#f6f5f9; --edge:#cac5d9; }
+
+.maths-programme-container, .maths-chapter-container,
+a.maths-programme-link, a.maths-chapter-link {
+  --ink:#283a43;
+  --maths-chapter-bg:color-mix(in srgb, var(--wash) 42%, white);
+  color:var(--ink);
+  background:var(--wash);
 }
-.maths-programme-container {
-  background:var(--maths-part-bg) !important;
-  color:var(--maths-part-ink) !important;
+:root.dark-mode :is(.maths-programme-container, .maths-chapter-container,
+                    .maths-programme-link, .maths-chapter-link) {
+  --ink:#edf2f4;
+  --wash:color-mix(in srgb, var(--edge) 11%, var(--page-color));
+  --maths-chapter-bg:color-mix(in srgb, var(--edge) 5%, var(--page-color));
 }
-.maths-programme-container > a,
-.maths-programme-container > button,
-.maths-programme-container > span,
-.maths-programme-container > .toc-title-box,
-.maths-programme-container > .toc-title-box a {
-  color:var(--maths-part-ink) !important;
+.maths-chapter-container, a.maths-chapter-link {
+  background:var(--maths-chapter-bg);
 }
 
-/* Chapters use near-white shades of the parent Part. */
-a.maths-chapter-link {
-  display:block;
-  padding:.35em .55em !important;
-  background:var(--maths-chapter-bg) !important;
-  color:var(--maths-chapter-ink) !important;
-  border-left:3px solid var(--maths-chapter-edge) !important;
+/* Keep the opening pages centred when the contents drawer is closed. */
+.ptx-main:has(#mathematics-book, #ptx-content > .part) > :is(.ptx-content, .ptx-content-footer) {
+  margin-inline:auto;
+}
+#ptx-content > .part > h1.heading {
+  font-size:1.32em;
+  font-weight:400;
+  margin-bottom:.85em;
+  border-bottom:1px solid var(--page-border-color);
+  padding-bottom:.5em;
+}
+#ptx-content > .part > h1.heading .codenumber {font-size:.84em; margin-right:.45em;}
+
+/* Keep the native contents, numbers and links, including when scripts are off. */
+#mathematics-book > .summary-links,
+.ptx-content .part > .summary-links {
+  --summary-link-text-color:var(--body-text-color);
+  --summary-link-background:var(--page-color);
+  --summary-link-hover-text-color:var(--body-text-color);
+  --summary-link-hover-background:transparent;
+}
+#mathematics-book > .summary-links li,
+.ptx-content .part > .summary-links li {
+  margin:0;
+  border-bottom:1px solid color-mix(in srgb, var(--body-text-color) 10%, transparent);
+}
+#mathematics-book > .summary-links a,
+.ptx-content .part > .summary-links a {
+  display:flex;
+  align-items:center;
+  gap:.7em;
+  min-height:2.55em;
+  padding:.48em 2em .48em .8em;
+  border-inline-start:3px solid var(--edge, transparent);
   border-radius:0;
-  text-decoration:none !important;
-  font-weight:650 !important;
+  background:var(--wash, var(--page-color));
+  color:var(--ink, var(--body-text-color));
+  font-size:1.13em;
+  font-weight:400;
+  line-height:1.32;
+  text-decoration:none;
 }
-.maths-chapter-container {
-  background:var(--maths-chapter-bg) !important;
-  color:var(--maths-chapter-ink) !important;
+.ptx-content .part > .summary-links a.maths-chapter-link {
+  background:var(--maths-chapter-bg);
+  border-inline-start-width:2px;
+  font-size:1.04em;
 }
-.maths-chapter-container > a,
-.maths-chapter-container > button,
-.maths-chapter-container > span,
-.maths-chapter-container > .toc-title-box,
-.maths-chapter-container > .toc-title-box a {
-  color:var(--maths-chapter-ink) !important;
+#mathematics-book > .summary-links a:not(.maths-programme-link) {
+  font-family:var(--font-body);
+  font-size:.94em;
+  min-height:2.85em;
+}
+#mathematics-book > .summary-links .codenumber,
+.ptx-content .part > .summary-links .codenumber {
+  flex:0 0 2.2em;
+  margin:0;
+  font-size:.83em;
+  color:color-mix(in srgb,currentColor 78%,transparent);
+  text-align:center;
+}
+#mathematics-book > .summary-links a::after,
+.ptx-content .part > .summary-links a::after {
+  width:.36em;
+  height:.36em;
+  margin-top:-.23em;
+  border:solid currentColor;
+  border-width:1.5px 1.5px 0 0;
+  transform:rotate(45deg);
+  opacity:.65;
 }
 
-/* All section and subsection rows remain plain white.
-   Native current-page highlighting and keyboard accessibility are preserved. */
-a.maths-programme-link:hover,
-a.maths-chapter-link:hover {filter:brightness(.96);}
-a.maths-programme-link:focus-visible,
-a.maths-chapter-link:focus-visible {
-  outline:2px solid currentColor !important;
-  outline-offset:-2px !important;
+/* Leave space for the sidebar's separate expand/collapse button. */
+.ptx-toc {
+  --toclevel1-background:var(--page-color);
+  --toclevel1-text-color:var(--body-text-color);
+  --toc-border-color:color-mix(in srgb, var(--body-text-color) 15%, var(--page-color));
+  --tocitem-highlight-background:color-mix(in srgb, var(--body-text-color) 7%, var(--page-color));
+  --tocitem-highlight-text-color:var(--body-text-color);
+  --tocitem-highlight-border-color:var(--toc-border-color);
+  --tocitem-active-background:var(--tocitem-highlight-background);
+  --tocitem-active-text-color:var(--body-text-color);
+  --tocitem-active-border-color:var(--toc-border-color);
+}
+.ptx-toc .toc-title-box > a:is(.maths-programme-link,.maths-chapter-link) {
+  min-width:0;
+  padding:.44em .35em;
+  background:transparent;
+  color:inherit;
+  font-weight:400;
+  border-inline-start:3px solid var(--edge);
+}
+.ptx-toc .toc-title-box > .maths-chapter-link .title { overflow-wrap:anywhere; }
+.ptx-toc .toc-item.active > .toc-title-box > a:is(.maths-programme-link,.maths-chapter-link) {
+  border-inline-start-color:currentColor;
+  font-weight:600;
+}
+.ptx-toc :is(.maths-programme-container,.maths-chapter-container) > button {
+  color:inherit;
+}
+#mathematics-book > .summary-links a:hover,
+.ptx-content .part > .summary-links a:hover,
+.ptx-toc .toc-title-box > a:is(.maths-programme-link,.maths-chapter-link):hover {
+  background:color-mix(in srgb, var(--edge,#bac8d0) 28%, var(--page-color));
+}
+#mathematics-book > .summary-links a:focus-visible,
+.ptx-content .part > .summary-links a:focus-visible,
+.ptx-toc a:is(.maths-programme-link,.maths-chapter-link):focus-visible {
+  outline:2px solid currentColor;
+  outline-offset:-2px;
+}
+@media (max-width:480px) {
+  #mathematics-book > .summary-links a {
+    padding-inline:.25em 1.65em;
+    gap:.4em;
+    font-size:1em;
+    min-height:44px;
+  }
 }
 @media print {
-  a.maths-programme-link,
-  a.maths-chapter-link {
-    background:transparent !important;
+  #mathematics-book > .summary-links a,
+  .ptx-content .part > .summary-links a,
+  .maths-programme-container, .maths-chapter-container {
     color:#111 !important;
-    border-left:2px solid #444 !important;
-  }
-  .maths-programme-container,.maths-chapter-container {
     background:transparent !important;
+    border-color:transparent !important;
   }
 }
 

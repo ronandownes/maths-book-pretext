@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<publication>
+  <common>
+    <tableofcontents level="0"/>
+    <exercise-inline answer="no" solution="no"/>
+  </common>
+  <latex font-size="12" sides="one" open-odd="no">
+    <page bottom-alignment="ragged">
+      <geometry>reset,a4paper,margin=20mm</geometry>
+    </page>
+    <insertions pagebreaks="counting-ol counting-hl counting-answers"/>
+  </latex>
+</publication>

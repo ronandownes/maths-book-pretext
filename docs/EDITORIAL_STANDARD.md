@@ -16,13 +16,9 @@ This is an **author-facing** design and maintenance guide, not student-facing te
 
 Book → programme **Part** → mathematical topic **Chapter** → concept or activity **Section** → **Subsection** only where it improves organisation.
 
-Top-level parts (each programme gets one recognisable colour):
-1. Junior Cycle — green
-2. Transition Year — purple
-3. Leaving Certificate — blue
-4. Foundation Level — amber
-5. Leaving Certificate Applied — teal
-6. Appendices — slate
+Use light backgrounds and dark, regular-weight labels for the eight programme parts.
+Foundation, Ordinary and Higher Level share one tint. Name the course in the contents.
+Keep abbreviations and the explanation of routes through the book in the preface.
 
 Do **not** repeat 'JC', 'LC', 'TY' in chapter names when the parent part already states the programme. It is acceptable and necessary to distinguish identical strand names in the cross-programme Appendices part.
 

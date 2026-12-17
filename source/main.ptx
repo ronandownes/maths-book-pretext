@@ -28,6 +28,18 @@
           <p>I’ll draw on evidence about how pupils learn maths and keep improving the explanations and activities. If you get stuck, try a smaller example, draw it or talk it through. Finding the point where you got stuck is often the first step towards understanding.</p>
           <p>Ronan Downes</p>
         </paragraphs>
+        <paragraphs xml:id="preface-programmes">
+          <title>Where do I start?</title>
+          <p>For Junior Cert maths, open <xref ref="part-jc" text="title"/>. For Leaving Cert maths, choose your level.
+          <ul>
+            <li><p><xref ref="part-fl" text="title"/> (FL)</p></li>
+            <li><p><xref ref="part-ol" text="title"/> (OL)</p></li>
+            <li><p><xref ref="part-hl" text="title"/> (HL)</p></li>
+          </ul></p>
+          <p>You can follow one idea through the book. Start with a coin and a spinner in Junior Cycle. Can you <xref ref="jc-sp-spaces" text="custom">list all six outcomes</xref>?</p>
+          <p>Now take eight pupils. At Ordinary Level, count the ways to <xref ref="lc-ol-counting-permutations" text="custom">fill three different roles</xref>. At Higher Level, <xref ref="lc-hl-counting-selections" text="custom">choose a group of three</xref> instead. Why does the answer change?</p>
+          <p>There are also sections for <xref ref="part-ty" text="title"/> (TY), <xref ref="part-lca" text="title"/> (LCA), <xref ref="part-l2lp" text="title"/> (L2LP) and <xref ref="part-l1lp" text="title"/> (L1LP).</p>
+        </paragraphs>
         <paragraphs xml:id="preface-individual-progression">
           <title>Your own learning path</title>
           <p><xref ref="jc-learning-paths" text="title"/>. Algebra 1, 2 and 3 roughly follow first, second and third year. The words beside the number tell you what you’ll learn. You can move ahead in one topic and take more time with another.</p>
@@ -63,7 +75,7 @@
 
 
     <part xml:id="part-jc">
-      <title>JC</title>
+      <title>Junior Cycle</title>
       <xi:include href="./jc-learning-paths.ptx"/>
       <xi:include href="./jc-looking-at-numbers.ptx" />
       <xi:include href="./jc-working-with-numbers.ptx" />
@@ -312,14 +324,15 @@
     </part>
 
     <part xml:id="part-ty">
-      <title>TY</title>
+      <title>Transition Year</title>
       <xi:include href="./ty-maths-introduction.ptx"/>
       <xi:include href="./ty/maths-in-the-news.ptx"/>
       <xi:include href="./ty/number-theory-projects.ptx"/>
     </part>
 
     <part xml:id="part-fl">
-      <title>FL</title>
+      <title>Leaving Certificate Foundation Level</title>
+      <shorttitle>Leaving Cert Foundation Level</shorttitle>
       <chapter xml:id="fl-money">
         <title>Foundation Level Maths — Shopping and change</title>
         <p>You have €20. You buy three notebooks at €2.50 each and a pen for €1.20. How much change should you get?</p>
@@ -330,7 +343,8 @@
     </part>
 
     <part xml:id="part-ol">
-      <title>OL</title>
+      <title>Leaving Certificate Ordinary Level</title>
+      <shorttitle>Leaving Cert Ordinary Level</shorttitle>
       <xi:include href="./lc-ol-statistics-counting.ptx"/>
       <chapter xml:id="lc-statistical-reasoning">
         <title>Statistical reasoning</title>
@@ -353,13 +367,36 @@
     </part>
 
     <part xml:id="part-hl">
-      <title>HL</title>
+      <title>Leaving Certificate Higher Level</title>
+      <shorttitle>Leaving Cert Higher Level</shorttitle>
       <chapter xml:id="lc-hl-counting-extension"><title>Counting: Selections and Binomial Coefficients</title>
         <p>Revise <xref ref="lc-ol-counting" text="title"/>: arrangements distinguish the order of the objects. A selection does not.</p>
         <section xml:id="lc-hl-counting-selections"><title>Combinations</title>
-          <example><statement><p>Choose three pupils from eight. How many different groups are possible?</p></statement><solution><p>The ordered arrangements number <m>8\times7\times6=336</m>. Each group is counted <m>3!=6</m> times.</p><me>\binom{8}{3}=\frac{336}{6}=56</me></solution></example>
-          <p>In general, <m>\binom nr=\frac{n!}{r!(n-r)!}</m>, with <m>0\leq r\leq n</m>.</p>
+          <example>
+            <statement><p>Choose three pupils from eight. How many different groups are possible?</p></statement>
+            <solution>
+              <p>There are <m>8\times7\times6=336</m> ways to fill three different roles. Pick one group of three and call the pupils A, B and C. How often did we count that group?</p>
+              <p><md number="no">\mathrm{ABC}\quad\mathrm{ACB}\qquad\mathrm{BAC}\quad\mathrm{BCA}\qquad\mathrm{CAB}\quad\mathrm{CBA}</md></p>
+              <p>Any of the three can go first. Either of the other two can go second. That leaves one for the last place. Every group occurs <m>3\times2\times1=3!=6</m> times, so divide by six.</p>
+              <p><md number="no">\binom{8}{3}=\frac{336}{6}=56</md></p>
+            </solution>
+          </example>
+          <p>In general, each group of <m>r</m> pupils occurs in <m>r!</m> orders. Divide the number of ordered arrangements by <m>r!</m> to get <m>\binom nr=\frac{n!}{r!(n-r)!}</m>, with <m>0\leq r\leq n</m>.</p>
           <exercise><statement><p>Choose two from nine. Choose four from ten.</p></statement><answer><p><m>36</m> and <m>210</m>.</p></answer></exercise>
+          <exercise xml:id="counting-group-captain">
+            <title>Change one condition</title>
+            <statement><p>Eight pupils are available. Choose a group of three and make one of them captain. How many results are possible? Try choosing the captain first, then try choosing the group first.</p></statement>
+            <answer>
+              <p>Choose the captain first. Each of the eight possible captains can have any pair of the seven others as teammates. This gives <m>8\times\binom{7}{2}=8\times21=168</m>.</p>
+              <p>Choose the group first. Each of the <m>56</m> groups has three possible captains, so <m>56\times3=168</m>.</p>
+            </answer>
+          </exercise>
+          <exercise xml:id="counting-look-back">
+            <title>Look back</title>
+            <statement><p>Suppose only four pupils volunteer. Give them the names A, B, C and D. List the possible groups of three. For each group, how many ways can you choose a captain? How many ways can you fill all three roles?</p>
+            <p>Use your list to explain why the same eight volunteers gave three different answers. What did you count as a different outcome each time?</p></statement>
+            <answer><p>The groups are ABC, ABD, ACD and BCD. Each has three possible captains and six ways to fill all three roles. So four pupils give 4 groups, 12 groups with a captain or 24 teams with three distinct roles. For eight pupils, the corresponding counts are 56, 168 and 336.</p></answer>
+          </exercise>
         </section>
       </chapter>
       <chapter xml:id="lc-hl-statistics-introduction"><title>Statistics and Probability: The Normal Distribution</title>
@@ -408,7 +445,8 @@
     </part>
 
     <part xml:id="part-lca">
-      <title>LCA</title>
+      <title>Leaving Certificate Applied</title>
+      <shorttitle>Leaving Cert Applied</shorttitle>
       <chapter xml:id="lca-applications">
         <title>Mathematical Applications</title>
         <p><url href="https://ronandownes.github.io/lcamaths/#core">LCA learning outcomes</url> · <url href="https://ronandownes.github.io/maths-book-pretext/lca-mathematical-applications.html">Modules and practice exercises</url></p>
@@ -457,7 +495,7 @@
     </part>
 
     <part xml:id="part-l2lp">
-      <title>L2LP</title>
+      <title>Level 2 Learning Programmes</title>
       <chapter xml:id="l2lp-money">
         <title>Numeracy — Paying for a snack</title>
         <interactive xml:id="l2lp-snack-shop" iframe="https://ronandownes.github.io/apps/number/paying-for-a-snack/?embed=1"
@@ -473,7 +511,7 @@
     </part>
 
     <part xml:id="part-l1lp">
-      <title>L1LP</title>
+      <title>Level 1 Learning Programmes</title>
       <chapter xml:id="l1lp-one-more">
         <title>Numeracy — One more block</title>
         <p>Put two blocks beside an empty mat. Use your hand or a model bulldozer to move them. You can also guide a partner by looking, pointing, signing or speaking.</p>

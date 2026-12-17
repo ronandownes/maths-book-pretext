@@ -2,6 +2,10 @@
 <xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
   <xsl:import href="core/pretext-html.xsl"/>
 
+  <!-- Name the destinations on the contents page and in the sidebar. -->
+  <xsl:template match="book/frontmatter" mode="title-short">Cover and preface</xsl:template>
+  <xsl:template match="book/backmatter" mode="title-short">Glossary, geometry and bibliography</xsl:template>
+
   <!-- Show the same student introduction above the chapter link on the LCA Part page. -->
   <xsl:template match="part[@xml:id='part-lca']" mode="author-byline">
     <xsl:apply-imports/>

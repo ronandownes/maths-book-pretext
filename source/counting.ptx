@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pretext xmlns:xi="http://www.w3.org/2001/XInclude" xml:lang="en-GB">
+  <article xml:id="first-steps-counting">
+    <xi:include href="main.ptx" xpointer="xpointer(/pretext/book/title)"/>
+    <subtitle>Counting</subtitle>
+    <frontmatter>
+      <xi:include href="main.ptx" xpointer="xpointer(/pretext/book/frontmatter/bibinfo)"/>
+      <titlepage><titlepage-items/></titlepage>
+    </frontmatter>
+    <section xml:id="counting-jc">
+      <title>Junior Cycle · List the outcomes</title>
+      <xi:include href="jc-sp-spaces.ptx" xpointer="xpointer(/section/*[not(self::title)])"/>
+    </section>
+    <section xml:id="counting-ol">
+      <title>Leaving Cert Ordinary Level · Fill three roles</title>
+      <xi:include href="lc-ol-statistics-counting.ptx" xpointer="xpointer(id('lc-ol-counting-permutations')/*[not(self::title)])"/>
+    </section>
+    <section xml:id="counting-hl">
+      <title>Leaving Cert Higher Level · Choose a group</title>
+      <p>Keep the same eight pupils. This time three of them will represent the class together. If you swap two names on the list, have you changed the group?</p>
+      <xi:include href="main.ptx" xpointer="xpointer(id('lc-hl-counting-selections')/*[not(self::title)])"/>
+    </section>
+    <solutions xml:id="counting-answers" inline="answer solution">
+      <title>Check your answers</title>
+    </solutions>
+  </article>
+</pretext>

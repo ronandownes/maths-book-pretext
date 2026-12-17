@@ -35,6 +35,30 @@ The chapter files above are edited directly.
 Saving changes to `main` starts the Build and publish PreTeXt book workflow.
 Check that its build and deployment both succeed before refreshing the live book.
 
+## Print editions
+
+The web book and the combined PDF share `source/main.ptx`. Keep lesson text,
+examples, questions and answers in the teaching sources. The contents use
+`shorttitle` where a course name is long. The preface and part openings use
+the full title. Programme names stay off the cover.
+
+Build the four-page Counting booklet from the project root with `pretext build counting`.
+Its short wrapper, `source/counting.ptx`, selects lessons by XInclude and stable
+IDs. It arranges Junior Cycle, Ordinary Level and Higher Level on separate
+A4 pages, then collects the answers. Its page breaks and answer visibility
+live in `publication/booklet.ptx`. Check the layout after changing those lessons.
+
+For another topic, select the lesson IDs in a new wrapper and register its
+target in `project.ptx`. Check the resolved cross-references, answer pages and
+print layout before adding it to `BOOKLETS` in `scripts/build_print_pdf.py`
+and linking the PDF on the cover page. The existing publish job copies the
+finished PDFs into `downloads/`.
+
+For course editions, select the relevant chapters from the same source.
+A Higher Level edition should include the shared Ordinary Level chapters
+before their extensions. Include or link the required reference sections
+and give each edition a short introduction specific to its readers.
+
 ## Filename changes
 
 The following source files were renamed together with their include paths and

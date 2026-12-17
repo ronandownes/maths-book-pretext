@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the PDF edition from PreTeXt's LaTeX output and prepared assets."""
+"""Build the full book and its standalone PDF booklets for the downloads folder."""
 
 from pathlib import Path
 import re
@@ -11,6 +11,7 @@ LATEX_DIR = ROOT / "output" / "print-latex"
 LATEX_SOURCE = LATEX_DIR / "main.tex"
 LATEX_PDF = LATEX_DIR / "main.pdf"
 PRINT_PDF = ROOT / "output" / "print" / "well-connected-maths.pdf"
+BOOKLETS = {"counting": "first-steps-counting.pdf"}
 SVG_SUFFIX = re.compile(r"\.svg\b", re.IGNORECASE)
 PDF_ASSET = re.compile(r"(external/[^\s{}]+\.pdf)", re.IGNORECASE)
 
@@ -30,6 +31,17 @@ def use_prepared_pdf_graphics() -> int:
     LATEX_SOURCE.write_text(updated, encoding="utf-8")
     print(f"Prepared LaTeX with {count} SVG references redirected to PDF assets.")
     return count
+
+
+def build_booklets() -> None:
+    """Only copy the finished PDFs into the full book's deployment folder."""
+    for target, filename in BOOKLETS.items():
+        subprocess.run(["pretext", "build", target], cwd=ROOT, check=True)
+        pdf = ROOT / "output" / target / filename
+        if not pdf.read_bytes().startswith(b"%PDF-"):
+            raise SystemExit(f"Invalid booklet: {pdf}")
+        shutil.copy2(pdf, PRINT_PDF.parent / filename)
+        print(f"Built booklet: {filename}")
 
 
 def main() -> None:
@@ -58,6 +70,7 @@ def main() -> None:
     PRINT_PDF.parent.mkdir(parents=True, exist_ok=True)
     shutil.copy2(LATEX_PDF, PRINT_PDF)
     print(f"Built print edition: {PRINT_PDF.relative_to(ROOT)} ({PRINT_PDF.stat().st_size:,} bytes)")
+    build_booklets()
 
 
 if __name__ == "__main__":

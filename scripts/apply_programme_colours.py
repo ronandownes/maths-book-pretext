@@ -15,14 +15,14 @@ SOURCE = Path("source/main.ptx")
 ASSETS = Path("assets")
 
 PARTS = {
-    "part-jc": "number",
-    "part-ty": "assessment",
-    "part-fl": "geometry",
-    "part-ol": "statistics",
-    "part-hl": "algebra",
-    "part-lca": "geometry",
-    "part-l2lp": "statistics",
-    "part-l1lp": "number"
+    "part-jc": "jc",
+    "part-ty": "ty",
+    "part-fl": "lc",
+    "part-ol": "lc",
+    "part-hl": "lc",
+    "part-lca": "lca",
+    "part-l2lp": "lp",
+    "part-l1lp": "lp",
 }
 XML_ID = "{http://www.w3.org/XML/1998/namespace}id"
 
@@ -63,9 +63,11 @@ def main() -> None:
 
     (ROOT / "programme-colours.css").write_text(css, encoding="utf-8")
     (ROOT / "programme-colours.js").write_text(js, encoding="utf-8")
-    # Asset version changed to invalidate previously cached CSS and JavaScript.
-    style_tag = '<link rel="stylesheet" href="programme-colours.css?v=6" data-maths-programme="colour"/>'
-    script_tag = '<script defer src="programme-colours.js?v=5" data-maths-programme="colour"></script>'
+    # Hash the rendered assets so programme or chapter changes also refresh the map.
+    css_version = hashlib.sha256(css.encode()).hexdigest()[:12]
+    js_version = hashlib.sha256(js.encode()).hexdigest()[:12]
+    style_tag = f'<link rel="stylesheet" href="programme-colours.css?v={css_version}" data-maths-programme="colour"/>'
+    script_tag = f'<script defer src="programme-colours.js?v={js_version}" data-maths-programme="colour"></script>'
     # Readers returning to the book must see the latest title-page artwork.
     style_version = hashlib.sha256((ASSETS / "custom-styles.css").read_bytes()).hexdigest()[:12]
     changed = 0
@@ -86,7 +88,6 @@ def main() -> None:
     if not changed:
         raise RuntimeError("No textbook HTML pages received the programme colour assets.")
     print(f"Colour mapping: {len(chapters)} chapters in {len(PARTS)} parts; annotated {changed} pages.")
-    print("Part colours: grey, pink, mint and blue. Chapters: lighter shades. Sections: unmodified white.")
 
 if __name__ == "__main__":
     main()

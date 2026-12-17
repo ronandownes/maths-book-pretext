@@ -23,7 +23,6 @@ def prepare_cover() -> None:
     title = book.findtext("title")
     subtitle = book.findtext("subtitle")
     author = book.findtext("frontmatter/bibinfo/author/personname")
-    codes = [part.findtext("title") for part in book.findall("part")]
 
     # Reuse the two illustrations from the original cover at their natural
     # proportions. The source file stays intact. Only the text is typeset.
@@ -39,8 +38,8 @@ def prepare_cover() -> None:
     cover = pymupdf.open()
     page = cover.new_page(width=1024, height=1536)
     page.draw_rect(page.rect, color=None, fill=(0.989, 0.984, 0.969))
-    navy = (0.015, 0.15, 0.275)
-    blue = (0.07, 0.30, 0.43)
+    navy = (0.15, 0.23, 0.28)
+    blue = (0.28, 0.38, 0.41)
 
     def label(text, baseline, size, face="tibo", colour=navy, centre=512, width=900):
         font = pymupdf.Font(face)
@@ -50,18 +49,17 @@ def prepare_cover() -> None:
         page.insert_text((x, baseline), text, fontsize=size, fontname="wc" + face, color=colour)
 
     page.show_pdf_page(pymupdf.Rect(260, 41, 356, 131), source, 0, clip=pymupdf.Rect(667, 29, 879, 226))
-    label("Well Connected", 103, 50, "hebo", centre=570)
+    label("Well Connected", 103, 48, "helv", centre=570)
     first, join, subject = title.partition(" in ")
     if join:
-        label(first, 291, 182)
-        label(join.strip() + " " + subject, 461, 190)
+        label(first, 311, 154)
+        label(join.strip() + " " + subject, 466, 154, "tiro")
     else:
         label(title, 375, 190)
-    label(subtitle, 541, 51, "hebo", blue)
-    label("Junior Cycle  ·  Transition Year  ·  Leaving Certificate", 612, 38, "helv")
-    label("   ·   ".join(codes[2:]), 665, 38, "hebo")
+    # Programme choices live in the contents and the preface.
+    label(subtitle, 586, 48, "helv", blue)
     page.show_pdf_page(pymupdf.Rect(96, 698, 928, 1418), source, 0, clip=pymupdf.Rect(58, 690, 966, 1451))
-    label(author, 1483, 80)
+    label(author, 1483, 66, "tiro")
     cover.set_metadata({"title": title, "subject": subtitle, "author": author})
     cover.save(COVER_PDF, garbage=4, deflate=True)
     pixels = page.get_pixmap()
