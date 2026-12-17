@@ -29,11 +29,12 @@ def main():
     for group in years.findall(".//group"):
         if args.group and args.group.casefold() != group.get("name").casefold():
             continue
-        year = group.getparent()
-        programme = year.getparent().get("ref")
+        programme = next(group.iterancestors("programme")).get("ref")
+        year = next(group.iterancestors("year"), None)
+        scope = programme if year is None else f"{programme} / {year.get('name')}"
         refs = [(u.get("code"), chapters[u.get("ref")]) for u in group.findall("unit")]
         totals = [len(c.findall("section")) for _, c in refs]
-        print(f"{programme} / {year.get('name')} / {group.get('name')} — "
+        print(f"{scope} / {group.get('name')} — "
               f"{label(len(refs), 'chapter')}, {label(sum(totals), 'section')}")
         for (code, chapter), number in zip(refs, totals):
             title = "".join(chapter.find("title").itertext()).strip()
