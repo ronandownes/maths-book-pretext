@@ -448,25 +448,24 @@
       </chapter>
       <chapter xml:id="lc-hl-statistics-introduction"><title>The Normal Distribution</title>
         <introduction>
-        <p>Higher Level builds on every Ordinary Level learning outcome. The common material is in <xref ref="part-ol" text="title"/>; the Higher Level part adds the additional concepts, greater mathematical depth and more demanding applications. Revisit the Ordinary Level sections as needed.</p>
-        <p>Extend your work on probability and data to more advanced models and statistical inference.</p>
-        <p>Revisit <xref ref="lc-ol-counting" text="title"/> or try <xref ref="lc-sp-sampling" text="title"/>. In the Higher Level task, compare three ways of choosing pupils from five classes. Which methods involve random selection?</p>
-
-        <p>Recall the <xref ref="lc-normal-empirical-rule" text="title"/> in Ordinary Level before working with z-scores.</p>
+          <p>Some normal curves are tall and narrow. Others are low and wide. Their centres can lie on either side of zero. How can one table work for all of them?</p>
+          <p>Start with <xref ref="lc-normal-curves" text="title"/> or revisit the <xref ref="lc-normal-empirical-rule" text="custom">empirical rule</xref> from Ordinary Level. Later we will compare individual bottles with whole samples.</p>
         </introduction>
+        <xi:include href="./statistics/normal-curves.ptx"/>
+        <xi:include href="./statistics/normal-tables.ptx"/>
+        <xi:include href="./statistics/normal-inverse.ptx"/>
+        <xi:include href="./statistics/normal-symmetry.ptx"/>
+        <xi:include href="./statistics/normal-practice.ptx"/>
         <section xml:id="lc-hl-sampling-methods"><title>Sampling Methods</title>
   <paragraphs xml:id="lc-sp-sampling-hl">
     <title>Who chooses the pupils?</title>
+    <p>Revisit <xref ref="lc-ol-counting" text="title"/> or try <xref ref="lc-sp-sampling" text="title"/>. Which methods involve random selection?</p>
     <p>There are five classes of 12. Draw two names at random from each class. Each class is a <term>stratum</term>. This is stratified random sampling.</p>
     <p>Choose one whole class at random and include everybody in it. The class is the <term>cluster</term>. What if that class has a different start time?</p>
     <p>Ask volunteers at the gate until two from each class have answered. Each class has a <term>quota</term> of two. Meeting that target tells you nothing about whether volunteers resemble the pupils you missed.</p>
     <p>Two plans give exactly ten responses. Describe the difference in how those pupils were chosen, then check the three methods in the app.</p>
   </paragraphs>
         </section>
-        <xi:include href="./statistics/normal-tables.ptx"/>
-        <xi:include href="./statistics/normal-inverse.ptx"/>
-        <xi:include href="./statistics/normal-symmetry.ptx"/>
-        <xi:include href="./statistics/normal-practice.ptx"/>
         <xi:include href="./statistics/sample-means.ptx"/>
         <xi:include href="./statistics/mean-interval.ptx"/>
         <xi:include href="./statistics/proportion-interval.ptx"/>

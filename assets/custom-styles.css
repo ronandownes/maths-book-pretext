@@ -664,26 +664,27 @@
 }
 
 /* Statistics investigations. Keep the question, figure and next action together. */
-.ptx-content :is(#lc-which-mean,#lc-normal-empirical-rule,#lc-survey-margin,#lc-sample-means,#lc-mean-interval,#lc-proportion-interval) {
+.ptx-content :is(#lc-which-mean,#lc-normal-empirical-rule,#lc-normal-curves,#lc-survey-margin,#lc-sample-means,#lc-mean-interval,#lc-proportion-interval) {
   line-height: 1.62;
 }
-.ptx-content :is(#lc-which-mean,#lc-normal-empirical-rule,#lc-survey-margin,#lc-sample-means,#lc-mean-interval,#lc-proportion-interval) :is(.paragraphs,.example,.exercise) {
+.ptx-content :is(#lc-which-mean,#lc-normal-empirical-rule,#lc-normal-curves,#lc-survey-margin,#lc-sample-means,#lc-mean-interval,#lc-proportion-interval) :is(.paragraphs,.example,.exercise) {
   margin-block: 1.55rem;
 }
-.ptx-content a[href*="/lc_statistics_probability/sampling/"] {
+.ptx-content a[href*="/lc_statistics_probability/sampling/"],
+.ptx-content #lc-normal-curves a[href*="/normal_distribution/"] {
   font-weight: 650;
   text-decoration: underline;
   text-underline-offset: .2em;
 }
-.ptx-content :is(#lc-which-mean,#lc-normal-empirical-rule) table {
+.ptx-content :is(#lc-which-mean,#lc-normal-empirical-rule,#lc-normal-curves) table {
   font-variant-numeric: tabular-nums;
   margin-block: 1.25rem;
 }
-.ptx-content :is(#lc-which-mean,#lc-normal-empirical-rule) table tr:first-child {
+.ptx-content :is(#lc-which-mean,#lc-normal-empirical-rule,#lc-normal-curves) table tr:first-child {
   background: color-mix(in srgb, currentColor 7%, transparent);
 }
 @media print {
-  .ptx-content :is(#lc-which-mean,#lc-normal-empirical-rule,#lc-survey-margin,#lc-sample-means,#lc-mean-interval,#lc-proportion-interval) :is(figure,table) {
+  .ptx-content :is(#lc-which-mean,#lc-normal-empirical-rule,#lc-normal-curves,#lc-survey-margin,#lc-sample-means,#lc-mean-interval,#lc-proportion-interval) :is(figure,table) {
     break-inside: avoid;
   }
 }
