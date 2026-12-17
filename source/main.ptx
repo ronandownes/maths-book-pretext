@@ -295,6 +295,19 @@
                   </interactive>
                 </figure>
               </section>
+              <section xml:id="rise-run-and-distance">
+                <title>One triangle: slope and distance</title>
+                <p>Plot <m>A=(0,0)</m> and <m>B=(2,1)</m>. Go from <m>A</m> to <m>(2,0)</m>, then up to <m>B</m>. Say what you did: “Right two, up one.” The signed <term>run</term> is <m>+2</m>, and the signed <term>rise</term> is <m>+1</m>. The sides of the right triangle have lengths 2 and 1.</p>
+                <p><em>How steep?</em> Divide the rise by the run. The slope is <m>\dfrac12</m>. <em>How far?</em> Use Pythagoras. The straight-line distance is <m>\sqrt{2^2+1^2}=\sqrt5</m>. The same triangle answers two different questions.</p>
+                <p>Read that distance as “the square root of five units.” It is the positive number whose square is five. The exact length is <m>\sqrt5</m>; <m>2.24</m> is an approximation. A <term>surd</term> here is a root that stays irrational. This distance cannot be written exactly as a fraction of integers, even though both points have integer coordinates.</p>
+                <exercise><statement><p>Walk from <m>B</m> back to <m>A</m>. Say the new rise and run. What changes? What stays the same?</p></statement><answer><p>Left two and down one: run <m>-2</m>, rise <m>-1</m>. Both signs change but the slope is still <m>\dfrac12</m>. The distance stays <m>\sqrt5</m>.</p></answer></exercise>
+                <exercise><statement><p>Plot the points <m>(0,0)</m>, <m>(4,3)</m> and <m>(4,2)</m>. From the origin, find each slope and distance. Which distance is a whole number? Simplify the other root without rounding.</p></statement><answer><p>To <m>(4,3)</m>, slope <m>\dfrac34</m>, distance 5. To <m>(4,2)</m>, slope <m>\dfrac12</m>, distance <m>\sqrt{20}=2\sqrt5</m>. Pythagoras can give a whole number or an irrational length; a square-root sign alone does not settle it.</p></answer></exercise>
+                <paragraphs xml:id="pythagoras-grid-counting">
+                  <title>Optional investigation: how many dots fit in a circle?</title>
+                  <p>Put a dot at every integer grid point. A dot <m>(a,b)</m> lies within distance <m>r</m> of the origin when <m>a^2+b^2\leq r^2</m>. Draw circles of radius 1 and 2. Count the dots inside or on the edge, including the origin. How close are the counts to the areas?</p>
+                  <p>This leads to <url href="https://arxiv.org/abs/2610.21730">Gauss’s circle problem</url>. Its deeper number theory uses zeta functions. The <url href="https://www.claymath.org/millennium/Riemann-Hypothesis/">Riemann hypothesis</url> concerns the zeros of the Riemann zeta function and their connection to the distribution of primes. This is a connection through the mathematics used to study the counts, not a result you need to use Pythagoras.</p>
+                </paragraphs>
+              </section>
               <section xml:id="combine-straight-line-rules">
                 <title>Combine two straight-line rules</title>
                 <p>At the <em>same</em> input <m>x</m>, one rule gives <m>f(x)=2x+3</m> and another gives <m>g(x)=-x+4</m>. At <m>x=1</m>, the outputs are 5 and 3. Add the outputs to get 8, so <m>(1,8)</m> lies on the new graph. We are not adding the horizontal coordinates.</p>
