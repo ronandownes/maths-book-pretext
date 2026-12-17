@@ -117,6 +117,26 @@
 <p>Practise first with a numerical monomial, then with a variable and signed coefficients. The same law applies in every case.</p>
 </section>
 
+<section xml:id="expanding-two-letters">
+  <title>Two letters: which one are we solving for?</title>
+  <p>Start without a diagram. Say <m>2(x+y)+x</m> aloud: “Two copies of the whole bracket, then one extra <m>x</m>.” Expanding gives <m>2x+2y+x</m>. Collecting like terms gives <m>3x+2y</m>. We have rewritten the expression. There is no equation to solve yet.</p>
+  <exercise><statement><p>Expand <m>3(x-y)+2y</m>. Which terms can you collect? Say why you cannot collect the last two terms.</p></statement><answer><p><m>3x-3y+2y=3x-y</m>. The two <m>y</m>-terms can be collected. The <m>x</m>-term and the remaining <m>y</m>-term have different variable parts.</p></answer></exercise>
+  <paragraphs xml:id="two-letters-perimeter">
+    <title>Perimeter: same equation, two different questions</title>
+    <p>A rectangular garden is <m>x</m> metres long and <m>y</m> metres wide. Walk around its edge: <m>x+y+x+y</m>. Its perimeter is 30 m, so <m>2(x+y)=30</m>. Say what each letter measures before choosing which one to isolate.</p>
+    <me>x+y=15</me>
+    <p><em>Solve for <m>y</m>:</em> subtract <m>x</m> from both sides. The width is <m>y=15-x</m>. If the length is 9 m, the width is 6 m.</p>
+    <p><em>Solve for <m>x</m>:</em> subtract <m>y</m> from both sides. The length is <m>x=15-y</m>. If the width is 4 m, the length is 11 m.</p>
+    <p>Same relationship, different subject. The <term>subject</term> is the letter we have isolated. With only the perimeter given, neither side length has one fixed numerical value.</p>
+    <exercise><statement><p>Give two different whole-number pairs of side lengths for the same garden. What does 15 represent? Why is <m>y=30-x</m> wrong?</p></statement><answer><p>For example, 8 and 7 or 10 and 5. Fifteen is the length plus the width, half the perimeter. The full perimeter counts both lengths and both widths.</p></answer></exercise>
+  </paragraphs>
+  <paragraphs xml:id="two-letters-area">
+    <title>Area: choose which factor to undo</title>
+    <p>A different rectangular garden has area 36 square metres. This time the equation is <m>xy=36</m>. To find the width from the length, write <m>y=\dfrac{36}{x}</m>. To find the length from the width, write <m>x=\dfrac{36}{y}</m>. The side lengths are positive, so neither divisor can be zero.</p>
+    <exercise><statement><p>The length is 9 m. Find the width for the 30 m perimeter garden and for the 36 square metre garden. Explain why the answers differ.</p></statement><answer><p>The widths are 6 m and 4 m. Perimeter fixes a sum of side lengths; area fixes their product.</p></answer></exercise>
+  </paragraphs>
+  <exercise xml:id="two-letters-independent-check"><title>Choose your subject</title><statement><p>A rectangular pen uses 26 m of fencing. Its sides are <m>a</m> and <m>b</m> metres. Write an equation and solve it first for <m>b</m>, then for <m>a</m>. If the shorter side is 5 m, find the longer side and check your answer against the original perimeter.</p></statement><answer><p><m>2(a+b)=26</m>, so <m>b=13-a</m> and <m>a=13-b</m>. The longer side is 8 m, and <m>2(5+8)=26</m>.</p></answer></exercise>
+</section>
 <section xml:id="expanding-two-brackets">
 <title>Two brackets: apply the same law twice</title>
 <p>There is no new multiplication law. Treat one bracket as a complete factor and distribute the terms of the other bracket across it.</p>
