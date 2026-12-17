@@ -70,7 +70,7 @@
           <title>What will you do in LCA maths?</title>
           <p>In <xref ref="lca-applications" text="title"/>, you’ll apply maths to everyday situations. How many LEGO cubes are in a solid block? How can you count the ones you can’t see? Take the block apart, layer by layer. Now use that idea to work out how many boxes will fit in a crate.</p>
           <p>You’ll measure a classroom wall to decide how much paint to buy. You’ll also check a sample payslip against a timesheet to see if you’ve been paid for every hour you worked.</p>
-          <p><url href="https://ronandownes.github.io/lcamaths/#core">LCA learning outcomes</url></p>
+          <p><url href="https://ronandownes.github.io/learning-outcomes/?subject=lca-maths#core">LCA learning outcomes</url></p>
         </paragraphs>
         <paragraphs xml:id="preface-spatial-organisers">
           <title>Visual and spatial organisers</title>
@@ -478,7 +478,7 @@
       <shorttitle>Leaving Cert Applied</shorttitle>
       <chapter xml:id="lca-applications">
         <title>Mathematical Applications</title>
-        <p><url href="https://ronandownes.github.io/lcamaths/#core">LCA learning outcomes</url> · <url href="https://ronandownes.github.io/maths-book-pretext/lca-mathematical-applications.html">Modules and practice exercises</url></p>
+        <p><url href="https://ronandownes.github.io/learning-outcomes/?subject=lca-maths#core">LCA learning outcomes</url> · <url href="https://ronandownes.github.io/maths-book-pretext/lca-mathematical-applications.html">Modules and practice exercises</url></p>
         <paragraphs xml:id="lca-cubes">
           <title>How many LEGO cubes are in this block?</title>
           <p>Make a guess first. How will you count the cubes you can't see?</p>
