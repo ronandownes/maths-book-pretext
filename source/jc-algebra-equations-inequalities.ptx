@@ -290,6 +290,7 @@
       <exercise><statement><p><m>-4x+8=-x+2</m> and <m>-4x+8\leq-x+2</m></p></statement><answer><p>Add <m>4x</m>; keep <m>3x</m> on the right. The answers are <m>x=2</m> and <m>x\geq2</m>. Both starting coefficients were negative, but the right-hand one was larger.</p></answer></exercise>
       <exercise><statement><p><m>4x+1=4x+6</m> and <m>4x+1&lt;4x+6</m>. Why can't either side keep a positive coefficient here?</p></statement><answer><p>Subtracting <m>4x</m> cancels both terms. The equation reduces to the false statement <m>1=6</m>, so there are no solutions. The inequality reduces to the true statement <m>1&lt;6</m>, so every real number works.</p></answer></exercise>
       <p><em>Look back:</em> Dividing by a negative is valid in an equation and in an inequality. Why does the positive-coefficient route make the two methods easier to keep straight?</p>
+      <p><em>Next:</em> Move straight to <xref ref="functions-jsx-linear" text="title"/>. Solve an equation for <m>y</m>, plot the points it gives you, and see what the slope tells you.</p>
     </paragraphs>
   </section>
   <section xml:id="simultaneous-equations-chipper">
