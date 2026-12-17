@@ -106,6 +106,18 @@
     <p>What changed between the last equation in Set A and the first equation in Set B? Explain why that changes the operation we use.</p>
     <paragraphs xml:id="literal-unit-equations"><title>Generalise — use letters for constants</title><p>The same argument works if the constants are represented by letters. Solve for <m>x</m>.</p><me>x+a=b\qquad\Longrightarrow\qquad x=b-a</me><me>x-a=b\qquad\Longrightarrow\qquad x=b+a</me><p>Explain why each result follows from applying the same inverse operation to both sides. A letter can represent any fixed number, not just the specific numbers from the practice set.</p></paragraphs>
   </section>
+  <section xml:id="additive-reasoning-unknowns-both-sides">
+    <title>Additive Reasoning — Unknowns on Both Sides</title>
+    <p>We can subtract the same number or the same variable term from both sides of an equation. We preserve equality. On a number line the two equal quantities move together by the same amount. Subtracting a positive number moves both to the left. When we subtract <m>2x</m>, the direction depends on the sign of <m>x</m>, which we may not yet know.</p>
+    <p>Choose the smaller positive variable coefficient to eliminate, so the remaining coefficient is positive. We are still using additive reasoning; division comes later.</p>
+    <example>
+      <title>Eliminate the number, then the variable term</title>
+      <statement><p>Solve <m>4x+3=3x+11</m>.</p></statement>
+      <solution><p>Subtract 3 from both sides, then subtract <m>3x</m> from both sides.</p><md><mrow>4x+3-3\amp=3x+11-3</mrow><mrow>4x\amp=3x+8</mrow><mrow>4x-3x\amp=3x+8-3x</mrow><mrow>x\amp=8</mrow></md><p>We have solved the equation. Checking by substitution is good practice.</p></solution>
+    </example>
+    <p><term>Transpose</term> is a shortcut for adding or subtracting the same term on both sides: the term is written on the other side with the opposite sign.</p>
+    <p><url href="https://ronandownes.github.io/apps/algebra/equation-gestures/versions/v4/?activity=both">Explore the balance, number line and algebra</url>. Then complete the <url href="https://ronandownes.github.io/apps/algebra/equation-gestures/worksheets/unknowns-both-sides/">six-question worksheet</url>: one worked example, one small cue, and four independent questions.</p>
+  </section>
   <section xml:id="algebra-linear-divide-to-fractions">
     <title>Solving Linear Equations — Exact Fractional Solutions</title>
     <p>We now have a number multiplying <m>x</m>, rather than a number added to or subtracted from <m>x</m>. Undo multiplication by dividing both sides by the coefficient.</p>
