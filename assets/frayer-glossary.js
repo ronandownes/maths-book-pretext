@@ -3,6 +3,11 @@
 (() => {
   "use strict";
   const data = {
+    "z-score":["Zero marks the mean. The sign indicates which side of the mean the observation lies on.", ["−1.20 means 1.20 standard deviations below the mean", "0 marks the mean", "2.10 means 2.10 standard deviations above the mean"], ["A probability of 2.10", "An unscaled difference in minutes", "A negative probability below the mean"]],
+    "standardise":["For a mean of 40 and a standard deviation of 5, use (x − 40) ÷ 5.", ["35 gives −1", "40 gives 0", "46 gives 1.20"], ["Subtracting 40 without dividing by 5", "Dividing the original time by 5", "Subtracting the observation from 40 reverses the sign"]],
+    "cumulative-probability":["On a normal curve, accumulate area from the far left to the boundary.", ["P(Z ≤ 0) = 0.5000", "P(Z ≤ 1.20) ≈ 0.8849", "P(Z ≤ 2.10) ≈ 0.9821"], ["Height at the boundary", "Area to the right of the boundary", "Probability at one exact point on a continuous curve"]],
+    "complement":["Exactly one of an event and its complement occurs.", ["Rolling a six or rolling less than six on a standard die", "At most 40 minutes or more than 40 minutes", "Z ≤ 1.20 or Z > 1.20"], ["Heads and heads overlap", "At most 40 and at least 40 both include 40", "Less than 4 and more than 4 both omit 4"]],
+    "binomial":["The prefix bi means two. Read each term with its sign.", ["x + 3", "2x − 3", "x² + 4y"], ["3x is one term", "x + x simplifies to 2x", "x² + 6x + 9 has three terms"]],
     "commutative":["Swap the numbers. Do not change the operation. The answer must always stay the same.",["3 + 5 = 5 + 3","4 × 7 = 7 × 4","2 + 9 = 9 + 2"],["8 − 3 ≠ 3 − 8","12 ÷ 4 ≠ 4 ÷ 12","10 − 2 ≠ 2 − 10"]],
     "associative":["Keep the numbers in the same order. Move the brackets. The answer must always stay the same.",["(2 + 3) + 4 = 2 + (3 + 4)","(2 × 3) × 4 = 2 × (3 × 4)","(1 + 5) + 7 = 1 + (5 + 7)"],["(12 − 6) − 2 ≠ 12 − (6 − 2)","(24 ÷ 6) ÷ 2 ≠ 24 ÷ (6 ÷ 2)","(9 − 4) − 1 ≠ 9 − (4 − 1)"]],
     "absolute-value":["The absolute value is never negative. On the real number line it also measures distance from zero.",["|−4| = 4","|3| = 3","|0| = 0","|4 − 9| = 5"],["|−4| = −4 (incorrect)","|3| = −3 (incorrect)","|0| = 1 (incorrect)"]],
@@ -300,10 +305,10 @@
   });
   // Only explicitly marked terminology, not incidental words, becomes clickable.
   const titleToSlug=new Map(Object.keys(data).map(slug=>[slug.replace(/-/g," "),slug]));
-  document.querySelectorAll("em.terminology, span.terminology, em.term, span.term").forEach(node=>{
+  document.querySelectorAll("dfn.terminology, em.terminology, span.terminology, em.term, span.term").forEach(node=>{
     if(node.closest("a, button, dialog, .glossary, .frayer-dialog"))return;
     const title=node.textContent.trim().toLowerCase().replace(/[.,;:]+$/,"");
-    const slug=titleToSlug.get(title);
+    const slug=titleToSlug.get(title) || titleToSlug.get(title.replace(/-/g," "));
     if(!slug)return;
     node.classList.add("glossary-term-inline");
     node.tabIndex=0;

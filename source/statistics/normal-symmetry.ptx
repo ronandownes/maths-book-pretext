@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="lc-normal-symmetry">
+  <title>Negative z-scores and equal tails</title>
+  <objectives>
+    <title>Learning Intentions</title>
+    <ul><li><p>I can use symmetry to explain when to subtract a table entry from one.</p></li></ul>
+  </objectives>
+  <p><em>The table starts at zero. How can we find the area to the left of <m>-1.20</m>?</em> Sketch the curve and shade that tail. It must be smaller than half.</p>
+  <figure xml:id="lc-normal-tails-figure">
+    <caption>Fold the curve at zero. The two shaded tails coincide.</caption>
+    <image source="diagrams/normal-symmetry" width="92%"><shortdescription>Two matching regions are shaded, one to the left of minus 1.20 and one to the right of positive 1.20. Each area is approximately 0.1151.</shortdescription></image>
+  </figure>
+  <example xml:id="lc-normal-negative-example">
+    <title>Reflect the whole shaded region</title>
+    <statement><p>Find <m>P(Z\leq -1.20)</m>.</p></statement>
+    <solution>
+      <p>Reflect the line and the shading together. The left tail at <m>-1.20</m> lands on the right tail at <m>1.20</m>.</p>
+      <p>Look up <m>1.20</m> on <url href="https://ronandownes.github.io/ft/#page=37" visual="page 37">page 37</url>. Its left area is about <m>0.8849</m>. The right tail is the <term>complement</term>, the area needed to make the total up to one.</p>
+      <p><md>
+        <mrow>P(Z\leq -1.20)&amp;=P(Z\geq 1.20)</mrow>
+        <mrow>&amp;\approx 1-0.8849</mrow>
+        <mrow>&amp;=0.1151.</mrow>
+      </md></p>
+      <p>Check that <m>0.1151+0.8849=1</m>. A negative z-score still gives a positive area.</p>
+    </solution>
+  </example>
+  <paragraphs xml:id="lc-normal-reflection-proof">
+    <title>Why does the reflection always work?</title>
+    <p>In the formula for the curve, <m>t</m> occurs as <m>t^2</m>. Since <m>(-t)^2=t^2</m>, the heights at <m>t</m> and <m>-t</m> are equal. Every strip on one side has a matching strip of the same width and height on the other. Their areas agree.</p>
+    <p>For any <m>a&gt;0</m>, the left tail at <m>-a</m> equals the right tail at <m>a</m>. The latter and the area to the left of <m>a</m> make one whole. Hence <md>\Phi(-a)=1-\Phi(a).</md></p>
+  </paragraphs>
+  <exercise xml:id="lc-normal-complement-check">
+    <title>One minus a decimal</title>
+    <statement><p>Complete <m>1-0.9821</m>, <m>1-0.9750</m> and <m>1-0.9990</m>. Before using a calculator, check the size of each answer.</p></statement>
+    <solution><p>Write <m>1</m> as <m>1.0000</m>. The answers are <m>0.0179</m>, <m>0.0250</m> and <m>0.0010</m>. Check by adding each answer back to the original decimal.</p></solution>
+  </exercise>
+  <exercise xml:id="lc-normal-direct-right">
+    <title>Do you need to subtract?</title>
+    <statement><p>Find <m>P(Z&gt;-1.20)</m>. Which part of the picture do you need?</p></statement>
+    <solution><p>Everything to the right of <m>-1.20</m> reflects onto everything to the left of <m>1.20</m>. Use the table entry directly. The answer is about <m>0.8849</m>.</p></solution>
+  </exercise>
+  <exercise xml:id="lc-normal-inverse-negative">
+    <title>Reverse the reflection</title>
+    <statement><p>The left tail has area <m>0.0250</m>. On which side of zero is the line? Find its z-score.</p></statement>
+    <solution><p>The area is below half so the line is left of zero. Look up <m>1-0.0250=0.9750</m> to obtain <m>1.96</m>, then reflect the position to get <m>z\approx-1.96</m>.</p></solution>
+  </exercise>
+  <p>Try <url href="https://ronandownes.github.io/apps/lc_statistics_probability/normal_distribution/#complement" visual="One minus">one minus</url> and <url href="https://ronandownes.github.io/apps/lc_statistics_probability/normal_distribution/#negative" visual="Negative z">negative z</url>. Ask a partner to cover the number, point to the region and explain why it is above or below half.</p>
+</section>

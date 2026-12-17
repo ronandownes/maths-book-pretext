@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="lc-normal-practice">
+  <title>Try it, then check your working</title>
+  <objectives>
+    <title>Learning Intentions</title>
+    <ul><li><p>I can move between journey times, z-scores and areas and explain each answer in minutes or as a probability.</p></li></ul>
+  </objectives>
+  <p>Journey times <m>X</m> follow a normal model with mean <m>\mu=40</m> minutes and standard deviation <m>\sigma=5</m> minutes. If you have <m>46</m> minutes to spare, how likely are you to be late?</p>
+  <p>Sketch the region first. To <term>standardise</term> a time <m>x</m>, subtract the mean to find the difference in minutes. Divide by the standard deviation to count how many standard deviations that represents. <md>z=\frac{x-\mu}{\sigma}.</md></p>
+  <example xml:id="lc-normal-example">
+    <title>A right tail</title>
+    <statement><p>Find the probability of taking longer than <m>46</m> minutes.</p></statement>
+    <solution>
+      <p>The extra <m>6</m> minutes amount to <m>6/5=1.20</m> standard deviations above the mean. Shade to the right of <m>1.20</m>.</p>
+      <p><md>
+        <mrow>P(X&gt;46)&amp;=P(Z&gt;1.20)</mrow>
+        <mrow>&amp;\approx1-0.8849</mrow>
+        <mrow>&amp;=0.1151.</mrow>
+      </md></p>
+      <p>Under this model, about <m>11.5\%</m> of journeys take longer than <m>46</m> minutes.</p>
+    </solution>
+  </example>
+  <exercise xml:id="lc-normal-check-left">
+    <title>A shorter journey</title>
+    <statement><p>Find <m>P(X&lt;36)</m> using the table. Which line on the standard normal curve represents <m>36</m> minutes?</p></statement>
+    <solution><p>The line is at <m>z=(36-40)/5=-0.80</m>. By symmetry the left area is approximately <m>1-0.7881=0.2119</m>.</p></solution>
+  </exercise>
+  <exercise xml:id="lc-normal-check-middle">
+    <title>Between two times</title>
+    <statement><p>Find <m>P(36&lt;X&lt;46)</m>. Sketch the area to the left of <m>46</m>. Which part must you remove?</p></statement>
+    <solution><p>The boundaries are <m>z=-0.80</m> and <m>z=1.20</m>. Remove the area to the left of <m>-0.80</m> from the area to the left of <m>1.20</m>. The table gives <m>0.8849-0.2119=0.6730</m>.</p><p>Check all three regions together. <m>0.2119+0.6730+0.1151=1</m>.</p></solution>
+  </exercise>
+  <exercise xml:id="lc-normal-check-inverse">
+    <title>Allowing enough time</title>
+    <statement><p>About <m>90\%</m> of journeys finish within what time? Give your answer to the nearest minute.</p></statement>
+    <solution><p>Find the left area nearest <m>0.9000</m>. This gives <m>z\approx1.28</m>. Reverse the conversion using <m>x=\mu+z\sigma</m>. This gives <m>40+1.28(5)=46.4</m> minutes, or <m>46</m> minutes to the nearest minute.</p></solution>
+  </exercise>
+  <exercise xml:id="lc-normal-decision">
+    <title>Before you finish</title>
+    <statement><p>You can allow only a whole number of minutes. You want <em>at least</em> a <m>90\%</m> chance of arriving on time. Would you allow <m>46</m> or <m>47</m> minutes? Explain.</p></statement>
+    <solution><p>At <m>46</m> minutes, the chance is about <m>0.8849</m>, below the target. At <m>47</m> minutes, <m>z=1.40</m> and the chance is about <m>0.9192</m>. Allow <m>47</m> minutes. The earlier question asked for the nearest minute. This one asks you to reach a minimum probability.</p></solution>
+  </exercise>
+  <p>Practise <url href="https://ronandownes.github.io/apps/lc_statistics_probability/normal_distribution/#standardise" visual="From x to z">converting measurements</url>, then try a <url href="https://ronandownes.github.io/apps/lc_statistics_probability/normal_distribution/#exam" visual="Higher Level papers">past-paper question</url>.</p>
+  <p><url href="https://curriculumonline.ie/senior-cycle/senior-cycle-subjects/mathematics/" visual="Leaving Certificate Mathematics syllabus">Leaving Certificate Mathematics syllabus</url>, Strand 1, section 1.3, Outcomes of random processes.</p>
+</section>

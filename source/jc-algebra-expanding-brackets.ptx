@@ -254,8 +254,29 @@
 <section xml:id="expanding-square-discoveries">
 <title>Discovering Perfect Squares and Conjugates</title>
 <objectives><title>Learning Intentions</title><ol><li><p>Recognise equal or opposite cross-products.</p></li><li><p>Expand and factorise squares and differences of squares.</p></li><li><p>Identify the conjugate of a binomial.</p></li></ol></objectives>
+<paragraphs xml:id="square-binomial-reading">
+  <title>Where does the middle term come from?</title>
+  <p><em>Reading.</em> Read <m>(x+3)^2</m> aloud as <q>the square of the sum of <m>x</m> and three</q>. The bracket contains a <term>binomial</term>, an expression with two terms. Point to everything the small <m>2</m> applies to.</p>
+  <p><em>Exposition.</em> Squaring means multiplying the whole bracket by itself. <md>
+    <mrow>(x+3)^2&amp;=(x+3)(x+3)</mrow>
+    <mrow>&amp;=x(x+3)+3(x+3)</mrow>
+    <mrow>&amp;=x^2+3x+3x+9</mrow>
+    <mrow>&amp;=x^2+6x+9.</mrow>
+  </md> One <m>3x</m> comes from <m>x\times3</m> and the other from <m>3\times x</m>. Find both in the <url href="https://ronandownes.github.io/apps/apps/square-identities/" visual="Square identities app">square identities app</url>.</p>
+  <exercise xml:id="square-binomial-fluency">
+    <title>Fluency</title>
+    <statement><p>Predict the middle term of each square. Then expand <m>(x+4)^2</m>, <m>(x-3)^2</m> and <m>(2x-3)^2</m>.</p></statement>
+    <solution><p>The middle terms are <m>8x</m>, <m>-6x</m> and <m>-12x</m>. The expansions are <m>x^2+8x+16</m>, <m>x^2-6x+9</m> and <m>4x^2-12x+9</m>. In the last two products, <m>(-3)(-3)=9</m>.</p></solution>
+  </exercise>
+  <exercise xml:id="square-binomial-problem">
+    <title>Problem solving</title>
+    <statement><p>A square patio has side length <m>x</m> metres. Increasing its side length by <m>3</m> metres adds <m>39</m> square metres. Find the original side length.</p></statement>
+    <solution><p>The extra area is <m>(x+3)^2-x^2=6x+9</m>. Solving <m>6x+9=39</m> gives <m>6x=30</m> and <m>x=5</m>. The original side was <m>5</m> metres.</p></solution>
+  </exercise>
+  <p><em>Looking back.</em> Check with the original lengths. The area increases by <m>8^2-5^2=39</m> square metres. Draw the new square around the old one, keeping one corner fixed. Find the two strips of area <m>3x</m> and the corner of area <m>9</m>. Which pieces would you lose by writing <m>x^2+9</m>?</p>
+</paragraphs>
 <p>Throughout these examples, lowercase <m>a,b,c,d</m> denote fixed coefficients and uppercase <m>A,B</m> denote algebraic terms in identities; <m>x,y,z,n</m> are variables. In the general trinomial <m>Ax^2+Bx+C</m>, the capital letters instead denote fixed coefficients. Their meaning depends on the stated context.</p>
-<p>We could begin with the monic case or the general case. Here we choose the general case because the underlying structure is simple, and the monic case follows immediately by setting the leading coefficient equal to one.</p>
+<p>Now allow any coefficient of <m>x</m> inside the bracket. Setting <m>a=1</m> will bring us back to a square with a unit quadratic term.</p>
 <example xml:id="square-discover-general"><title>Equal cross-products</title>
 <statement><p>Expand <m>(ax+b)^2</m> using the ordinary distributive law, first writing two identical brackets.</p></statement>
 <solution><me>\begin{aligned}
@@ -264,7 +285,7 @@
 &amp;\equiv a^2x^2+2abx+b^2.
 \end{aligned}</me>
 <p>The inner and outer partial products are identical expressions: both are <m>abx</m>. This holds for every permitted value of the variables, not merely at a particular numerical substitution. The same observation is visible in the inline rainbow and display cross-product methods.</p>
-<p>For example, <m>(3x+4)^2\equiv9x^2+24x+16</m>. Setting <m>a=1</m> gives the monic case <m>(x+8)^2\equiv x^2+16x+64</m>.</p></solution></example>
+<p>For example, <m>(3x+4)^2\equiv9x^2+24x+16</m>. Setting <m>a=1</m> gives the example with a unit quadratic term <m>(x+8)^2\equiv x^2+16x+64</m>.</p></solution></example>
 <p>A <term>perfect algebraic square</term> is an expression that can be written as the square of an algebraic expression in the stated coefficient domain. For the square of a linear binomial with integer coefficients, the first and last terms must themselves be squares. But this is not sufficient: the middle term must be twice the product of the square roots, with the appropriate sign. For example, <m>9x^2+10x+16</m> is not a binomial square over the integers.</p>
 <me>(A+B)^2\equiv A^2+2AB+B^2,\qquad (A-B)^2\equiv A^2-2AB+B^2.</me>
 <p>Squaring does not distribute over addition: <m>(A+B)^2</m> is not generally <m>A^2+B^2</m>. The missing terms are the two cross-products.</p>
