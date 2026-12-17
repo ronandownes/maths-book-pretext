@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
   <xsl:variable name="programmes" select="document('years.xml')/programmes/programme"/>
-  <xsl:variable name="units" select="$programmes/year/group/unit"/>
+  <xsl:variable name="units" select="$programmes/year/group/unit | $programmes/group/unit"/>
 
   <!-- Assign the number before PreTeXt numbers sections, examples and cross-references. -->
   <xsl:template match="part/chapter" mode="division-serial-number">

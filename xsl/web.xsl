@@ -32,7 +32,7 @@
 
   <xsl:template match="chapter" mode="up-url">
     <xsl:apply-imports/>
-    <xsl:variable name="year" select="$units[@ref=current()/@xml:id]/../.."/>
+    <xsl:variable name="year" select="$units[@ref=current()/@xml:id]/ancestor::year"/>
     <xsl:if test="count($year/../year) &gt; 1">#<xsl:value-of select="$year/@id"/></xsl:if>
   </xsl:template>
 
@@ -91,6 +91,19 @@
   <!-- Name the destinations on the contents page and in the sidebar. -->
   <xsl:template match="book/frontmatter" mode="title-short">Preface and reading guide</xsl:template>
   <xsl:template match="book/backmatter" mode="title-short">Reference</xsl:template>
+
+  <!-- A PreTeXt part contains chapters only. Print keeps the welcome with
+       the first lesson. On the web, show it once above the lesson links. -->
+  <xsl:template match="part[@xml:id='part-fl']" mode="author-byline">
+    <xsl:apply-imports/>
+    <div id="fl-welcome">
+      <xsl:apply-templates select="chapter/paragraphs[@xml:id='fl-welcome']/p"/>
+    </div>
+  </xsl:template>
+  <xsl:template match="paragraphs[@xml:id='fl-welcome']"/>
+  <xsl:template match="paragraphs[@xml:id='fl-welcome']" mode="containing-filename">
+    <xsl:apply-templates select="ancestor::part" mode="containing-filename"/>
+  </xsl:template>
 
   <!-- Show the same student introduction above the chapter link on the LCA Part page. -->
   <xsl:template match="part[@xml:id='part-lca']" mode="author-byline">

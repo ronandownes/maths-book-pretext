@@ -341,13 +341,16 @@
       <title>Leaving Certificate Foundation Level</title>
       <shorttitle>Leaving Cert Foundation Level</shorttitle>
 
-      <!-- Fifth Year -->
       <chapter xml:id="fl-money">
         <title>Shopping and change</title>
+        <xi:include href="./fl-welcome.ptx"/>
         <p>You have €20. You buy three notebooks at €2.50 each and a pen for €1.20. How much change should you get?</p>
+        <p>Before you work it out, would you expect more or less than €10 in change? Why?</p>
         <p>Three notebooks cost <m>3 \times 2.50 = 7.50</m> euro. Add €1.20 for the pen. The total is €8.70.</p>
         <p>Count up from €8.70 to €10, then to €20. Your change is €1.30 plus €10, which is €11.30.</p>
+        <p><em>How can you check?</em> You spent less than €10, so you should get more than €10 back. Now work backwards. Your bill and your change should make €20. They do. <m>8.70 + 11.30 = 20.00</m>.</p>
         <p>Try it with four notebooks and one pen. Check that your total and your change add up to €20.</p>
+        <p><url href="https://ronandownes.github.io/learning-outcomes/?subject=lc-foundation#section-3-1-continued-outcome-6">Learning outcome 8.1 · Number systems</url> — I can tell if my answer makes sense and check it by working backwards.</p>
       </chapter>
     </part>
 

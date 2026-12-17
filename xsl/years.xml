@@ -80,11 +80,9 @@
     </year>
   </programme>
   <programme ref="part-fl">
-    <year id="fifth-year" name="Fifth Year">
-      <group name="Number">
-        <unit code="FL50" ref="fl-money"/>
-      </group>
-    </year>
+    <group name="Number">
+      <unit code="FL50" ref="fl-money"/>
+    </group>
   </programme>
   <programme ref="part-ol">
     <year id="fifth-year" name="Fifth Year">
