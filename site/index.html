@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="First Steps in Maths by Ronan Downes. An Irish School Maths Programme from Well Connected. Junior Cycle, TY, Leaving Certificate (FL, OL, HL), LCA, L2LP and L1LP.">
+  <meta name="description" content="First Steps in Maths by Ronan Downes. A Well Connected book for all Irish school maths programmes, from Junior Cycle through Transition Year to Leaving Certificate (FL, OL, HL), LCA, L2LP and L1LP.">
   <meta name="theme-color" content="#ffffff">
   <title>First Steps in Maths | Well Connected</title>
   <link rel="icon" href="well-connected-favicon.svg" type="image/svg+xml">
@@ -43,6 +43,9 @@
     @media(max-width:940px){.topic-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:630px){.topic-links{grid-template-columns:1fr}}
     .topic-links a{min-height:44px;display:inline-flex;align-items:center;font-size:1rem}
+    .outcomes{display:flex;align-items:baseline;gap:.45rem 1.6rem;flex-wrap:wrap;padding-top:1.1rem;margin-top:1.1rem;border-top:1px solid var(--line)}
+    .outcomes h2{margin:0}
+    .outcomes a{display:inline-flex;align-items:center;min-height:40px}
     .site-footer{border-top:1px solid var(--line);padding:.8rem 0;color:var(--muted)}
     .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
     .footer-inner p{margin:0;font-size:.9rem}
@@ -84,12 +87,12 @@
     <section class="hero" aria-labelledby="book-title">
       <figure class="book-figure">
         <a class="cover-link" href="mathematics-book.html" aria-label="Open First Steps in Maths">
-          <img class="book-cover" src="external/well-connected-maths-cover-current.webp?v=8" alt="First Steps in Maths by Ronan Downes" width="1024" height="1536" fetchpriority="high">
+          <img class="book-cover" src="external/well-connected-maths-cover-current.webp?v=9" alt="First Steps in Maths by Ronan Downes" width="1024" height="1536" fetchpriority="high">
         </a>
       </figure>
       <div class="hero-copy">
         <h1 id="book-title">First Steps in Maths</h1>
-        <p class="subtitle">An Irish School Maths Programme</p>
+        <p class="subtitle">All Irish School Maths Programmes</p>
         <p class="author">Ronan Downes</p>
         <div class="actions">
           <a class="button button-primary" href="mathematics-book.html">
@@ -105,13 +108,18 @@
       <nav class="topic-links" aria-label="Programmes">
         <a href="part-jc.html">JC · Junior Cycle</a>
         <a href="part-ty.html">TY · Transition Year</a>
-        <a href="part-lca.html">LCA · Leaving Certificate Applied</a>
         <a href="part-fl.html">FL · Foundation Level</a>
         <a href="part-ol.html">OL · Ordinary Level</a>
         <a href="part-hl.html">HL · Higher Level</a>
+        <a href="part-lca.html">LCA · Leaving Certificate Applied</a>
         <a href="part-l2lp.html">L2LP · Level 2 Learning Programmes</a>
         <a href="part-l1lp.html">L1LP · Level 1 Learning Programmes</a>
         <a href="mathematics-book.html"><strong>All book contents</strong></a>
+      </nav>
+      <nav class="outcomes" aria-labelledby="outcomes-heading">
+        <h2 id="outcomes-heading">Learning outcomes</h2>
+        <a href="/learning-outcomes/?subject=jc-maths">Junior Cycle · Strands 1–5</a>
+        <a href="/learning-outcomes/?subject=lc-maths">Leaving Certificate · Strands 6–10</a>
       </nav>
     </section>
   </main>

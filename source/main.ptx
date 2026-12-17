@@ -5,7 +5,7 @@
   </docinfo>
   <book xml:id="mathematics-book">
     <title>First Steps in Maths</title>
-    <subtitle>An Irish School Maths Programme</subtitle>
+    <subtitle>All Irish School Maths Programmes</subtitle>
     <frontmatter>
       <bibinfo>
         <author>
@@ -31,6 +31,7 @@
         <paragraphs xml:id="preface-individual-progression">
           <title>Your own learning path</title>
           <p><xref ref="jc-learning-paths" text="title"/>. Algebra 1, 2 and 3 roughly follow first, second and third year. The words beside the number tell you what you’ll learn. You can move ahead in one topic and take more time with another.</p>
+          <p>Our <url href="https://ronandownes.github.io/learning-outcomes/">learning outcomes index</url> follows you from Junior Cycle (strands 1–5) into Leaving Certificate (strands 6–10). For example, you meet Statistics and Probability in <url href="https://ronandownes.github.io/learning-outcomes/?subject=jc-maths#statistics-and-probability-strand">strand 5</url> and return to it in <url href="https://ronandownes.github.io/learning-outcomes/?subject=lc-maths#statistics-and-probability">strand 6</url>.</p>
           <p>You can also go straight to <xref ref="jc-second-year-practice" text="title"/>.</p>
         </paragraphs>
         <paragraphs xml:id="preface-digital-learning">
