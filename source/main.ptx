@@ -283,6 +283,7 @@
                 <me>m=\dfrac{\text{change in }y}{\text{change in }x}=\dfrac{y_2-y_1}{x_2-x_1},\qquad x_2\ne x_1</me>
                 <p>In <m>y=mx+c</m>, <m>m</m> tells you how fast the line rises or falls and <m>c</m> gives the value at <m>x=0</m>. A horizontal line has slope zero; a vertical line has undefined slope and cannot be written in this explicit form. In the slider below, <m>a</m> plays the role of <m>m</m>, and <m>b</m> plays the role of <m>c</m>.</p>
                 <exercise><statement><p>Plot <m>(0,4)</m> and <m>(2,1)</m>. Say what happens as you go right, then find the slope. If you start from the other point, what happens to both differences?</p></statement><answer><p>Go right 2 and down 3, giving <m>-\dfrac32</m>. In reverse, go left 2 and up 3. Both differences change sign; their ratio stays <m>-\dfrac32</m>.</p></answer></exercise>
+                <p>Try the <url href="https://ronandownes.github.io/apps/coordinate-geometry/slope/">slope activity</url>: move both points, predict the signed rise and run, then check the ratio.</p>
                 <figure xml:id="figure-jsx-linear">
                   <caption>Explore the slope and the y-intercept of a straight line.</caption>
                   <interactive xml:id="interactive-jsx-linear" platform="jsxgraph" width="85%" aspect="1:1">
