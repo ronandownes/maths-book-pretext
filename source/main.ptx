@@ -453,12 +453,33 @@
         <p>Revise <xref ref="jc-geometry-reference-entry"/> as needed. Higher Level teaching chapters for this strand are in development.</p>
       </chapter>
       <chapter xml:id="lc-hl-counting-extension"><title>Selections and Binomial Coefficients</title>
-        <p>Revisit <xref ref="lc-ol-counting" text="title"/> at Ordinary Level. An arrangement takes account of order. A selection does not.</p>
+        <p>Revisit <xref ref="lc-ol-counting" text="title"/> at Ordinary Level. Before you calculate, ask: <em>Am I creating a sequence or a set?</em> In this chapter we count arrangements and selections of distinct objects without repetition.</p>
         <section xml:id="lc-hl-counting-selections"><title>Combinations</title>
           <p><em>Before we begin:</em> Four pupils volunteer. Which gives more outcomes: choosing two for a team or assigning a captain and a secretary? Make a prediction, then test it.</p>
-          <paragraphs xml:id="lc-hl-counting-literacy"><title>Literacy wall</title><p>Do you know these words? Explain each in your own words, then compare.</p><ul><li><p><term>Distinct</term>: different objects; none are identical in this model.</p></li><li><p><term>Arrange</term> or <term>permute</term>: put objects in particular positions. Order matters.</p></li><li><p><term>Select</term> or <term>choose</term>: form a group. A <term>combination</term> is a selection in which order does not matter.</p></li><li><p><term>Without repetition</term>: use each object at most once.</p></li><li><p><term>Factor</term>: a number being multiplied. <term>Product</term>: the result. <term>Factorial</term>: the product of consecutive positive integers down to one.</p></li><li><p><term>Numerator</term>: the expression above the fraction bar. <term>Denominator</term>: the expression below it.</p></li><li><p><m>n</m> is the number available; <m>r</m> is the number arranged or selected.</p></li></ul><p>Watch the phrases: <q>choose a committee</q> and <q>award first, second and third place</q>. The word <q>choose</q> alone does not determine the method: choosing a captain and secretary creates different roles.</p></paragraphs>
+          <p>Take three cards labelled A, B and C. Use each card exactly once. How many different sequences can you make by arranging the cards in a row? How many different sets can you make by selecting all three cards?</p>
+          <table xml:id="lc-hl-sequence-or-set">
+            <title>Six different sequences, one set</title>
+            <tabular halign="center">
+              <row header="yes"><cell>Arrange: create a sequence</cell><cell>Select: create a set</cell></row>
+              <row><cell><m>\boxed{\mathrm A}\ \boxed{\mathrm B}\ \boxed{\mathrm C}</m></cell><cell/></row>
+              <row><cell><m>\boxed{\mathrm A}\ \boxed{\mathrm C}\ \boxed{\mathrm B}</m></cell><cell/></row>
+              <row><cell><m>\boxed{\mathrm B}\ \boxed{\mathrm A}\ \boxed{\mathrm C}</m></cell><cell><m>\{A,B,C\}</m></cell></row>
+              <row><cell><m>\boxed{\mathrm B}\ \boxed{\mathrm C}\ \boxed{\mathrm A}</m></cell><cell/></row>
+              <row><cell><m>\boxed{\mathrm C}\ \boxed{\mathrm A}\ \boxed{\mathrm B}</m></cell><cell/></row>
+              <row><cell><m>\boxed{\mathrm C}\ \boxed{\mathrm B}\ \boxed{\mathrm A}</m></cell><cell/></row>
+              <row><cell>6 permutations</cell><cell>1 combination</cell></row>
+              <row><cell>Order matters.</cell><cell>Order does not matter.</cell></row>
+            </tabular>
+          </table>
+          <p>A <term>sequence</term> is an ordered list: <m>(A,B,C)\ne(C,B,A)</m>. A <term>set</term> is a collection of distinct elements: <m>\{A,B,C\}=\{C,B,A\}</m>. Changing the order changes the sequence, but not the set.</p>
+          <p>Any of three cards can go first, either of the remaining two can go second, and only one can go last. So there are <m>3\times2\times1=3!=6</m> sequences for this one set. When we want to count sets of three rather than sequences, we divide the number of sequences by six.</p>
+          <exercise xml:id="lc-hl-sequence-or-set-check">
+            <statement><p>Add a fourth card, D. Without repetition, list all the sets of three cards. How many sequences can you create from each set? How many sequences are possible altogether?</p></statement>
+            <answer><p>The sets are <m>\{A,B,C\}</m>, <m>\{A,B,D\}</m>, <m>\{A,C,D\}</m> and <m>\{B,C,D\}</m>. Each gives six sequences, so there are four sets and <m>4\times6=24</m> sequences. The check is <m>4\times3\times2=24</m>.</p></answer>
+          </exercise>
+          <paragraphs xml:id="lc-hl-counting-literacy"><title>Literacy wall</title><p>Do you know these words? Explain each in your own words, then compare.</p><ul><li><p><term>Distinct</term>: different objects; none are identical in this model.</p></li><li><p><term>Arrange</term> or <term>permute</term>: put objects in particular positions to form a sequence. Order matters.</p></li><li><p><term>Select</term> or <term>choose</term>: form a set when the order is irrelevant. A <term>combination</term> is such a selection.</p></li><li><p><term>Sequence</term>: an ordered list of elements. <term>Set</term>: a collection of distinct elements, with no regard to order.</p></li><li><p><term>Without repetition</term>: use each object at most once.</p></li><li><p><term>Factor</term>: a number being multiplied. <term>Product</term>: the result. <term>Factorial</term>: the product of consecutive positive integers down to one.</p></li><li><p><term>Numerator</term>: the expression above the fraction bar. <term>Denominator</term>: the expression below it.</p></li><li><p><m>n</m> is the number available; <m>r</m> is the number arranged or selected.</p></li></ul><p>Watch the phrases: <q>choose a committee</q> and <q>award first, second and third place</q>. The word <q>choose</q> alone does not determine the method: choosing a captain and secretary creates different roles.</p></paragraphs>
           <p><url href="https://ronandownes.github.io/apps/lc_statistics_probability/counting/">Open Arrange or select?</url> Use the literacy wall, coloured counters, adjustable language support and calculator methods. The mathematical questions stay the same when you change the language setting.</p>
-          <paragraphs xml:id="lc-hl-counting-model"><title>See the difference</title><p>Take four different objects A, B, C and D. Choose two. List the six groups AB, AC, AD, BC, BD and CD. Now reverse each pair. The group AB is the same group as BA, but the arrangement AB is different from BA. There are twelve arrangements and six selections.</p></paragraphs>
+          <paragraphs xml:id="lc-hl-counting-model"><title>See the difference</title><p>Take four different objects A, B, C and D. Choose two. List the six sets <m>\{A,B\}</m>, <m>\{A,C\}</m>, <m>\{A,D\}</m>, <m>\{B,C\}</m>, <m>\{B,D\}</m> and <m>\{C,D\}</m>. For each set, make the two possible sequences. For example, <m>(A,B)\ne(B,A)</m>, but <m>\{A,B\}=\{B,A\}</m>. There are twelve sequences and six sets.</p></paragraphs>
           <example>
             <statement><p>Choose three pupils from eight. How many different groups are possible?</p></statement>
             <solution>
@@ -468,7 +489,7 @@
               <p><md number="no">\binom{8}{3}=\frac{336}{6}=56</md></p>
             </solution>
           </example>
-          <p>In general, each group of <m>r</m> pupils occurs in <m>r!</m> orders. Divide the number of ordered arrangements by <m>r!</m> to get <m>\binom nr=\frac{n!}{r!(n-r)!}</m>, with <m>0\leq r\leq n</m>.</p>
+          <p>In general, each set of <m>r</m> distinct objects produces <m>r!</m> sequences. Divide the number of sequences by <m>r!</m> to count sets: <m>\binom nr=\frac{n!}{r!(n-r)!}</m>, with <m>0\leq r\leq n</m>.</p>
           <paragraphs xml:id="lc-hl-counting-products"><title>Calculate without the factorial buttons</title>
             <p>Write exactly <m>r</m> factors in the numerator, starting at <m>n</m> and counting down. Write exactly <m>r</m> factors in the denominator, starting at one and counting up.</p>
             <me>\binom{10}{4}=\dfrac{10\times9\times8\times7}{1\times2\times3\times4}=210</me>
