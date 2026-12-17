@@ -258,25 +258,7 @@
       <p>Put two counters at 2 and 7. The counter at 2 is left of the one at 7. Now move each counter to its opposite across zero. The first is at <m>-2</m>, now <em>right</em> of <m>-7</m>. So <m>2&lt;7</m> becomes <m>-2&gt;-7</m>. Reflect the whole ray for <m>x&lt;7</m>: the open circle moves to <m>-7</m> and the ray points right. That is why <m>-x&gt;-7</m>.</p>
       <figure xml:id="inequalities-reflection-picture">
         <caption>The same two markers, reflected across zero. Follow the markers and see their order reverse.</caption>
-        <image width="95%"><description><p>On the top line, 2 is to the left of 7 and the open-ended ray goes left from 7. On the lower line, negative 2 is to the right of negative 7 and the reflected ray goes right from negative 7.</p></description>
-          <latex-image-code><![CDATA[
-\begin{tikzpicture}[x=.42cm,y=1cm]
-\foreach \y in {0,2} {
-  \draw[<->] (-9,\y)--(9,\y);
-  \draw (0,\y-.12)--(0,\y+.12) node[above=2pt] {$0$};
-}
-\draw[blue,very thick,->] (7,2)--(-8.6,2);
-\draw[blue,very thick,->] (-7,0)--(8.6,0);
-\draw[blue,thick,fill=white] (7,2) circle (2.5pt) node[below=4pt] {$7$};
-\draw[blue,thick,fill=white] (-7,0) circle (2.5pt) node[below=4pt] {$-7$};
-\fill[green!45!black] (2,2) circle (2.5pt) node[below=4pt] {$2$};
-\fill[green!45!black] (-2,0) circle (2.5pt) node[below=4pt] {$-2$};
-\draw[dashed] (0,.25)--(0,1.8);
-\node at (0,2.7) {$x<7$};
-\node at (0,-.8) {$-x>-7$};
-\end{tikzpicture}
-]]></latex-image-code>
-        </image>
+        <image source="inequality-reflection.svg" width="95%"><description><p>On the top line, 2 is to the left of 7 and the open-ended ray goes left from 7. On the lower line, negative 2 is to the right of negative 7 and the reflected ray goes right from negative 7.</p></description></image>
       </figure>
       <exercise><statement><p>Start with <m>-3&lt;1</m>. Predict where both counters will land when reflected. Write the new comparison. Did it matter that one starting number was already negative?</p></statement><answer><p><m>-3</m> becomes 3 and 1 becomes <m>-1</m>, so <m>3&gt;-1</m>. Reflection reverses order regardless of the signs of the starting numbers.</p></answer></exercise>
     </paragraphs>
