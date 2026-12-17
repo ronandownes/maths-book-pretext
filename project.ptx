@@ -4,10 +4,20 @@
     <target name="web" format="html" xsl="web.xsl" deploy-dir=".">
       <stringparams html.css.extra="external/custom-styles.css"/>
     </target>
-    <target name="print-latex" format="latex" output-dir="print-latex" output-filename="main.tex"/>
-    <target name="print" format="pdf" output-filename="well-connected-maths.pdf" deploy-dir="downloads"/>
+    <!-- Preserve spaces in descriptive link labels in the printed editions. -->
+    <target name="print-latex" format="latex" output-dir="print-latex" output-filename="main.tex">
+      <stringparams latex.preamble.early="\PassOptionsToPackage{obeyspaces,spaces}{url}"
+                    latex.preamble.late="\urlstyle{same}"/>
+    </target>
+    <target name="print" format="pdf" output-filename="well-connected-maths.pdf" deploy-dir="downloads">
+      <stringparams latex.preamble.early="\PassOptionsToPackage{obeyspaces,spaces}{url}"
+                    latex.preamble.late="\urlstyle{same}"/>
+    </target>
     <target name="counting" format="pdf" source="counting.ptx" publication="booklet.ptx"
-            latex-engine="xelatex" output-filename="first-steps-counting.pdf"/>
+            latex-engine="xelatex" output-filename="first-steps-counting.pdf">
+      <stringparams latex.preamble.early="\PassOptionsToPackage{obeyspaces,spaces}{url}"
+                    latex.preamble.late="\urlstyle{same}"/>
+    </target>
     <target name="runestone" format="html" platform="runestone"/>
   </targets>
 </project>
