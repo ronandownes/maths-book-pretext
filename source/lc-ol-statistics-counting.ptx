@@ -78,6 +78,10 @@
     <me>n!=n(n-1)!\qquad\Longleftrightarrow\qquad (n-1)!=\dfrac{n!}{n}\quad(n\geq1).</me>
     <p>Given <m>10!=3{,}628{,}800</m>, find <m>9!</m> without a calculator. Go back one step: divide by 10.</p>
     <me>9!=\dfrac{10!}{10}=3{,}628{,}800\div10=362{,}880.</me>
+    <paragraphs xml:id="p51-say-the-digits">
+      <title>How we say the answer</title>
+      <p>For three digits, either way is fine: say <q>three hundred and sixty-five</q> or <q>three six five</q>. Once we get to four digits or more, we'll usually say the digits from left to right. For <m>5{,}400</m>, say <q>five four zero zero</q>. On the page, keep the commas. It is the same number either way.</p>
+    </paragraphs>
     <paragraphs xml:id="p51-factorial-mental">
       <title>Mental maths: carry the answer forward</title>
       <p>Start from <m>2!=2</m>. Multiply by 3 to get <m>3!=6</m>; multiply that by 4 to get <m>4!=24</m>. Keep the answer in your head: <m>24\times5=120</m>, then <m>120\times6=720</m>.</p>
