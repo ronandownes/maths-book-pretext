@@ -63,6 +63,11 @@
           <p>Any time you're reading this book is a good time. If you're on the bus or just relaxing with your phone, read on. When you're sitting down to learn, though, <em>read with a pen in your hand</em>. Have paper to write on and a calculator nearby. Stop before the next line. Make a prediction, sketch the idea or try the calculation yourself.</p>
           <p>Learn a fact, then learn what you can do with it. If you know <m>5!=120</m>, you have a jump-off point for <m>6!</m> and <m>7!</m>. Choosing a useful starting point or method is what I mean by <em>strategic competence</em>. Don't just ask whether a method works. Ask why you'd choose it here.</p>
         </paragraphs>
+        <paragraphs xml:id="preface-reading-language">
+          <title>Choose your reading language</title>
+          <p>Where you see <em>Reading language</em>, you can choose <em>Plain</em> or <em>Formal</em>. Plain language spells the idea out in everyday words. Formal mathematical language can say the same thing in fewer words once you know what those words mean.</p>
+          <p><q>Think about how you worked it out</q> and <q>Reflect on your strategy</q> ask you to do the same thinking. Changing the language doesn't change the maths, the question or what's expected of you. Use the wording that helps you think.</p>
+        </paragraphs>
         <paragraphs xml:id="preface-digital-learning">
           <title>What can you try in an app?</title>
           <p>I could load these pages with bells and whistles, and you'll have all the tools you need. But there's a time and a place. Often I'll choose to keep this a book. Reading is one of the most important ways into maths: you can stop, go back a line and think. When an app lets you see or try something the page can't, I'll point you to it. You don't need to click anything to follow the explanation.</p>
