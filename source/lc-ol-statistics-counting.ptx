@@ -121,6 +121,22 @@
       <p><em>Count directly.</em> Forget the pattern for a moment. <q>I've got nothing at all. How many ways can I arrange it?</q> Look at the empty row. You've already done it, and you've done it once. That's one empty arrangement, not zero arrangements.</p>
       <p>Now check <m>1!</m> and <m>0!</m> on the calculator. Both routes give the same answer.</p>
     </paragraphs>
+    <example xml:id="p51-calculate-nine-factorial">
+      <title>Calculate nine factorial</title>
+      <statement><p>Calculate <m>9!</m>.</p></statement>
+      <solution><p>Multiplying nine factors by hand is possible. Here we're practising the shortcut: enter 9, choose Factorial (<m>!</m>), and evaluate.</p><me>9!=362{,}880.</me></solution>
+    </example>
+    <exercise xml:id="p51-factorial-six">
+      <title>Six factorials to try</title>
+      <statement>
+        <p>Do the top row mentally. Use the factorial key for the bottom row, then check one by multiplying the previous factorial.</p>
+        <tabular halign="center">
+          <row><cell>(a) <m>3!</m></cell><cell>(b) <m>5!</m></cell><cell>(c) <m>6!</m></cell></row>
+          <row><cell>(d) <m>7!</m></cell><cell>(e) <m>8!</m></cell><cell>(f) <m>10!</m></cell></row>
+        </tabular>
+      </statement>
+      <answer><p>(a) <m>6</m>; (b) <m>120</m>; (c) <m>720</m>; (d) <m>5{,}040</m>; (e) <m>40{,}320</m>; (f) <m>3{,}628{,}800</m>.</p></answer>
+    </exercise>
   </section>
   <section xml:id="lc-ol-counting-mathematical-words">
     <title>Mathematical words and distinct letters</title>
