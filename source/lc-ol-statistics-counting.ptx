@@ -105,7 +105,12 @@
       <statement><p>Starting with <m>0!=1</m>, use repeated multiplication (or the calculator's Ans key) to build a factorial table up to <m>12!</m>. Find the first factorial with nine digits.</p></statement>
       <answer><p><m>12!=479{,}001{,}600</m> is the first factorial with nine digits.</p></answer>
     </exercise>
-    <p>On the Casio fx-83GT CW or fx-85GT CW, enter 8, open CATALOG, choose Probability, choose Factorial(!), and press EXE. The result is <m>8!=40{,}320</m>. See the <url href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/advanced_calculations/probability.html">calculator manual</url>.</p>
+    <paragraphs xml:id="p51-check-factorial-key">
+      <title>Find the factorial key</title>
+      <p>Learn the chain up to <m>6!=720</m> so you don't need the calculator for those values. When you first find the factorial key, though, start with <m>6!</m>. You already know what this should return. If you get 720, check <m>4!</m>, <m>5!</m> and <m>3!</m> as well.</p>
+      <p>On the Casio fx-83GT CW or fx-85GT CW, enter 6, open CATALOG, choose Probability, choose Factorial(!), and press EXE. See the <url href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/advanced_calculations/probability.html">calculator manual</url>.</p>
+      <p>Before you press anything else, predict <m>1!</m> and <m>0!</m>. What are we counting? With one object, there's one way to put it in a row. With no objects, there's one empty row. Zero objects does not mean zero arrangements. Now check both predictions.</p>
+    </paragraphs>
   </section>
   <section xml:id="lc-ol-counting-mathematical-words">
     <title>Mathematical words and distinct letters</title>
