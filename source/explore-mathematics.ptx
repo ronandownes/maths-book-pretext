@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<appendix xml:id="explore-mathematics">
+  <title>Explore Mathematics</title>
+  <introduction><p>Go beyond this book. These selected external resources offer different explanations, authentic data and conversations with mathematicians. Choose the ones that help you understand a topic or explore a question of your own. Some material goes beyond the Irish school syllabus.</p></introduction>
+  <section xml:id="explore-statistics">
+    <title>Statistics and Probability</title>
+    <paragraphs xml:id="resource-libretexts-hypothesis-testing"><title>Hypothesis testing — Statistics LibreTexts</title>
+      <p><url href="https://stats.libretexts.org/Bookshelves/Introductory_Statistics/OpenIntro_Statistics_%28Diez_et_al%29./04%3A_Foundations_for_Inference/4.04%3A_Hypothesis_Testing">OpenIntro Statistics, Section 4.4: Hypothesis Testing</url>. David Diez, Christopher Barr and Mine Çetinkaya-Rundel. Explore null and alternative hypotheses, p-values, significance levels and confidence intervals through examples involving real data. Suggested for Leaving Cert Higher Level extension and teachers. Some methods and notation go beyond our syllabus.</p>
+    </paragraphs>
+    <paragraphs xml:id="resource-openintro-statistics"><title>OpenIntro Statistics</title>
+      <p><url href="https://www.openintro.org/book/os/">OpenIntro Statistics textbook and resources</url>. A free PDF textbook aimed primarily at introductory college statistics. Useful for extending school statistics and for teachers.</p>
+    </paragraphs>
+    <paragraphs xml:id="resource-census-at-school"><title>Irish data for investigations</title>
+      <p><url href="https://censusatschool.ie/get-data/">CensusAtSchool: Get Data</url>. Explore survey data from school pupils. Suitable for Junior Cycle and TY projects as well as Leaving Cert statistical investigations. Ask whether the participants are representative before drawing conclusions about all pupils.</p>
+    </paragraphs>
+  </section>
+  <section xml:id="explore-mathematical-thinking">
+    <title>Mathematical Thinking and AI</title>
+    <paragraphs xml:id="resource-oxford-goriely"><title>The Day Mathematics Changed: The AI Crisis</title>
+      <p><url href="https://www.youtube.com/watch?v=gnOr9TbViPk">Oxford Mathematics public lecture by Alain Goriely</url>. For TY discussion and teacher enrichment: how computers and AI are changing mathematical research. <url href="https://www.maths.ox.ac.uk/node/86499">Oxford lecture information</url>.</p>
+    </paragraphs>
+    <paragraphs xml:id="resource-oxford-ai-conversation"><title>Oxford Mathematics in Conversation on AI</title>
+      <p><url href="https://www.maths.ox.ac.uk/node/86322">Ben Green and James Maynard in conversation with Jan Obłój</url>. The Oxford page links to the film. For TY and teachers: discuss discovery, proof, reliability and the changing work of mathematicians.</p>
+    </paragraphs>
+  </section>
+</appendix>
