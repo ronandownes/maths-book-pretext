@@ -80,6 +80,12 @@
     </figure>
     <p>In the app, increase the last input to see larger factorials. The axes rescale inside the same box. The printed plot always stops at <m>9!=362{,}880</m>.</p>
     <p>Each factorial can be obtained from the preceding factorial by multiplying by the next integer: <m>n!=n(n-1)!</m> for <m>n\geq1</m>.</p>
+    <exercise xml:id="p51-factorial-mental">
+      <title>Mental maths: carry the answer forward</title>
+      <statement><p>Start from <m>2!=2</m>. Say what to multiply by, then give <m>3!</m>, <m>4!</m>, <m>5!</m>, <m>6!</m> and <m>7!</m> in sequence. Use your previous answer. Then try <m>8!</m> and <m>9!</m> before looking at the table.</p></statement>
+      <hint><p>For <m>7!</m>, use <m>720\times7</m>. Split <m>720</m> into <m>700+20</m> if it helps.</p></hint>
+      <answer><p><m>6,\ 24,\ 120,\ 720,\ 5{,}040,\ 40{,}320,\ 362{,}880</m>, respectively.</p></answer>
+    </exercise>
     <table xml:id="lc-ol-factorial-table">
       <title>Factorials from 0 to 12</title>
       <tabular halign="right">
