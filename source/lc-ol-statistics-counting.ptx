@@ -119,7 +119,7 @@
         <li><p><em>Casio fx-83GT PLUS / fx-85GT PLUS:</em> enter 6, press SHIFT, then the key with <m>x!</m> printed above it, then <m>=</m>. See the <url href="https://education.casio.co.uk/app/uploads/2022/08/fx-83GT-PLUS-and-fx-85GT-PLUS-User-Guide.pdf#page=21">PLUS manual</url>.</p></li>
         <li><p><em>Casio fx-83GT CW / fx-85GT CW:</em> enter 6, then CATALOG → Probability → Factorial(!) → EXE. See the <url href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/advanced_calculations/probability.html">CW manual</url>.</p></li>
       </ul>
-      <p>Find the shortcut once on your own model. For the small ones, you'll usually be quicker in your head.</p>
+      <p>Find the shortcut once on your own model. Then pick your quickest route: use a factorial you already know as your <em>jump-off point</em>. If you know <m>6!=720</m>, type <m>720\times7\times8</m> instead of digging through the menu for <m>8!</m>. You only need the two factors you haven't used yet.</p>
       <p>Before you press anything else, predict <m>1!</m> and <m>0!</m>. What are we counting? Start with one object. How many different rows can you make?</p>
       <p><em>Work backwards.</em> We go from <m>3!</m> to <m>2!</m> by dividing by 3: <m>6\div3=2</m>. What do we divide by to go from <m>2!</m> to <m>1!</m>? Now take one more step. To go from <m>1!</m> to <m>0!</m>, we divide by 1. So <m>0!=1\div1=1</m>.</p>
       <p><em>Count directly.</em> Forget the pattern for a moment. <q>I've got nothing at all. How many ways can I arrange it?</q> Look at the empty row. You've already done it, and you've done it once. That's one empty arrangement, not zero arrangements.</p>
