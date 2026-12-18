@@ -74,7 +74,10 @@
       </image>
     </figure>
     <p>In the app, increase the last input to see larger factorials. The axes rescale inside the same box. The printed plot always stops at <m>9!=362{,}880</m>.</p>
-    <p>Each factorial can be obtained from the preceding factorial by multiplying by the next integer: <m>n!=n(n-1)!</m> for <m>n\geq1</m>.</p>
+    <p>To go forward one step, multiply by the next integer. To go back one step, divide by the number you start from.</p>
+    <me>n!=n(n-1)!\qquad\Longleftrightarrow\qquad (n-1)!=\dfrac{n!}{n}\quad(n\geq1).</me>
+    <p>Without expanding either factorial, <m>\dfrac{10!}{9!}=10</m>, because <m>10!=10\times9!</m>. If you already know <m>10!=3{,}628{,}800</m>, go back one step:</p>
+    <me>9!=\dfrac{10!}{10}=3{,}628{,}800\div10=362{,}880.</me>
     <paragraphs xml:id="p51-factorial-mental">
       <title>Mental maths: carry the answer forward</title>
       <p>Start from <m>2!=2</m>. Multiply by 3 to get <m>3!=6</m>; multiply that by 4 to get <m>4!=24</m>. Keep the answer in your head: <m>24\times5=120</m>, then <m>120\times6=720</m>.</p>
