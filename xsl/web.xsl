@@ -317,4 +317,28 @@
     </div>
     <script defer="defer" src="external/interactives/multiples.js"></script>
   </xsl:template>
+  <!-- Probability 51 stays native in print. The web edition alone makes this
+       glossary a closed, keyboard-operable disclosure; no scripts are needed. -->
+  <xsl:template match="assemblage[@xml:id='p51-word-world']">
+    <details class="p51-word-world" id="{@xml:id}">
+      <summary><xsl:apply-templates select="title/node()"/></summary>
+      <div class="p51-word-definitions">
+        <xsl:apply-templates select="*[not(self::title)]"/>
+      </div>
+    </details>
+  </xsl:template>
+
+  <xsl:template match="assemblage[@xml:id='p51-word-world']/ul/li/p/term">
+    <xsl:variable name="line" select="normalize-space(..)"/>
+    <xsl:variable name="kind">
+      <xsl:choose>
+        <xsl:when test="contains($line, '(Maths):')">maths</xsl:when>
+        <xsl:when test="contains($line, '(Thinking):')">thinking</xsl:when>
+        <xsl:when test="contains($line, '(Instruction):')">instruction</xsl:when>
+        <xsl:otherwise>plain</xsl:otherwise>
+      </xsl:choose>
+    </xsl:variable>
+    <span class="p51-word-term p51-word-{$kind}"><xsl:apply-imports/></span>
+  </xsl:template>
+
 </xsl:stylesheet>
