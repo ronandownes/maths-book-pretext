@@ -72,6 +72,13 @@
       <interactive xml:id="p51-factorial-dots" iframe="https://ronandownes.github.io/apps/lc_statistics_probability/counting/factorials/" width="100%" aspect="1:1"/>
     </figure>
     <p><url href="https://ronandownes.github.io/apps/lc_statistics_probability/counting/factorials/">Open the factorial explorer in its own tab</url>. Predict how many times larger <m>8!</m> is than <m>7!</m>, then check the two points. Why are there no points between them?</p>
+    <figure xml:id="p51-factorials-print">
+      <caption>Print view: factorials from zero to nine on a linear scale</caption>
+      <image source="p51-factorials-print.svg" width="100%">
+        <description>Ten separate dots at whole-number inputs. The first eight points are close to zero on this scale; eight factorial is 40,320 and nine factorial is 362,880.</description>
+      </image>
+    </figure>
+    <p>In the app, increase the last input to see larger factorials. The axes rescale inside the same box. The printed plot always stops at <m>9!=362{,}880</m>.</p>
     <p>Each factorial can be obtained from the preceding factorial by multiplying by the next integer: <m>n!=n(n-1)!</m> for <m>n\geq1</m>.</p>
     <table xml:id="lc-ol-factorial-table">
       <title>Factorials from 0 to 12</title>
