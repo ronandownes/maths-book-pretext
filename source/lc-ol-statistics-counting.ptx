@@ -10,7 +10,19 @@
   </objectives>
   <introduction>
     <p>We already know what this is. This is a sequence.</p>
-    <p>Take <m>n</m> distinct objects. How many different finite sequences can we make if we use every object exactly once? With A, B and C, the sequences ABC and BAC are different, even though they use the same set of letters.</p>
+    <p>Take <m>n</m> distinct objects. How many different finite sequences can we make if we use every object exactly once?</p>
+    <p><em>P1: Understand the situation.</em> Put a candy cane, a Christmas tree and a present in a row. Call them A, B and C, or just use the letters. Each object goes in one place. ABC and BAC are different sequences even though they use the same set of objects.</p>
+    <p>Before you count, make an exhaustive list. Group the sequences by their first letter. Can you explain why nothing is missing and nothing appears twice?</p>
+    <table xml:id="p51-abc-sequences">
+      <title>All six arrangements of A, B and C</title>
+      <tabular>
+        <row header="yes"><cell>First letter</cell><cell>One sequence</cell><cell>The other sequence</cell></row>
+        <row><cell>A</cell><cell>ABC</cell><cell>ACB</cell></row>
+        <row><cell>B</cell><cell>BAC</cell><cell>BCA</cell></row>
+        <row><cell>C</cell><cell>CAB</cell><cell>CBA</cell></row>
+      </tabular>
+    </table>
+    <p>There are three groups and two sequences in each. Nine distinct objects, though? Spoiler: <m>362{,}880</m> sequences. The list is still possible, but it is no longer a sensible way to count them. Let's recall the Junior Cert principle that lets us count without writing the list.</p>
   </introduction>
   <section xml:id="lc-ol-counting-principle">
     <title>Fundamental Principle of Counting</title>
@@ -34,7 +46,7 @@
   <section xml:id="lc-ol-counting-factorials">
     <title>Arranging all the objects: factorials</title>
     <objectives><ul><li><p>Count arrangements of distinct objects and use factorial notation.</p></li><li><p>Calculate factorials by multiplication and using a calculator.</p></li></ul></objectives>
-    <p>Let's investigate with A, B and C. Start with A and you get ABC or ACB. Start with B and you get BAC or BCA. Start with C and you get CAB or CBA. The letters that remain change, but each first choice leaves two choices for the second position. The last letter is then fixed.</p>
+    <p>Look back at the three rows. The letters that remain change, but each first choice leaves two choices for the second position. The last letter is then fixed. Count the choices for the three positions: <m>3\times2\times1=6</m>.</p>
     <p>Now with <m>n</m> distinct objects, there are <m>n</m> choices for the first position and <m>n-1</m> for the second, whichever object came first. Carry on until there is just one choice left: <m>n(n-1)(n-2)\cdots 1=n!</m>.</p>
     <definition xml:id="lc-ol-factorial-definition">
       <title>Factorial</title>
