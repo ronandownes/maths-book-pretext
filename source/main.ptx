@@ -58,6 +58,11 @@
           <p>Start with something you can touch. In <xref ref="number-multiples-foundations" text="title"/>, put twelve counters into groups of three. Draw your groups. Where can you see the 4 in <m>4\times3=12</m>?</p>
           <p>Say it both ways. <q>Three is a <xref ref="glossary-factor" text="custom">factor</xref> of twelve.</q> <q>Twelve is a <xref ref="glossary-multiple" text="custom">multiple</xref> of three.</q> Add one counter. Which sentences could you write about thirteen?</p>
         </paragraphs>
+        <paragraphs xml:id="preface-how-to-use">
+          <title>How to use this book</title>
+          <p>Any time you're reading this book is a good time. If you're on the bus or just relaxing with your phone, read on. When you're sitting down to learn, though, <em>read with a pen in your hand</em>. Have paper to write on and a calculator nearby. Stop before the next line. Make a prediction, sketch the idea or try the calculation yourself.</p>
+          <p>Learn a fact, then learn what you can do with it. If you know <m>5!=120</m>, you have a jump-off point for <m>6!</m> and <m>7!</m>. Choosing a useful starting point or method is what I mean by <em>strategic competence</em>. Don't just ask whether a method works. Ask why you'd choose it here.</p>
+        </paragraphs>
         <paragraphs xml:id="preface-digital-learning">
           <title>What can you try in an app?</title>
           <p>I could load these pages with bells and whistles, and you'll have all the tools you need. But there's a time and a place. Often I'll choose to keep this a book. Reading is one of the most important ways into maths: you can stop, go back a line and think. When an app lets you see or try something the page can't, I'll point you to it. You don't need to click anything to follow the explanation.</p>
