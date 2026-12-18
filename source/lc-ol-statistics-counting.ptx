@@ -109,7 +109,10 @@
       <title>Find the factorial key</title>
       <p>Learn the chain up to <m>6!=720</m> so you don't need the calculator for those values. When you first find the factorial key, though, start with <m>6!</m>. You already know what this should return. If you get 720, check <m>4!</m>, <m>5!</m> and <m>3!</m> as well.</p>
       <p>On the Casio fx-83GT CW or fx-85GT CW, enter 6, open CATALOG, choose Probability, choose Factorial(!), and press EXE. See the <url href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/advanced_calculations/probability.html">calculator manual</url>.</p>
-      <p>Before you press anything else, predict <m>1!</m> and <m>0!</m>. What are we counting? With one object, there's one way to put it in a row. With no objects, there's one empty row. Zero objects does not mean zero arrangements. Now check both predictions.</p>
+      <p>Before you press anything else, predict <m>1!</m> and <m>0!</m>. What are we counting? Start with one object. How many different rows can you make?</p>
+      <p><em>Work backwards.</em> We go from <m>3!</m> to <m>2!</m> by dividing by 3: <m>6\div3=2</m>. What do we divide by to go from <m>2!</m> to <m>1!</m>? Now take one more step. To go from <m>1!</m> to <m>0!</m>, we divide by 1. So <m>0!=1\div1=1</m>.</p>
+      <p><em>Count directly.</em> Forget the pattern for a moment. <q>I've got nothing at all. How many ways can I arrange it?</q> Look at the empty row. You've already done it, and you've done it once. That's one empty arrangement, not zero arrangements.</p>
+      <p>Now check <m>1!</m> and <m>0!</m> on the calculator. Both routes give the same answer.</p>
     </paragraphs>
   </section>
   <section xml:id="lc-ol-counting-mathematical-words">
