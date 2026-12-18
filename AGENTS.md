@@ -25,7 +25,7 @@ Use the canonical learning-outcomes index and official syllabus. Audit SEC past 
 1. Curriculum/exam: map outcomes, prerequisites, question taxonomy and assessment evidence.
 2. Pedagogy: design concrete-to-visual-to-symbolic learning and explicit modelling.
 3. Assessment: diagnostic entry, low-stakes retrieval, formative feedback, independent exit, transfer.
-4. Literacy/book: vocabulary and alternate registers, verify identical mathematical challenge.
+4. Literacy/book: vocabulary and alternate registers, verify identical mathematical challenge. For visually teachable terms, use the [Visual Frayer Agent](docs/VISUAL_FRAYER_AGENT.md) as an on-demand pass.
 5. Digital learning: accessible interactive representations, touch/keyboard support, consistent navigation.
 6. Independent mathematics and QA: verify results, examples, scoring, edge cases, register equivalence, mobile layouts, book/app links and regressions.
 7. Style reviewer: independently check the visual roles, notation, working space, diagrams, spoken cues and grayscale legibility against the style and interaction review below.
