@@ -49,7 +49,7 @@
           <p>In <xref ref="part-jc" text="title"/>, open your year and look under Number. Start with <xref ref="jc-looking-at-numbers" text="title"/> or pick up where you left off. You can visit any year.</p>
           <p>Try the questions in <xref ref="jc-learning-paths" text="title"/> if you’re unsure where to begin.</p>
           <p>Our <url href="https://ronandownes.github.io/learning-outcomes/">learning outcomes index</url> follows you from Junior Cycle (strands 1–5) into Leaving Certificate (strands 6–10). For example, you meet Statistics and Probability in <url href="https://ronandownes.github.io/learning-outcomes/?subject=jc-maths#statistics-and-probability-strand">strand 5</url> and return to it in <url href="https://ronandownes.github.io/learning-outcomes/?subject=lc-maths#statistics-and-probability">strand 6</url>.</p>
-          <p>For more examples, open the <url href="https://ronandownes.github.io/gallery/">Maths Gallery</url>.</p>
+          <p>For more examples, open the <url href="https://ronandownes.github.io/gallery/">Maths Gallery</url>. For recommended external books, datasets and videos, see <xref ref="explore-mathematics" text="title"/>.</p>
         </paragraphs>
         <paragraphs xml:id="preface-words">
           <title>What does the word mean?</title>
@@ -382,6 +382,7 @@
       <xi:include href="./ty/number-theory-projects.ptx"/>
       <xi:include href="./ty-maths-introduction.ptx"/>
       <xi:include href="./ty/maths-in-the-news.ptx"/>
+      <xi:include href="./ty/the-day-mathematics-changed.ptx"/>
     </part>
 
     <part xml:id="part-fl">
@@ -571,6 +572,7 @@
             <answer><p>The p-value stays the same: the sample mean is still 4 mL from the claim. The interval is now centred at 496 mL.</p></answer>
           </exercise>
           <p><url href="https://ronandownes.github.io/apps/lc_statistics_probability/inference/p_value/">Try the p-value lesson and shade both tails</url>.</p>
+          <p>For another explanation and real-data examples, see <xref ref="resource-libretexts-hypothesis-testing" text="title"/> in <xref ref="explore-mathematics" text="title"/>.</p>
         </section>
       </chapter>
       <xi:include href="./lc-hl-functions-calculus.ptx"/>
@@ -658,6 +660,7 @@
     <backmatter>
 <xi:include href="./shared-glossary.ptx"/>
 <xi:include href="./appendix-b-geometry.ptx"/>
+<xi:include href="./explore-mathematics.ptx"/>
 
       <references xml:id="book-bibliography">
         <title>Bibliography</title>
