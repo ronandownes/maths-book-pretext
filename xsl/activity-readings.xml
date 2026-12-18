@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<readings>
+  <lesson ref="jc-sp-spaces">
+    <passage ref="wc-abc-predict"><plain>Think on your own. Pick two different cards. If you swap them, do you get a different outcome? Explain for a sequence and for a set.</plain><formal>Predict independently whether reversing two distinct cards produces a distinct outcome. Explain for an ordered sequence and an unordered set.</formal></passage>
+    <passage ref="wc-abc-list"><plain>Use the cards to make every sequence of two different letters. Draw a tree or table. Check for gaps or repeats.</plain><formal>Enumerate every ordered sequence of two distinct letters using the cards. Verify completeness and absence of duplication with a tree or table.</formal></passage>
+    <passage ref="wc-abc-compare"><plain>Group the outcomes into sets of two letters. Why are there fewer sets? Swap roles, agree on an explanation and tell another group.</plain><formal>Classify the outcomes as two-letter sets and justify why there are fewer sets than sequences. Exchange roles, agree on reasoning and communicate it to another group.</formal></passage>
+    <passage ref="wc-abc-exit"><plain>Four different cards say A, B, C and D. Pick two. Do not put the first card back. How many sequences? How many two-letter sets? Explain why the answers differ.</plain><formal>From four distinct cards A, B, C and D, select two without replacement. Determine the number of ordered sequences and two-letter sets and justify the difference.</formal></passage>
+  </lesson>
+</readings>

@@ -24,6 +24,21 @@
   </example>
   <p><url href="https://ronandownes.github.io/apps/statistics-probability/#spaces">Open List the outcomes</url>. Point to where T2 will go before you fill the table. Trace that path on the tree. Explain how you know the sample space is complete. Ask a partner to check for gaps or repeats, then swap roles.</p>
   <p><em>Why not add?</em> The list H, T, 1, 2, 3 gives five labels. Can you find even one complete turn in that list? A turn needs both a letter and a number.</p>
+  <activity xml:id="wc-abc-group">
+    <title>Does order matter?</title>
+    <p><em>Learning intention (SP.1a–b, U.4):</em> I can list every ordered outcome once and explain when order makes a difference.</p>
+    <p><em>Groups of three · 8 minutes.</em> Make three cards labelled A, B and C. One person arranges the cards, one records the outcomes and one checks for gaps or repeats. Everyone predicts and explains; swap roles after the first task.</p>
+    <p xml:id="wc-abc-words"><em>Word World — language of mathematics:</em> A sequence is ordered; a set is a collection in which order does not matter. AB and BA are different sequences but represent the same two-letter set.</p>
+    <p xml:id="wc-abc-thinking"><em>Word World — language of thinking:</em> Compare, justify, explain. Say: <q>I know my list is complete because …</q></p>
+    <task><p xml:id="wc-abc-predict">Think alone first. Choose two different cards. Does changing their order produce a different outcome? Explain for an ordered sequence and for a set.</p></task>
+    <task><p xml:id="wc-abc-list">Use the cards to list every ordered sequence of two different letters. Draw a tree or a table to check for missing or repeated outcomes.</p></task>
+    <task><p xml:id="wc-abc-compare">Now collect the outcomes into sets of two letters. Discuss why there are fewer sets than sequences. Swap roles, agree on an explanation and share it with another group.</p></task>
+  </activity>
+  <exercise xml:id="wc-abc-independent">
+    <title>On your own</title>
+    <statement><p xml:id="wc-abc-exit">Four different cards are labelled A, B, C and D. Choose two without replacement. How many ordered sequences are possible? How many two-letter sets? Explain the difference.</p></statement>
+    <answer><p>There are <m>4\times3=12</m> ordered sequences. Each two-letter set appears in two opposite orders, so there are <m>\dfrac{12}{2}=6</m> sets. If you got 12 sets, pair each sequence with its reverse and count the pairs.</p></answer>
+  </exercise>
   <exercise xml:id="jc-sp-spaces-try">
     <title>Try it yourself</title>
     <statement>

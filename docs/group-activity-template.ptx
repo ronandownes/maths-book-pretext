@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="replace-with-section-id">
+  <title>Replace with concept title</title>
+  <activity xml:id="replace-with-group-activity-id">
+    <title>Replace with an engaging question</title>
+    <p><em>Learning intention:</em> State the observable understanding.</p>
+    <p><em>Work in groups of three:</em> Give time, materials and an offline alternative. Each member reasons; rotate builder, recorder and checker/reporter.</p>
+    <p><em>Word World — language of mathematics or science:</em> Teach the key terms, notation and a short example or non-example.</p>
+    <p><em>Word World — language of thinking:</em> Compare, explain and justify. Offer a sentence starter.</p>
+    <task><p>Think independently and make a prediction before sharing.</p></task>
+    <task><p>Build, draw or model the idea. Record the shared evidence.</p></task>
+    <task><p>Compare interpretations, check reasoning, swap roles and explain the result.</p></task>
+  </activity>
+  <exercise xml:id="replace-with-independent-check-id">
+    <title>On your own</title>
+    <statement><p>Give a fresh equivalent challenge that requires individual reasoning.</p></statement>
+    <answer><p>Explain the expected answer and a next step for a likely misconception.</p></answer>
+  </exercise>
+</section>

@@ -688,3 +688,7 @@
     font-size: .92em;
   }
 }
+
+/* Well Connected group activity: explicit labels also remain legible in grayscale. */
+#wc-abc-words > em, #wc-abc-words .emphasis { color: #155eb5; }
+#wc-abc-thinking > em, #wc-abc-thinking .emphasis { color: #187447; }
