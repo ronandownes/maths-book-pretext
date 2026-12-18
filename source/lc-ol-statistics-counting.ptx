@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="lc-ol-counting">
-  <title>P51 Counting</title>
+  <title>Probability 51</title>
   <objectives>
     <ul>
       <li><p>Use the Fundamental Principle of Counting to count arrangements.</p></li>
@@ -11,18 +11,25 @@
   <introduction>
     <p>We already know what this is. This is a sequence.</p>
     <p>Take <m>n</m> distinct objects. How many different finite sequences can we make if we use every object exactly once?</p>
-    <p><em>P1: Understand the situation.</em> Put a candy cane, a Christmas tree and a present in a row. Call them A, B and C, or just use the letters. Each object goes in one place. ABC and BAC are different sequences even though they use the same set of objects.</p>
-    <p>Before you count, make an exhaustive list. Group the sequences by their first letter. Can you explain why nothing is missing and nothing appears twice?</p>
-    <table xml:id="p51-abc-sequences">
-      <title>All six arrangements of A, B and C</title>
-      <tabular>
-        <row header="yes"><cell>First letter</cell><cell>One sequence</cell><cell>The other sequence</cell></row>
-        <row><cell>A</cell><cell>ABC</cell><cell>ACB</cell></row>
-        <row><cell>B</cell><cell>BAC</cell><cell>BCA</cell></row>
-        <row><cell>C</cell><cell>CAB</cell><cell>CBA</cell></row>
-      </tabular>
-    </table>
-    <p>There are three groups and two sequences in each. Nine distinct objects, though? Spoiler: <m>362{,}880</m> sequences. The list is still possible, but it is no longer a sensible way to count them. Let's recall the Junior Cert principle that lets us count without writing the list.</p>
+    <p><em>P1: Understand the situation.</em> Place a <xref ref="p51-drawing-compass" text="custom">compass</xref>, a pencil and a rubber in a row. Use each object once. Two rows with the same objects in a different order are different sequences.</p>
+    <p>List every arrangement. Start with the compass, then the pencil, then the rubber. How do you know nothing is missing?</p>
+    <figure xml:id="p51-abc-sequences">
+      <caption>Six arrangements: three starting objects, two sequences each</caption>
+      <image source="p51-stationery-arrangements.svg" width="100%">
+        <description>The three rows are headed by the starting object. Row one: compass, pencil, rubber; compass, rubber, pencil. Row two: pencil, compass, rubber; pencil, rubber, compass. Row three: rubber, compass, pencil; rubber, pencil, compass.</description>
+      </image>
+    </figure>
+    <definition xml:id="p51-drawing-compass">
+      <title>Drawing compass</title>
+      <statement><p>The sharp point stays at the centre. The pencil turns around it to draw a circle or an arc. The distance between the point and the pencil is the radius.</p></statement>
+    </definition>
+    <figure xml:id="p51-compass-visual-frayer">
+      <caption>Word World: drawing compass</caption>
+      <image source="p51-compass-frayer.svg" width="100%">
+        <description>The centre drawing labels the point, pencil and radius. Around it are the meaning, features, an example of turning the pencil around the fixed point, and two non-examples: a straight ruler and a direction compass.</description>
+      </image>
+    </figure>
+    <p>Nine distinct objects? Spoiler: <m>362{,}880</m> sequences. Listing all of them is possible, but it is no longer a sensible way to count. However, we already have the maths for this. It's called the Fundamental Principle of Counting.</p>
   </introduction>
   <section xml:id="lc-ol-counting-principle">
     <title>Fundamental Principle of Counting</title>
@@ -46,7 +53,7 @@
   <section xml:id="lc-ol-counting-factorials">
     <title>Arranging all the objects: factorials</title>
     <objectives><ul><li><p>Count arrangements of distinct objects and use factorial notation.</p></li><li><p>Calculate factorials by multiplication and using a calculator.</p></li></ul></objectives>
-    <p>Look back at the three rows. The letters that remain change, but each first choice leaves two choices for the second position. The last letter is then fixed. Count the choices for the three positions: <m>3\times2\times1=6</m>.</p>
+    <p>Look back at the three rows. The objects that remain change, but each first choice leaves two choices for the second position. The last letter is then fixed. Count the choices for the three positions: <m>3\times2\times1=6</m>.</p>
     <p>Now with <m>n</m> distinct objects, there are <m>n</m> choices for the first position and <m>n-1</m> for the second, whichever object came first. Carry on until there is just one choice left: <m>n(n-1)(n-2)\cdots 1=n!</m>.</p>
     <definition xml:id="lc-ol-factorial-definition">
       <title>Factorial</title>
@@ -57,6 +64,14 @@
       <statement><p>In how many different orders can the four letters of CUBE be arranged?</p></statement>
       <solution><p>All four letters are distinct. There are four positions, with one fewer choice at each step.</p><me>\boxed{4}\times\boxed{3}\times\boxed{2}\times\boxed{1}=4!=24.</me><p>The arrangements do not have to form recognisable words.</p></solution>
     </example>
+    <p>Say <em>seven factorial</em>. The shortcut is <m>7!</m>, including every predecessor down to one:</p>
+    <me>7!=7\times6\times5\times4\times3\times2\times1=5{,}040.</me>
+    <p>Stopping at <m>7\times6\times5\times4=840</m> counts four positions, not all seven.</p>
+    <figure xml:id="p51-factorial-explorer">
+      <caption>Factorial explorer: separate dots at whole-number inputs</caption>
+      <interactive xml:id="p51-factorial-dots" iframe="https://ronandownes.github.io/apps/lc_statistics_probability/counting/factorials/" width="100%" aspect="1:1"/>
+    </figure>
+    <p><url href="https://ronandownes.github.io/apps/lc_statistics_probability/counting/factorials/">Open the factorial explorer in its own tab</url>. Predict how many times larger <m>8!</m> is than <m>7!</m>, then check the two points. Why are there no points between them?</p>
     <p>Each factorial can be obtained from the preceding factorial by multiplying by the next integer: <m>n!=n(n-1)!</m> for <m>n\geq1</m>.</p>
     <table xml:id="lc-ol-factorial-table">
       <title>Factorials from 0 to 12</title>
