@@ -69,11 +69,16 @@
     <title>Arranging all the objects: factorials</title>
     <objectives><ul><li><p>Count arrangements of distinct objects and use factorial notation.</p></li><li><p>Calculate factorials by multiplication and using a calculator.</p></li></ul></objectives>
     <p>Look back at the three rows. The objects that remain change, but each first choice leaves two choices for the second position. The last letter is then fixed. Count the choices for the three positions: <m>3\times2\times1=6</m>.</p>
-    <p>Now with <m>n</m> distinct objects, there are <m>n</m> choices for the first position and <m>n-1</m> for the second, whichever object came first. Carry on until there is just one choice left: <m>n(n-1)(n-2)\cdots 1=n!</m>.</p>
+    <p>Now with <m>n</m> distinct objects, there are <m>n</m> choices for the first position and <m>n-1</m> for the second, whichever object came first. Carry on until there is just one choice left. The product is <m>n(n-1)(n-2)\cdots 1</m>. This pattern has its own name and notation.</p>
     <definition xml:id="lc-ol-factorial-definition">
       <title>Factorial</title>
       <idx>factorial</idx>
-      <statement><p>For a positive integer <m>n</m>, <m>n!</m> (read <em>n factorial</em>) is the product of the integers from <m>n</m> down to 1.</p><me>n!=n(n-1)(n-2)\cdots 1.</me><p>We define <m>0!=1</m>: there is exactly one arrangement of no objects, the empty arrangement.</p></statement>
+      <statement>
+        <p>The <term>factorial</term> of a positive whole number is the product of that number and every positive whole number below it.</p>
+        <p><term>Notation</term>: <m>n!</m> is read <em>n factorial</em>. The exclamation mark tells us to multiply all the way down to 1.</p>
+        <me>n!=n\times(n-1)\times(n-2)\times\cdots\times1</me>
+        <p>We define <m>0!=1</m>: there is exactly one arrangement of no objects, the empty arrangement.</p>
+      </statement>
     </definition>
     <example xml:id="lc-ol-factorial-example">
       <statement><p>In how many different orders can the four letters of CUBE be arranged?</p></statement>
