@@ -9,15 +9,16 @@
     </ul>
   </objectives>
   <introduction>
-    <p>We will learn one general counting principle and see how factorials and permutations follow from it.</p>
+    <p>We already know what this is. This is a sequence.</p>
+    <p>Take <m>n</m> distinct objects. How many different finite sequences can we make if we use every object exactly once? With A, B and C, the sequences ABC and BAC are different, even though they use the same set of letters.</p>
   </introduction>
   <section xml:id="lc-ol-counting-principle">
     <title>Fundamental Principle of Counting</title>
-    <objectives><ul><li><p>Count choices with and without repetition.</p></li></ul></objectives>
+    <objectives><ul><li><p>Recall the counting principle and apply it with and without repetition.</p></li></ul></objectives>
     <definition xml:id="lc-ol-fundamental-counting-definition">
       <title>Fundamental Principle of Counting</title>
       <idx>Fundamental Principle of Counting</idx>
-      <statement><p>If a task has successive stages, with <m>a</m> choices at the first stage, <m>b</m> choices at the second stage for each first choice, and <m>c</m> choices at the third stage for each earlier pair of choices, the number of possible outcomes is <m>a\times b\times c</m>. The same principle extends to further stages.</p></statement>
+      <statement><p>From Junior Cert: if there are <m>M</m> ways to do the first thing, and <em>for each</em> first choice there are <m>N</m> ways to do the second thing, there are <m>MN</m> ways to do both. The second choices themselves can change; it is their number that must stay the same. If that number varies, add the counts for the separate first choices instead.</p></statement>
     </definition>
     <example xml:id="lc-ol-counting-repetition">
       <title>Repetition allowed</title>
@@ -33,6 +34,8 @@
   <section xml:id="lc-ol-counting-factorials">
     <title>Arranging all the objects: factorials</title>
     <objectives><ul><li><p>Count arrangements of distinct objects and use factorial notation.</p></li><li><p>Calculate factorials by multiplication and using a calculator.</p></li></ul></objectives>
+    <p>Let's investigate with A, B and C. Start with A and you get ABC or ACB. Start with B and you get BAC or BCA. Start with C and you get CAB or CBA. The letters that remain change, but each first choice leaves two choices for the second position. The last letter is then fixed.</p>
+    <p>Now with <m>n</m> distinct objects, there are <m>n</m> choices for the first position and <m>n-1</m> for the second, whichever object came first. Carry on until there is just one choice left: <m>n(n-1)(n-2)\cdots 1=n!</m>.</p>
     <definition xml:id="lc-ol-factorial-definition">
       <title>Factorial</title>
       <idx>factorial</idx>
