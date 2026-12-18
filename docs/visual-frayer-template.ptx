@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copy into the canonical chapter, or use as an include. Replace IDs, prose and image path. -->
+<section xml:id="replace-with-frayer-term-id">
+  <title>Replace with the exact term</title>
+  <p><em>Word World: language of maths.</em> Name the term and its notation in a sentence. Make the term the central label of the visual too.</p>
+  <figure xml:id="replace-with-frayer-visual-id">
+    <caption>Name the mathematical relationship shown, not the artwork.</caption>
+    <image source="replace-with-publication-asset-path" width="85%">
+      <shortdescription>Identify the model and its main relationship.</shortdescription>
+      <description><p>Give the reading order, meaningful labels, quantities, units and what is compared or changes.</p></description>
+    </image>
+  </figure>
+  <paragraphs><title>Meaning</title><p>Give a precise student-facing definition and connect it to the model.</p></paragraphs>
+  <paragraphs><title>What to look for</title><p>Point to the feature that must be present. Name a feature that is irrelevant if useful.</p></paragraphs>
+  <paragraphs><title>Examples</title><p>Link one concrete example and its symbolic form. Say why each qualifies.</p></paragraphs>
+  <paragraphs><title>Non-examples</title><p>Change one meaningful feature in a near miss and say why it no longer qualifies.</p></paragraphs>
+  <exercise xml:id="replace-with-frayer-retrieval-id">
+    <title>Check the word</title>
+    <statement><p><em>Word World: language of thinking.</em> Compare a fresh example and near miss. Which qualifies? Point to the deciding feature and justify your answer.</p></statement>
+    <solution><p>Explain the deciding feature. If the reader used an irrelevant feature, direct them back to the labelled model.</p></solution>
+  </exercise>
+</section>
