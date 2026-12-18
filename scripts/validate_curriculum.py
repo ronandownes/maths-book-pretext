@@ -27,7 +27,7 @@ if '--rendered' not in sys.argv:
     sys.exit(0)
 book=etree.parse(str(ROOT/'main.ptx'));book.xinclude();back=book.find('.//backmatter')
 app_ids=[a.get(ID) for a in back.findall('appendix')]
-assert app_ids==['chapter-glossary','geometry-appendix-b'],app_ids
+assert app_ids==['chapter-glossary','geometry-appendix-b','explore-mathematics'],app_ids
 references=back.findall('references')
 assert len(references)==1 and references[0].get(ID)=='book-bibliography'
 assert references[0].findtext('title')=='Bibliography'
@@ -43,6 +43,7 @@ seen=set()
 for p in Path('output/web').glob('*.html'):
     doc=html.fromstring(p.read_text(encoding='utf-8'))
     seen.update(doc.xpath('//@id'))
+assert set(app_ids).issubset(seen), sorted(set(app_ids)-seen)
 assert 'book-bibliography' in seen, 'Bibliography is not rendered'
 assert not set(ids).intersection(seen), sorted(set(ids).intersection(seen))
-print('Verified the rendered book contains Appendices A and B plus the bibliography; curriculum outcomes are not rendered.')
+print('Verified the rendered book contains the glossary, geometry and Explore Mathematics appendices plus the bibliography; curriculum outcomes are not rendered.')
