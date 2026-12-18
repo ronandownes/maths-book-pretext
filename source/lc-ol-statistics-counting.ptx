@@ -10,6 +10,21 @@
   </objectives>
   <introduction>
     <p>We already know what this is. This is a sequence.</p>
+    <assemblage xml:id="p51-word-world">
+      <title>Word World</title>
+      <p>Read the words before you start. The labels tell you what kind of word each is: a mathematical idea, a way to think, or an instruction.</p>
+      <ul>
+        <li><p><term>Sequence</term> (Maths): an ordered list.</p></li>
+        <li><p><term>Notice</term> (Thinking): look for what changes or stays the same.</p></li>
+        <li><p><term>Calculate</term> (Instruction): work out a value.</p></li>
+        <li><p><term>Distinct</term> (Maths): different from one another.</p></li>
+        <li><p><term>Predict</term> (Thinking): say what you expect and why.</p></li>
+        <li><p><term>Explain</term> (Instruction): say why your answer or method makes sense.</p></li>
+        <li><p><term>Factorial</term> (Maths): for a positive whole number, multiply that number and all the whole numbers below it down to one.</p></li>
+        <li><p><term>Predecessor</term> (Maths): the whole number just before. The predecessor of 8 is 7.</p></li>
+        <li><p><term>Successor</term> (Maths): the whole number just after. The successor of 7 is 8.</p></li>
+      </ul>
+    </assemblage>
     <p>Take <m>n</m> distinct objects. How many different finite sequences can we make if we use every object exactly once?</p>
     <p><em>P1: Understand the situation.</em> Place a <xref ref="p51-drawing-compass" text="custom">compass</xref>, a pencil and a rubber in a row. Use each object once. Two rows with the same objects in a different order are different sequences.</p>
     <p>List every arrangement. Start with the compass, then the pencil, then the rubber. How do you know nothing is missing?</p>
@@ -74,7 +89,7 @@
       </image>
     </figure>
     <p>In the app, increase the last input to see larger factorials. The axes rescale inside the same box. The printed plot always stops at <m>9!=362{,}880</m>.</p>
-    <p>To go forward one step, multiply by the next integer. To go back one step, divide by the number you start from.</p>
+    <p>Going forward, multiply the predecessor's factorial by the new number: <m>8!=8\times7!</m>. 8 is the successor of 7; 7 is the predecessor of 8. Going back one step, divide by the number you started from. Any factorial you know can be your jump-off point.</p>
     <me>n!=n(n-1)!\qquad\Longleftrightarrow\qquad (n-1)!=\dfrac{n!}{n}\quad(n\geq1).</me>
     <p>Given <m>10!=3{,}628{,}800</m>, find <m>9!</m> without a calculator. Go back one step: divide by 10.</p>
     <me>9!=\dfrac{10!}{10}=3{,}628{,}800\div10=362{,}880.</me>
