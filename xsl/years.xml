@@ -82,6 +82,7 @@
         <unit ref="chapter-ty-number-theory"/>
         <unit ref="chapter-ty-programme"/>
         <unit ref="chapter-ty-maths-news"/>
+        <unit ref="ty-day-mathematics-changed"/>
       </group>
     </year>
   </programme>
