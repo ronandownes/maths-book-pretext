@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="ty-day-mathematics-changed">
+  <title>The Day Mathematics Changed</title>
+  <introduction>
+    <p>Can a computer discover a new mathematical idea? If it can, why should we still learn mathematics?</p>
+    <p>On 6 October 2026, OpenAI released 722 manuscripts claiming new results on mathematical problems. Oxford mathematician Alain Goriely discussed this development in a public lecture called The Day Mathematics Changed: The AI Crisis. A claim is not the same as a verified result.</p>
+    <p>Watch the <xref ref="resource-oxford-goriely" text="title"/> lecture, or explore <xref ref="resource-oxford-ai-conversation" text="title"/>. Your teacher may select extracts. How might the work of mathematicians change?</p>
+  </introduction>
+  <section xml:id="ty-maths-changed-words">
+    <title>The language of discovery</title>
+    <p><em>The Language of Mathematics:</em> A <term>sequence</term> is an ordered list. A <term>conjecture</term> is a mathematical claim that has not yet been established. A <term>proof</term> is a logically justified argument establishing a claim.</p>
+    <p><em>The Language of Mathematical Thinking:</em> <term>Experimentation</term> means trying examples to learn something. <term>Insight</term> is seeing a useful idea. <term>Elegance</term> is clarity and economy in a solution. <term>Rigour</term> is making sure the reasoning is justified. <term>Robustness</term> is reliability when relevant conditions change. <term>Persistence</term> is continuing to explore when a first attempt fails.</p>
+    <p><em>The Language of Mathematical Instruction:</em> Predict, explain, justify, verify. Explain the difference between verifying an example and proving a general claim.</p>
+  </section>
+  <section xml:id="ty-maths-changed-investigation">
+    <title>Finding the right thing to write</title>
+    <p>Work in pairs. Take square tiles or draw dots. Start with one tile. Add three more to make a square. Add five more. Predict the next number to add. Do not look up the answer yet.</p>
+    <p>Write the sum of the first four positive odd numbers. Can you predict the sum of the first ten? Draw two consecutive squares and show your partner exactly where the extra tiles go.</p>
+    <exercise xml:id="ty-maths-changed-odd-sums">
+      <statement><p>Formulate a conjecture for the sum of the first <m>n</m> positive odd numbers. Explain why adding the next odd number makes the next square. Swap explanations with your partner and look for a missing step.</p></statement>
+      <solution><p>The conjecture is <m>1+3+5+\cdots+(2n-1)=n^2</m>. To extend an <m>n</m> by <m>n</m> square, attach <m>n</m> tiles on one edge and <m>n+1</m> on the other. The extra tiles total <m>2n+1</m>. Since the first square has one tile, this establishes the rule at every positive integer size.</p></solution>
+    </exercise>
+    <p>There is a difference between discovering the useful representation and completing the proof once you have seen it. Which part needed the most ingenuity?</p>
+    <exercise xml:id="ty-maths-changed-transfer">
+      <statement><p>A classmate claims that <m>n^2+n+41</m> is prime for every non-negative integer <m>n</m>. Try some values. Is a long list of successful tests a proof? Find a counterexample.</p></statement>
+      <answer><p>No. At <m>n=41</m>, the expression is <m>41^2+41+41=41\times43</m>, which is composite.</p></answer>
+    </exercise>
+  </section>
+  <section xml:id="ty-maths-changed-discussion">
+    <title>What changes when AI joins the investigation?</title>
+    <p>With your teacher's permission, ask an AI tool for a proof of the odd-number rule and a counterexample to the prime-number claim. Compare its explanations with your own. Mark each step you can justify. If you have no AI access, swap explanations with another group instead.</p>
+    <p>In groups of four, nominate an explorer, a recorder, a verifier and a reporter. Discuss whether a method that works once can be trusted in a new situation. Swap roles before sharing your findings.</p>
+    <p>For your TY portfolio, explain one mathematical insight you gained, one claim you checked, and one question you still have. Has your answer to the opening question changed?</p>
+  </section>
+</chapter>
