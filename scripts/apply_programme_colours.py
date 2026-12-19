@@ -11,6 +11,7 @@ from pathlib import Path
 from lxml import etree
 
 from count_chapters import chapter_codes
+from render_atomic_cards import build_cards
 
 ROOT = Path("output/web")
 SOURCE = Path("source/main.ptx")
@@ -85,6 +86,7 @@ def main() -> None:
 
     # Confirm the direct lesson link has both sets of six cards, and both scripts
     # were copied by the ordinary PreTeXt asset build.
+    build_cards(Path("."), ROOT)
     lesson = etree.HTML((ROOT / "algebra-first-equations.html").read_bytes())
     for exercise_id in ("atomic-over-to-you-addition", "atomic-over-to-you-transposition"):
         cards = lesson.xpath(f"//*[@id='{exercise_id}']//article[@class='atomic-card']")

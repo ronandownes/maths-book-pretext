@@ -354,38 +354,6 @@
     <span class="p51-word-term p51-word-{$kind}"><xsl:apply-imports/></span>
   </xsl:template>
 
-  <!-- Native exercises are the single source for print and web cards.
-       A numerical attempt unlocks each web solution. -->
-  <xsl:template match="exercise[@xml:id='atomic-over-to-you-addition' or @xml:id='atomic-over-to-you-transposition']">
-    <div class="atomic-practice" id="{@xml:id}">
-      <h3><xsl:apply-templates select="title/node()"/></h3>
-      <p class="atomic-instruction">Enter a value, then flip.</p>
-      <div class="atomic-grid">
-        <xsl:variable name="solutions" select="solution/ol/li"/>
-        <xsl:for-each select="statement/ol/li">
-          <xsl:variable name="i" select="position()"/>
-          <article class="atomic-card" data-expected="{substring-before(substring-after($solutions[$i]/p[last()]/m, 'x='), '}')}">
-            <details>
-              <summary aria-label="Question {$i}: show or hide worked solution">
-                <span class="atomic-equation"><xsl:apply-templates select="p/m"/></span>
-                <span class="atomic-flip" aria-hidden="true">↻</span>
-              </summary>
-              <div class="atomic-working">
-                <xsl:apply-templates select="$solutions[$i]/p"/>
-              </div>
-            </details>
-            <label class="atomic-attempt"><span>x =</span>
-              <input type="text" inputmode="decimal" autocomplete="off" aria-label="Your answer to question {$i}"/>
-            </label>
-            <output class="atomic-feedback" aria-live="polite" hidden="hidden"></output>
-          </article>
-        </xsl:for-each>
-      </div>
-      <p class="atomic-screenshot" hidden="hidden" aria-live="polite">6/6 checked. Screenshot if your teacher requests it.</p>
-    </div>
-    <xsl:if test="@xml:id='atomic-over-to-you-addition'"><script defer="defer" src="external/atomic-cards.js?v=3"></script></xsl:if>
-  </xsl:template>
-
   <!-- Plain-language chapter labels and a dependency-aware first-year journey.
        Round membership is stored with each canonical unit; source order sets the sequence. -->
   <xsl:template name="year-sequence">
