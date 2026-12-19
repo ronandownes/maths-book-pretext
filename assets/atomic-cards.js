@@ -1,6 +1,8 @@
 /* Ask for a numerical attempt before disclosing the worked solution.
    This is a formative learning prompt, not an examination-security mechanism. */
 document.querySelectorAll('.atomic-practice').forEach(practice => {
+  if (practice.dataset.initialized) return;
+  practice.dataset.initialized = 'true';
   const cards = [...practice.querySelectorAll('.atomic-card[data-expected]')];
   const screenshot = practice.querySelector('.atomic-screenshot');
   const updateCompletion = () => {

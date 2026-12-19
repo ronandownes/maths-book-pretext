@@ -787,3 +787,13 @@
 .school-years .teaching-order p {margin:.35em .45em .65em;line-height:1.45;font-size:.95em;}
 .school-years .teaching-order .teaching-strand {flex:0 0 6.7em;font-size:.8em;}
 @media(max-width:480px) {.school-years .teaching-order .teaching-strand{flex-basis:5.7em;font-size:.76em;}}
+
+/* Year contents: choose teaching order or strand without leaving the year page. */
+.school-years .order-switch {display:flex;gap:.45rem;margin:.5rem 0 .8rem;}
+.school-years .order-switch[hidden], .school-years [data-order-panel][hidden] {display:none!important;}
+.school-years .order-switch button {flex:1;min-height:44px;border:1px solid var(--year-line);border-radius:.5rem;padding:.45rem .7rem;background:var(--page-color);color:var(--body-text-color);font:600 .96em/1.3 system-ui,sans-serif;cursor:pointer;}
+.school-years .order-switch button[aria-pressed="true"] {border-color:var(--year-ink);color:var(--year-ink);background:var(--year-wash);}
+.school-years .order-switch button:focus-visible {outline:2px solid currentColor;outline-offset:2px;}
+.school-years .chapter-sequence {list-style:none;padding:0;margin:0;}
+.school-years .chapter-sequence li {border-bottom:1px solid var(--year-line);}
+@media print {.school-years .order-switch,.school-years .strand-order {display:none!important} .school-years .teaching-order[hidden]{display:block!important;}}

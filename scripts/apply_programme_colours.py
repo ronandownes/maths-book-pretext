@@ -51,19 +51,48 @@ def main() -> None:
         if len(set(codes)) != len(codes):
             raise ValueError(f"Duplicate chapter code within {part_id}")
         planned = [ref for code, ref in entries]
-        if part is None or planned != [chapter.get(XML_ID) for chapter in part.findall("chapter")]:
-            raise ValueError(f"Check chapter IDs and order for {part_id} in xsl/years.xml and source/main.ptx")
-        if len(programme.findall("year")) > 1:
+        actual = [] if part is None else [chapter.get(XML_ID) for chapter in part.findall("chapter")]
+        if len(planned) != len(set(planned)) or len(actual) != len(planned) or set(actual) != set(planned):
+            raise ValueError(f"Check chapter IDs for {part_id} in xsl/years.xml and source/main.ptx")
+        # Chapters can interleave strands, but preserve strand-local and year order.
+        for group in groups:
+            refs = [ref for _, ref in chapter_codes(group)]
+            if refs != [ref for ref in actual if ref in refs]:
+                raise ValueError(f"Check strand order for {part_id}: {group.get('strand')}")
+        years_in_part = programme.findall("year")
+        if years_in_part:
+            year_rank = {unit.get("ref"): rank for rank, year in enumerate(years_in_part) for unit in year.findall(".//unit")}
+            if [year_rank[ref] for ref in actual] != sorted(year_rank[ref] for ref in actual):
+                raise ValueError(f"Check year order for {part_id}")
+        if len(years_in_part) > 1:
             page = etree.HTML((ROOT / f"{part_id}.html").read_bytes())
-            links = page.xpath("//div[@class='year-topics']//li/a/@href")
-            if links != [f"{ref}.html" for ref in planned]:
-                raise ValueError(f"Missing or misplaced links in {part_id}.html")
-            if page.xpath("//span[@class='unit-code']/text()") != codes:
-                raise ValueError(f"Unexpected chapter labels in {part_id}.html")
+            for year in years_in_part:
+                view_id = "topics-" + year.get("id")
+                refs = [unit.get("ref") for unit in year.findall(".//unit")]
+                year_actual = [ref for ref in actual if ref in refs]
+                strand_links = page.xpath(f"//div[@id='{view_id}']//div[@data-order-panel='strand']//li/a/@href")
+                time_links = page.xpath(f"//div[@id='{view_id}']//div[@data-order-panel='time']//li/a/@href")
+                if strand_links != [f"{ref}.html" for ref in refs] or time_links != [f"{ref}.html" for ref in year_actual]:
+                    raise ValueError(f"Missing or misplaced links in {part_id}.html: {view_id}")
+                labels = page.xpath(f"//div[@id='{view_id}']//div[@data-order-panel='strand']//span[@class='unit-code']/text()")
+                expected_labels = [str(n) if year.get("id") == "first-year" else code for group in year.findall("group") for n, (code, ref) in enumerate(chapter_codes(group), 1)]
+                if labels != expected_labels:
+                    raise ValueError(f"Unexpected chapter labels in {part_id}.html: {view_id}")
         for code, ref in entries:
             page = etree.HTML((ROOT / f"{ref}.html").read_bytes())
             if page.xpath("//main//h1/span[@class='codenumber']/text()") != [code]:
                 raise ValueError(f"Expected chapter {code} on {ref}.html")
+
+    # Confirm the direct lesson link has both sets of six cards, and both scripts
+    # were copied by the ordinary PreTeXt asset build.
+    lesson = etree.HTML((ROOT / "algebra-first-equations.html").read_bytes())
+    for exercise_id in ("atomic-over-to-you-addition", "atomic-over-to-you-transposition"):
+        cards = lesson.xpath(f"//*[@id='{exercise_id}']//article[@class='atomic-card']")
+        if len(cards) != 6 or any(not card.get("data-expected") for card in cards):
+            raise ValueError(f"Missing six answer-first cards at {exercise_id}")
+    for script in ("chapter-order.js", "atomic-cards.js"):
+        if not (ROOT / "external" / script).is_file():
+            raise ValueError(f"Missing interactive script: {script}")
 
     chapters: dict[str, str] = {}
     missing = []

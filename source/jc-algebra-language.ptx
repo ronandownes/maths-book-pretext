@@ -11,20 +11,20 @@
 <section xml:id="algebra-first-equations">
 <title>From a missing number to an equation</title>
 <objectives><title>Learning Intentions</title><ol><li><p>Recognise an expression and an equation.</p></li><li><p>Find a missing number by undoing addition.</p></li></ol></objectives>
-<p><em>Are you ready?</em> What number belongs in the box?</p>
+<p><em>Are you ready?</em> Read this example first. Think of the number that belongs in the box.</p>
 <me>\boxed{\phantom{7}}+5=12</me>
 <p>Instead of the box, use the letter <m>x</m>. Here <m>x</m> is the <term>unknown</term>.</p>
 <definition xml:id="algebra-first-expression-equation"><title>Expression and equation</title><statement>
 <p>An <term>expression</term> represents a value. For example, <m>x+5</m>.</p>
 <p>An <term>equation</term> states that two expressions have equal values. For example, <m>x+5=12</m>.</p>
 </statement></definition>
-<example xml:id="algebra-first-additive-example"><title>Find the unknown</title><statement><p>Solve <m>x+5=12</m>.</p></statement><solution>
+<example xml:id="algebra-first-additive-example"><title>Method 1 — Inverse operation on both sides</title><statement><p>Solve <m>x+5=12</m>.</p></statement><solution>
 <p>Subtract 5 from both sides to undo the addition. This is the <term>inverse operation</term>.</p>
 <md><mrow>x+5&amp;=12</mrow><mrow>x+5-5&amp;=12-5</mrow><mrow>x&amp;=7</mrow></md>
 <p>Check: <m>7+5=12</m>.</p>
 </solution></example>
 <exercise xml:id="atomic-over-to-you-addition">
-  <title>Over to you.</title>
+  <title>Over to you — Method 1</title>
   <statement><p>Solve.</p><ol cols="3">
     <li><p><m>x+3=8</m></p></li>
     <li><p><m>x+4=11</m></p></li>
@@ -34,15 +34,37 @@
     <li><p><m>x+9=13</m></p></li>
   </ol></statement>
   <solution><ol cols="3">
-    <li><p><m>x=8-3</m></p><p><m>\boxed{x=5}</m></p></li>
-    <li><p><m>x=11-4</m></p><p><m>\boxed{x=7}</m></p></li>
-    <li><p><m>x=15-6</m></p><p><m>\boxed{x=9}</m></p></li>
-    <li><p><m>x=17-7</m></p><p><m>\boxed{x=10}</m></p></li>
-    <li><p><m>x=14-8</m></p><p><m>\boxed{x=6}</m></p></li>
-    <li><p><m>x=13-9</m></p><p><m>\boxed{x=4}</m></p></li>
+    <li><p><m>x+3-3=8-3</m></p><p><m>x+0=5</m></p><p><m>\boxed{x=5}</m></p></li>
+    <li><p><m>x+4-4=11-4</m></p><p><m>x+0=7</m></p><p><m>\boxed{x=7}</m></p></li>
+    <li><p><m>x+6-6=15-6</m></p><p><m>x+0=9</m></p><p><m>\boxed{x=9}</m></p></li>
+    <li><p><m>x+7-7=17-7</m></p><p><m>x+0=10</m></p><p><m>\boxed{x=10}</m></p></li>
+    <li><p><m>x+8-8=14-8</m></p><p><m>x+0=6</m></p><p><m>\boxed{x=6}</m></p></li>
+    <li><p><m>x+9-9=13-9</m></p><p><m>x+0=4</m></p><p><m>\boxed{x=4}</m></p></li>
   </ol></solution>
 </exercise>
 <p>Which of the six equations did you find easiest? Explain why subtracting the same number on both sides preserves equality.</p>
+<p><em>Notice.</em> The constant <m>5</m> and its additive inverse <m>-5</m> sum to zero. The term <m>x</m> remains. We did the same operation on both sides.</p>
+<example xml:id="algebra-transposition-example"><title>Method 2 — Transpose the constant</title>
+<statement><p>Solve <m>x+5=12</m>.</p></statement>
+<solution>
+<p>Instead of writing the cancelling terms, we can represent their effect directly.</p>
+<md><mrow>x+5&amp;=12</mrow><mrow>x&amp;=12-5</mrow><mrow>x&amp;=7</mrow></md>
+<p>We <term>transpose</term> the constant <m>+5</m> to the other side as <m>-5</m>. This is an abstraction of Method 1, not a different equality rule.</p>
+</solution></example>
+<p>Transpose a negative term as a positive term. For example, <m>x-4=3</m> becomes <m>x=3+4</m>. Transposition also works from right to left: <m>12=x+5</m> becomes <m>12-5=x</m>.</p>
+<exercise xml:id="atomic-over-to-you-transposition">
+<title>Over to you — Method 2</title>
+<statement><p>Solve by transposition.</p><ol cols="3">
+<li><p><m>x+4=13</m></p></li><li><p><m>x-4=3</m></p></li><li><p><m>12=x+5</m></p></li>
+<li><p><m>6=x-3</m></p></li><li><p><m>x+8=11</m></p></li><li><p><m>5=x-2</m></p></li>
+</ol></statement><solution><ol cols="3">
+<li><p><m>x=13-4</m></p><p><m>\boxed{x=9}</m></p></li>
+<li><p><m>x=3+4</m></p><p><m>\boxed{x=7}</m></p></li>
+<li><p><m>12-5=x</m></p><p><m>\boxed{x=7}</m></p></li>
+<li><p><m>6+3=x</m></p><p><m>\boxed{x=9}</m></p></li>
+<li><p><m>x=11-8</m></p><p><m>\boxed{x=3}</m></p></li>
+<li><p><m>5+2=x</m></p><p><m>\boxed{x=7}</m></p></li>
+</ol></solution></exercise>
 <p>Later, <xref ref="algebra-linear-one-step-unit" text="title"/> will develop this method with number lines, balances and negative numbers.</p>
 </section>
 <section xml:id="algebra-words">

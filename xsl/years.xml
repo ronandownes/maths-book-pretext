@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Each group starts at 1. Its units follow the chapter order in source/main.ptx. -->
+<!-- Each strand starts at 1. Its units preserve strand-local order; teaching order comes from source/main.ptx. -->
 <programmes>
   <strand code="N" name="Number"/>
   <strand code="AF" name="Algebra and Functions"/>
