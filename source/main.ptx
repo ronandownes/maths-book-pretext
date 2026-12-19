@@ -59,10 +59,41 @@
           <p>Start with something you can touch. In <xref ref="number-multiples-foundations" text="title"/>, put twelve counters into groups of three. Draw your groups. Where can you see the 4 in <m>4\times3=12</m>?</p>
           <p>Say it both ways. <q>Three is a <xref ref="glossary-factor" text="custom">factor</xref> of twelve.</q> <q>Twelve is a <xref ref="glossary-multiple" text="custom">multiple</xref> of three.</q> Add one counter. Which sentences could you write about thirteen?</p>
         </paragraphs>
+        <paragraphs xml:id="preface-refinement">
+          <title>Learning to learn mathematics</title>
+          <p>Imagine a blank sheet of paper in front of you and a new problem to solve. First understand the situation and your task. Then look in your <term>mathematical toolbox</term>: the ideas, definitions, facts, representations, principles, skills and strategies you already understand and can use. Devise a plan using those tools, carry it out and look back. These are our adaptations of the four stages of <xref ref="ref-polya" text="custom">Pólya's problem-solving approach</xref>.</p>
+          <p>Looking back is a strategy for learning more maths, not just checking an answer. Verify your solution; examine what is actually happening; refine the method; ask what will always happen under the same conditions. If we never looked back at counting, we might still add one repeatedly instead of recognising groups and using addition or multiplication. A useful refinement can become a new tool in your toolbox.</p>
+          <p>We begin with tools you already understand, not with the shortest possible method. You are ready to use a refined form when you can use the explicit method independently, explain why the refined method is equivalent and reconstruct the omitted steps. You may still choose the explicit method whenever it helps. Fluency is about understanding, accuracy, flexibility and efficiency, not speed alone.</p>
+        </paragraphs>
         <paragraphs xml:id="preface-how-to-use">
-          <title>How to use this book</title>
+          <title>How This Book Works</title>
           <p>Any time you're reading this book is a good time. If you're on the bus or just relaxing with your phone, read on. When you're sitting down to learn, though, <em>read with a pen in your hand</em>. Have paper to write on and a calculator nearby. Stop before the next line. Make a prediction, sketch the idea or try the calculation yourself.</p>
           <p>Learn a fact, then learn what you can do with it. If you know <m>5\times4\times3\times2\times1=120</m>, you can use 120 as a jump-off point to multiply by 6 and then by 7. Choosing a useful starting point or method is what I mean by <em>strategic competence</em>. Don't just ask whether a method works. Ask why you'd choose it here.</p>
+        </paragraphs>
+        <paragraphs xml:id="preface-representations">
+          <title>Representing mathematics</title>
+          <p>We use concrete representations (real objects and physical actions, such as a balance scale), visual representations (drawings, arrays and number lines) and symbolic representations (mathematical notation and computation). A drawing of a balance is visual; using a real balance is concrete. A number line is a one-dimensional graphical representation. We move between these representations in both directions. Even within symbolic maths, we start by making actions explicit and then refine the recording as understanding grows.</p>
+        </paragraphs>
+        <paragraphs xml:id="preface-pen-and-paper-fluency">
+          <title>Let's Become More Fluent</title>
+          <p><term>Pen-and-paper fluency</term> means recording a calculation accurately and efficiently, without writing steps you already understand. It is different from mental calculation. Sometimes we write to explain our thinking to someone else; sometimes we write to help ourselves calculate.</p>
+          <p>For example, let <m>x</m> stand for an unknown number. In <m>x+7=12</m>, the equals sign tells us that the two sides have equal values. To find the unknown, subtract seven from both sides.</p>
+          <p><em>Explicit method:</em>
+            <md><mrow>x+7&amp;=12</mrow><mrow>x+7-7&amp;=12-7</mrow><mrow>x&amp;=5</mrow></md>
+          </p>
+          <p><em>Pen-and-paper fluency:</em> Record the subtraction on the original line and cross out the two opposite terms on the left because they add to zero.
+            <md><mrow>x\cancel{+7-7}&amp;=12-7</mrow><mrow>x&amp;=5</mrow></md>
+          </p>
+          <p><em>Refined symbolic method (transposition):</em> Record the result of the same operation without writing the subtraction on the left, where the opposite terms must add to zero.
+            <md><mrow>x+7&amp;=12</mrow><mrow>x&amp;=12-7</mrow><mrow>x&amp;=5</mrow></md>
+          </p>
+          <p>Check by putting five in place of the unknown: <m>5+7=12</m>. All three methods use the same principle. Choose any method you understand and can use accurately. You do not have to adopt a shorter method just because it is available. When explaining your reasoning or answering an examination question, show enough working for your reader to follow.</p>
+        </paragraphs>
+        <paragraphs xml:id="preface-mix-it-up">
+          <title>Mix It Up</title>
+          <p>At first we isolate a new mathematical idea or skill so that you can understand it and practise it without too many new demands at once. We call this <term>atomic practice</term>. A short set of similar questions gives you a chance to focus on that particular tool.</p>
+          <p>But real problems rarely tell you which tool to use. When you can use a new tool independently and explain why it works, we begin to mix it with tools you already know. We call this <em>Mix It Up</em>: choose the method yourself, combine tools where necessary and explain or check your choices. If a mixed question reveals a difficulty, return briefly to that individual skill, practise it and try the mixed question again.</p>
+          <p>Mixed practice is not just more of the same. It is an opportunity to retrieve, recognise, select and connect mathematical tools. We revisit earlier learning regularly, build towards unfamiliar problems and gradually become more independent learners.</p>
         </paragraphs>
         <paragraphs xml:id="preface-reading-language">
           <title>Choose your reading language</title>
