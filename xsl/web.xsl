@@ -346,7 +346,7 @@
   <xsl:template match="exercise[@xml:id='atomic-over-to-you-addition']">
     <div class="atomic-practice" id="{@xml:id}">
       <h3><xsl:apply-templates select="title/node()"/></h3>
-      <p class="atomic-instruction">Tap to reveal.</p>
+      <p class="atomic-instruction">Enter a value, then flip.</p>
       <div class="atomic-grid">
         <xsl:variable name="solutions" select="solution/ol/li"/>
         <xsl:for-each select="statement/ol/li">
@@ -368,8 +368,9 @@
           </article>
         </xsl:for-each>
       </div>
+      <p class="atomic-screenshot" hidden="hidden" aria-live="polite">6/6 checked. Screenshot if your teacher requests it.</p>
     </div>
-    <script defer="defer" src="external/atomic-cards.js?v=1"></script>
+    <script defer="defer" src="external/atomic-cards.js?v=2"></script>
   </xsl:template>
 
 </xsl:stylesheet>
