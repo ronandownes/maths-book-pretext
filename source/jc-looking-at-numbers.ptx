@@ -63,6 +63,23 @@
 <p>Now we need zero. The numeral <m>0</m> can represent an empty collection. It also lets us hold an empty place in a written number, as in <m>204</m>. We need zero to tell us how many counters are left when we take them all away.</p>
 <p>We can learn to write numerals just as we learn to write letters. Practise each digit from a clear starting point and follow a consistent stroke direction. I cross my sevens to help distinguish <m>7</m> from <m>1</m>. Do you? The handwritten numeral <m>4</m> has common open-top and closed-top forms; both represent four.</p>
 <exercise xml:id="exercise-writing-numerals"><title>Practise Writing the Digits</title><statement><p>Write each digit from <m>0</m> to <m>9</m>. Say its name as you write it. Write a crossed <m>7</m> beside <m>1</m>, then compare the open-top and closed-top forms of <m>4</m>. Which forms do you use?</p></statement></exercise>
+<paragraphs xml:id="looking-handwriting">
+  <title>Count it. Write it. Can someone read it?</title>
+  <p>How many dots are in each collection? The number that answers <q>How many?</q> is its <term>cardinal number</term>. For the empty collection, write zero.</p>
+  <image source="diagrams/count-and-write" width="93%">
+    <shortdescription>Twelve boxes, labelled A to L. From left to right, the first row has seven, one and four dots. The next row has no dots, six and nine. The third row has three, seven and five. The last row has eight, two and one.</shortdescription>
+  </image>
+  <exercise xml:id="looking-cardinal-handwriting">
+    <statement><p>In your copy, write one numeral for each collection. Cover the picture and swap copies with a partner. Can they read every numeral? Ask them to point to any digit they had to look at twice.</p><p>Compare your ones and sevens. Did you cross your seven? Try a seven both ways. Then try an open-top four and a closed-top four. Choose the forms another person can read easily.</p></statement>
+    <answer><p>A: 7, B: 1, C: 4, D: 0, E: 6, F: 9, G: 3, H: 7, I: 5, J: 8, K: 2, L: 1. The handwriting check is about legibility, not making everyone write the same way.</p></answer>
+  </exercise>
+</paragraphs>
+<paragraphs xml:id="looking-digit-history">
+  <title>Where did the shapes come from?</title>
+  <p>Early Brahmi numerals in India used one, two or three horizontal strokes for one, two and three. The symbols for four to nine were different signs. A seven didn’t need seven strokes.</p>
+  <p>Try joining two parallel lines into one pen movement. Can you make something that looks a bit like a modern two? Try with three lines. That’s an experiment in handwriting, not proof of exactly how the digits got their shapes.</p>
+  <p>Look at the early examples in <url href="https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_numerals/">Indian numerals from the University of St Andrews</url>. Find a four and a seven. Which features can you still recognise?</p>
+</paragraphs>
 <paragraphs><title>Counting on screen</title>
 <figure xml:id="looking-counting-potatoes">
   <caption>Count the potatoes, choose <em>Rearrange</em> and check your total.</caption>
