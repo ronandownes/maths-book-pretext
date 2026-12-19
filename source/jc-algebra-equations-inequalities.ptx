@@ -67,6 +67,25 @@
       <me>x+4-4=12-4</me>
       <me>x=8</me>
       <p>On a number line, subtracting 4 moves both quantities four units to the left. Both become smaller by the same amount. Subtraction is the <term>inverse operation</term> of addition: it undoes addition.</p>
+      <exercise xml:id="atomic-over-to-you-addition">
+        <title>Over to you.</title>
+        <statement><p>Solve.</p><ol cols="3">
+          <li><p><m>x+3=8</m></p></li>
+          <li><p><m>x+4=11</m></p></li>
+          <li><p><m>x+6=15</m></p></li>
+          <li><p><m>x+7=17</m></p></li>
+          <li><p><m>x+8=14</m></p></li>
+          <li><p><m>x+9=13</m></p></li>
+        </ol></statement>
+        <solution><ol cols="3">
+          <li><p><m>x=8-3</m></p><p><m>\boxed{x=5}</m></p></li>
+          <li><p><m>x=11-4</m></p><p><m>\boxed{x=7}</m></p></li>
+          <li><p><m>x=15-6</m></p><p><m>\boxed{x=9}</m></p></li>
+          <li><p><m>x=17-7</m></p><p><m>\boxed{x=10}</m></p></li>
+          <li><p><m>x=14-8</m></p><p><m>\boxed{x=6}</m></p></li>
+          <li><p><m>x=13-9</m></p><p><m>\boxed{x=4}</m></p></li>
+        </ol></solution>
+      </exercise>
       <p>Now imagine <m>x-4=8</m>. A balloon labelled <m>-4</m> represents an upward pull, not a negative physical mass. Adding a block of 4 cancels that effect. Add 4 to each side to keep the balance level.</p>
       <me>x-4=8</me>
       <me>x-4+4=8+4</me>
@@ -77,7 +96,7 @@
     </paragraphs>
     <paragraphs xml:id="one-step-withdrawing-support">
       <title>From written working to mental solving</title>
-      <p>Begin by writing the inverse operation on both sides. For <m>x+4=7</m>, subtract 4 from both sides. Cross out the opposite terms on the left only, because their sum is zero.</p>
+      <p>Begin by writing the inverse operation on both sides. For <m>x+4=7</m>, subtract 4 from both sides. The inverse operation eliminates the constant on the left: the opposite terms cancel because their sum is zero. Zero is the additive identity: adding zero does not change a value.</p>
       <me>x\cancel{+4}\cancel{-4}=7-4</me>
       <me>x=3</me>
       <p>Once you understand why those terms cancel, you can shorten your working. This is called <term>transposition</term>: the new equation is equivalent because the same operation has been applied to both sides. A term does not simply change sign because it crosses the equals sign.</p>
@@ -121,7 +140,7 @@
       <image source="diagrams/additive-x.svg" width="92%"><shortdescription>Two balanced pans carry two x-blocks on the left and one x-block plus six on the right. Removing one x-block from each leaves x equal to six. Two coincident number-line marks translate together by minus x.</shortdescription></image>
       <p>Subtract <m>x</m> from both sides. Eliminate the <m>x</m> on the right.</p>
       <md><mrow>2x&amp;=x+6</mrow><mrow>2x-x&amp;=x+6-x</mrow><mrow>x&amp;=6</mrow></md>
-      <p>Shortcut: <term>transpose</term> the <m>+x</m> term from right to left.</p>
+      <p>Abbreviated working: <term>transpose</term> the <m>+x</m> term from right to left.</p>
       <md><mrow>2x&amp;=x+6</mrow><mrow>2x-x&amp;=6</mrow><mrow>x&amp;=6</mrow></md>
       <p>On the number line, both marks move by <m>-x</m>. If <m>x&gt;0</m>, they move left; if <m>x&lt;0</m>, they move right. If <m>x=0</m>, they stay where they are. We do not need to know the value first. A physical balance with weights pictures positive <m>x</m> only; the algebra works for any real <m>x</m>.</p>
       <p><em>Your turn.</em> Transpose the smaller positive x-term so that the coefficient remaining is positive.</p>
@@ -130,7 +149,7 @@
     <paragraphs xml:id="additive-eliminate-both"><title>Eliminate x-terms and numbers</title>
       <p>Use additive reasoning twice. Choose which x-term to eliminate so that a positive <m>x</m>-coefficient remains.</p>
       <md><mrow>3x+4&amp;=2x+11</mrow><mrow>3x+4-2x&amp;=2x+11-2x</mrow><mrow>x+4&amp;=11</mrow><mrow>x+4-4&amp;=11-4</mrow><mrow>x&amp;=7</mrow></md>
-      <p>Shortcut: transpose <m>+2x</m> first and then transpose <m>+4</m>.</p>
+      <p>Abbreviated working: transpose <m>+2x</m> first and then transpose <m>+4</m>.</p>
       <md><mrow>3x+4&amp;=2x+11</mrow><mrow>3x-2x&amp;=11-4</mrow><mrow>x&amp;=7</mrow></md>
       <p><em>Your turn.</em></p>
       <me>\begin{array}{ccc}4x+3=\overset{\leftarrow}{3x}+9&amp;2x+5=x+12&amp;5x+2=4x+7\\[1.9em]3x+4=4x+1&amp;2x-3=x+4&amp;6x+4=5x+12\\[1.9em]8x+6=7x+10&amp;3x+8=4x+2&amp;4x-2=3x+3\end{array}</me>
@@ -141,7 +160,7 @@
   </section>
   <section xml:id="algebra-linear-divide-to-fractions">
     <title>Multiplicative Reasoning — Divide Both Sides</title>
-    <p>We now have a number multiplying <m>x</m>, rather than a number added to or subtracted from <m>x</m>. Undo multiplication by dividing both sides by the coefficient.</p>
+    <p>We now have a number multiplying <m>x</m>, rather than a number added to or subtracted from <m>x</m>. Undo multiplication by dividing both sides by the non-zero coefficient. This eliminates the factor: a non-zero number divided by itself is 1, the multiplicative identity. Multiplying by 1 does not change a value.</p>
     <example xml:id="example-divide-exact-fraction">
       <title>Divide both sides by the coefficient</title>
       <statement><p>Solve <m>7x=2</m>.</p></statement>

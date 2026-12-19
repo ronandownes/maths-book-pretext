@@ -739,3 +739,33 @@
 @media (max-width: 540px) {
   .ptx-content :is(article.definition, article.definition-like) { padding: .7rem .75rem; }
 }
+
+/* Atomic practice: the question stays black, the worked maths blue.
+   Paper remains compact, and typing an answer is never a prerequisite. */
+.atomic-practice { margin: 1rem 0 1.4rem; }
+.atomic-practice h3 { margin: 0 0 .4rem; font-size: 1.15em; }
+.atomic-instruction { margin: .25rem 0 .6rem; font-size: .95em; }
+.atomic-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.55rem; }
+.atomic-card { min-width:0; border:1px solid #aeb8c2; border-radius:.6rem; padding:.45rem; color:#111; background:#fff; }
+.atomic-card details { border:0; margin:0; padding:0; background:transparent; color:#111; }
+.atomic-card summary { display:flex; align-items:center; justify-content:space-between; gap:.3rem; min-height:44px; cursor:pointer; padding:.3rem; list-style:none; color:#111; }
+.atomic-card summary::-webkit-details-marker { display:none; }
+.atomic-card summary:focus-visible, .atomic-attempt input:focus-visible { outline:2px solid #0055dd; outline-offset:2px; }
+.atomic-equation { flex:1; text-align:center; font-size:1.04em; }
+.atomic-flip { color:#526575; font: 1.25rem system-ui; }
+.atomic-card details[open] .atomic-flip { transform:rotate(180deg); }
+.atomic-working { color:#0055dd; text-align:center; padding:.25rem .1rem; }
+.atomic-working p, .atomic-working .para { margin:.3rem 0; color:#0055dd; }
+.atomic-card details[open] .atomic-working { animation:atomic-turn .23s ease-out; transform-origin:top; }
+@keyframes atomic-turn { from {opacity:0;transform:rotateX(-70deg)} to {opacity:1;transform:rotateX(0deg)} }
+@media(prefers-reduced-motion:reduce) { .atomic-card details[open] .atomic-working { animation:none; } }
+.atomic-attempt { display:flex; align-items:center; gap:.35rem; padding:.2rem .3rem; color:#111; }
+.atomic-attempt input { width:100%; min-width:0; min-height:44px; border:1px solid #9ca8b3; border-radius:.35rem; padding:.15rem .35rem; font-size:1em; background:#fff; color:#111; box-sizing:border-box; }
+@media(max-width:640px) { .atomic-grid{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media(max-width:290px) { .atomic-grid{grid-template-columns:1fr} }
+@media print {
+ .atomic-grid {grid-template-columns:repeat(3,minmax(0,1fr));gap:.15rem;}
+ .atomic-card {border:0;padding:0;break-inside:avoid;}
+ .atomic-instruction,.atomic-working,.atomic-flip,.atomic-attempt {display:none!important;}
+ .atomic-card summary {min-height:0;padding:.1rem;}
+}

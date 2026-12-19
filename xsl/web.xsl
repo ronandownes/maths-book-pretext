@@ -341,4 +341,33 @@
     <span class="p51-word-term p51-word-{$kind}"><xsl:apply-imports/></span>
   </xsl:template>
 
+  <!-- A native exercise is the single source for the paper questions and web cards.
+       The input is optional; the native disclosure works by touch and keyboard. -->
+  <xsl:template match="exercise[@xml:id='atomic-over-to-you-addition']">
+    <div class="atomic-practice" id="{@xml:id}">
+      <h3><xsl:apply-templates select="title/node()"/></h3>
+      <p class="atomic-instruction">Solve. Type your answer or use paper. Tap the question to flip.</p>
+      <div class="atomic-grid">
+        <xsl:variable name="solutions" select="solution/ol/li"/>
+        <xsl:for-each select="statement/ol/li">
+          <xsl:variable name="i" select="position()"/>
+          <article class="atomic-card">
+            <details>
+              <summary aria-label="Question {$i}: show or hide worked solution">
+                <span class="atomic-equation"><xsl:apply-templates select="p/m"/></span>
+                <span class="atomic-flip" aria-hidden="true">↻</span>
+              </summary>
+              <div class="atomic-working">
+                <xsl:apply-templates select="$solutions[$i]/p"/>
+              </div>
+            </details>
+            <label class="atomic-attempt"><span>x =</span>
+              <input type="text" inputmode="decimal" autocomplete="off" aria-label="Your answer to question {$i}"/>
+            </label>
+          </article>
+        </xsl:for-each>
+      </div>
+    </div>
+  </xsl:template>
+
 </xsl:stylesheet>
