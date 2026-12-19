@@ -99,8 +99,18 @@
                 <xsl:for-each select="$years">
                   <div class="year-topics" id="topics-{@id}" aria-labelledby="{@id}" role="group">
                     <h2><xsl:value-of select="@name"/></h2>
+                    <xsl:if test="$part/@xml:id='part-jc' and @id='first-year'">
+                      <div class="teaching-order">
+                        <h3>Suggested teaching sequence</h3>
+                        <p>Work through the chapters in each round in order. Return to earlier work when you need it.</p>
+                        <xsl:call-template name="first-year-round"><xsl:with-param name="part" select="$part"/><xsl:with-param name="year" select="."/><xsl:with-param name="round" select="1"/></xsl:call-template>
+                        <xsl:call-template name="first-year-round"><xsl:with-param name="part" select="$part"/><xsl:with-param name="year" select="."/><xsl:with-param name="round" select="2"/></xsl:call-template>
+                        <xsl:call-template name="first-year-round"><xsl:with-param name="part" select="$part"/><xsl:with-param name="year" select="."/><xsl:with-param name="round" select="3"/></xsl:call-template>
+                        <h3>Find a chapter by strand</h3>
+                      </div>
+                    </xsl:if>
                     <!-- Decode a real chapter from the selected year. -->
-                    <xsl:for-each select="group/unit[@example='yes']">
+                    <xsl:for-each select="group/unit[@example='yes'][not(ancestor::year[@id='first-year'])]">
                       <p class="code-key">
                         <strong><xsl:apply-templates select="." mode="chapter-code"/></strong>
                         <xsl:text> is chapter </xsl:text><xsl:number count="unit"/>
@@ -111,14 +121,14 @@
                     <xsl:for-each select="group">
                       <xsl:variable name="strand" select="$strands[@code=current()/@strand]/@name"/>
                       <details>
-                        <xsl:if test="position()=1 or $part/@xml:id!='part-jc'"><xsl:attribute name="open">open</xsl:attribute></xsl:if>
-                        <summary><xsl:value-of select="$strand"/></summary>
+                        <xsl:if test="(position()=1 and not(../@id='first-year')) or $part/@xml:id!='part-jc'"><xsl:attribute name="open">open</xsl:attribute></xsl:if>
+                        <summary><xsl:value-of select="$strand"/><xsl:if test="../@id='first-year'"><xsl:text> (</xsl:text><xsl:value-of select="count(unit)"/><xsl:text>)</xsl:text></xsl:if></summary>
                         <ul>
                           <xsl:for-each select="unit">
                             <xsl:variable name="chapter" select="$part/chapter[@xml:id=current()/@ref]"/>
                             <li>
                               <a class="internal" href="{@ref}.html">
-                                <span class="unit-code" title="{$strand}, {../../@name}, chapter {position()}"><xsl:apply-templates select="." mode="chapter-code"/></span>
+                                <span class="unit-code" title="{$strand}, {../../@name}, chapter {position()}"><xsl:choose><xsl:when test="../../@id='first-year'"><xsl:number count="unit"/></xsl:when><xsl:otherwise><xsl:apply-templates select="." mode="chapter-code"/></xsl:otherwise></xsl:choose></span>
                                 <span><xsl:apply-templates select="$chapter" mode="title-short"/></span>
                               </a>
                             </li>
@@ -371,6 +381,35 @@
       <p class="atomic-screenshot" hidden="hidden" aria-live="polite">6/6 checked. Screenshot if your teacher requests it.</p>
     </div>
     <script defer="defer" src="external/atomic-cards.js?v=2"></script>
+  </xsl:template>
+
+  <!-- Plain-language chapter labels and a dependency-aware first-year journey.
+       Round membership is stored with each canonical unit; source order sets the sequence. -->
+  <xsl:template name="first-year-round">
+    <xsl:param name="part"/>
+    <xsl:param name="year"/>
+    <xsl:param name="round"/>
+    <details open="open" class="teaching-round">
+      <summary>Round <xsl:value-of select="$round"/></summary>
+      <ul>
+        <xsl:for-each select="$part/chapter[@xml:id=$year/group/unit[@round=$round]/@ref]">
+          <xsl:variable name="chapter" select="."/>
+          <xsl:variable name="unit" select="$year/group/unit[@ref=$chapter/@xml:id]"/>
+          <li><a href="{@xml:id}.html" class="internal">
+            <span class="unit-code teaching-strand">
+              <xsl:choose>
+                <xsl:when test="$unit/../@strand='N'">Number</xsl:when>
+                <xsl:when test="$unit/../@strand='AF'">Algebra</xsl:when>
+                <xsl:when test="$unit/../@strand='GT'">Geometry</xsl:when>
+                <xsl:when test="$unit/../@strand='SP'">Statistics</xsl:when>
+              </xsl:choose>
+              <xsl:text> </xsl:text><xsl:for-each select="$unit"><xsl:number count="unit"/></xsl:for-each>
+            </span>
+            <span><xsl:apply-templates select="$chapter" mode="title-short"/></span>
+          </a></li>
+        </xsl:for-each>
+      </ul>
+    </details>
   </xsl:template>
 
 </xsl:stylesheet>

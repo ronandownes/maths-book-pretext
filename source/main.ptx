@@ -18,6 +18,7 @@
 
       <preface xml:id="welcome">
         <title>Preface</title>
+        <p xml:id="preface-free"><em>This book is free.</em> You are welcome to use it in your classroom, for independent learning or in preparing for your examinations. As our learning community grows, the book will remain free to access.</p>
         <p xml:id="preface-values-heading"><em>What matters to us</em></p>
         <p xml:id="preface-values"><xref ref="glossary-care" text="custom">Care</xref> · <xref ref="glossary-respect" text="custom">Respect</xref> · <xref ref="glossary-community" text="custom">Community</xref> · <xref ref="glossary-equality-of-opportunity" text="custom">A fair chance for everyone</xref></p>
         <p xml:id="preface-principles-heading"><em>How we learn maths</em></p>
@@ -46,7 +47,7 @@
         </paragraphs>
         <paragraphs xml:id="preface-individual-progression">
           <title>Finding a lesson</title>
-          <p>In <xref ref="part-jc" text="title"/>, open your year and look under Number. Start with <xref ref="jc-looking-at-numbers" text="title"/> or pick up where you left off. You can visit any year.</p>
+          <p>In <xref ref="part-jc" text="title"/>, open your year and follow the suggested teaching sequence. Start with <xref ref="jc-looking-at-numbers" text="title"/> or pick up where you left off. You can visit any year.</p>
           <p>Try the questions in <xref ref="jc-learning-paths" text="title"/> if you’re unsure where to begin.</p>
           <p>Our <url href="https://ronandownes.github.io/learning-outcomes/">learning outcomes index</url> follows you from Junior Cycle (strands 1–5) into Leaving Certificate (strands 6–10). For example, you meet Statistics and Probability in <url href="https://ronandownes.github.io/learning-outcomes/?subject=jc-maths#statistics-and-probability-strand">strand 5</url> and return to it in <url href="https://ronandownes.github.io/learning-outcomes/?subject=lc-maths#statistics-and-probability">strand 6</url>.</p>
           <p>For more examples, open the <url href="https://ronandownes.github.io/gallery/">Maths Gallery</url>. For recommended external books, datasets and videos, see <xref ref="explore-mathematics" text="title"/>.</p>
@@ -102,17 +103,20 @@
     <part xml:id="part-jc">
       <title>Junior Cycle</title>
 
-      <!-- First Year -->
+      <!-- First Year: teaching round 1 -->
       <xi:include href="./jc-looking-at-numbers.ptx" />
       <xi:include href="./jc-working-with-numbers.ptx" />
+      <xi:include href="./jc-algebra-language.ptx" />
+      <xi:include href="./jc-geometry-reference-entry.ptx" />
+
+      <!-- First Year: teaching round 2 -->
       <xi:include href="./jc-number-representation.ptx" />
       <xi:include href="./jc-number-operations.ptx" />
       <xi:include href="./jc-number-order-of-operations.ptx" />
-      <xi:include href="./jc-number-sets.ptx" />
-      <xi:include href="./jc-algebra-language.ptx" />
       <xi:include href="./jc-algebra-substitution.ptx" />
-      <xi:include href="./jc-algebra-simplifying.ptx" />
-      <xi:include href="./jc-geometry-reference-entry.ptx" />
+
+      <!-- First Year: teaching round 3 -->
+      <xi:include href="./jc-number-sets.ptx" />
       <chapter xml:id="chapter-probability">
       <title>Sample Spaces</title>
       <introduction>
@@ -220,6 +224,7 @@
         <exercise xml:id="exercise-sample-spaces-two-dice"><statement><p>Draw a two-way table for rolling two standard dice. How many ordered outcomes are possible?</p></statement><answer><p>Six rows and six columns give 36 ordered outcomes.</p></answer></exercise>
       </section>
     </chapter>
+      <xi:include href="./jc-algebra-simplifying.ptx" />
       <chapter xml:id="jc-statistics-probability">
         <title>Outcomes and Chance</title>
         <introduction>

@@ -780,3 +780,10 @@
 .atomic-attempt input[readonly] {background:#f2f5f8;}
 .atomic-screenshot:not([hidden]) {font:500 .85em/1.3 system-ui,sans-serif;text-align:center;margin:.45rem 0;}
 @media print {.atomic-screenshot {display:none!important}}
+
+/* First-year interleaved journey: long names, no need to decode strand letters. */
+.school-years .teaching-order {margin:.3em 0 1.15em;}
+.school-years .teaching-order h3 {font:600 1rem/1.35 system-ui,sans-serif;margin:1em .45em .35em;}
+.school-years .teaching-order p {margin:.35em .45em .65em;line-height:1.45;font-size:.95em;}
+.school-years .teaching-order .teaching-strand {flex:0 0 6.7em;font-size:.8em;}
+@media(max-width:480px) {.school-years .teaching-order .teaching-strand{flex-basis:5.7em;font-size:.76em;}}

@@ -10,24 +10,24 @@
   <programme ref="part-jc">
     <year id="first-year" name="First Year" digit="1">
       <group strand="N">
-        <unit ref="jc-looking-at-numbers"/>
-        <unit ref="jc-working-with-numbers" example="yes"/>
-        <unit ref="chapter-number-introduction"/>
-        <unit ref="chapter-arithmetic"/>
-        <unit ref="chapter-order-operations"/>
-        <unit ref="chapter-sets"/>
+        <unit ref="jc-looking-at-numbers" round="1"/>
+        <unit ref="jc-working-with-numbers" round="1" example="yes"/>
+        <unit ref="chapter-number-introduction" round="2"/>
+        <unit ref="chapter-arithmetic" round="2"/>
+        <unit ref="chapter-order-operations" round="2"/>
+        <unit ref="chapter-sets" round="3"/>
       </group>
       <group strand="AF">
-        <unit ref="algebra-vocabulary"/>
-        <unit ref="chapter-algebra-substitution"/>
-        <unit ref="chapter-algebra-simplifying"/>
+        <unit ref="algebra-vocabulary" round="1"/>
+        <unit ref="chapter-algebra-substitution" round="2"/>
+        <unit ref="chapter-algebra-simplifying" round="3"/>
       </group>
       <group strand="GT">
-        <unit ref="jc-geometry-reference-entry"/>
+        <unit ref="jc-geometry-reference-entry" round="1"/>
       </group>
       <group strand="SP">
-        <unit ref="chapter-probability"/>
-        <unit ref="jc-statistics-probability"/>
+        <unit ref="chapter-probability" round="3"/>
+        <unit ref="jc-statistics-probability" round="3"/>
       </group>
     </year>
     <year id="second-year" name="Second Year" digit="2">
