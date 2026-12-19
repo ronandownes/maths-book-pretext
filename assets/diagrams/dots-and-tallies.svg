@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="164" viewBox="0 0 500 164" role="img" aria-labelledby="title description">
+<title id="title">Two groups of five dots and the matching tally marks</title>
+<desc id="description">Each of two groups displays five blue dots and, below, four dark uprights with a blue cross-stroke rising from left to right.</desc>
+<rect width="500" height="164" fill="#fff" rx="14"/>
+<path d="M250 14v136" stroke="#aab4bb" stroke-width="2"/>
+<g fill="#0062a8">
+<circle cx="87" cy="24" r="8"/><circle cx="163" cy="24" r="8"/><circle cx="125" cy="48" r="8"/><circle cx="87" cy="72" r="8"/><circle cx="163" cy="72" r="8"/>
+<circle cx="337" cy="24" r="8"/><circle cx="413" cy="24" r="8"/><circle cx="375" cy="48" r="8"/><circle cx="337" cy="72" r="8"/><circle cx="413" cy="72" r="8"/>
+</g>
+<path d="M83 98v53m28-53v53m28-53v53m28-53v53m166-53v53m28-53v53m28-53v53m28-53v53" stroke="#262b31" stroke-width="5" stroke-linecap="round"/>
+<path d="M68 145L182 104m136 41L432 104" stroke="#0062a8" stroke-width="6" stroke-linecap="round"/>
+</svg>
