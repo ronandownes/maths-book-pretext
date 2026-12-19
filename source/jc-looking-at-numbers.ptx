@@ -58,8 +58,13 @@
 </section>
 <section xml:id="looking-numerals">
 <title>Writing numerals</title>
-<p>The counters are objects. The word “six” is spoken. The written numeral <m>6</m> represents the same number. The numerals we usually write are called <term>Hindu–Arabic numerals</term>. These are different ways to express the same quantity.</p>
-<definition xml:id="definition-digit-and-numeral"><title>Digits and Numerals</title><statement><p>A <term>digit</term> is one of the ten symbols <m>0,1,2,3,4,5,6,7,8,9</m>. A <term>numeral</term> is a written way to represent a number, using one or more digits. For example, <m>6</m>, <m>12</m> and <m>405</m> are numerals.</p></statement></definition>
+<p>The counters are objects. The word “six” is spoken. The written numeral <m>6</m> represents the same number. We could also write it as the Roman numeral <em>VI</em>. The number hasn’t changed; the way we write it has.</p>
+<definition xml:id="definition-digit-and-numeral"><title>Digits and Numerals</title><statement><p>A <term>numeral</term> is a written way to represent a number. The ten symbols <m>0,1,2,3,4,5,6,7,8,9</m> are the <term>Hindu–Arabic digits</term>. We use them to write numerals such as <m>6</m>, <m>12</m> and <m>405</m>. The numeral <m>405</m> uses three digits.</p></statement></definition>
+<p>The Hindu–Arabic system is one of many ways to write numbers, just as the alphabet we use for English is one of many alphabets.</p>
+<paragraphs xml:id="looking-letters-and-order">
+  <title>Same letters, different order</title>
+  <p>Say the first six letters of the English alphabet: ABCDEF. Those six letters form a <term>set</term> if all we care about is which letters are there. They form a <term>sequence</term> if we care about the order. FEDCBA has the same six letters, but it’s a different sequence. When we read a written numeral, the order of its digits matters too.</p>
+</paragraphs>
 <p>Now we need zero. The numeral <m>0</m> can represent an empty collection. It also lets us hold an empty place in a written number, as in <m>204</m>. We need zero to tell us how many counters are left when we take them all away.</p>
 <p>We can learn to write numerals just as we learn to write letters. Practise each digit from a clear starting point and follow a consistent stroke direction. I cross my sevens to help distinguish <m>7</m> from <m>1</m>. Do you? The handwritten numeral <m>4</m> has common open-top and closed-top forms; both represent four.</p>
 <exercise xml:id="exercise-writing-numerals"><title>Practise Writing the Digits</title><statement><p>Write each digit from <m>0</m> to <m>9</m>. Say its name as you write it. Write a crossed <m>7</m> beside <m>1</m>, then compare the open-top and closed-top forms of <m>4</m>. Which forms do you use?</p></statement></exercise>
@@ -76,9 +81,10 @@
 </paragraphs>
 <paragraphs xml:id="looking-digit-history">
   <title>Where did the shapes come from?</title>
+  <p>Our digit shapes have a long history. They developed from earlier forms in India and reached Europe through Arabic-language mathematical writing. That’s why we call them <em>Hindu–Arabic digits</em>.</p>
   <p>Early Brahmi numerals in India used one, two or three horizontal strokes for one, two and three. The symbols for four to nine were different signs. A seven didn’t need seven strokes.</p>
   <p>Try joining two parallel lines into one pen movement. Can you make something that looks a bit like a modern two? Try with three lines. That’s an experiment in handwriting, not proof of exactly how the digits got their shapes.</p>
-  <p>Look at the early examples in <url href="https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_numerals/">Indian numerals from the University of St Andrews</url>. Find a four and a seven. Which features can you still recognise?</p>
+  <p>Look at the early examples in <url href="https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_numerals/">Indian numerals from the University of St Andrews</url>. Compare the signs for four, five and six with the digits we write today. Which features can you still recognise?</p>
 </paragraphs>
 <paragraphs><title>Counting on screen</title>
 <figure xml:id="looking-counting-potatoes">
