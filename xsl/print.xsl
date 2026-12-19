@@ -56,5 +56,10 @@
     <xsl:apply-templates select="." mode="serial-number"/>
     <xsl:text>}&#10;</xsl:text>
     <xsl:apply-imports/>
+    <!-- An explicit PDF destination, following the native chapter heading.
+         Used to extract this exact chapter from the single print build. -->
+    <xsl:text>\hypertarget{wc-chapter-</xsl:text>
+    <xsl:value-of select="@xml:id"/>
+    <xsl:text>}{}&#10;</xsl:text>
   </xsl:template>
 </xsl:stylesheet>

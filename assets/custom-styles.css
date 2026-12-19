@@ -835,3 +835,15 @@
 @media print {
   .ptx-content .atomic-card > details > summary {min-height:0;}
 }
+
+/* Download only the complete printed chapter from any of its web lessons. */
+.ptx-content .chapter-pdf-download {margin:.45rem 0 1rem;}
+.ptx-content .chapter-pdf-download a {
+  display:inline-flex;align-items:center;min-height:44px;padding:.3rem .65rem;
+  border:1px solid currentColor;border-radius:.35rem;text-decoration:none;
+  font:500 .9rem/1.2 system-ui,sans-serif;color:inherit;
+}
+.ptx-content .chapter-pdf-download a:hover,.ptx-content .chapter-pdf-download a:focus-visible {
+  text-decoration:underline;outline:2px solid currentColor;outline-offset:2px;
+}
+@media print {.chapter-pdf-download {display:none!important;}}

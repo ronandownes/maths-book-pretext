@@ -321,6 +321,8 @@ jobs:
           pretext deploy --stage-only
           cp lca-mathematical-applications.html output/stage/
           python scripts/legacy_links.py
+      - name: Publish individual chapter PDFs and web download links
+        run: python scripts/publish_chapter_pdfs.py
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
