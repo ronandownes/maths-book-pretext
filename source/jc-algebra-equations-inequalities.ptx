@@ -3,53 +3,80 @@
   <title>Equations and Inequalities</title>
   <section xml:id="algebra-equations-intro">
     <title>Equality and the Language of Equations</title>
-    <p>Before we learn how to solve an equation, let us understand what an equation says.</p>
-    <me>3+5=4+4</me>
-    <p>Read this aloud: three plus five is equal to four plus four. Both expressions have the value 8. The equals sign does not mean “write the answer next”; it tells us that the quantities on either side have the same value.</p>
-    <p>Is <m>8=3+5</m> also true? What about <m>3+5=9</m>? Explain your answers.</p>
+    <p xml:id="algebra-equations-intro-3">Work out <m>3+5</m> and <m>4+4</m>. What do you notice?</p>
+    <p xml:id="eq-recall-expression">An <term>expression</term> is a way to write a value. Here, <m>3+5</m> and <m>4+4</m> are two ways to write <m>8</m>.</p>
+    <p xml:id="eq-read-sign"><em>Notation.</em> Read the equals sign <m>=</m> as “is equal to”.</p>
+    <p xml:id="algebra-equations-intro-4"><md>3+5=4+4</md></p>
+    <p xml:id="algebra-equations-intro-5">Read it aloud. “Three plus five is equal to four plus four.”</p>
     <definition xml:id="definition-equation-language">
       <title>Equation</title>
-      <statement><p>An <term>equation</term> is a mathematical statement, written using an equals sign, that two expressions have the same value. The statement may be true or false, depending on the values involved.</p></statement>
+      <statement>
+        <p xml:id="definition-equation-language-2-1">An <term>equation</term> is a statement. It uses <m>=</m> to say that two expressions have the same value.</p>
+        <p xml:id="eq-truth">Check both sides. If the values match, the statement is <em>true</em>. If they differ, it is <em>false</em>.</p>
+      </statement>
     </definition>
     <definition xml:id="definition-equation-sides">
-      <title>Left-hand side and right-hand side</title>
-      <statement><p>The expression to the left of the equals sign is the <term>left-hand side</term> (LHS). The expression to the right of the equals sign is the <term>right-hand side</term> (RHS).</p></statement>
+      <title>The two sides</title>
+      <statement>
+        <p xml:id="definition-equation-sides-2-1">The expression to the left of <m>=</m> is the <term>left-hand side</term> (<em>LHS</em>).</p>
+        <p xml:id="eq-right">The expression to the right of <m>=</m> is the <term>right-hand side</term> (<em>RHS</em>).</p>
+        <p><md>\underbrace{3+5}_{\text{LHS}}=\underbrace{4+4}_{\text{RHS}}</md></p>
+      </statement>
     </definition>
+    <p xml:id="eq-eight">The LHS and the RHS both have the value <m>8</m>. The equation is true.</p>
+    <p xml:id="algebra-equations-intro-6">Is <m>8=3+5</m> true? What about <m>3+5=9</m>? Explain each answer.</p>
+    <p xml:id="eq-letter">Here the letter <m>x</m> stands for a number. We write <m>3x</m> to mean <m>3\times x</m>.</p>
     <example xml:id="example-equation-sides">
-      <title>Read an equation</title>
-      <statement><p>Consider the equation <m>3x+2=8</m>. Identify its left-hand side and right-hand side. Is it true when <m>x=1</m>? When <m>x=2</m>?</p></statement>
+      <title>Check an equation</title>
+      <statement>
+        <p xml:id="example-equation-sides-2-1">Identify the LHS and RHS of <m>3x+2=8</m>. Is the equation true when <m>x=1</m>? What about when <m>x=2</m>?</p>
+      </statement>
       <solution>
-        <p><m>\underbrace{3x+2}_{\text{LHS}}=\underbrace{8}_{\text{RHS}}</m></p>
-        <p>When <m>x=1</m>, the LHS has value <m>5</m>, while the RHS has value <m>8</m>. The sides are not equal. When <m>x=2</m>, the LHS has value <m>8</m> and the RHS has value <m>8</m>. The equation is satisfied.</p>
+        <p xml:id="example-equation-sides-3-1"><m>\underbrace{3x+2}_{\text{LHS}}=\underbrace{8}_{\text{RHS}}</m></p>
+        <p xml:id="example-equation-sides-3-2">When <m>x=1</m>, the LHS gives <m>3\times1+2=5</m>. The RHS is <m>8</m>. The values differ, so the equation is <em>false</em>.</p>
+        <p xml:id="eq-second-check">When <m>x=2</m>, the LHS gives <m>3\times2+2=8</m>. The RHS is <m>8</m>. The values match, so the equation is <em>true</em>.</p>
       </solution>
     </example>
-    <p>An <xref ref="glossary-expression" text="title"/> such as <m>3x+2</m> represents a value. An equation such as <m>3x+2=8</m> makes a statement about values.</p>
+    <p xml:id="algebra-equations-intro-10">The <xref ref="glossary-expression" text="title"/> <m>3x+2</m> has a value. The equation <m>3x+2=8</m> makes a statement we can check.</p>
     <definition xml:id="definition-conditional-equation">
       <title>Conditional equation</title>
-      <statement><p>A <term>conditional equation</term> is an equation that is true for some, but not all, of the permitted values of its variables. For example, <m>3x+2=8</m> is true only when <m>x=2</m>.</p></statement>
+      <statement><p xml:id="definition-conditional-equation-2-1">A <term>conditional equation</term> is true for some of the values we can use, but not all. For example, <m>3x+2=8</m> is true only when <m>x=2</m>.</p></statement>
     </definition>
     <definition xml:id="definition-identity-equation">
       <title>Identity</title>
-      <statement><p>An <term>identity</term> is an equation that is true for every permitted value of its variables. For example, <m>2(x+3)=2x+6</m> is true for every real number <m>x</m>.</p></statement>
+      <statement><p xml:id="definition-identity-equation-2-1">An <term>identity</term> is an equation that is true for every allowed value. For example, <m>2(x+3)=2x+6</m> is true for every real number <m>x</m>.</p></statement>
     </definition>
-    <p>Try <m>x=1,2,3</m> in both statements. Trying particular values can disprove an identity if the values on the two sides differ. However, agreement for a few values alone cannot establish that an equation is an identity. Here the distributive law establishes the identity for every real <m>x</m>.</p>
-    <p>Some equations have no solution. For instance, <m>x+1=x+2</m> is false for every real number <m>x</m>.</p>
+    <p xml:id="algebra-equations-intro-13">Try <m>x=1,2,3</m> in both equations. One failed check rules out an identity. A few matching values cannot prove one.</p>
+    <p xml:id="eq-distribute">Use the distributive law to see why the identity always holds. Multiply both terms in the brackets by <m>2</m>.</p>
+    <p><md>2(x+3)=2x+2\times3=2x+6</md></p>
     <definition xml:id="definition-equation-solution">
-      <title>Solution of an equation</title>
-      <statement><p>A <term>solution</term> is a value of an unknown that makes the equation true when substituted into it. The <xref ref="glossary-solution-set" text="title"/> contains all such values in the stated domain.</p></statement>
+      <title>Solution and solution set</title>
+      <statement>
+        <p xml:id="definition-equation-solution-2-1">A <term>solution</term> is a value that makes an equation true. The <xref ref="glossary-solution-set" text="title"/> contains all the allowed values that make it true.</p>
+        <p xml:id="eq-set">For <m>3x+2=8</m>, the only solution is <m>2</m>. We use braces to write the solution set <m>\{2\}</m>.</p>
+      </statement>
     </definition>
+    <p xml:id="algebra-equations-intro-14">Some equations have no solution. In <m>x+1=x+2</m>, the RHS is always one more than the LHS. No real number <m>x</m> can make them equal.</p>
     <exercise xml:id="exercise-equation-language-classify">
-      <statement><p>For each statement, decide whether it is an expression, an identity, a conditional equation, or an equation with no real solution. Explain your choice.</p>
-        <ol>
+      <statement><p xml:id="exercise-equation-language-classify-1-1">Is each item an expression, an identity, a conditional equation or an equation with no real solution? Explain each choice.</p>
+        <p><ol>
           <li><p><m>4x+1</m></p></li>
           <li><p><m>4x+1=13</m></p></li>
           <li><p><m>4(x+1)=4x+4</m></p></li>
           <li><p><m>4x+1=4x+2</m></p></li>
-        </ol>
+        </ol></p>
       </statement>
-      <answer><p>(a) Expression. (b) Conditional equation, satisfied when <m>x=3</m>. (c) Identity, by the distributive law. (d) Equation with no real solution: subtracting <m>4x</m> from both sides would give the false statement <m>1=2</m>.</p></answer>
+      <answer>
+        <p xml:id="eq-answers"><ol>
+          <li><p xml:id="exercise-equation-language-classify-2-1">Expression. It represents a value. There is no equals sign.</p></li>
+          <li><p xml:id="eq-answer-b">Conditional equation. Only <m>x=3</m> makes it true, since <m>4\times3+1=13</m>.</p></li>
+          <li><p xml:id="eq-answer-c">Identity. Expanding the brackets gives <m>4x+4</m> on both sides for every real <m>x</m>.</p></li>
+          <li><p xml:id="eq-answer-d">No real solution. Subtract <m>4x</m> from both sides. This leaves <m>1=2</m>, which is false.</p></li>
+        </ol></p>
+      </answer>
     </exercise>
-    <p>Revisit the mathematical glossary whenever you need it: <xref ref="glossary-equation" text="title"/>, <xref ref="glossary-expression" text="title"/>, <xref ref="glossary-identity" text="title"/> and <xref ref="glossary-solution-set" text="title"/>. For an earlier treatment of these distinctions, see Wentworth, <xref ref="ref-wentworth"/>, Chapter II, sections 43–49.</p>
+    <p xml:id="algebra-equations-intro-17">Look up <xref ref="glossary-equation" text="title"/>, <xref ref="glossary-expression" text="title"/>, <xref ref="glossary-identity" text="title"/> or <xref ref="glossary-solution-set" text="title"/> in the glossary.</p>
+    <p>For more on these ideas, see Wentworth, <xref ref="ref-wentworth"/>, Chapter II, sections 43–49.</p>
   </section>
   <section xml:id="algebra-linear-one-step-unit">
     <title>Solving Linear Equations — One Step at a Time</title>

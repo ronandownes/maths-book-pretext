@@ -56,12 +56,14 @@
   border-bottom-color: var(--page-border-color, #ccd7d9);
   font-size: .92rem;
 }
+.ty-reader .ty-options { flex-wrap: wrap; }
 .lesson-reader .ty-options { background: #eaf1f2; }
 .lesson-reader .ty-options button { color: #234048; }
 .lesson-reader .ty-options button:hover { background: #d7e6e8; }
 .lesson-reader .ty-options button[aria-pressed=true] { background: #23565c; color: white; }
+.ty-options button[aria-pressed=true] { text-decoration: underline; text-underline-offset: .2em; }
 .lesson-reader .ty-options button:focus-visible { outline: 3px solid #00837e; outline-offset: 2px; }
-.ty-reading-page :is(.paragraphs, .example, .exercise, .objectives, .heading, summary) {
+.ty-reading-page :is(.paragraphs, .definition, .example, .exercise, .objectives, .heading, summary) {
   scroll-margin-top: calc(var(--ty-reader, 4rem) + var(--ty-nav, 3rem) + 1rem);
 }
 @media (max-width: 640px) {
@@ -69,7 +71,6 @@
   .ty-reading-page > .ty-reader { padding: .3rem 0; gap: .15rem; }
   .ty-reading-page > .ty-reader > span { font-size: .85rem; }
   .ty-options button, dialog.ty-display-dialog .ty-options button { font-size: .86rem; padding: .38rem; }
-  .ty-reading-page > .lesson-reader > span { display: none; }
 }
 @media (max-height: 460px) {
   .ty-reading-page > .ty-reader { position: static; }

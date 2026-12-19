@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<readings>
+  <!-- Empty tags reuse the lesson’s maths, terms, emphasis and links in order. -->
+  <lesson ref="algebra-equations-intro">
+    <passage ref="algebra-equations-intro-3">
+      <plain>Work out <m/>. Now work out <m/>. What do you notice?</plain>
+      <formal>Calculate and compare the values of <m/> and <m/>. What do you notice?</formal>
+    </passage>
+    <passage ref="eq-recall-expression">
+      <plain>An <term/> is a way to write a number. Here are two expressions. <m/> and <m/> both give <m/>.</plain>
+      <formal>An <term/> represents a value. The expressions <m/> and <m/> both have the value <m/>.</formal>
+    </passage>
+    <passage ref="eq-read-sign">
+      <plain><em/> This is the equals sign <m/>. Say “is equal to”.</plain>
+      <formal><em/> The equals sign <m/> is read as “is equal to”.</formal>
+    </passage>
+    <passage ref="algebra-equations-intro-5">
+      <plain>Say it aloud. “Three plus five is equal to four plus four.”</plain>
+      <formal>Read the equality aloud. “Three plus five is equal to four plus four.”</formal>
+    </passage>
+    <passage ref="definition-equation-language-2-1">
+      <plain>An <term/> is a statement you can check. It uses <m/> to say both sides have the same value.</plain>
+      <formal>An <term/> is a mathematical statement that uses <m/> to assert that two expressions have equal values.</formal>
+    </passage>
+    <passage ref="eq-truth">
+      <plain>Work out each side. Same number? The statement is <em/>. Different numbers? It is <em/>.</plain>
+      <formal>The statement is <em/> when the expressions have equal values and <em/> when their values differ.</formal>
+    </passage>
+    <passage ref="definition-equation-sides-2-1">
+      <plain>Look to the left of <m/>. This is the <term/> (<em/>).</plain>
+      <formal>The expression preceding <m/> is the <term/> (<em/>).</formal>
+    </passage>
+    <passage ref="eq-right">
+      <plain>Look to the right of <m/>. This is the <term/> (<em/>).</plain>
+      <formal>The expression following <m/> is the <term/> (<em/>).</formal>
+    </passage>
+    <passage ref="eq-eight">
+      <plain>Check the LHS. Now check the RHS. Both give <m/>. The equation is true.</plain>
+      <formal>The LHS and the RHS each evaluate to <m/>, so the equation is true.</formal>
+    </passage>
+    <passage ref="algebra-equations-intro-6">
+      <plain>Is <m/> true or false? Is <m/> true or false? How do you know?</plain>
+      <formal>Decide whether each of the equations <m/> and <m/> is true or false. Justify both decisions.</formal>
+    </passage>
+    <passage ref="eq-letter">
+      <plain>Let <m/> stand for a number. We write <m/> for <m/>.</plain>
+      <formal>The variable <m/> represents a number. The notation <m/> denotes the product <m/>.</formal>
+    </passage>
+    <passage ref="example-equation-sides-2-1">
+      <plain>Point to the LHS and the RHS of <m/>. Is it true when <m/>? Try again with <m/>.</plain>
+      <formal>Identify the LHS and RHS of <m/>. Determine whether the equation is true for <m/> and for <m/>.</formal>
+    </passage>
+    <passage ref="example-equation-sides-3-2">
+      <plain>Try <m/>. Work out the LHS. You get <m/>. The RHS is <m/>. The numbers differ. The equation is <em/>.</plain>
+      <formal>Substituting <m/> into the LHS gives <m/>. As the RHS is <m/>, the values differ and the equation is <em/>.</formal>
+    </passage>
+    <passage ref="eq-second-check">
+      <plain>Try <m/>. Work out the LHS. You get <m/>. The RHS is <m/>. The numbers match. The equation is <em/>.</plain>
+      <formal>Substituting <m/> into the LHS gives <m/>. As the RHS is <m/>, the values agree and the equation is <em/>.</formal>
+    </passage>
+    <passage ref="algebra-equations-intro-10">
+      <plain>You can work out the value of the <xref/> <m/>. You can check if the equation <m/> is true.</plain>
+      <formal>The <xref/> <m/> represents a value, whereas the equation <m/> states an equality that can be tested by substitution.</formal>
+    </passage>
+    <passage ref="definition-conditional-equation-2-1">
+      <plain>In a <term/>, some numbers work and others do not. For <m/>, just one works. It is true only when <m/>.</plain>
+      <formal>A <term/> is true for some but not all permitted values of its variables. The equation <m/> holds if and only if <m/>.</formal>
+    </passage>
+    <passage ref="definition-identity-equation-2-1">
+      <plain>An <term/> is an equation that is always true. Every number you are allowed to use works. For example, <m/> is true for every real number <m/>.</plain>
+      <formal>An <term/> is an equation that holds for every permitted value of its variables. For instance, <m/> holds for all real <m/>.</formal>
+    </passage>
+    <passage ref="algebra-equations-intro-13">
+      <plain>Try <m/> in both equations. If one number fails, the equation cannot be an identity. If all three work, what about all the other numbers? We still need a proof.</plain>
+      <formal>Test both equations for <m/>. A single counterexample disproves an identity. Agreement in these three cases does not establish that it holds for every real number.</formal>
+    </passage>
+    <passage ref="eq-distribute">
+      <plain>Here is why it always works. Multiply each term in the brackets by <m/>. This is the distributive law.</plain>
+      <formal>Apply the distributive law, multiplying each term inside the brackets by <m/> to establish the identity.</formal>
+    </passage>
+    <passage ref="definition-equation-solution-2-1">
+      <plain>A <term/> is a number that makes the equation true. Put all the numbers that work together in one set. This is the <xref/>.</plain>
+      <formal>A <term/> is a value of the unknown that satisfies the equation. The <xref/> consists of all such values in the stated domain.</formal>
+    </passage>
+    <passage ref="eq-set">
+      <plain>Look at <m/>. Only <m/> works. Put braces around it to write the solution set <m/>.</plain>
+      <formal>The equation <m/> has the unique solution <m/>. Its solution set is written using braces as <m/>.</formal>
+    </passage>
+    <passage ref="algebra-equations-intro-14">
+      <plain>Can an equation have no solution? Look at <m/>. The RHS is always one more than the LHS. No real number you put in for <m/> will make the sides match.</plain>
+      <formal>The equation <m/> has no real solution because the RHS exceeds the LHS by one for every real value of <m/>.</formal>
+    </passage>
+    <passage ref="exercise-equation-language-classify-1-1">
+      <plain>Look at each item. Is it an expression? If it is an equation, is it an identity, a conditional equation or an equation with no real solution? Say why.</plain>
+      <formal>Classify each item as an expression, an identity, a conditional equation or an equation with no real solution. Justify each classification.</formal>
+    </passage>
+    <passage ref="exercise-equation-language-classify-2-1">
+      <plain>Expression. It gives a value. There is no equals sign.</plain>
+      <formal>Expression. It represents a value without asserting equality.</formal>
+    </passage>
+    <passage ref="eq-answer-b">
+      <plain>Conditional equation. Only <m/> works. Check it. You get <m/>.</plain>
+      <formal>Conditional equation. Its unique solution is <m/>, and substitution gives <m/>.</formal>
+    </passage>
+    <passage ref="eq-answer-c">
+      <plain>Identity. Multiply out the brackets. Both sides give <m/> for every real number <m/>.</plain>
+      <formal>Identity. By the distributive law both sides simplify to <m/> for all real <m/>.</formal>
+    </passage>
+    <passage ref="eq-answer-d">
+      <plain>No real solution. Take <m/> away from each side. That leaves <m/>. This is always false.</plain>
+      <formal>No real solution. Subtracting <m/> from each side gives the contradiction <m/>.</formal>
+    </passage>
+    <passage ref="algebra-equations-intro-17">
+      <plain>Need a reminder? Look up <xref/>, <xref/>, <xref/> or <xref/>.</plain>
+      <formal>Review the glossary entries for <xref/>, <xref/>, <xref/> and <xref/>.</formal>
+    </passage>
+  </lesson>
+</readings>

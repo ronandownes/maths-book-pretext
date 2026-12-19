@@ -1,4 +1,4 @@
-"""Run after pretext build web. Check every wording against the book and its HTML."""
+"""Run after pretext build web. Check statistics and algebra wording against the book and HTML."""
 from pathlib import Path
 from lxml import etree, html
 
@@ -8,14 +8,26 @@ for path in Path("source/statistics").glob("*.ptx"):
     section = etree.parse(str(path)).getroot()
     source[section.get(xml_id)] = section
 
-readings = etree.parse("xsl/statistics-readings.xml")
+for section in etree.parse("source/jc-algebra-equations-inequalities.ptx").findall("section"):
+    source[section.get(xml_id)] = section
+
+lessons = [lesson for subject in ("statistics", "algebra")
+           for lesson in etree.parse(f"xsl/{subject}-readings.xml").findall("lesson")]
 root = Path("output/web")
 seen = set()
-for lesson in readings.findall("lesson"):
+for lesson in lessons:
     name = lesson.get("ref")
     page = html.parse(str(root / (name + ".html")))
     assert len(page.xpath('//script[starts-with(@src,"external/reading.js")]')) == 1, name
     assert page.xpath('//link[starts-with(@href,"external/reading.css")]'), name
+    if name == "algebra-equations-intro":
+        ids = page.xpath('//section[@id=$name]//@id', name=name)
+        assert len(set(ids)) == len(ids), "Duplicate equation lesson anchor"
+        prose = source[name].xpath('.//p[@xml:id and text()[normalize-space()]]/@xml:id')
+        assert set(prose) == set(lesson.xpath("passage/@ref")), "Missing equation lesson wording"
+        for term, short in (("left-hand side", "LHS"), ("right-hand side", "RHS")):
+            text = "".join(source[name].itertext())
+            assert 0 <= text.find(term) < text.find(short), short
     for passage in lesson.findall("passage"):
         ref = passage.get("ref")
         assert ref and ref not in seen, ref
@@ -37,4 +49,4 @@ for lesson in readings.findall("lesson"):
             assert [x.get("data-" + mode) for x in spans] == expected, (ref, mode)
 for file in ("reading.js", "reading.css"):
     assert (root / "external" / file).read_bytes() == (Path("assets") / file).read_bytes()
-print(f"Verified three wordings in {len(seen)} passages across {len(readings.findall('lesson'))} lessons.")
+print(f"Verified three wordings in {len(seen)} passages across {len(lessons)} lessons.")

@@ -73,13 +73,15 @@ Check the [Junior Cycle specification, pp. 14 and 20](https://curriculumonline.i
 
 Recalculate examples independently. Does the task actually elicit each claimed skill? A correct click alone gives little evidence of reasoning. Look for an independent explanation in a new case. Use fictional data, keep student information out of public materials and check relevant school policies on assessment and data protection when planning a class survey. Never invent classroom experiences or results.
 
-### Offer three ways to read a statistics lesson
+### Offer three ways to read a lesson
 
-Keep the concise version in the PreTeXt paragraph. It also serves print and readers with scripts disabled. Give the paragraph a stable XML ID, keeping its existing web anchor. Add the two alternatives under the corresponding lesson in [statistics-readings.xml](../xsl/statistics-readings.xml).
+Keep the Classroom version in the PreTeXt paragraph. It also serves print and readers with scripts disabled. Give the paragraph a stable XML ID, keeping its existing web anchor. Add the two alternatives under the corresponding lesson in [algebra-readings.xml](../xsl/algebra-readings.xml) or [statistics-readings.xml](../xsl/statistics-readings.xml).
 
-* **Simpler** uses short sentences and familiar actions. Explain each term when it first appears.
-* **Concise** gives the idea directly.
-* **More formal** uses the mathematical language pupils will meet in questions and solutions.
+* **Everyday** uses short sentences and familiar actions. Explain each term when it first appears.
+* **Classroom** gives the idea directly in the language of the lesson.
+* **Formal** uses the mathematical language pupils will meet in questions and solutions.
+
+Start with something pupils can try. Name what they have just seen. Write each term in full before using its abbreviation. For example, show the left-hand side (LHS) and the right-hand side (RHS) on an equation before asking pupils to identify the LHS and RHS. Let pupils test a true and a false case.
 
 Each empty tag stands for the matching inline element in the paragraph, in order. Keep the same tags, including links, maths and terms. Omit index entries. Only write where the source paragraph already has text. Check that the question asks for the same reasoning in every version. These choices describe language, with no age or attainment label.
 

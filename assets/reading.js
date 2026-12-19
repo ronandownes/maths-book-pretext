@@ -9,7 +9,8 @@
     const segments = [...document.querySelectorAll("#ptx-content .reading-text")].map(node =>
       ({node, everyday: node.textContent}));
     if (!page || !(variants.length || segments.length) || page.querySelector(".ty-reader")) return;
-    const choices = {plain: "Simpler", everyday: segments.length ? "Concise" : "Everyday", formal: "More formal"};
+    // Preserve the saved keys. The middle setting uses the book’s own text.
+    const choices = {plain: "Everyday", everyday: "Classroom", formal: "Formal"};
     const key = "first-steps.wording";
     let level = "everyday";
     try {
@@ -79,7 +80,7 @@
       return group;
     }
     const title = document.createElement("span");
-    title.textContent = segments.length ? "Language" : "Change the wording";
+    title.textContent = segments.length ? "Wording" : "Change the wording";
     panel.append(title);
     if (segments.length) panel.classList.add("lesson-reader");
     panel.addEventListener("keyup", event => {

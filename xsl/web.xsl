@@ -195,7 +195,7 @@
   <!-- Keep the mathematical objects, terminology, references and diagrams in
        the book. Only the text between them changes. Empty elements in the
        readings correspond to those same inline objects in source order. -->
-  <xsl:variable name="reading-lessons" select="document('statistics-readings.xml')/readings/lesson | document('activity-readings.xml')/readings/lesson"/>
+  <xsl:variable name="reading-lessons" select="document('statistics-readings.xml')/readings/lesson | document('activity-readings.xml')/readings/lesson | document('algebra-readings.xml')/readings/lesson"/>
   <xsl:template match="p[@xml:id]/text()">
     <xsl:variable name="reading" select="$reading-lessons/passage[@ref=current()/../@xml:id]"/>
     <xsl:choose>
@@ -216,8 +216,8 @@
   </xsl:template>
 
   <xsl:template name="reading-assets">
-    <link rel="stylesheet" href="external/reading.css?v=1"/>
-    <script defer="defer" src="external/reading.js?v=1"></script>
+    <link rel="stylesheet" href="external/reading.css?v=2"/>
+    <script defer="defer" src="external/reading.js?v=2"></script>
   </xsl:template>
   <xsl:template match="section" mode="file-wrap-head-post">
     <xsl:apply-imports/>

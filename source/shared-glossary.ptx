@@ -26,12 +26,12 @@
   <gi xml:id="glossary-divisible-by"><title>divisible by</title><p>A whole number is divisible by a positive whole number if the division leaves no remainder. Twelve is divisible by three because <m>12=4\times3</m>.</p></gi>
   <gi xml:id="glossary-divisor"><title>divisor</title><p>The divisor is the number we divide by. In <m>13\div3</m>, the divisor is 3. When we say <q>3 is a divisor of 12</q>, we mean that 3 divides 12 exactly.</p></gi>
   <gi xml:id="glossary-equal-groups"><title>equal groups</title><p>Equal groups have the same number of objects in each group. Four groups of three counters make twelve counters.</p></gi>
-  <gi xml:id="glossary-equation"><title>equation</title><p>A mathematical statement that two expressions have equal value, written using an equals sign.</p></gi>
+  <gi xml:id="glossary-equation"><title>equation</title><p>An equation is a statement. It uses <m>=</m> to say that two expressions have the same value. For example, <m>3+5=4+4</m> is true because both sides equal <m>8</m>.</p></gi>
   <gi xml:id="glossary-equivalence"><title>equivalent expressions</title><p>Expressions that have the same value for every value of the variables for which both are defined.</p></gi>
   <gi xml:id="glossary-estimate"><title>estimate</title><p>An approximate value obtained by reasoning, measurement or calculation.</p></gi>
   <gi xml:id="glossary-event"><title>event</title><p>A subset of the sample space of a random experiment, possibly containing no outcomes, some outcomes or all outcomes.</p></gi>
   <gi xml:id="glossary-expand"><title>expand</title><p>Rewrite a product using the distributive law as a sum or difference of terms.</p></gi>
-  <gi xml:id="glossary-expression"><title>expression</title><p>A mathematical combination of quantities and operations representing a value; unlike an equation, it does not assert equality.</p></gi>
+  <gi xml:id="glossary-expression"><title>expression</title><p>An expression is a way to write a value. A number on its own, such as <m>8</m>, is an expression. So are <m>3+5</m> and <m>3x+2</m>.</p></gi>
   <gi xml:id="glossary-factor"><title>factor</title><p>A factor is one of the numbers or expressions you multiply together. Since <m>4\times3=12</m>, both <m>4</m> and <m>3</m> are factors of <m>12</m>. In <m>5x</m>, the factors shown are <m>5</m> and <m>x</m>.</p></gi>
   <gi xml:id="glossary-factor-pair"><title>factor pair</title><p>Two whole numbers that multiply to give a particular total form a factor pair of that total. The numbers 4 and 3 form a factor pair of 12.</p></gi>
   <gi xml:id="glossary-factorisation"><title>factorisation</title><p>Rewrite an expression as a product of factors.</p></gi>

@@ -740,6 +740,12 @@
   .ptx-content :is(article.definition, article.definition-like) { padding: .7rem .75rem; }
 }
 
+/* The equation and questions keep their own ink when the answers are shown. */
+@media screen {
+  #algebra-equations-intro .solution-like .para { color: #0055dd; }
+  :root.dark-mode #algebra-equations-intro .solution-like .para { color: #95c7ff; }
+}
+
 /* Atomic practice: the question stays black, the worked maths blue.
    Paper remains compact, and typing an answer is never a prerequisite. */
 .atomic-practice { margin: 1rem 0 1.4rem; }
