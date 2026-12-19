@@ -115,4 +115,112 @@
       <formal>Review the glossary entries for <xref/>, <xref/>, <xref/> and <xref/>.</formal>
     </passage>
   </lesson>
+  <lesson ref="additive-reasoning-unknowns-both-sides">
+    <passage ref="additive-reasoning-unknowns-both-sides-2">
+      <plain>Equal numbers sit at the same point on a number line. Add the same number to both. They move together. The same happens when you subtract.</plain>
+      <formal>Equal values correspond to the same point on the number line. Adding or subtracting the same quantity on both sides preserves equality.</formal>
+    </passage>
+    <passage ref="additive-start-pans">
+      <plain>Look at <m/>. Which block will you take off each pan? Leave <m/> on its own.</plain>
+      <formal>In <m/>, which block must be removed from each pan to isolate <m/>?</formal>
+    </passage>
+    <passage ref="additive-pivot">
+      <plain>Look at the equals sign where the beam rests. Both pans hold the same total. Take off the two blocks with dashed edges. You take <m/> from each pan.</plain>
+      <formal>The equals sign at the pivot indicates equal totals. Removing the blocks with dashed outlines represents subtracting <m/> from each side.</formal>
+    </passage>
+    <passage ref="additive-steps">
+      <plain>Put your finger on <m/>. Move four spaces left. You reach <m/>.</plain>
+      <formal>Moving four units to the left from <m/> gives <m/>.</formal>
+    </passage>
+    <passage ref="additive-short">
+      <plain>On the left, <m/> and <m/> add to zero. Write the shorter line <m/>. We say we <term/> the <m/> term.</plain>
+      <formal>The terms <m/> and <m/> cancel because their sum is zero. In the equivalent equation <m/>, we say we <term/> the <m/> term.</formal>
+    </passage>
+    <passage ref="additive-check-eight">
+      <plain><em/> Try <m/> for <m/>. Do you get <m/>?</plain>
+      <formal><em/> Substitute <m/> for <m/> to verify the equality <m/>.</formal>
+    </passage>
+    <passage ref="additive-number-try">
+      <plain><em/> Solve each one. Put your answer on a line of its own.</plain>
+      <formal><em/> Solve each equation, giving the simplified solution on a separate line.</formal>
+    </passage>
+    <passage ref="additive-start-x">
+      <plain>Look at <m/>. Can you take one <m/> block from each side?</plain>
+      <formal>In <m/>, can one <m/> block be removed from each pan while preserving equality?</formal>
+    </passage>
+    <passage ref="additive-remove-x">
+      <plain>Take <m/> from both sides. On the right, <m/> and <m/> make zero.</plain>
+      <formal>Subtract <m/> from each side. On the right, the sum of <m/> and <m/> is zero.</formal>
+    </passage>
+    <passage ref="additive-transpose-x">
+      <plain>To write less, <term/> the <m/> term from right to left.</plain>
+      <formal>In the abbreviated method, <term/> the <m/> term from the right-hand side to the left-hand side.</formal>
+    </passage>
+    <passage ref="additive-check-six">
+      <plain><em/> Try <m/>. Work out <m/> and <m/>. Both give <m/>. Take away <m/>. You move from <m/> to <m/>.</plain>
+      <formal><em/> For <m/>, the expressions <m/> and <m/> both evaluate to <m/>. Subtracting <m/> moves both values from <m/> to <m/>.</formal>
+    </passage>
+    <passage ref="additive-direction">
+      <plain>Take away <m/>. The change is <m/>. For <m/>, go left. For <m/>, go right. For <m/>, stay put. The blocks show a positive <m/>. We can use algebra for any real number <m/>.</plain>
+      <formal>Subtracting <m/> translates both values by <m/>. For <m/> the translation is to the left, for <m/> to the right, and for <m/> there is no change. The balance models positive <m/>. The algebra is valid for all real <m/>.</formal>
+    </passage>
+    <passage ref="additive-x-try">
+      <plain><em/> Compare the numbers in front of <m/>. Subtract the term with the smaller number from both sides. This leaves a positive coefficient.</plain>
+      <formal><em/> Transpose the term with the smaller positive coefficient of <m/> to leave a positive coefficient.</formal>
+    </passage>
+    <passage ref="additive-two-steps">
+      <plain>Subtract in two steps. Which term can you take away so the number in front of <m/> stays positive?</plain>
+      <formal>Apply additive reasoning twice. Choose the term to eliminate so that the remaining coefficient of <m/> is positive.</formal>
+    </passage>
+    <passage ref="additive-two-short">
+      <plain>Write less this time. Transpose <m/> first. Then transpose <m/>.</plain>
+      <formal>In the abbreviated method, transpose <m/> followed by <m/>.</formal>
+    </passage>
+    <passage ref="additive-verify">
+      <plain>Put your answer back into the first equation. Do the two sides match?</plain>
+      <formal>Verify each solution by substitution in the original equation.</formal>
+    </passage>
+    <passage ref="additive-next">
+      <plain>We moved both sides by the same amount. Next we will multiply or divide both sides by the same number. That number must not be zero.</plain>
+      <formal>Adding or subtracting the same quantity preserves equality. Next we investigate multiplying or dividing both sides by the same non-zero factor.</formal>
+    </passage>
+  </lesson>
+  <lesson ref="algebra-linear-divide-to-fractions">
+    <passage ref="algebra-linear-divide-to-fractions-2">
+      <plain>Look at <m/>. The number in front of <m/> is the <term/>. How can we undo multiplying by <m/>?</plain>
+      <formal>In <m/>, the multiplier of <m/> is the <term/>. Which operation reverses multiplication by <m/>?</formal>
+    </passage>
+    <passage ref="example-divide-exact-fraction-2-1">
+      <plain>Find the number that makes <m/> true.</plain>
+      <formal>Solve the equation <m/>.</formal>
+    </passage>
+    <passage ref="divide-method">
+      <plain>Divide each side by <m/>. On the left, <m/>. That leaves <m/> on its own.</plain>
+      <formal>Divide both sides by <m/>. The coefficient reduces to one because <m/>, isolating <m/>.</formal>
+    </passage>
+    <passage ref="example-divide-exact-fraction-3-3">
+      <plain><em/> Multiply back. Do you get <m/>? The fraction is exact.</plain>
+      <formal><em/> Substitution gives <m/>. The fraction expresses the exact solution.</formal>
+    </passage>
+    <passage ref="algebra-linear-divide-to-fractions-4">
+      <plain>Start with <m/>. Check that <m/>. Divide both sides by the number in front of the letter. You get <m/>. You cannot divide by zero.</plain>
+      <formal>For <m/> with <m/>, division by the non-zero coefficient gives the equivalent equation <m/>. Division by zero is undefined.</formal>
+    </passage>
+    <passage ref="algebra-linear-divide-to-fractions-5">
+      <plain>The two numbers in each question are <term/>. Their only common positive factor is <m/>. You cannot simplify the fraction any further.</plain>
+      <formal>Each coefficient and its corresponding right-hand side are <term/>. Their highest common factor is <m/>, so every solution is in simplest form.</formal>
+    </passage>
+    <passage ref="exercise-linear-exact-fractions-2-1">
+      <plain>Show how you divide each side. Write the answer as a fraction.</plain>
+      <formal>Show the division explicitly on each side and state the exact fractional solution.</formal>
+    </passage>
+    <passage ref="exercise-linear-exact-fractions-2-3">
+      <plain>Write the same equation with <m/> on its own. Give the fraction.</plain>
+      <formal>Express each equation in equivalent form with <m/> as the subject.</formal>
+    </passage>
+    <passage ref="exercise-linear-exact-fractions-2-5">
+      <plain>Work it out in your head. Write the fraction.</plain>
+      <formal>Determine each solution mentally and express it as an exact fraction.</formal>
+    </passage>
+  </lesson>
 </readings>

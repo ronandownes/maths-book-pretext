@@ -1,0 +1,76 @@
+/* Only hide the static PreTeXt version once all the practice rows are ready. */
+@media screen {
+  .fp-ready .fp-original, .fp-ready > .solutions {display:none!important}
+}
+@media print {
+  .fp-ready :is(.fp-row,.fp-help,.fp-progress) {display:none!important}
+}
+.fp-ready .fp-help, .fp-ready .fp-progress {
+  color:#196238; margin:.6em 0; font-size:.94em; line-height:1.55;
+}
+:root.dark-mode .fp-ready :is(.fp-help,.fp-progress) {color:#81dba6}
+.fp-ready .fp-progress {text-align:center; font-weight:600}
+.fp-ready .fp-row {
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,10.5em),1fr));
+  align-items:start; gap:.5em; margin:.55em 0 1.1em;
+}
+.fp-ready .fp-card {
+  min-width:0; margin:0; padding:.45em; border:1px solid #afbec6; border-radius:.55em;
+  scroll-margin-block:calc(var(--ty-reader,0px) + var(--ty-nav,0px) + .5em) 3em;
+  color:#111; background:white; text-align:center; line-height:1.3; color-scheme:light;
+}
+.fp-ready .fp-card * {box-sizing:border-box}
+.fp-ready .fp-card [hidden] {display:none!important}
+.fp-ready .fp-correct {border-color:#23804c; background:#f6fcf8}
+.fp-ready :is(.fp-equation,.fp-variable,.fp-step,.fp-result,.fp-stack) {
+  font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;
+}
+.fp-ready .fp-equation {font-size:1.25em; font-weight:500; margin:0 0 .25em}
+.fp-ready .fp-field, .fp-ready .fp-actions {
+  display:flex; align-items:center; justify-content:center; gap:.35em; margin-top:.3em;
+}
+.fp-ready .fp-variable {font-size:1.1em; white-space:nowrap}
+.fp-ready .fp-card :is(input,button) {
+  min-height:44px; padding:.28em .45em; font:600 .9em/1.2 system-ui,sans-serif;
+  color:#244659; border:1px solid #9aadb8; border-radius:.35em; margin:0;
+  background:#f3f7f9; cursor:pointer;
+}
+.fp-ready .fp-card input {
+  min-width:0; width:4.6em; background:white; color:#111;
+  padding:.25em; font-size:max(1em,16px); font-weight:450; text-align:center; cursor:text;
+}
+.fp-ready .fp-card :is(button,input):focus-visible {
+  outline:3px solid #0055dd; outline-offset:2px;
+}
+.fp-ready .fp-card button:hover, .fp-ready .fp-card .fp-toggle[aria-expanded=true] {
+  background:#dcebef; color:#143f50;
+}
+.fp-ready .fp-card .fp-check {
+  background:#23565c; color:#fff; border-color:#23565c; padding-inline:1em;
+}
+.fp-ready .fp-card .fp-check:hover {background:#123c41; color:white}
+.fp-ready .fp-pad {
+  display:grid; grid-template-columns:repeat(3,1fr);
+  max-width:15em; gap:.25em; margin:.45em auto;
+}
+.fp-ready .fp-pad button {font-size:1em; min-width:0}
+.fp-ready .fp-preview {min-width:0; overflow-wrap:anywhere; padding-inline:.2em}
+.fp-ready .fp-preview:empty {display:none}
+.fp-ready .fp-stack {
+  display:inline-grid; grid-template-rows:auto auto; text-align:center;
+  grid-template-columns:minmax(0,1fr); max-width:100%;
+  vertical-align:middle; line-height:1.12; color:inherit; font-size:1.06em;
+}
+.fp-ready .fp-stack span {padding:0 .17em}
+.fp-ready .fp-stack span:first-child {border-bottom:1.5px solid currentColor}
+.fp-ready .fp-feedback, .fp-ready .fp-cue {
+  font-size:.91em; font-weight:550; line-height:1.32; color:#17633b; margin-top:.42em;
+}
+.fp-ready .fp-feedback:empty {margin:0}
+.fp-ready .fp-card .fp-reveal {
+  font-weight:500; background:transparent; color:#0055cc; border-color:transparent;
+  text-decoration:underline; text-underline-offset:.18em;
+}
+.fp-ready .fp-work {color:#0055dd; margin-top:.4em; border-top:1px solid #cedce4}
+.fp-ready .fp-result, .fp-ready .fp-step {font-size:1.1em; margin:.4em 0}
+.fp-ready .fp-result {display:inline-block; padding:.18em .5em; border:1.5px solid currentColor}

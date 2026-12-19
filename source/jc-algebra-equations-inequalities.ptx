@@ -136,56 +136,62 @@
   </section>
   <section xml:id="additive-reasoning-unknowns-both-sides">
     <title>Additive Reasoning — Eliminate Terms</title>
-    <p>We can add or subtract the same quantity on both sides. Think of sliding two equal values together on a number line, not multiplying or dividing them.</p>
+    <p xml:id="additive-reasoning-unknowns-both-sides-2">When the two sides of an equation have the same value, they share one point on a number line. Add or subtract the same amount on both sides and they move together.</p>
     <paragraphs xml:id="additive-eliminate-number"><title>Eliminate a number</title>
-      <image source="diagrams/additive-constant.svg" width="92%"><shortdescription>Two coincident marks move four units left; two balanced pans lose the same block of four.</shortdescription></image>
-      <p>Subtract 4 from both sides.</p>
+      <p xml:id="additive-start-pans">Look at <m>x+4=12</m>. Which block can you take off each pan to leave <m>x</m> on its own?</p>
+      <image source="diagrams/additive-constant.svg" width="100%"><shortdescription>Remove a 4 from each pan. Both sides move 4 units left, from 12 to 8. The beam stays level.</shortdescription></image>
+      <p xml:id="additive-pivot">The equals sign at the pivot shows that the two pans have the same total. Take away the two blocks marked with a dashed line. You subtract <m>4</m> from each side.</p>
+      <p xml:id="additive-steps">Start at <m>12</m>. Count four steps to the left. You land on <m>8</m>.</p>
       <md><mrow>x+4&amp;=12</mrow><mrow>x+4-4&amp;=12-4</mrow><mrow>x&amp;=8</mrow></md>
-      <p><term>Transpose</term> the <m>+4</m> term: <m>x=12-4</m>. Then <m>x=8</m>.</p>
-      <p><em>Your turn.</em> Solve, leaving a separate line for the simplified solution.</p>
+      <p xml:id="additive-short">The <m>+4</m> and <m>-4</m> on the left add to zero. We can now shorten the working to <m>x=12-4</m>. We say we <term>transpose</term> the <m>+4</m> term.</p>
+      <p xml:id="additive-check-eight"><em>Check.</em> Put <m>8</m> in place of <m>x</m>. We get <m>8+4=12</m>.</p>
+      <p xml:id="additive-number-try"><em>Your turn.</em> Solve each equation. Write the simplified answer on a new line.</p>
       <me>\begin{array}{ccc}x+5=14&amp;x+6=11&amp;x+3=10\\[1.9em]x+7=15&amp;x+2=9&amp;x+8=13\\[1.9em]x+4=10&amp;x+9=12&amp;x+6=14\end{array}</me>
     </paragraphs>
     <paragraphs xml:id="additive-eliminate-x"><title>Eliminate an x-term</title>
-      <image source="diagrams/additive-x.svg" width="92%"><shortdescription>Two balanced pans carry two x-blocks on the left and one x-block plus six on the right. Removing one x-block from each leaves x equal to six. Two coincident number-line marks translate together by minus x.</shortdescription></image>
-      <p>Subtract <m>x</m> from both sides. Eliminate the <m>x</m> on the right.</p>
+      <p xml:id="additive-start-x">Look at <m>2x=x+6</m>. Can you take one <m>x</m> block off each pan?</p>
+      <image source="diagrams/additive-x.svg" width="100%"><shortdescription>Remove one x from each pan. This leaves x equal to 6. Check on the number line by moving from 12 to 6.</shortdescription></image>
+      <p xml:id="additive-remove-x">Subtract <m>x</m> from both sides. The <m>x</m> and <m>-x</m> on the right add to zero.</p>
       <md><mrow>2x&amp;=x+6</mrow><mrow>2x-x&amp;=x+6-x</mrow><mrow>x&amp;=6</mrow></md>
-      <p>Abbreviated working: <term>transpose</term> the <m>+x</m> term from right to left.</p>
+      <p xml:id="additive-transpose-x">For shorter working, <term>transpose</term> the <m>+x</m> term from right to left.</p>
       <md><mrow>2x&amp;=x+6</mrow><mrow>2x-x&amp;=6</mrow><mrow>x&amp;=6</mrow></md>
-      <p>On the number line, both marks move by <m>-x</m>. If <m>x&gt;0</m>, they move left; if <m>x&lt;0</m>, they move right. If <m>x=0</m>, they stay where they are. We do not need to know the value first. A physical balance with weights pictures positive <m>x</m> only; the algebra works for any real <m>x</m>.</p>
-      <p><em>Your turn.</em> Transpose the smaller positive x-term so that the coefficient remaining is positive.</p>
+      <p xml:id="additive-check-six"><em>Check.</em> When <m>x=6</m>, both <m>2x</m> and <m>x+6</m> have the value <m>12</m>. Subtracting <m>6</m> takes both sides from <m>12</m> to <m>6</m>.</p>
+      <p xml:id="additive-direction">Subtracting <m>x</m> changes each side by <m>-x</m>. If <m>x&gt;0</m>, move left. If <m>x&lt;0</m>, move right. If <m>x=0</m>, stay still. The blocks show a positive <m>x</m>. The algebra works for any real <m>x</m>.</p>
+      <p xml:id="additive-x-try"><em>Your turn.</em> Transpose the term with the smaller positive coefficient of <m>x</m>. This leaves a positive coefficient.</p>
       <me>\begin{array}{ccc}3x=\overset{\leftarrow}{2x}+7&amp;4x=3x+5&amp;2x=x+9\\[1.9em]5x=4x+8&amp;3x+4=4x&amp;5x+6=6x\\[1.9em]7x=6x+3&amp;4x+2=5x&amp;8x=7x+9\end{array}</me>
     </paragraphs>
     <paragraphs xml:id="additive-eliminate-both"><title>Eliminate x-terms and numbers</title>
-      <p>Use additive reasoning twice. Choose which x-term to eliminate so that a positive <m>x</m>-coefficient remains.</p>
+      <p xml:id="additive-two-steps">Use subtraction twice. Choose which term to subtract so the coefficient of <m>x</m> stays positive.</p>
       <md><mrow>3x+4&amp;=2x+11</mrow><mrow>3x+4-2x&amp;=2x+11-2x</mrow><mrow>x+4&amp;=11</mrow><mrow>x+4-4&amp;=11-4</mrow><mrow>x&amp;=7</mrow></md>
-      <p>Abbreviated working: transpose <m>+2x</m> first and then transpose <m>+4</m>.</p>
+      <p xml:id="additive-two-short">For shorter working, transpose <m>+2x</m> first and then <m>+4</m>.</p>
       <md><mrow>3x+4&amp;=2x+11</mrow><mrow>3x-2x&amp;=11-4</mrow><mrow>x&amp;=7</mrow></md>
       <p><em>Your turn.</em></p>
       <me>\begin{array}{ccc}4x+3=\overset{\leftarrow}{3x}+9&amp;2x+5=x+12&amp;5x+2=4x+7\\[1.9em]3x+4=4x+1&amp;2x-3=x+4&amp;6x+4=5x+12\\[1.9em]8x+6=7x+10&amp;3x+8=4x+2&amp;4x-2=3x+3\end{array}</me>
-      <p>Check your answer in the original equation.</p>
+      <p xml:id="additive-verify">Check your answer in the original equation.</p>
     </paragraphs>
     <p><url href="https://ronandownes.github.io/apps/algebra/equation-gestures/versions/v4/?activity=both">Explore the balance, number line and algebra</url>. Then complete the <url href="https://ronandownes.github.io/apps/algebra/equation-gestures/worksheets/unknowns-both-sides/">six-question worksheet</url>: one worked example, one small cue, and four independent questions.</p>
-    <p>We have been sliding equal quantities by equal amounts. Next we change from additive reasoning to multiplicative reasoning: scaling or dividing both equal quantities.</p>
+    <p xml:id="additive-next">Adding or subtracting the same number moves both sides together. Next we will multiply or divide both sides by the same non-zero number.</p>
   </section>
   <section xml:id="algebra-linear-divide-to-fractions">
     <title>Multiplicative Reasoning — Divide Both Sides</title>
-    <p>We now have a number multiplying <m>x</m>, rather than a number added to or subtracted from <m>x</m>. Undo multiplication by dividing both sides by the non-zero coefficient. This eliminates the factor: a non-zero number divided by itself is 1, the multiplicative identity. Multiplying by 1 does not change a value.</p>
+    <p xml:id="algebra-linear-divide-to-fractions-2">In <m>7x</m>, the number multiplying <m>x</m> is the <term>coefficient</term>. How can we undo multiplication by <m>7</m>?</p>
     <example xml:id="example-divide-exact-fraction">
       <title>Divide both sides by the coefficient</title>
-      <statement><p>Solve <m>7x=2</m>.</p></statement>
+      <statement><p xml:id="example-divide-exact-fraction-2-1">Solve <m>7x=2</m>.</p></statement>
       <solution>
-        <me>\frac{7x}{7}=\frac{2}{7}</me>
-        <me>x=\frac{2}{7}</me>
-        <p>Check: <m>7\times\frac{2}{7}=2</m>. The solution is an exact fraction. There is no need to calculate a decimal approximation.</p>
+        <p xml:id="divide-method">Divide both sides by <m>7</m>. On the left, <m>7\div 7=1</m>. This leaves <m>x</m> on its own.</p>
+        <me>\dfrac{7x}{7}=\dfrac{2}{7}</me>
+        <p xml:id="divide-exact-result"><md>x=\dfrac{2}{7}</md></p>
+        <p xml:id="example-divide-exact-fraction-3-3"><em>Check.</em> We get <m>7\times\dfrac{2}{7}=2</m>. The fraction gives the exact answer.</p>
       </solution>
     </example>
-    <p>Generalise the numerical example: if <m>ax=b</m> and <m>a\ne 0</m>, then <m>x=\frac{b}{a}</m>. Dividing by zero is not defined.</p>
-    <p>The numbers in these examples are <term>relatively prime</term>: their highest common factor is 1. Hence each fractional solution is already in its simplest form.</p>
+    <p xml:id="algebra-linear-divide-to-fractions-4">If <m>ax=b</m> and <m>a\ne 0</m>, divide both sides by the coefficient to get <m>x=\dfrac{b}{a}</m>. We cannot divide by zero.</p>
+    <p xml:id="algebra-linear-divide-to-fractions-5">Each pair of numbers below is <term>relatively prime</term>. Their only common positive factor is <m>1</m>. Each answer is already in its simplest form.</p>
     <exercise xml:id="exercise-linear-exact-fractions">
       <title>Divide, shorten, solve mentally</title>
-      <statement><p>Divide both sides explicitly:</p><me>7x=2\qquad 7x=3\qquad 7x=4</me>
-      <p>Write the equivalent equation with <m>x</m> on its own:</p><me>9x=4\qquad 11x=4\qquad 11x=3</me>
-      <p>Solve mentally and write the exact fraction:</p><me>11x=5\qquad 11x=6\qquad 13x=6</me></statement>
+      <statement><p xml:id="exercise-linear-exact-fractions-2-1">Show the division on both sides. Give the exact fraction.</p><me>7x=2\qquad 7x=3\qquad 7x=4</me>
+      <p xml:id="exercise-linear-exact-fractions-2-3">Write an equivalent equation with <m>x</m> on its own.</p><me>9x=4\qquad 11x=4\qquad 11x=3</me>
+      <p xml:id="exercise-linear-exact-fractions-2-5">Solve mentally and write the exact fraction.</p><me>11x=5\qquad 11x=6\qquad 13x=6</me></statement>
       <answer><p><m>\frac{2}{7},\quad \frac{3}{7},\quad \frac{4}{7}</m>; <m>\frac{4}{9},\quad \frac{4}{11},\quad \frac{3}{11}</m>; <m>\frac{5}{11},\quad \frac{6}{11},\quad \frac{6}{13}</m>.</p></answer>
     </exercise>
     <p><url href="https://ronandownes.github.io/apps/algebra/equation-reasoning/">Practise or print the three-by-three worksheet</url>: select Divide to get x — exact fractions. If you are unsure, return to the explicit method.</p>

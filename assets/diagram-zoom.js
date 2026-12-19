@@ -4,6 +4,12 @@
   "use strict";
   const selector = "main figure img, main .image-box img, main .figure img, .ptx-content figure img, main figure object[type='image/svg+xml']";
   let viewer, zoomImage, caption, status, pane, trigger, scale = 1;
+  // PreTeXt also uses Enter/Escape to restore focus in its own expandable panels.
+  document.addEventListener("keyup", event => {
+    if ((event.key === "Enter" || event.key === "Escape") &&
+        event.target.closest?.(".maths-diagram-enlarge, .maths-diagram-clickable, .maths-diagram-viewer"))
+      event.stopPropagation();
+  }, true);
   function ensureViewer() {
     if (viewer) return;
     viewer = document.createElement("dialog");
@@ -81,7 +87,11 @@
       (linked || diagram).insertAdjacentElement("afterend", button);
       if (!linked && diagram.tagName.toLowerCase() === "img") {
         diagram.classList.add("maths-diagram-clickable");
-        diagram.addEventListener("click", () => openDiagram(diagram, button));
+        // The native PreTeXt image handler would otherwise open a second dialog.
+        diagram.addEventListener("click", event => {
+          event.stopImmediatePropagation();
+          openDiagram(diagram, button);
+        }, true);
       }
     }
   }

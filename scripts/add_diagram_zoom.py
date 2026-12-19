@@ -10,8 +10,8 @@ if not (root / "index.html").is_file():
     raise SystemExit("Missing PreTeXt HTML output.")
 for name in ("diagram-zoom.js", "diagram-zoom.css"):
     shutil.copy2(assets / name, root / name)
-script = '<script defer src="diagram-zoom.js?v=1" data-maths-diagram-zoom="yes"></script>'
-style = '<link rel="stylesheet" href="diagram-zoom.css?v=1" data-maths-diagram-zoom="yes"/>'
+script = '<script defer src="diagram-zoom.js?v=2" data-maths-diagram-zoom="yes"></script>'
+style = '<link rel="stylesheet" href="diagram-zoom.css?v=2" data-maths-diagram-zoom="yes"/>'
 count = 0
 for page in root.glob("*.html"):
     # Appendix B is a native reference; figures must remain inline.

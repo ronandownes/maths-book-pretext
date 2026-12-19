@@ -1,4 +1,5 @@
 """Run after pretext build web. Check statistics and algebra wording against the book and HTML."""
+import re
 from pathlib import Path
 from lxml import etree, html
 
@@ -20,14 +21,26 @@ for lesson in lessons:
     page = html.parse(str(root / (name + ".html")))
     assert len(page.xpath('//script[starts-with(@src,"external/reading.js")]')) == 1, name
     assert page.xpath('//link[starts-with(@href,"external/reading.css")]'), name
-    if name == "algebra-equations-intro":
+    if name in ("algebra-equations-intro", "algebra-linear-divide-to-fractions",
+                "additive-reasoning-unknowns-both-sides"):
         ids = page.xpath('//section[@id=$name]//@id', name=name)
         assert len(set(ids)) == len(ids), "Duplicate equation lesson anchor"
         prose = source[name].xpath('.//p[@xml:id and text()[normalize-space()]]/@xml:id')
         assert set(prose) == set(lesson.xpath("passage/@ref")), "Missing equation lesson wording"
+    if name == "algebra-equations-intro":
         for term, short in (("left-hand side", "LHS"), ("right-hand side", "RHS")):
             text = "".join(source[name].itertext())
             assert 0 <= text.find(term) < text.find(short), short
+    if name == "algebra-linear-divide-to-fractions":
+        exercise, = source[name].xpath('.//exercise[@xml:id="exercise-linear-exact-fractions"]')
+        rows = [node.text.strip() for node in exercise.xpath('statement/me | statement/md')]
+        assert page.xpath('//meta[@name="wc-fraction-row"]/@content') == rows
+        assert len(rows) == 3 and all(len(row.split(r"\qquad")) == 3 for row in rows)
+        pairs = re.findall(r"([1-9]\d*)x=([1-9]\d*)", ",".join(rows).replace(" ", ""))
+        answers = re.findall(r"\\frac\{(\d+)\}\{(\d+)\}", "".join(exercise.find("answer").itertext()))
+        assert len(pairs) == 9 and [(b, a) for a, b in pairs] == answers, "Check the printed fractions"
+        for asset in ("fraction-practice.js", "fraction-practice.css"):
+            assert (root / "external" / asset).read_bytes() == (Path("assets") / asset).read_bytes()
     for passage in lesson.findall("passage"):
         ref = passage.get("ref")
         assert ref and ref not in seen, ref

@@ -224,6 +224,14 @@
     <xsl:if test="$reading-lessons[@ref=current()/@xml:id]">
       <xsl:call-template name="reading-assets"/>
     </xsl:if>
+    <!-- Derive the practice inputs from the actual print questions, before MathJax runs. -->
+    <xsl:if test=".//exercise[@xml:id='exercise-linear-exact-fractions']">
+      <xsl:for-each select=".//exercise[@xml:id='exercise-linear-exact-fractions']/statement//*[self::me or self::md]">
+        <meta name="wc-fraction-row" content="{normalize-space(.)}"/>
+      </xsl:for-each>
+      <link rel="stylesheet" href="external/fraction-practice.css?v=1"/>
+      <script defer="defer" src="external/fraction-practice.js?v=1"></script>
+    </xsl:if>
   </xsl:template>
 
   <!-- Load these only on TY pages, including in an ordinary local web build. -->
