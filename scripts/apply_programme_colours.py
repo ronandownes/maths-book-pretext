@@ -89,9 +89,14 @@ def main() -> None:
     build_cards(Path("."), ROOT)
     lesson = etree.HTML((ROOT / "algebra-first-equations.html").read_bytes())
     for exercise_id in ("atomic-over-to-you-addition", "atomic-over-to-you-transposition"):
-        cards = lesson.xpath(f"//*[@id='{exercise_id}']//article[@class='atomic-card']")
+        cards = lesson.xpath(f"//*[@id='{exercise_id}']//*[@class='atomic-card']")
         if len(cards) != 6 or any(not card.get("data-expected") for card in cards):
             raise ValueError(f"Missing six answer-first cards at {exercise_id}")
+        for card in cards:
+            if len(card.xpath(".//summary//math")) != 1 or len(card.xpath(".//*[@class='atomic-boxed-answer']//math")) != 1:
+                raise ValueError(f"Missing native maths in {exercise_id}")
+            if "\\" in "".join(card.itertext()):
+                raise ValueError(f"Raw TeX in rendered card at {exercise_id}")
     for script in ("chapter-order.js", "atomic-cards.js"):
         if not (ROOT / "external" / script).is_file():
             raise ValueError(f"Missing interactive script: {script}")

@@ -12,6 +12,27 @@ import re
 IDS = ("atomic-over-to-you-addition", "atomic-over-to-you-transposition")
 
 
+def render_math(expression):
+    """Native MathML for the small integer equations; no client typesetter required."""
+    boxed = re.fullmatch(r"\\boxed\{(.+)\}", expression)
+    value = boxed.group(1) if boxed else expression
+    # Fail the build rather than silently presenting unsupported mathematical syntax.
+    if not re.fullmatch(r"[x0-9+=\-\s]+", value):
+        raise ValueError(f"Unsupported atomic equation: {expression}")
+    tokens = re.findall(r"\d+|x|[+=-]", value)
+    parts = []
+    for token in tokens:
+        if token == "x":
+            parts.append("<mi>x</mi>")
+        elif token.isdigit():
+            parts.append(f"<mn>{token}</mn>")
+        else:
+            symbol = "−" if token == "-" else token
+            parts.append(f'<mo lspace="0.08em" rspace="0.08em">{symbol}</mo>')
+    klass = ' class="atomic-boxed-answer"' if boxed else ""
+    return f'<span{klass}><math display="inline"><mrow>{"".join(parts)}</mrow></math></span>'
+
+
 def build_cards(root, output):
     source = etree.parse(str(root / "source/jc-algebra-language.ptx"))
     page = output / "algebra-first-equations.html"
@@ -29,16 +50,16 @@ def build_cards(root, output):
             expected = re.fullmatch(r"\\boxed\{x=([+-]?\d+)\}", lines[-1])
             assert expected, lines[-1]
             assert all(lines), exercise_id
-            pieces.append(f'<article class="atomic-card" data-expected="{expected.group(1)}">'
+            pieces.append(f'<div class="atomic-card" role="group" data-expected="{expected.group(1)}">'
                           f'<details><summary aria-label="Question {i}: show or hide worked solution">'
-                          f'<span class="atomic-equation">\\({escape(q)}\\)</span>'
+                          f'<span class="atomic-equation">{render_math(q)}</span>'
                           '<span class="atomic-flip" aria-hidden="true">↻</span></summary>'
                           '<div class="atomic-working">')
             for line in lines:
-                pieces.append(f'<p>\\({escape(line)}\\)</p>')
+                pieces.append(f'<p>{render_math(line)}</p>')
             pieces.append('</div></details><label class="atomic-attempt"><span>x =</span>'
                           f'<input type="text" inputmode="decimal" autocomplete="off" aria-label="Your answer to question {i}"></label>'
-                          '<output class="atomic-feedback" aria-live="polite" hidden></output></article>')
+                          '<output class="atomic-feedback" aria-live="polite" hidden></output></div>')
         pieces.append('</div><p class="atomic-screenshot" hidden aria-live="polite">6/6 checked. Screenshot if your teacher requests it.</p></div>')
         replacement = html.fragment_fromstring(''.join(pieces))
         matches = doc.xpath("//*[@id=$id]", id=exercise_id)
