@@ -4,11 +4,47 @@
 <introduction>
 <p>Mathematics is cumulative. Misunderstandings developed here can undermine everything that follows. In this chapter we establish the language and notation that will allow us to recognise algebraic structure, interpret expressions and communicate mathematical ideas accurately.</p>
 <p>Initially we use positive natural numbers wherever appropriate, so that unfamiliar notation and algebraic structure can be understood without introducing additional difficulties prematurely. The restriction is on the numbers we use, not on the mathematical ideas we explore. A special case must never be mistaken for a general principle.</p>
-<p>Later, when we investigate <m>(ax+b)(cx+d)=Ax^2+Bx+C</m>, we will distinguish the distribution of the leading coefficient <m>A=ac</m> from that of the constant term <m>C=bd</m>. Whether a positive integer is a unit, prime or composite is a property of the number itself; whether a factor pair is trivial (one factor is 1) or non-trivial is a property of the chosen factorisation. For example, <m>12=1\cdot12=2\cdot6=3\cdot4</m>. Recognising these structures now prepares us to expand and factorise later.</p>
 <p>At first, terms, factors, coefficients, powers and operations may feel like separate pieces of knowledge. As we connect them, they form an organised structure in long-term memory called a <term>schema</term><idx>schema</idx>. What begins as many separate steps can gradually become one connected mathematical idea. This is why we revisit, connect and extend rather than merely repeat.</p>
 <p><em>Learning to learn (metacognition).</em> Before moving on, ask yourself what you recognise, what remains unfamiliar and what earlier knowledge might help. For a classic account of problem-solving strategies, see <xref ref="ref-polya"/>.</p>
 
 </introduction>
+<section xml:id="algebra-first-equations">
+<title>From a missing number to an equation</title>
+<objectives><title>Learning Intentions</title><ol><li><p>Recognise an expression and an equation.</p></li><li><p>Find a missing number by undoing addition.</p></li></ol></objectives>
+<p><em>Are you ready?</em> What number belongs in the box?</p>
+<me>\boxed{\phantom{7}}+5=12</me>
+<p>Instead of the box, use the letter <m>x</m>. Here <m>x</m> is the <term>unknown</term>.</p>
+<definition xml:id="algebra-first-expression-equation"><title>Expression and equation</title><statement>
+<p>An <term>expression</term> represents a value. For example, <m>x+5</m>.</p>
+<p>An <term>equation</term> states that two expressions have equal values. For example, <m>x+5=12</m>.</p>
+</statement></definition>
+<example xml:id="algebra-first-additive-example"><title>Find the unknown</title><statement><p>Solve <m>x+5=12</m>.</p></statement><solution>
+<p>Subtract 5 from both sides to undo the addition. This is the <term>inverse operation</term>.</p>
+<md><mrow>x+5&amp;=12</mrow><mrow>x+5-5&amp;=12-5</mrow><mrow>x&amp;=7</mrow></md>
+<p>Check: <m>7+5=12</m>.</p>
+</solution></example>
+<exercise xml:id="atomic-over-to-you-addition">
+  <title>Over to you.</title>
+  <statement><p>Solve.</p><ol cols="3">
+    <li><p><m>x+3=8</m></p></li>
+    <li><p><m>x+4=11</m></p></li>
+    <li><p><m>x+6=15</m></p></li>
+    <li><p><m>x+7=17</m></p></li>
+    <li><p><m>x+8=14</m></p></li>
+    <li><p><m>x+9=13</m></p></li>
+  </ol></statement>
+  <solution><ol cols="3">
+    <li><p><m>x=8-3</m></p><p><m>\boxed{x=5}</m></p></li>
+    <li><p><m>x=11-4</m></p><p><m>\boxed{x=7}</m></p></li>
+    <li><p><m>x=15-6</m></p><p><m>\boxed{x=9}</m></p></li>
+    <li><p><m>x=17-7</m></p><p><m>\boxed{x=10}</m></p></li>
+    <li><p><m>x=14-8</m></p><p><m>\boxed{x=6}</m></p></li>
+    <li><p><m>x=13-9</m></p><p><m>\boxed{x=4}</m></p></li>
+  </ol></solution>
+</exercise>
+<p>Which of the six equations did you find easiest? Explain why subtracting the same number on both sides preserves equality.</p>
+<p>Later, <xref ref="algebra-linear-one-step-unit" text="title"/> will develop this method with number lines, balances and negative numbers.</p>
+</section>
 <section xml:id="algebra-words">
 <title>Variables, coefficients, constants and terms</title>
 <p>Begin with what the letters describe. Look at the diagrams, make a prediction, and then use the Rectangle Explorer to change the measurements. The definitions will make more sense after the quantities have a meaning.</p>

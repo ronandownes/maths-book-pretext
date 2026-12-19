@@ -346,12 +346,12 @@
   <xsl:template match="exercise[@xml:id='atomic-over-to-you-addition']">
     <div class="atomic-practice" id="{@xml:id}">
       <h3><xsl:apply-templates select="title/node()"/></h3>
-      <p class="atomic-instruction">Solve. Type your answer or use paper. Tap the question to flip.</p>
+      <p class="atomic-instruction">Tap to reveal.</p>
       <div class="atomic-grid">
         <xsl:variable name="solutions" select="solution/ol/li"/>
         <xsl:for-each select="statement/ol/li">
           <xsl:variable name="i" select="position()"/>
-          <article class="atomic-card">
+          <article class="atomic-card" data-expected="{substring-before(substring-after($solutions[$i]/p[last()]/m, 'x='), '}')}">
             <details>
               <summary aria-label="Question {$i}: show or hide worked solution">
                 <span class="atomic-equation"><xsl:apply-templates select="p/m"/></span>
@@ -364,10 +364,12 @@
             <label class="atomic-attempt"><span>x =</span>
               <input type="text" inputmode="decimal" autocomplete="off" aria-label="Your answer to question {$i}"/>
             </label>
+            <output class="atomic-feedback" aria-live="polite" hidden="hidden"></output>
           </article>
         </xsl:for-each>
       </div>
     </div>
+    <script defer="defer" src="external/atomic-cards.js?v=1"></script>
   </xsl:template>
 
 </xsl:stylesheet>

@@ -769,3 +769,7 @@
  .atomic-instruction,.atomic-working,.atomic-flip,.atomic-attempt {display:none!important;}
  .atomic-card summary {min-height:0;padding:.1rem;}
 }
+
+.atomic-feedback:not([hidden]) {display:block;text-align:center;color:#795a16;font-size:1.2rem;line-height:1.15;}
+.atomic-feedback.is-correct {color:#23733b;}
+@media print {.atomic-feedback {display:none!important}}

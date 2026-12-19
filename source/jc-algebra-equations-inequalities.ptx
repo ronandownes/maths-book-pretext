@@ -67,25 +67,7 @@
       <me>x+4-4=12-4</me>
       <me>x=8</me>
       <p>On a number line, subtracting 4 moves both quantities four units to the left. Both become smaller by the same amount. Subtraction is the <term>inverse operation</term> of addition: it undoes addition.</p>
-      <exercise xml:id="atomic-over-to-you-addition">
-        <title>Over to you.</title>
-        <statement><p>Solve.</p><ol cols="3">
-          <li><p><m>x+3=8</m></p></li>
-          <li><p><m>x+4=11</m></p></li>
-          <li><p><m>x+6=15</m></p></li>
-          <li><p><m>x+7=17</m></p></li>
-          <li><p><m>x+8=14</m></p></li>
-          <li><p><m>x+9=13</m></p></li>
-        </ol></statement>
-        <solution><ol cols="3">
-          <li><p><m>x=8-3</m></p><p><m>\boxed{x=5}</m></p></li>
-          <li><p><m>x=11-4</m></p><p><m>\boxed{x=7}</m></p></li>
-          <li><p><m>x=15-6</m></p><p><m>\boxed{x=9}</m></p></li>
-          <li><p><m>x=17-7</m></p><p><m>\boxed{x=10}</m></p></li>
-          <li><p><m>x=14-8</m></p><p><m>\boxed{x=6}</m></p></li>
-          <li><p><m>x=13-9</m></p><p><m>\boxed{x=4}</m></p></li>
-        </ol></solution>
-      </exercise>
+      <p>Retrieve the six <xref ref="atomic-over-to-you-addition" text="title"/> equations if you need more practice before moving on.</p>
       <p>Now imagine <m>x-4=8</m>. A balloon labelled <m>-4</m> represents an upward pull, not a negative physical mass. Adding a block of 4 cancels that effect. Add 4 to each side to keep the balance level.</p>
       <me>x-4=8</me>
       <me>x-4+4=8+4</me>
