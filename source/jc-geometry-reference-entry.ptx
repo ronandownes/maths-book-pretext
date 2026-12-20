@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="jc-geometry-reference-entry">
-  <title>Points, Lines and Angles</title>
+  <title>Geometry 1</title>
   <introduction>
     <p>Draw two straight lines that cross. Mark one angle <m>65^\circ</m>. Which other angle must be the same size? How do you know?</p>
     <p>Two angles beside each other on a straight line add to <m>180^\circ</m>. The next angle is <m>180^\circ-65^\circ=115^\circ</m>. Repeat the subtraction as you go around the point. What do you notice about opposite angles?</p>
     <p>For definitions, axioms and theorems, see <xref ref="geometry-appendix-b" text="title"/> in Appendix B.</p>
   </introduction>
   <section xml:id="jc-geometry-reference-start">
-    <title>Definitions and axioms</title>
+    <title>Points, lines and angles</title>
     <p><xref ref="geometry-app-b-axiom-1" text="title"/>: the two-points axiom.</p>
     <p><xref ref="geometry-app-b-definition-2" text="title"/>: collinear points.</p>
     <p><xref ref="geometry-app-b-definition-3" text="title"/>: triangles.</p>

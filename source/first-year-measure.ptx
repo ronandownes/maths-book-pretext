@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="first-year-measure"><title>Area, Perimeter and Volume</title>
+<section xml:id="first-year-measure-start"><title>Build with tiles and cubes</title>
+  <p>Make two rectangles with twelve square tiles. Must they have the same distance around the edge?</p>
+  <p>A three-by-four rectangle covers 12 unit squares. Its boundary measures <m>3+4+3+4=14</m> units. A two-by-six rectangle has the same area and a perimeter of 16 units.</p>
+  <exercise><statement><p>Replace each tile in the three-by-four rectangle with a unit cube. Stack a second identical layer on top. What is the volume? What area does it cover on the table?</p></statement><answer><p>Two layers of twelve cubes give 24 cubic units. The base still covers 12 square units.</p></answer></exercise>
+</section>
+</chapter>

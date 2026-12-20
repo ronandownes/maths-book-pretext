@@ -1,13 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="chapter-number-introduction">
-  <title>Representation of Numbers</title>
+  <title>Integers</title>
   <objectives xml:id="li-number-representation"><title>Learning Intentions</title><introduction><p>After completing this chapter, you should be able to:</p></introduction><ol>
       <li><p>Represent a quantity in words, symbols, diagrams and expressions.</p></li>
       <li><p>Identify natural numbers, integers and rational numbers using <m>\mathbb{N}</m>, <m>\mathbb{Z}</m> and <m>\mathbb{Q}</m>.</p></li>
       <li><p>Explain how the number systems are related.</p></li>
     </ol></objectives>
   <introduction><p>A number is an idea that can be represented in several ways. We start with natural numbers, integers and rational numbers.</p></introduction>
-  <section xml:id="number-intro">
+  <section xml:id="chapter-number-introduction-start"><title>A lift below ground level</title>
+  <p>The lift starts on floor 2. It goes down five floors, passing ground level at 0. Where does it stop?</p>
+  <p>Draw a vertical number line. Trace the five moves from 2 through 1, 0, −1 and −2 to −3. The minus sign tells us the floor is below ground level.</p>
+  <exercise><statement><p>Start on floor −4 and go up six floors. Where are you?</p></statement><answer><p>Floor 2. Four moves take you to ground level and two more take you to floor 2.</p></answer></exercise>
+</section>
+<section xml:id="number-intro">
     <title>Introduction</title>
     <introduction><p>Numbers help us describe quantities, positions, measurements and patterns. A number is not the same as the symbol used to write it. For example, twelve objects can be represented by 12, by a diagram of twelve dots, or by an expression such as 3 × 4.</p></introduction>
     <p>The natural numbers are <m>\mathbb{N}=\{1,2,3,\ldots\}</m>. The integers are <m>\mathbb{Z}=\{\ldots,-2,-1,0,1,2,\ldots\}</m>. The rational numbers are quotients of integers <m>\frac{a}{b}</m> with <m>b\ne0</m>. In this book <m>0\notin\mathbb{N}</m>, and <m>\mathbb{N}\subset\mathbb{Z}\subset\mathbb{Q}</m>.</p>

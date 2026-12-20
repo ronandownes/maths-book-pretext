@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="first-year-decimals"><title>Decimals</title>
+<section xml:id="first-year-decimals-start"><title>Which length is greater?</title>
+  <p>Which is longer, 0.8 m or 0.75 m? Show your prediction on a metre stick.</p>
+  <p>Divide a metre into ten equal lengths. Each tenth is ten centimetres, so eight tenths is 80 cm. The other length is 75 cm. Writing <m>0.8=0.80</m> lets us compare hundredths.</p>
+  <exercise><statement><p>Put 0.6 m, 0.56 m and 0.65 m in order from shortest to longest. Explain using centimetres.</p></statement><answer><p>The lengths are 56 cm, 60 cm and 65 cm in increasing order. That gives 0.56 m, 0.6 m, 0.65 m.</p></answer></exercise>
+</section>
+</chapter>

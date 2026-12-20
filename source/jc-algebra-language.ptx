@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<chapter xml:id="algebra-vocabulary">
-<title>The Language of Algebra</title>
+<chapter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="algebra-vocabulary">
+<title>Algebra</title>
 <introduction>
 <p>Mathematics is cumulative. Misunderstandings developed here can undermine everything that follows. In this chapter we establish the language and notation that will allow us to recognise algebraic structure, interpret expressions and communicate mathematical ideas accurately.</p>
 <p>Initially we use positive natural numbers wherever appropriate, so that unfamiliar notation and algebraic structure can be understood without introducing additional difficulties prematurely. The restriction is on the numbers we use, not on the mathematical ideas we explore. A special case must never be mistaken for a general principle.</p>
@@ -210,4 +210,6 @@
 <exercise xml:id="algebra-language-exercise-three"><statement><p>In <m>\frac{3x+6}{3}</m>, identify numerator, denominator, dividend and divisor.</p></statement><answer><p>Numerator and dividend: <m>3x+6</m>. Denominator and divisor: <m>3</m>.</p></answer></exercise>
 <exercise xml:id="algebra-language-exercise-four"><statement><p>A rectangle has width <m>9</m> centimetres and height <m>4</m> centimetres. Write expressions for its perimeter and area, then find both values.</p></statement><answer><p><m>P=2(9+4)=26</m> centimetres and <m>A=9\cdot4=36</m> square centimetres.</p></answer></exercise>
 </section>
+<xi:include href="./jc-algebra-substitution.ptx"/>
+<xi:include href="./jc-algebra-simplifying.ptx"/>
 </chapter>

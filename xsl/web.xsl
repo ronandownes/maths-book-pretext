@@ -129,7 +129,7 @@
                             <xsl:variable name="chapter" select="$part/chapter[@xml:id=current()/@ref]"/>
                             <li>
                               <a class="internal" href="{@ref}.html">
-                                <span class="unit-code" title="{$strand}, {../../@name}, chapter {position()}"><xsl:choose><xsl:when test="../../@id='first-year'"><xsl:number count="unit"/></xsl:when><xsl:otherwise><xsl:apply-templates select="." mode="chapter-code"/></xsl:otherwise></xsl:choose></span>
+                                <span class="unit-code" title="{$strand}, {../../@name}, chapter {position()}"><xsl:apply-templates select="." mode="chapter-code"/></span>
                                 <span><xsl:apply-templates select="$chapter" mode="title-short"/></span>
                               </a>
                             </li>
@@ -363,7 +363,7 @@
   </xsl:template>
 
   <!-- Plain-language chapter labels and a dependency-aware first-year journey.
-       Round membership is stored with each canonical unit; source order sets the sequence. -->
+       Source order sets the sequence. -->
   <xsl:template name="year-sequence">
     <xsl:param name="part"/>
     <xsl:param name="year"/>
@@ -372,16 +372,7 @@
         <xsl:variable name="chapter" select="."/>
         <xsl:variable name="unit" select="$year/group/unit[@ref=$chapter/@xml:id]"/>
         <li><a href="{@xml:id}.html" class="internal">
-          <span class="unit-code teaching-strand">
-            <xsl:choose>
-              <xsl:when test="$unit/../@strand='N'">Number</xsl:when>
-              <xsl:when test="$unit/../@strand='AF'">Algebra</xsl:when>
-              <xsl:when test="$unit/../@strand='GT'">Geometry</xsl:when>
-              <xsl:when test="$unit/../@strand='SP'">Statistics</xsl:when>
-              <xsl:otherwise><xsl:value-of select="$strands[@code=$unit/../@strand]/@name"/></xsl:otherwise>
-            </xsl:choose>
-            <xsl:text> </xsl:text><xsl:for-each select="$unit"><xsl:number count="unit"/></xsl:for-each>
-          </span>
+          <span class="unit-code teaching-strand"><xsl:apply-templates select="$unit" mode="chapter-code"/></span>
           <span><xsl:apply-templates select="$chapter" mode="title-short"/></span>
         </a></li>
       </xsl:for-each>

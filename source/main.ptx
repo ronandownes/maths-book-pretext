@@ -133,23 +133,12 @@
 
     <part xml:id="part-jc">
       <title>Junior Cycle</title>
-
-      <!-- First Year: teaching round 1 -->
-      <xi:include href="./jc-looking-at-numbers.ptx" />
-      <xi:include href="./jc-working-with-numbers.ptx" />
-      <xi:include href="./jc-algebra-language.ptx" />
-      <xi:include href="./jc-geometry-reference-entry.ptx" />
-
-      <!-- First Year: teaching round 2 -->
-      <xi:include href="./jc-number-representation.ptx" />
-      <xi:include href="./jc-number-operations.ptx" />
-      <xi:include href="./jc-number-order-of-operations.ptx" />
-      <xi:include href="./jc-algebra-substitution.ptx" />
-
-      <!-- First Year: teaching round 3 -->
-      <xi:include href="./jc-number-sets.ptx" />
+      <!-- First Year -->
+      <xi:include href="./jc-looking-at-numbers.ptx"/>
+      <xi:include href="./jc-number-representation.ptx"/>
+      <xi:include href="./first-year-fractions.ptx"/>
       <chapter xml:id="chapter-probability">
-      <title>Sample Spaces</title>
+      <title>Probability</title>
       <introduction>
         <p><em>What can happen?</em> Before calculating probabilities, we need to identify the possible outcomes of an experiment.</p>
       </introduction>
@@ -254,20 +243,36 @@
         <exercise xml:id="exercise-sample-spaces-three-tosses"><statement><p>List the sample space for three successive coin tosses. Check that you have not omitted any outcomes.</p></statement><answer><p><m>S=\{HHH,HHT,HTH,HTT,THH,THT,TTH,TTT\}</m>.</p></answer></exercise>
         <exercise xml:id="exercise-sample-spaces-two-dice"><statement><p>Draw a two-way table for rolling two standard dice. How many ordered outcomes are possible?</p></statement><answer><p>Six rows and six columns give 36 ordered outcomes.</p></answer></exercise>
       </section>
+      <xi:include href="./jc-sp-spaces.ptx"/>
+      <xi:include href="./jc-sp-chance.ptx"/>
     </chapter>
-      <xi:include href="./jc-algebra-simplifying.ptx" />
+      <xi:include href="./first-year-decimals.ptx"/>
+      <xi:include href="./jc-number-sets.ptx"/>
+      <xi:include href="./first-year-percentages.ptx"/>
+      <xi:include href="./jc-algebra-language.ptx"/>
+      <xi:include href="./first-year-measure.ptx"/>
+      <xi:include href="./jc-geometry-reference-entry.ptx"/>
+      <xi:include href="./first-year-ratio.ptx"/>
       <chapter xml:id="jc-statistics-probability">
-        <title>Outcomes and Chance</title>
+        <title>Statistics</title>
         <introduction>
           <p>How can you describe a game before you play it? What can 12 journeys tell you about a whole school? Make a prediction first, then use the evidence to decide whether to change your mind.</p>
-          <p><em>First Year · Outcomes and chance</em>   <xref ref="jc-sp-spaces" text="title"/> and <xref ref="jc-sp-chance" text="title"/>.</p>
+          <p><em>Earlier in First Year · Outcomes and chance</em>   <xref ref="jc-sp-spaces" text="title"/> and <xref ref="jc-sp-chance" text="title"/>.</p>
           <p><em>Second Year · Collecting and displaying data</em>   <xref ref="jc-sp-survey" text="title"/> and <xref ref="jc-sp-displays" text="title"/>.</p>
           <p><em>Third Year · Summaries and claims</em>   <xref ref="jc-sp-summary" text="title"/> and <xref ref="jc-sp-claims" text="title"/>.</p>
           <p><url href="https://ronandownes.github.io/apps/?topic=Statistics%20and%20Probability">Open the matching lessons in Maths Apps</url>.</p>
         </introduction>
-        <xi:include href="./jc-sp-spaces.ptx"/>
-        <xi:include href="./jc-sp-chance.ptx"/>
-      </chapter>
+        <section xml:id="jc-statistics-probability-start"><title>Who should we ask?</title>
+  <p>How long does it usually take a pupil in your school to get to school? Who would you ask?</p>
+  <p>Define the journey from leaving home to reaching the school gate. Record the time in minutes. Asking only pupils getting off a bus leaves out everyone who walks, cycles or arrives another way.</p>
+  <exercise><statement><p>Write a question that everyone can answer in the same units. Suggest a way to include pupils from different years.</p></statement><answer><p>One possible question is “How many minutes did your journey to school take today?” Choose pupils at random from each year group. Repeat on other days to investigate a typical journey.</p></answer></exercise>
+</section>
+</chapter>
+      <xi:include href="./first-year-coordinates.ptx"/>
+      <xi:include href="./first-year-equations.ptx"/>
+      <xi:include href="./first-year-triangles.ptx"/>
+      <xi:include href="./first-year-presenting.ptx"/>
+      <xi:include href="./first-year-transformations.ptx"/>
 
       <!-- Second Year -->
       <xi:include href="./jc-number-factors-multiples-primes.ptx" />

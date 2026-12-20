@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="first-year-transformations"><title>Transformation Geometry</title>
+<section xml:id="first-year-transformations-start"><title>Sliding a triangle</title>
+  <p>Trace a triangle on squared paper. Slide it three squares right and one square up. Which lengths or angles change?</p>
+  <p>This slide is a translation. Every point moves the same distance in the same direction. The vertex at <m>(2,1)</m> moves to <m>(5,2)</m>. All side lengths and angles stay the same.</p>
+  <exercise><statement><p>Apply the same translation to <m>(0,2)</m> and <m>(4,3)</m>. Describe how to undo it.</p></statement><answer><p>The new points are <m>(3,3)</m> and <m>(7,4)</m>. Move every point three units left and one down to return.</p></answer></exercise>
+</section>
+</chapter>

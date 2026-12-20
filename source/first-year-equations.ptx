@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="first-year-equations"><title>Solving Equations</title>
+<section xml:id="first-year-equations-start"><title>What is in each bag?</title>
+  <p>Three identical bags and two loose counters hold 17 counters altogether. How many are in each bag?</p>
+  <p>Let <m>x</m> be the number in each bag. Then <m>3x+2=17</m>. Subtract 2 from both sides to get <m>3x=15</m>. Divide both sides by 3 to get <m>x=5</m>. Check that <m>3(5)+2=17</m>.</p>
+  <exercise><statement><p>Four identical bags and three loose counters make 31. Write an equation, solve it and check your answer.</p></statement><answer><p>From <m>4x+3=31</m> we get <m>4x=28</m> and <m>x=7</m>. Four bags of seven and three loose counters give 31.</p></answer></exercise>
+</section>
+</chapter>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="first-year-ratio"><title>Ratio and Proportion</title>
+<section xml:id="first-year-ratio-start"><title>Keeping the same taste</title>
+  <p>Mix one cup of cordial with four cups of water. How can you make a larger drink with the same taste?</p>
+  <p>The ratio of cordial to water is <m>1:4</m>. Double both amounts to get two cups of cordial and eight of water. Each mixture contains one part cordial in five parts altogether.</p>
+  <exercise><statement><p>You need 15 cups of the same drink. How many cups of each ingredient do you need? Explain why adding one cup of each to the original recipe changes the taste.</p></statement><answer><p>Three batches need 3 cups of cordial and 12 of water. Adding one of each gives two cups of cordial in seven, a larger share than one in five.</p></answer></exercise>
+</section>
+</chapter>

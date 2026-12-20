@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="first-year-percentages"><title>Percentages</title>
+<section xml:id="first-year-percentages-start"><title>Comparing quiz scores</title>
+  <p>Two pupils each get 12 questions right. One quiz has 15 questions and the other has 20. Did they do equally well?</p>
+  <p>A percentage tells us how many per hundred. On the first quiz, 12 out of 15 is four fifths. Each fifth is 20 out of 100, so the score is <m>80\%</m>.</p>
+  <exercise><statement><p>Find the other score as a percentage. How many more correct answers would give that pupil the same percentage as the first?</p></statement><answer><p>Each of the 20 questions is worth five percentage points. Twelve correct gives <m>60\%</m>. Sixteen correct gives <m>80\%</m>, so four more are needed.</p></answer></exercise>
+</section>
+</chapter>

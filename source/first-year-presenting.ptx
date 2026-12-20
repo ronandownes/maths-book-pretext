@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="first-year-presenting"><title>Presenting Data</title>
+<section xml:id="first-year-presenting-start"><title>One dot per journey</title>
+  <p>Five journeys take 10, 15, 10, 20 and 15 minutes. How can you show every journey and still see repeated times?</p>
+  <p>Draw a horizontal number line labelled in minutes. Put one dot above the matching time for each journey. Stack repeated times. Two dots sit over 10, two over 15 and one over 20.</p>
+  <exercise><statement><p>Add a journey of 15 minutes. Which time is now most common? How can you check that every journey appears once?</p></statement><answer><p>The stack over 15 now contains three dots. The six dots represent the six journeys, one dot per journey.</p></answer></exercise>
+</section>
+</chapter>

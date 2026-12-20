@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<chapter xml:id="chapter-algebra-simplifying">
+<section xml:id="chapter-algebra-simplifying">
   <title>Simplifying Expressions</title>
-    <section xml:id="first-year-perimeter-equations">
+    <subsection xml:id="first-year-perimeter-equations">
     <title>First equations: walk around the garden</title>
     <p>Before replacing the words with letters, use <xref ref="first-year-p1-understand" text="custom">P1</xref>: point to what is known and what you have to find. Then try the <url href="https://ronandownes.github.io/apps/algebra/equation-gestures/versions/v3/?activity=concept">equation balance</url> and name the operation on both sides.</p>
     <p>A rectangular garden is 4 metres wide. The fence around it is 22 metres long. We want the length. Call that unknown length <m>x</m>. Draw the rectangle. Label opposite sides alike, then write down the four lengths in the order you would walk them.</p>
@@ -21,21 +21,21 @@
       <p>Trying to solve an equation while insisting on integer answers is called a <term>Diophantine</term> problem, named after <url href="https://mathshistory.st-andrews.ac.uk/Biographies/Diophantus/">Diophantus</url>. This garden is our own example.</p>
       <exercise><statement><p>List the pairs systematically, then explain why you can stop.</p></statement><answer><p>The pairs are <m>(10,1),(9,2),(8,3),(7,4),(6,5)</m>. Starting with a shorter side of 6 would repeat the last rectangle with the sides swapped.</p></answer></exercise>
     </paragraphs>
-  </section>
-  <section xml:id="first-year-perimeter-to-coordinates">
+  </subsection>
+  <subsection xml:id="first-year-perimeter-to-coordinates">
     <title>From a perimeter to two coordinates</title>
     <p>The same 22 m fence can make different rectangles. Now let <m>x</m> be the width in metres and let <m>y</m> be the length in metres. We are still using <m>x+y=11</m>. With width on the horizontal axis and length on the vertical axis, one possible pair is <m>(2,9)</m>. Plot that point and <m>(5,6)</m>. Each point describes a possible rectangle, not a physical corner of the garden.</p>
     <p>Say the move: “The width goes up by three metres and the length goes down by three.” On the graph that is three units right and three units down. The perimeter stays at 22 m.</p>
     <exercise><statement><p>Make the width 4 m. Predict the length before you plot. Which of <m>(4,7)</m> and <m>(4,8)</m> fits the fence, and how can you tell?</p></statement><answer><p><m>(4,7)</m> fits because <m>4+7=11</m>. The other pair would need 24 m of fence.</p></answer></exercise>
     <p>For a real diagonal on squared paper, go to <xref ref="first-year-diagonal" text="title"/>. For more on what “right three, down three” tells us about steepness, go to <xref ref="functions-jsx-linear" text="title"/>.</p>
-  </section>
-  <section xml:id="first-year-perimeter-practice"><title>Worksheet: perimeter into equations</title><p>Model: if the width is 4 m and the perimeter 22 m, write <m>2x+8=22</m>, then <m>2x=14</m> and <m>x=7</m> m. For Question 1, use the same structure. For Question 2, draw and label a picture before working. Then try the rest on your own. Show one operation per line and check the last answer in the original problem.</p><exercise><statement><ol><li><p>A rectangular pen is 4 m wide and has a perimeter of 22 m. Write an equation and find its length.</p></li><li><p>A rectangular pen is 5 m wide and has a perimeter of 28 m. Write an equation and find its length.</p></li><li><p>A rectangular pen is 3 m wide and has a perimeter of 18 m. Write an equation and find its length.</p></li><li><p>A rectangular pen is 6 m wide and has a perimeter of 30 m. Write an equation and find its length.</p></li><li><p>A rectangular pen is 7 m wide and has a perimeter of 34 m. Write an equation and find its length.</p></li><li><p>A rectangular pen is 2 m wide and has a perimeter of 19 m. Write an equation and find its length.</p></li><li><p>A rectangular pen is 8 m wide and has a perimeter of 40 m. Write an equation and find its length.</p></li><li><p>A rectangular pen is 5 m wide and has a perimeter of 29 m. Write an equation and find its length.</p></li><li><p>A rectangular pen is 9 m wide and has a perimeter of 44 m. Write an equation and find its length.</p></li><li><p>A rectangular pen is 3 m wide and has a perimeter of 25 m. Write an equation and find its length.</p></li><li><p>A rectangular garden has perimeter 24 m. Give three different whole-number pairs of side lengths.</p></li><li><p>A rectangle has perimeter 26 m and is 3 m longer than it is wide. Find both lengths.</p></li></ol></statement><answer><ol><li><p>7 m; use <m>2x+8=22</m>.</p></li><li><p>9 m; use <m>2x+10=28</m>.</p></li><li><p>6 m; use <m>2x+6=18</m>.</p></li><li><p>9 m; use <m>2x+12=30</m>.</p></li><li><p>10 m; use <m>2x+14=34</m>.</p></li><li><p>7.5 m; use <m>2x+4=19</m>.</p></li><li><p>12 m; use <m>2x+16=40</m>.</p></li><li><p>9.5 m; use <m>2x+10=29</m>.</p></li><li><p>13 m; use <m>2x+18=44</m>.</p></li><li><p>9.5 m; use <m>2x+6=25</m>.</p></li><li><p>Any three of (11,1), (10,2), (9,3), (8,4), (7,5), (6,6), in metres.</p></li><li><p>5 m by 8 m. If the width is <m>x</m>, then <m>2x+2(x+3)=26</m>.</p></li></ol></answer></exercise></section>
-  <section xml:id="algebra-simplifying-intro">
+  </subsection>
+  <subsection xml:id="first-year-perimeter-practice"><title>Worksheet: perimeter into equations</title><p>Model: if the width is 4 m and the perimeter 22 m, write <m>2x+8=22</m>, then <m>2x=14</m> and <m>x=7</m> m. For Question 1, use the same structure. For Question 2, draw and label a picture before working. Then try the rest on your own. Show one operation per line and check the last answer in the original problem.</p><exercise><statement><ol><li><p>A rectangular pen is 4 m wide and has a perimeter of 22 m. Write an equation and find its length.</p></li><li><p>A rectangular pen is 5 m wide and has a perimeter of 28 m. Write an equation and find its length.</p></li><li><p>A rectangular pen is 3 m wide and has a perimeter of 18 m. Write an equation and find its length.</p></li><li><p>A rectangular pen is 6 m wide and has a perimeter of 30 m. Write an equation and find its length.</p></li><li><p>A rectangular pen is 7 m wide and has a perimeter of 34 m. Write an equation and find its length.</p></li><li><p>A rectangular pen is 2 m wide and has a perimeter of 19 m. Write an equation and find its length.</p></li><li><p>A rectangular pen is 8 m wide and has a perimeter of 40 m. Write an equation and find its length.</p></li><li><p>A rectangular pen is 5 m wide and has a perimeter of 29 m. Write an equation and find its length.</p></li><li><p>A rectangular pen is 9 m wide and has a perimeter of 44 m. Write an equation and find its length.</p></li><li><p>A rectangular pen is 3 m wide and has a perimeter of 25 m. Write an equation and find its length.</p></li><li><p>A rectangular garden has perimeter 24 m. Give three different whole-number pairs of side lengths.</p></li><li><p>A rectangle has perimeter 26 m and is 3 m longer than it is wide. Find both lengths.</p></li></ol></statement><answer><ol><li><p>7 m; use <m>2x+8=22</m>.</p></li><li><p>9 m; use <m>2x+10=28</m>.</p></li><li><p>6 m; use <m>2x+6=18</m>.</p></li><li><p>9 m; use <m>2x+12=30</m>.</p></li><li><p>10 m; use <m>2x+14=34</m>.</p></li><li><p>7.5 m; use <m>2x+4=19</m>.</p></li><li><p>12 m; use <m>2x+16=40</m>.</p></li><li><p>9.5 m; use <m>2x+10=29</m>.</p></li><li><p>13 m; use <m>2x+18=44</m>.</p></li><li><p>9.5 m; use <m>2x+6=25</m>.</p></li><li><p>Any three of (11,1), (10,2), (9,3), (8,4), (7,5), (6,6), in metres.</p></li><li><p>5 m by 8 m. If the width is <m>x</m>, then <m>2x+2(x+3)=26</m>.</p></li></ol></answer></exercise></subsection>
+  <subsection xml:id="algebra-simplifying-intro">
     <title>Introduction</title>
     <introduction><p>Two terms are like terms when they have the same variable part, including the same powers. Their coefficients may be added or subtracted, but unlike variable parts cannot be combined by addition.</p></introduction>
     <p>Use the properties of arithmetic to rearrange and collect terms without changing the value of the expression.</p>
-  </section>
-  <section xml:id="algebra-simplifying-practice">
+  </subsection>
+  <subsection xml:id="algebra-simplifying-practice">
     <title>Worked Example and Practice</title>
     <example xml:id="example-algebra-simplifying">
       <title>Worked example</title>
@@ -46,5 +46,5 @@
       <statement><p>Simplify 3a+2b−a+5b.</p></statement>
       <answer><p>2a+7b.</p></answer>
     </exercise>
-  </section>
-</chapter>
+  </subsection>
+</section>

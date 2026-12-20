@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="first-year-triangles"><title>Geometry 2</title>
+<section xml:id="first-year-triangles-start"><title>Three corners together</title>
+  <p>Draw a triangle. Tear off its three corners. Can you arrange them side by side to make a straight angle?</p>
+  <p>Place the three vertices together. The corners suggest that the interior angles add to <m>180^\circ</m>. Using this triangle angle sum, two angles of <m>50^\circ</m> and <m>60^\circ</m> leave <m>70^\circ</m>.</p>
+  <exercise><statement><p>A triangle has two equal angles. The third is <m>40^\circ</m>. Find each equal angle and check the sum.</p></statement><answer><p>The two share <m>140^\circ</m> equally. Each measures <m>70^\circ</m> and <m>70+70+40=180</m>.</p></answer></exercise>
+</section>
+</chapter>
