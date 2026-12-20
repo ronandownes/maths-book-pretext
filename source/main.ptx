@@ -500,7 +500,8 @@
       </chapter>
       <chapter xml:id="lc-hl-algebra-introduction"><title>Extending Algebra</title>
         <p>Extend algebraic reasoning, equations, inequalities and manipulation of expressions.</p>
-        <p>For revision, see <xref ref="lc-ol-algebra-fundamentals" text="title"/> at Ordinary Level. Higher Level teaching chapters for this strand are in development.</p>
+        <p>For revision, see <xref ref="lc-ol-algebra-fundamentals" text="title"/> at Ordinary Level.</p>
+        <xi:include href="./algebra/simultaneous-three.ptx"/>
       </chapter>
 
       <!-- Sixth Year -->

@@ -1,0 +1,42 @@
+<section xml:id="lc-hl-simultaneous-three">
+  <title>Simultaneous equations in three unknowns</title>
+  <p>Which two equations would you add to make <m>z</m> disappear? Find a second pair that does the same thing.</p>
+  <md>
+    <mrow>(1)\quad x+3y+z &amp;= 20</mrow>
+    <mrow>(2)\quad x-2y-z &amp;= -2</mrow>
+    <mrow>(3)\quad -x-y-z &amp;= -12</mrow>
+  </md>
+  <p>A solution is an ordered triple <m>(x,y,z)</m> that makes all three equations true at once. You can already add like terms and solve equations in two unknowns. Here you will use those skills to reduce three unknowns to two, then to one.</p>
+  <p><url href="https://ronandownes.github.io/maths-book-pretext/external/hl-three-reveal.pdf">Class slides with step-by-step reveals</url> · <url href="https://ronandownes.github.io/maths-book-pretext/external/hl-three-complete.pdf">Class slides with all steps visible</url></p>
+  <example xml:id="lc-hl-three-eliminate">
+    <title>Eliminate the same unknown twice</title>
+    <statement><p>Solve the system above. Explain why adding (2) and (3) would leave a term in <m>z</m>.</p></statement>
+    <solution>
+      <p>To <term>eliminate</term> an unknown is to make its coefficient zero. Adding equal quantities to equal quantities keeps the two sides equal. In (2) and (3), <m>-z-z=-2z</m>. Pair each of them with (1) instead, since <m>z-z=0</m>.</p>
+      <md>
+        <mrow>(1)+(2)\quad 2x+y &amp;= 18 \quad (4)</mrow>
+        <mrow>(1)+(3)\quad 2y &amp;= 8 \quad (5)</mrow>
+      </md>
+      <p>In the second sum the <m>x</m>-terms cancel too. Divide both sides of (5) by 2 to get <m>y=4</m>. Substitute into (4).</p>
+      <md><mrow>2x+4 &amp;=18</mrow><mrow>2x &amp;=14</mrow><mrow>x &amp;=7</mrow></md>
+      <p>Return to (1) because it still contains <m>z</m>.</p>
+      <md><mrow>7+12+z &amp;=20</mrow><mrow>z &amp;=1</mrow></md>
+      <p>Check <m>(7,4,1)</m> in all three original equations.</p>
+      <md><mrow>7+12+1 &amp;=20</mrow><mrow>7-8-1 &amp;=-2</mrow><mrow>-7-4-1 &amp;=-12</mrow></md>
+    </solution>
+  </example>
+  <exercise xml:id="lc-hl-three-cancel-y">
+    <statement><p>Eliminate <m>z</m> twice. Which unknown can you eliminate next by adding?</p>
+      <md><mrow>x+2y+z &amp;=20</mrow><mrow>x-y-z &amp;=1</mrow><mrow>x-3y-z &amp;=-9</mrow></md>
+    </statement>
+    <answer><p><m>(8,5,2)</m>.</p></answer>
+    <solution><p>The two sums give <m>2x+y=21</m> and <m>2x-y=11</m>. Add to eliminate <m>y</m>. Then <m>4x=32</m>, so <m>x=8</m>. From <m>16+y=21</m> get <m>y=5</m>. Finally <m>8+10+z=20</m> gives <m>z=2</m>.</p></solution>
+  </exercise>
+  <exercise xml:id="lc-hl-three-cancel-x">
+    <statement><p>Solve the system. Explain how your second elimination differs from the previous one.</p>
+      <md><mrow>x+2y+z &amp;=24</mrow><mrow>x+y-z &amp;=12</mrow><mrow>-3x-y-z &amp;=-36</mrow></md>
+    </statement>
+    <answer><p><m>(9,6,3)</m>.</p></answer>
+    <solution><p>The two sums give <m>2x+3y=36</m> and <m>-2x+y=-12</m>. This time <m>x</m> cancels. Adding gives <m>4y=24</m>, so <m>y=6</m>. From <m>2x+18=36</m> get <m>x=9</m>. Then <m>9+12+z=24</m> gives <m>z=3</m>.</p></solution>
+  </exercise>
+</section>
