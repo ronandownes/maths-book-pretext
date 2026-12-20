@@ -76,7 +76,7 @@ def main() -> None:
                 if strand_links != [f"{ref}.html" for ref in refs] or time_links != [f"{ref}.html" for ref in year_actual]:
                     raise ValueError(f"Missing or misplaced links in {part_id}.html: {view_id}")
                 labels = page.xpath(f"//div[@id='{view_id}']//div[@data-order-panel='strand']//span[@class='unit-code']/text()")
-                expected_labels = [str(n) if year.get("id") == "first-year" else code for group in year.findall("group") for n, (code, ref) in enumerate(chapter_codes(group), 1)]
+                expected_labels = [code for group in year.findall("group") for code, ref in chapter_codes(group)]
                 if labels != expected_labels:
                     raise ValueError(f"Unexpected chapter labels in {part_id}.html: {view_id}")
         for code, ref in entries:
