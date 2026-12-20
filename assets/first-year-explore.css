@@ -1,0 +1,17 @@
+.wc-explore{max-width:38rem;margin:1.2rem auto;padding:1rem;border:1px solid #a7c7d8;border-top:4px solid #007868;background:white;color:#133651;border-radius:.5rem;font:1rem/1.5 system-ui}
+.wc-explore h3,.wc-explore p{color:#133651;margin:.2rem 0 .65rem}
+.wc-explore svg{width:100%;max-width:30rem;display:block;margin:.6rem auto;background:#f2f8fb}
+.wc-explore label,.wc-explore form{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}
+.wc-explore input,.wc-explore button{font:inherit;padding:.35rem;color:#133651;background:white;border:1px solid #48718b;border-radius:.3rem}
+.wc-explore input[type=range]{flex:1;min-width:5rem;accent-color:#007868}
+.wc-explore input[type=number]{width:5rem}
+.wc-explore button,.wc-explore summary{cursor:pointer}
+.wc-explore button:not([type]){color:white;background:#114d78}
+.wc-explore [role=status]{font-weight:600;margin:.55rem 0}
+.wc-explore strong{display:block;text-align:center;margin-bottom:.75rem}
+@media print{.wc-explore{display:none}}
+.wc-branches{display:grid;grid-template-columns:1fr 16% 1fr;gap:.8rem 0;align-items:stretch;background:linear-gradient(28deg,transparent 49.5%,#5990a9 49.5% 50.5%,transparent 50.5%),linear-gradient(-28deg,transparent 49.5%,#5990a9 49.5% 50.5%,transparent 50.5%),linear-gradient(transparent 49.5%,#5990a9 49.5% 50.5%,transparent 50.5%)}
+.wc-branches b{grid-area:1/2/4/3;align-self:center;justify-self:center;border-radius:50%;background:#114d78;color:white;padding:.5rem}
+.wc-branches button{min-height:3rem;overflow-wrap:anywhere}
+.wc-branches button[aria-pressed=true]{background:#007868;color:white}
+.wc-map [aria-live]{margin-top:1rem}

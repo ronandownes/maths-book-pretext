@@ -219,8 +219,19 @@
     <link rel="stylesheet" href="external/reading.css?v=2"/>
     <script defer="defer" src="external/reading.js?v=2"></script>
   </xsl:template>
+  <xsl:template match="chapter[parent::part[@xml:id='part-jc']]" mode="file-wrap-head-post">
+    <xsl:apply-imports/>
+    <xsl:if test="@xml:id=$programmes/year[@id='first-year']/group/unit/@ref">
+      <link rel="stylesheet" href="external/first-year-explore.css"/>
+      <script defer="defer" src="external/first-year-explore.js"></script>
+    </xsl:if>
+  </xsl:template>
   <xsl:template match="section" mode="file-wrap-head-post">
     <xsl:apply-imports/>
+    <xsl:if test="parent::chapter/@xml:id=$programmes/year[@id='first-year']/group/unit/@ref">
+      <link rel="stylesheet" href="external/first-year-explore.css"/>
+      <script defer="defer" src="external/first-year-explore.js"></script>
+    </xsl:if>
     <xsl:if test="$reading-lessons[@ref=current()/@xml:id]">
       <xsl:call-template name="reading-assets"/>
     </xsl:if>
