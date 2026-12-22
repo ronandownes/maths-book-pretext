@@ -2,15 +2,27 @@
 <chapter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="jc-looking-at-numbers"><title>Natural Numbers</title>
 <introduction>
   <p>To begin learning maths, all you need is one thing. Anything at all. Let’s take a potato.</p>
-  <p>What we choose to count as one is our <term>unit</term>. Here, our unit is one potato. Your unit could just as well be a mobile phone, a pencil or an apple.</p>
+</introduction>
+<section xml:id="looking-one-thing">
+  <title>One thing, one unit</title>
+  <definition xml:id="looking-unit">
+    <title>Unit of counting</title>
+    <statement><p>The <term>unit of counting</term> is what we choose to count as one.</p></statement>
+  </definition>
+  <p>Here our unit is one potato. Your unit could just as well be a mobile phone, a pencil or an apple.</p>
   <p><em>One potato, two potatoes, three potatoes, four.</em></p>
   <p><em>Five potatoes, six potatoes, seven potatoes, more.</em></p>
-  <p>Start with one potato. Put another beside it. Say <em>two</em>. Put another beside those. Say <em>three</em>. Keep going. Each time you add one potato, you reach the next counting number. We call that next number the <term>successor</term>. Four is the successor of three.</p>
+  <p>Start with one potato. Put another beside it. Say <em>two</em>. Put another beside those. Say <em>three</em>. Keep going. Each time you add one potato, you reach the next counting number.</p>
+  <definition xml:id="looking-successor">
+    <title>Successor</title>
+    <statement><p>The <term>successor</term> of a counting number is the next counting number. We find it by adding one.</p></statement>
+  </definition>
+  <p>Four is the successor of three. What is the successor of seven?</p>
   <p>What have we just done? We have used words to describe how much stuff we have. We have also discovered a rule: add one to get the next number. We can repeat that rule as often as we like.</p>
   <p>You may already know how many potatoes you see without counting them one by one. You can say how many there are without having to say every earlier number.</p>
   <p>Try it with the <url href="https://ronandownes.github.io/apps/number/count-them/?theme=allotment&amp;scene=potato&amp;count=6&amp;mode=tap">Count them</url> app. Start with potatoes, or choose another theme. What is your unit each time?</p>
   <p>We will start with the things we can see, touch, move and talk about. We will introduce written mathematical notation carefully, when the idea it represents has meaning.</p>
-</introduction>
+</section>
 <section xml:id="looking-where-numbers-come-from">
   <title>Where do numbers come from?</title>
   <p>Can you tell whether two groups have the same number of things without counting them?</p>
@@ -44,7 +56,7 @@
 <definition xml:id="looking-natural-numbers">
   <title>Natural numbers</title>
   <statement>
-    <p>The <term>natural numbers</term> are the counting numbers starting at one. Each time we count one more object, we move to the next number.</p>
+    <p>The <term>natural numbers</term> are the counting numbers starting at one. Each time we count one more object, we move to its <xref ref="looking-successor" text="custom">successor</xref>.</p>
     <p><em>Notation.</em> We write <m>\mathbb{N}</m> for the set of natural numbers. The braces group the numbers in the set. The dots tell us that the pattern continues.</p>
     <me>\mathbb{N}=\{1,2,3,4,5,6,\ldots\}</me>
   </statement>
@@ -64,7 +76,7 @@
 <me>\boxed{\begin{array}{cc}\bullet&amp;\bullet\\\bullet&amp;\bullet\end{array}}\qquad \boxed{\begin{array}{cc}\bullet&amp;\bullet\\\bullet&amp;\bullet\end{array}}\qquad \boxed{\begin{array}{cc}\bullet&amp;\bullet\\\bullet&amp;\bullet\end{array}}</me>
 <p>“Three,” says Aoife. “Twelve,” says Ben.</p>
 <p>Can they both be right? Point to what Aoife counted as <em>one</em>. Now point to what Ben counted as <em>one</em>.</p>
-<p>Aoife counted boxes. Ben counted dots. Each box holds four dots, so three boxes hold twelve dots. Remember our unit from the opening: what you choose to count as one.</p>
+<p>Aoife counted boxes. Ben counted dots. Each box holds four dots, so three boxes hold twelve dots. This is our <xref ref="looking-unit" text="custom">unit of counting</xref>.</p>
 <exercise xml:id="looking-counting-pairs">
 <statement><p>Can you get the answer <em>six</em> without moving a single dot? Point as you count aloud. Finish the sentence “I counted six …”</p></statement>
 <answer><p>“I counted six pairs of dots.” Trace one row at a time inside each box. There are two pairs in each box.</p></answer>
