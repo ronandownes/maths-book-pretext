@@ -1,10 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="jc-looking-at-numbers"><title>Natural Numbers</title>
 <introduction>
-  <p>Can you tell whether two groups have the same number of things without counting them?</p>
+  <p>To begin learning maths, all you need is one thing. Anything at all. Let’s take a potato.</p>
+  <p>What we choose to count as one is our <term>unit</term>. Here, our unit is one potato. Your unit could just as well be a mobile phone, a pencil or an apple.</p>
+  <p><em>One potato, two potatoes, three potatoes, four.</em></p>
+  <p><em>Five potatoes, six potatoes, seven potatoes, more.</em></p>
+  <p>Start with one potato. Put another beside it. Say <em>two</em>. Put another beside those. Say <em>three</em>. Keep going. Each time you add one potato, you reach the next counting number. We call that next number the <term>successor</term>. Four is the successor of three.</p>
+  <p>What have we just done? We have used words to describe how much stuff we have. We have also discovered a rule: add one to get the next number. We can repeat that rule as often as we like.</p>
+  <p>You may already know how many potatoes you see without counting them one by one. You can say how many there are without having to say every earlier number.</p>
+  <p>Try it with the <url href="https://ronandownes.github.io/apps/number/count-them/?theme=allotment&amp;scene=potato&amp;count=6&amp;mode=tap">Count them</url> app. Start with potatoes, or choose another theme. What is your unit each time?</p>
+  <p>We will start with the things we can see, touch, move and talk about. We will introduce written mathematical notation carefully, when the idea it represents has meaning.</p>
 </introduction>
 <section xml:id="looking-where-numbers-come-from">
   <title>Where do numbers come from?</title>
+  <p>Can you tell whether two groups have the same number of things without counting them?</p>
   <p>It’s nearly time for a rugby match. You have a bag of jerseys. How could you find out whether there is exactly one for every player?</p>
   <p>Try it with your group. Let the people in your group be the players and use pencils as jerseys. Hand out one pencil to each person. What would a pencil left on the table tell you? What would it mean if the pencils ran out while someone was still waiting?</p>
   <definition xml:id="looking-one-to-one">
@@ -17,7 +26,7 @@
     <shortdescription>Six different puppy faces across the top. Each puppy has one blue dot underneath it. Six apples across the bottom each have one of those same dots above them. No puppy, dot or apple is left unmatched.</shortdescription>
   </image>
   <p>Follow a line with your finger from a puppy through its dot to an apple. Can you do this for every puppy without using any apple twice? Are any apples left over?</p>
-  <p>Now count the dots. There are six. So there are six puppies and six apples too. We can take away the pictures and keep the idea they share, their <em>sixness</em>. The word <em>six</em> and the symbol <m>6</m> both tell us how many.</p>
+  <p>Now count the dots. There are six. So there are six puppies and six apples too. We can take away the pictures and keep the idea they share, their <em>sixness</em>. The word <em>six</em> tells us how many.</p>
   <paragraphs xml:id="looking-one-dot-practice">
     <title>Over to you</title>
     <p>Draw three dots. Match each dot to a different object on your desk. Ask a partner to find a different collection that matches the same dots.</p>
@@ -55,7 +64,7 @@
 <me>\boxed{\begin{array}{cc}\bullet&amp;\bullet\\\bullet&amp;\bullet\end{array}}\qquad \boxed{\begin{array}{cc}\bullet&amp;\bullet\\\bullet&amp;\bullet\end{array}}\qquad \boxed{\begin{array}{cc}\bullet&amp;\bullet\\\bullet&amp;\bullet\end{array}}</me>
 <p>“Three,” says Aoife. “Twelve,” says Ben.</p>
 <p>Can they both be right? Point to what Aoife counted as <em>one</em>. Now point to what Ben counted as <em>one</em>.</p>
-<p>Aoife counted boxes. Ben counted dots. Each box holds four dots, so three boxes hold twelve dots. What you count as one is called your <term>unit</term>.</p>
+<p>Aoife counted boxes. Ben counted dots. Each box holds four dots, so three boxes hold twelve dots. Remember our unit from the opening: what you choose to count as one.</p>
 <exercise xml:id="looking-counting-pairs">
 <statement><p>Can you get the answer <em>six</em> without moving a single dot? Point as you count aloud. Finish the sentence “I counted six …”</p></statement>
 <answer><p>“I counted six pairs of dots.” Trace one row at a time inside each box. There are two pairs in each box.</p></answer>
