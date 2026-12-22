@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<chapter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="jc-looking-at-numbers"><title>Natural Numbers</title>
+<chapter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="jc-looking-at-numbers"><title>Numbers</title>
 <introduction>
   <p>To begin learning maths, all you need is one thing. Anything at all. Let’s take a potato.</p>
 </introduction>
@@ -18,7 +18,7 @@
     <statement><p>The <term>successor</term> of a counting number is the next counting number. We find it by adding one.</p></statement>
   </definition>
   <p>Four is the successor of three. What is the successor of seven?</p>
-  <p>What have we just done? We have used words to describe how much stuff we have. We have also discovered a rule: add one to get the next number. We can repeat that rule as often as we like.</p>
+  <p>What have we just done? We have used words to describe how much stuff we have. We have also discovered a rule: add one to get the next number. We can repeat that rule as often as we like. Counting in ones is our first example of <term>skip counting</term>.</p>
   <p>You may already know how many potatoes you see without counting them one by one. You can say how many there are without having to say every earlier number.</p>
   <p>Try it with the <url href="https://ronandownes.github.io/apps/number/count-them/?theme=allotment&amp;scene=potato&amp;count=6&amp;mode=tap">Count them</url> app. Start with potatoes, or choose another theme. What is your unit each time?</p>
   <p>We will start with the things we can see, touch, move and talk about. We will introduce written mathematical notation carefully, when the idea it represents has meaning.</p>
@@ -49,9 +49,10 @@
   </paragraphs>
 </section>
 <section xml:id="looking-counting">
-<title>Natural numbers and the number line</title>
+<title>Counting numbers and the number line</title>
 <p>Put six counters on a table. Count them aloud, touching one counter as you say each number.</p>
 <p><em>One, two, three, four, five, six.</em></p>
+<p>In everyday conversation, we might simply call these numbers. In mathematics, we have different kinds of numbers, so we give this particular collection a more precise name.</p>
 <p>You paired each counter with one number word. The last word, <em>six</em>, tells you how many counters there are altogether.</p>
 <definition xml:id="looking-natural-numbers">
   <title>Natural numbers</title>
