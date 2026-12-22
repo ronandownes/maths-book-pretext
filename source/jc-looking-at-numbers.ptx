@@ -23,7 +23,7 @@
     <statement><p>The <term>predecessor</term> of a counting number greater than one is the counting number immediately before it. We find it by taking away one.</p></statement>
   </definition>
   <p>The predecessor of nine is eight. Can you count backwards from nine, removing one potato each time? What happens when you reach one?</p>
-  <p>We began with one potato. One was our smallest counting number. One is a <term>lower bound</term> for the counting numbers: none of them is smaller than one. Is there a greatest counting number? No. Whatever number you choose, you can add one and find its successor. There is no upper bound. We can keep counting forever.</p>
+  <p>Remember where we started. We had one potato, not an empty table. One was our smallest counting number. One is a <term>lower bound</term> for the counting numbers: none of them is smaller than one. Is there a greatest counting number? No. Whatever number you choose, you can add one and find its successor. There is no upper bound. We can keep counting forever.</p>
   <p>What have we just done? We have used words to describe how much stuff we have. We have also discovered a rule: add one to get the next number. We can repeat that rule as often as we like. Counting in ones is our first example of <term>skip counting</term>.</p>
   <p>You may already know how many potatoes you see without counting them one by one. You can say how many there are without having to say every earlier number.</p>
   <p>Try it with the <url href="https://ronandownes.github.io/apps/number/count-them/?theme=allotment&amp;scene=potato&amp;count=6&amp;mode=tap">Count them</url> app. Start with potatoes, or choose another theme. What is your unit each time?</p>
