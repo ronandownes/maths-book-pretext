@@ -16,7 +16,7 @@
   <p>Counting is one of the fundamental procedures of mathematics. When we count a collection, we add one repeatedly to our running total, once for each object. This is our first encounter with an arithmetic operation, addition.</p>
   <me>1\longrightarrow 2\longrightarrow 3\longrightarrow 4\longrightarrow 5\longrightarrow\cdots</me>
   <p>Each counting number has a <term>successor</term>, the number one greater than it. The successor of six is seven. The successor of one is two. A <term>predecessor</term> is the number immediately before another number in a sequence. The predecessor of six in the counting sequence is five. We will explore these words further in <xref ref="looking-sequences" text="title"/>.</p>
-  <p>Try it with the <url href="https://ronandownes.github.io/apps/number/count-them/?theme=allotment&amp;scene=potato&amp;count=6&amp;mode=tap">Count them</url> app. Increase or decrease the collection by one. Say what happened to the quantity.</p>
+  <p>Try it with the <url href="https://ronandownes.github.io/apps/number/stick-tally/?stage=quantity">Quantities</url> app. Increase or decrease the collection by one. Say what happened to the quantity.</p>
   <p>Now rearrange the potatoes without adding or removing any. What happens to the quantity?</p>
 </section>
 <section xml:id="looking-organising-quantities"><title>Organising quantities</title>
