@@ -1,22 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<chapter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="jc-looking-at-numbers"><title>Numbers</title>
+<chapter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="jc-looking-at-numbers"><title>Number</title>
 <introduction>
   <p>To begin learning maths, all you need is one thing. Anything at all. Let’s take a potato.</p>
 </introduction>
 <section xml:id="looking-one-thing">
-  <title>Introduction to counting</title>
+  <title>Quantities</title>
+  <objectives><title>Learning intention</title><ul><li>I can increase or decrease a quantity by one, count the objects and explain what changes.</li></ul></objectives>
+  <p>Let’s begin with a potato. Put another potato beside it. What has changed?</p>
+  <p>A <term>quantity</term> tells us how much or how many. When we count potatoes, we are finding out how many potatoes there are.</p>
   <definition xml:id="looking-unit">
     <title>Unit of counting</title>
     <statement><p>The <term>unit of counting</term> is what we choose to count as one.</p></statement>
   </definition>
-  <p>Here our unit is one potato. Your unit could just as well be a mobile phone, a pencil or an apple.</p>
-  <p><em>One potato, two potatoes, three potatoes, four.</em></p>
-  <p><em>Five potatoes, six potatoes, seven potatoes, more.</em></p>
-  <p>Start with one potato. Put another beside it. Say <em>two</em>. Put another beside those. Say <em>three</em>. Keep going. Each time you add one potato, you reach the next counting number.</p>
-  <p>Each time you add a potato, you can say the next counting word. Count back from nine to one, removing one potato at a time. Stop when one potato remains.</p>
-  <p>You may already know how many potatoes you see without counting them one by one. You can say how many there are without having to say every earlier number.</p>
-  <p>Try it with the <url href="https://ronandownes.github.io/apps/number/count-them/?theme=allotment&amp;scene=potato&amp;count=6&amp;mode=tap">Count them</url> app. Start with potatoes, or choose another theme. What is your unit each time?</p>
-  <p>We will start with the things we can see, touch, move and talk about. We will introduce written mathematical notation carefully, when the idea it represents has meaning.</p>
+  <p>Our unit here is one potato. Add another potato. We have increased the quantity by one. Take a potato away. We have decreased the quantity by one.</p>
+  <p>Counting is one of the fundamental procedures of mathematics. When we count a collection, we add one repeatedly to our running total, once for each object. This is our first encounter with an arithmetic operation, addition.</p>
+  <me>1\longrightarrow 2\longrightarrow 3\longrightarrow 4\longrightarrow 5\longrightarrow\cdots</me>
+  <p>Each counting number has a <term>successor</term>, the number one greater than it. The successor of six is seven. The successor of one is two. A <term>predecessor</term> is the number immediately before another number in a sequence. The predecessor of six in the counting sequence is five. We will explore these words further in <xref ref="looking-sequences" text="title"/>.</p>
+  <p>Try it with the <url href="https://ronandownes.github.io/apps/number/count-them/?theme=allotment&amp;scene=potato&amp;count=6&amp;mode=tap">Count them</url> app. Increase or decrease the collection by one. Say what happened to the quantity.</p>
+  <p>Now rearrange the potatoes without adding or removing any. What happens to the quantity?</p>
+</section>
+<section xml:id="looking-organising-quantities"><title>Organising quantities</title>
+  <p>Here is a bunch of sticks. How can we count them accurately?</p>
+  <p>If two overlapping sticks look like one, we could <term>undercount</term>. If we count the same stick twice, we could <term>overcount</term>. Separate the sticks and count each one exactly once.</p>
+  <p>Try <url href="https://ronandownes.github.io/apps/number/stick-tally/">Sticks and tallies</url>. Move each brown stick across. It becomes a blue tally mark. Every fifth mark crosses the previous four. When all the sticks are organised, reveal the numeral.</p>
+  <p>The <term>number</term> tells us how many. A <term>numeral</term> is a written representation of that number. The sticks, tally marks and numeral represent the same number.</p>
+  <p>Next, try <url href="https://ronandownes.github.io/apps/number/stick-tally/?stage=dots">Organise dots</url>. Arrange the dots so that you can see the quantity more easily.</p>
+  <p><term>Visual subitising</term> means recognising how many objects are in a small collection without counting them one by one. For example, we may recognise five dots arranged like the five on a die. With larger collections, we can recognise small groups and combine them.</p>
+  <p>We organise a collection of objects. Its quantity stays the same unless objects are added or removed.</p>
+  <exercise><statement><p>Arrange seven counters in two different ways. Explain how each arrangement helps you count them. How do you know the quantity remains seven?</p></statement><answer><p>For example, arrange five and two, or three pairs and one. Each uses all seven counters exactly once. Rearranging the counters has not changed the quantity.</p></answer></exercise>
 </section>
 <section xml:id="looking-counting">
   <title>Natural numbers: a lower bound and no upper bound</title>
@@ -55,7 +66,7 @@
 </section>
 <section xml:id="looking-even-odd-sequences">
   <title>Even and odd sequences: visual representations</title>
-  <p>Start with a horizontal pair of blue dots. Build upward, adding one more pair each time. What sequence do you get?</p>
+  <p>Open <url href="https://ronandownes.github.io/apps/number/stick-tally/?stage=pairs">Make pairs</url>. Start with one red dot. Increase the quantity by one: two dots make a blue horizontal pair. Increase by one again and a red dot appears above the pair. Keep adding one. Predict the colour before each step.</p><p>Every additional dot either completes a blue pair or creates a red remainder of one. This is a natural introduction to <term>parity</term>, the property of being even or odd.</p><p>Now start with a horizontal pair of blue dots. Build upward, adding one more pair each time. What sequence do you get?</p>
   <me>\begin{array}{cccc}&amp;&amp;&amp;\color{blue}{\bullet\ \bullet}\\[3pt]&amp;&amp;\color{blue}{\bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet}\\[3pt]&amp;\color{blue}{\bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet}\\[3pt]\color{blue}{\bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet}\\[3pt]2&amp;4&amp;6&amp;8\end{array}</me>
   <p>These are the <term>even natural numbers</term>. Every dot has a partner.</p>
   <p>Now build the odd sequence. Use the same blue pairs, but put a single red dot on top.</p>
@@ -72,10 +83,10 @@
 </section>
 <section xml:id="looking-groups-of-three">
   <title>Groups of three: three sequences</title>
-  <p>We made two sequences by grouping counters in pairs. What happens when we make horizontal rows of three instead? Use blue dots for complete rows, and red dots for anything left over.</p>
-  <p>Arrange three, four and five dots in turn. Then try six, seven and eight. What happens each time a third red dot arrives?</p>
-  <me>\begin{array}{ccc}&amp;\color{red}{\bullet}&amp;\color{red}{\bullet\ \bullet}\\[3pt]\color{blue}{\bullet\ \bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet\ \bullet}\\[4pt]3&amp;4&amp;5\end{array}</me>
-  <me>\begin{array}{ccc}&amp;\color{red}{\bullet}&amp;\color{red}{\bullet\ \bullet}\\[3pt]\color{blue}{\bullet\ \bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet\ \bullet}\\[3pt]\color{blue}{\bullet\ \bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet\ \bullet}\\[4pt]6&amp;7&amp;8\end{array}</me>
+  <p>We made two sequences by grouping counters in pairs. What happens when we make horizontal rows of three instead? Use blue dots for each complete row of three, a red dot for a remainder of one and two green dots for a remainder of two.</p>
+  <p>Open <url href="https://ronandownes.github.io/apps/number/stick-tally/?stage=three">Groups of three</url>. Start with one red dot. Increase by one to get two green dots. Increase by one again and all three dots become blue. Keep adding one. Predict what happens each time.</p><p>Arrange three, four and five dots in turn. Then try six, seven and eight. What happens when the next dot completes a row?</p>
+  <me>\begin{array}{ccc}&amp;\color{red}{\bullet}&amp;\color{green}{\bullet\ \bullet}\\[3pt]\color{blue}{\bullet\ \bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet\ \bullet}\\[4pt]3&amp;4&amp;5\end{array}</me>
+  <me>\begin{array}{ccc}&amp;\color{red}{\bullet}&amp;\color{green}{\bullet\ \bullet}\\[3pt]\color{blue}{\bullet\ \bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet\ \bullet}\\[3pt]\color{blue}{\bullet\ \bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet\ \bullet}\\[4pt]6&amp;7&amp;8\end{array}</me>
   <p>Every natural number belongs to exactly one of three sequences:</p>
   <ul>
     <li><p><m>3,6,9,12,\ldots</m> — complete groups of three, with nothing left over.</p></li>
