@@ -4,7 +4,7 @@
   <p>To begin learning maths, all you need is one thing. Anything at all. Let’s take a potato.</p>
 </introduction>
 <section xml:id="looking-one-thing">
-  <title>One thing, one unit</title>
+  <title>Introduction to counting</title>
   <definition xml:id="looking-unit">
     <title>Unit of counting</title>
     <statement><p>The <term>unit of counting</term> is what we choose to count as one.</p></statement>
@@ -13,21 +13,62 @@
   <p><em>One potato, two potatoes, three potatoes, four.</em></p>
   <p><em>Five potatoes, six potatoes, seven potatoes, more.</em></p>
   <p>Start with one potato. Put another beside it. Say <em>two</em>. Put another beside those. Say <em>three</em>. Keep going. Each time you add one potato, you reach the next counting number.</p>
-  <definition xml:id="looking-successor">
-    <title>Successor</title>
-    <statement><p>The <term>successor</term> of a counting number is the next counting number. We find it by adding one.</p></statement>
-  </definition>
-  <p>Four is the successor of three. What is the successor of seven?</p>
-  <definition xml:id="looking-predecessor">
-    <title>Predecessor</title>
-    <statement><p>The <term>predecessor</term> of a counting number greater than one is the counting number immediately before it. We find it by taking away one.</p></statement>
-  </definition>
-  <p>The predecessor of nine is eight. Can you count backwards from nine, removing one potato each time? What happens when you reach one?</p>
-  <p>Remember where we started. We had one potato, not an empty table. One was our smallest counting number. One is a <term>lower bound</term> for the counting numbers: none of them is smaller than one. Is there a greatest counting number? No. Whatever number you choose, you can add one and find its successor. There is no upper bound. We can keep counting forever.</p>
-  <p>What have we just done? We have used words to describe how much stuff we have. We have also discovered a rule: add one to get the next number. We can repeat that rule as often as we like. Counting in ones is our first example of <term>skip counting</term>.</p>
+  <p>Each time you add a potato, you can say the next counting word. Count back from nine to one, removing one potato at a time. Stop when one potato remains.</p>
   <p>You may already know how many potatoes you see without counting them one by one. You can say how many there are without having to say every earlier number.</p>
   <p>Try it with the <url href="https://ronandownes.github.io/apps/number/count-them/?theme=allotment&amp;scene=potato&amp;count=6&amp;mode=tap">Count them</url> app. Start with potatoes, or choose another theme. What is your unit each time?</p>
   <p>We will start with the things we can see, touch, move and talk about. We will introduce written mathematical notation carefully, when the idea it represents has meaning.</p>
+</section>
+<section xml:id="looking-counting">
+  <title>Natural numbers: a lower bound and no upper bound</title>
+  <p>Put six counters on a table. Count them aloud, touching one counter as you say each number. The last number tells you how many counters there are altogether.</p>
+  <definition xml:id="looking-natural-numbers">
+    <title>Natural numbers</title>
+    <statement>
+      <p>In this chapter, the <term>natural numbers</term> are the counting numbers starting at one.</p>
+      <me>\mathbb{N}=\{1,2,3,4,5,6,\ldots\}</me>
+      <p>The braces tell us this is a set. The dots tell us the list continues.</p>
+    </statement>
+  </definition>
+  <p>One is the smallest natural number. It is the <term>lower bound</term> of this set. There is no upper bound: whatever natural number you choose, you can always add one and get a larger natural number.</p>
+  <p>When counting backwards within the natural numbers, we stop at one. Try it with potatoes. What happens if you take the last potato away? The table is empty. We can describe that situation in words; we will introduce a number for it later.</p>
+  <p>When a problem asks for a natural-number answer, the answer must belong to this set. For example, how many whole pairs can you make from seven counters? The count of complete pairs is three.</p>
+</section>
+<section xml:id="looking-sequences">
+  <title>Sequences: successors and predecessors</title>
+  <p>Write the natural numbers in their counting order.</p>
+  <me>1,\quad 2,\quad 3,\quad 4,\quad 5,\quad 6,\ldots</me>
+  <p>A <term>sequence</term> is an ordered list. Here the rule is to add one each time.</p>
+  <definition xml:id="looking-successor">
+    <title>Successor</title>
+    <statement><p>The successor of a natural number is the next natural number. Add one to find it.</p></statement>
+  </definition>
+  <definition xml:id="looking-predecessor">
+    <title>Predecessor</title>
+    <statement><p>The predecessor of a natural number greater than one is the natural number immediately before it. Take away one to find it.</p></statement>
+  </definition>
+  <p>Four is the successor of three. Eight is the predecessor of nine. One has no predecessor within our set of natural numbers.</p>
+  <p>Draw a number line with equally spaced marks labelled from <m>1</m> to <m>7</m>. You can name seven marks but only six gaps between the first and last. Move one gap at a time: to the right for the successor, to the left for the predecessor.</p>
+  <exercise xml:id="looking-six-jumps"><statement><p>Aoife sees seven marks labelled from one to seven. Ben moves from the first to the last in six jumps. Can they both be right? Show a partner.</p></statement><answer><p>Yes. There are seven marks and six gaps.</p></answer></exercise>
+  <paragraphs><title>Looking ahead: a rule and its inputs</title>
+    <p>Number the terms of this sequence from one. The first term is one, the second is two, the third is three. If the position is <m>n</m>, the term is <m>f(n)=n</m>. The allowed input values are the <term>domain</term>: here, the natural numbers. The outputs also belong to the natural numbers.</p>
+  </paragraphs>
+</section>
+<section xml:id="looking-even-odd-sequences">
+  <title>Even and odd sequences: visual representations</title>
+  <p>Start with a horizontal pair of blue dots. Build upward, adding one more pair each time. What sequence do you get?</p>
+  <me>\begin{array}{cccc}&amp;&amp;&amp;\color{blue}{\bullet\ \bullet}\\[3pt]&amp;&amp;\color{blue}{\bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet}\\[3pt]&amp;\color{blue}{\bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet}\\[3pt]\color{blue}{\bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet}\\[3pt]2&amp;4&amp;6&amp;8\end{array}</me>
+  <p>These are the <term>even natural numbers</term>. Every dot has a partner.</p>
+  <p>Now build the odd sequence. Use the same blue pairs, but put a single red dot on top.</p>
+  <me>\begin{array}{ccccc}&amp;&amp;&amp;&amp;\color{red}{\bullet}\\[3pt]&amp;&amp;&amp;\color{red}{\bullet}&amp;\color{blue}{\bullet\ \bullet}\\[3pt]&amp;&amp;\color{red}{\bullet}&amp;\color{blue}{\bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet}\\[3pt]&amp;\color{red}{\bullet}&amp;\color{blue}{\bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet}\\[3pt]\color{red}{\bullet}&amp;\color{blue}{\bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet}&amp;\color{blue}{\bullet\ \bullet}\\[3pt]1&amp;3&amp;5&amp;7&amp;9\end{array}</me>
+  <p>These are the <term>odd natural numbers</term>. There is always one dot without a partner. What happens when you add another dot? What happens when you add a whole pair?</p>
+  <p>Each sequence increases by two. The natural numbers alternate between the two sequences.</p>
+  <exercise><statement><p>Continue the even sequence and the odd sequence as far as thirty. Draw the next two pictures in each sequence. How can you recognise an even or an odd collection without counting every dot?</p></statement><answer><p>Pairs of blue dots, with every dot matched, represent even numbers. One extra red dot represents an odd number.</p></answer></exercise>
+  <paragraphs xml:id="looking-half-an-odd-number"><title>Looking ahead: when an answer is not a natural number</title>
+    <p>Share twenty-seven counters equally between two people. Use twenty-six of them to make equal shares. One remains. What if we are allowed to divide that last object into two equal parts?</p>
+    <me>\dfrac{27}{2}=\dfrac{26}{2}+\dfrac{1}{2}=13+\dfrac{1}{2}=13.5</me>
+    <p>Thirteen and a half is a number, but not a natural number. If we must keep objects whole, each person can receive thirteen, with one left over. If the objects can be divided, each can receive thirteen and a half. The set of allowed answers depends on the problem.</p>
+    <exercise><statement><p>Try sharing nineteen, twenty-one and twenty-nine equally between two people. First keep objects whole; then allow a half. Which answers are natural numbers? Then choose your own odd and even numbers from two to thirty and compare their halves.</p></statement><answer><p>Whole shares: 9, 10 and 14 are natural numbers, with one left over each time. Divisible shares: 9.5, 10.5 and 14.5, none of which is a natural number. The second challenge depends on your choices; halves of even natural numbers are natural numbers, halves of odd natural numbers are not.</p></answer></exercise>
+  </paragraphs>
 </section>
 <section xml:id="looking-where-numbers-come-from">
   <title>Where do numbers come from?</title>
@@ -54,28 +95,7 @@
     <p>Try it on screen: <url href="https://ronandownes.github.io/apps/number/one-dot-each/">One Dot Each</url>.</p>
   </paragraphs>
 </section>
-<section xml:id="looking-counting">
-<title>Counting numbers and the number line</title>
-<p>Put six counters on a table. Count them aloud, touching one counter as you say each number.</p>
-<p><em>One, two, three, four, five, six.</em></p>
-<p>In everyday conversation, we might simply call these numbers. In mathematics, we have different kinds of numbers, so we give this particular collection a more precise name.</p>
-<p>You paired each counter with one number word. The last word, <em>six</em>, tells you how many counters there are altogether.</p>
-<definition xml:id="looking-natural-numbers">
-  <title>Natural numbers</title>
-  <statement>
-    <p>The <term>natural numbers</term> are the counting numbers starting at one. Each time we count one more object, we move to its <xref ref="looking-successor" text="custom">successor</xref>.</p>
-    <p><em>Notation.</em> We write <m>\mathbb{N}</m> for the set of natural numbers. The braces group the numbers in the set. The dots tell us that the pattern continues.</p>
-    <me>\mathbb{N}=\{1,2,3,4,5,6,\ldots\}</me>
-  </statement>
-</definition>
-<p>Move the counters around and count them again. Does the number change?</p>
-<p>Now take away one counter at a time and count backwards. What happens when there are none left?</p>
-<p>Draw a straight line. Mark seven equally spaced points and label them <m>0</m> to <m>6</m> from left to right. You have drawn part of a <term>number line</term>.</p>
-<p>Start with an empty hand and a finger on <m>0</m>. Pick up one counter at a time. For each counter, move your finger one space to the right. Where do you finish?</p>
-<exercise xml:id="looking-six-jumps"><statement><p>Aoife sees seven marks on the line. Ben says he made six jumps. Can they both be right? Show a partner.</p></statement>
-<answer><p>Yes. The first mark shows where Ben started with no counters. The six spaces between the seven marks give him six jumps, one for each counter.</p></answer></exercise>
-<p>In <term>number theory</term> we investigate patterns and relationships among whole numbers. What patterns do you notice if you move along your line two spaces at a time?</p>
-</section>
+
 <section xml:id="looking-unit-of-counting">
 <title>What counts as one?</title>
 <objectives><title>Learning Intentions</title><ul><li>Count the same collection in different ways and explain what you counted as one each time.</li></ul></objectives>
@@ -110,6 +130,18 @@
   <exercise><statement><p>Show seventeen with dots grouped in fives, then with tally marks and Roman numerals. Which picture makes the fives easiest to see?</p></statement><answer><p>Three complete groups of five and two more dots or strokes. In Roman numerals: XVII.</p></answer></exercise>
   <p>See how quickly the totals go up when you add a whole group each time? That’s the idea we’ll use for <xref ref="looking-multiples" text="custom">multiples</xref>.</p>
 </section>
+<section xml:id="looking-zero">
+  <title>Zero: extending the counting numbers</title>
+  <p>Return to the table with one potato. Put the last potato back in the basket. The table is empty. How many potatoes are on the table now?</p>
+  <p>We need a number for that answer: <term>zero</term>, written <m>0</m>.</p>
+  <me>1-1=0</me>
+  <p>Subtracting any number from itself gives zero. Extend our number line one mark to the left of one, and label that mark zero.</p>
+  <me>0,\quad1,\quad2,\quad3,\quad4,\quad5,\ldots</me>
+  <p>In this book we call this larger set the <term>whole numbers</term>. Some mathematicians also include zero among the natural numbers; in our introduction we deliberately began counting at one.</p>
+  <p>Much later than the development of early counting systems, zero became a number that could take part in calculation. By 628 CE, the Indian mathematician Brahmagupta had written rules for calculating with zero. Earlier cultures used symbols for an empty position in numerals. <url href="https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/">Read more about the history of zero</url>.</p>
+  <p>Think back to the blue pairs. Six dots make three pairs, with zero left over. Zero itself consists of zero complete pairs. Thus zero is even and is a multiple of every positive whole number.</p>
+  <exercise><statement><p>Is zero even? Explain using pairs rather than a last-digit rule.</p></statement><answer><p>Yes. Zero complete pairs leave nothing unpaired.</p></answer></exercise>
+</section>
 <section xml:id="looking-numerals">
 <title>Writing numerals</title>
 <p>The counters are objects. The word “six” is spoken. The written numeral <m>6</m> represents the same number. We could also write it as the Roman numeral <em>VI</em>. The number hasn’t changed; the way we write it has.</p>
@@ -119,7 +151,7 @@
   <title>Same letters, different order</title>
   <p>Say the first six letters of the English alphabet: ABCDEF. Those six letters form a <term>set</term> if all we care about is which letters are there. They form a <term>sequence</term> if we care about the order. FEDCBA has the same six letters, but it’s a different sequence. When we read a written numeral, the order of its digits matters too.</p>
 </paragraphs>
-<p>Now we need zero. The numeral <m>0</m> can represent an empty collection. It also lets us hold an empty place in a written number, as in <m>204</m>. We need zero to tell us how many counters are left when we take them all away.</p>
+<p>We have now met zero. The numeral <m>0</m> can represent an empty collection. It also lets us hold an empty place in a written number, as in <m>204</m>. We need zero to tell us how many counters are left when we take them all away.</p>
 <p>We can learn to write numerals just as we learn to write letters. Practise each digit from a clear starting point and follow a consistent stroke direction. I cross my sevens to help distinguish <m>7</m> from <m>1</m>. Do you? The handwritten numeral <m>4</m> has common open-top and closed-top forms; both represent four.</p>
 <exercise xml:id="exercise-writing-numerals"><title>Practise Writing the Digits</title><statement><p>Write each digit from <m>0</m> to <m>9</m>. Say its name as you write it. Write a crossed <m>7</m> beside <m>1</m>, then compare the open-top and closed-top forms of <m>4</m>. Which forms do you use?</p></statement></exercise>
 <paragraphs xml:id="looking-handwriting">
@@ -212,10 +244,10 @@
   <p>Nine fits exactly into groups of three; eight does not. Nine is a <term>multiple of three</term>; eight is not. But eight <em>is</em> a multiple of two. Always say what number you’re testing against.</p>
   <exercise><statement><p>Sort the numbers from one to twelve into two columns: multiples of three and not multiples of three. Now sort them again for groups of four. Name one number that changes columns.</p></statement><answer><p>For three: the multiples are 3, 6, 9 and 12; the other numbers are not multiples of three. For four: the multiples are 4, 8 and 12; the others are not multiples of four. For example, 8 changes columns.</p></answer></exercise>
 </paragraphs>
-<p>Can we extend our lists backwards? We will investigate that next.</p>
+<p>Extend a list of positive multiples backwards until you reach its first positive term. Now that we have met zero, we can also continue to zero groups.</p>
 </section>
-<section xml:id="looking-zero"><title>Zero and the number line</title><p>Remember starting at zero with an empty hand. Moving one unit to the right increases the number by one. Moving left reverses the process.</p><p><m>0\ \longrightarrow\ 1\ \longrightarrow\ 2\ \longrightarrow\ 3\ \longrightarrow\ 4\ \longrightarrow\ 5</m></p><p>Counting backwards in twos gives 8, 6, 4, 2, 0. We can reach zero by subtracting one more two. Zero is a multiple of two, and indeed of every positive whole number: it represents zero groups of that number.</p><p>Zero is a number. Here we call 0, 1, 2, 3 and so on whole numbers. The positive counting numbers are often called natural numbers; some conventions include zero. The name does not change the mathematics.</p><exercise><statement><p>Is zero even? Explain without using a last-digit rule.</p></statement><answer><p>Yes: zero groups of two leave no remainder.</p></answer></exercise></section>
-<section xml:id="looking-remainders"><title>Remainders, even and odd numbers</title><p>Make complete groups of three. With six counters nothing remains; with seven one remains; with eight two remain. Nine completes another group.</p><me>7=3\cdot2+1,\qquad8=3\cdot2+2</me><definition><title>Remainder</title><statement><p>The number left over after making as many complete equal groups as possible.</p></statement></definition><p>For groups of two, the only possible remainders are zero and one. Even numbers have remainder zero; odd numbers have remainder one. Zero is even.</p><me>n=dq+r,\qquad 0\leq r&lt;d</me><p>Literacy: dividend, divisor, quotient, remainder. Looking ahead — modular arithmetic classifies numbers by their remainders. Numbers leaving the same remainder are congruent modulo the divisor.</p><exercise><statement><p>What are the possible remainders when dividing by 5? Classify 22 and 37.</p></statement><answer><p>0, 1, 2, 3, 4. Both leave remainder 2.</p></answer></exercise><exercise><statement><p>Challenge: explain why the sum of two odd numbers is even.</p></statement><answer><p>(2a+1)+(2b+1)=2(a+b+1).</p></answer></exercise></section>
+
+<section xml:id="looking-remainders"><title>Remainders: expressing the pattern</title><p>Make complete groups of three. With six counters nothing remains; with seven one remains; with eight two remain. Nine completes another group.</p><me>7=3\cdot2+1,\qquad8=3\cdot2+2</me><definition><title>Remainder</title><statement><p>The number left over after making as many complete equal groups as possible.</p></statement></definition><p>Recall our <xref ref="looking-even-odd-sequences" text="custom">two sequences and blue pairs</xref>. For groups of two, the only possible remainders are zero and one. Even whole numbers have remainder zero; odd whole numbers have remainder one. Zero is even.</p><me>n=dq+r,\qquad 0\leq r&lt;d</me><p>Literacy: dividend, divisor, quotient, remainder. Looking ahead — modular arithmetic classifies numbers by their remainders. Numbers leaving the same remainder are congruent modulo the divisor.</p><exercise><statement><p>What are the possible remainders when dividing by 5? Classify 22 and 37.</p></statement><answer><p>0, 1, 2, 3, 4. Both leave remainder 2.</p></answer></exercise><exercise><statement><p>Challenge: explain why the sum of two odd numbers is even.</p></statement><answer><p>(2a+1)+(2b+1)=2(a+b+1).</p></answer></exercise></section>
 <section xml:id="looking-factors"><title>Factors and divisibility</title><p>Remember the <xref ref="looking-dot-studies" text="custom">four dots</xref>? Two rows of two gave <m>4=2\times2</m>. The number of rows and the number in each row are both <term>factors</term> of four.</p><p>Look backwards from the multiples. If 12 is a multiple of 3, then 3 is a factor of 12. We can say that 12 is divisible by 3. The relationship is the same; the language changes.</p><me>12=1\cdot12=2\cdot6=3\cdot4</me><definition><title>Factor</title><statement><p>A positive whole number is a factor of a whole number if it divides that number with no remainder.</p></statement></definition><p>Rectangular arrays show factor pairs. The terms factor, multiple and divisible describe relationships between numbers.</p><exercise><statement><p>List all positive factors of 24.</p></statement><answer><p>1, 2, 3, 4, 6, 8, 12, 24.</p></answer></exercise><exercise><statement><p>Challenge: does a positive number always have an even number of positive factors?</p></statement><answer><p>No. Perfect squares have an unpaired square-root factor, so they have an odd number.</p></answer></exercise></section>
 <section xml:id="looking-primes"><title>Why do we need prime numbers?</title><p>Five dots can make <m>3+2</m>. But the only equal rows that use all five dots are one row of five or five rows of one. Six dots can also make two rows of three.</p><p>Try arranging 12 counters in rectangles. Now try 13, then 14 and 15. Some numbers can be broken into products of smaller numbers; others cannot. What distinguishes them? We need a name for these numbers that cannot be broken into two smaller positive factors greater than one.</p><definition><title>Prime number</title><statement><p>A whole number greater than one with exactly two positive factors, one and itself.</p></statement></definition><p>One is neither prime nor composite. Two is the only even prime. Not being a multiple of one particular number does not make a number prime: nine is not a multiple of two, but three is a factor of nine. Starting with a number grid, cross out multiples of successive primes to construct the sieve of Eratosthenes.</p><exercise><statement><p>List the prime numbers below 20.</p></statement><answer><p>2, 3, 5, 7, 11, 13, 17, 19.</p></answer></exercise><exercise><statement><p>Challenge: why is it sufficient to test divisibility by primes up to the square root of a number?</p></statement><answer><p>If a number is composite it has a factor pair with at least one factor no greater than its square root. That factor has a prime divisor.</p></answer></exercise></section>
 <section xml:id="looking-common"><title>Common multiples and common factors</title><p>Highlight multiples of two and three. Their overlap is precisely the multiples of six. Compare multiples of two and four: all multiples of four already belong to the multiples of two. Compare four and six: the first positive overlap is 12.</p><definition><title>Lowest common multiple</title><statement><p>The smallest positive number that is a multiple of both numbers.</p></statement></definition>
