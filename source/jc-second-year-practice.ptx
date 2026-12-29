@@ -9,7 +9,8 @@
   <section xml:id="jcsy-distribution">
     <title>Distribute, then reverse</title>
     <objectives><ol><li><p>Multiply every term in a bracket. Take out a common factor to reverse the process.</p></li></ol></objectives>
-    <example>
+  <p><em>Priors · <url href="https://ronandownes.github.io/learning-outcomes/primary.html?subject=maths#patterns-rules-and-relationships">Structure</url>.</em> Partition a rectangle with five rows and thirteen columns into two rectangles. Show a partner how you can use the two smaller areas to find the total.</p>
+  <example>
       <title>One monomial outside a bracket</title>
       <p>In <m>5x(x-3)</m>, multiply both terms by <m>5x</m>.</p>
       <figure><caption>One multiplier, two products.</caption>
@@ -129,7 +130,8 @@
   <section xml:id="jcsy-percentages">
     <title>Percentage change and compound interest</title>
     <objectives><ol><li><p>Distinguish a euro amount from a percentage rate. Apply the same multiplier once per year.</p></li></ol></objectives>
-    <example>
+  <p><em>Priors · <url href="https://ronandownes.github.io/learning-outcomes/primary.html?subject=maths#money">Money</url>.</em> A bag costs €30. The shop takes €4.50 off. How much would you pay? Check your answer by counting back up to €30.</p>
+  <example>
       <title>Discount: amount, new price and rate</title>
       <p>A €40 coat is reduced by 17%. The discount amount is <m>40(0.17)=6.80</m> euro and the new price is <m>40(0.83)=33.20</m> euro. These are amounts. A percentage discount compares the change with the <em>original</em> price.</p>
       <p>Runners fall from €140 to €93.80. <m>93.80/140=0.67</m>, so the sale price is 67% of the original and the discount is 33%. To find a markup rate, compare the increase with the original cost in exactly the same way.</p>

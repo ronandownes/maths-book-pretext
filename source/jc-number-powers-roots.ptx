@@ -10,7 +10,8 @@
 
   <section xml:id="indices-intro">
     <title>Introduction</title>
-    <p>In <m>a^n</m>, <m>a</m> is the <term>base</term> and <m>n</m> is the <term>index</term> or <term>exponent</term>. For a positive integer <m>n</m>, the expression denotes <m>n</m> factors equal to <m>a</m>. The resulting value is a <term>power</term>.</p>
+  <p><em>Priors · <url href="https://ronandownes.github.io/learning-outcomes/primary.html?subject=maths#shape">Squares</url>.</em> Arrange sixteen tiles in a square. Use its side length to explain the total. If the side length doubles, how many of your original squares will fit?</p>
+  <p>In <m>a^n</m>, <m>a</m> is the <term>base</term> and <m>n</m> is the <term>index</term> or <term>exponent</term>. For a positive integer <m>n</m>, the expression denotes <m>n</m> factors equal to <m>a</m>. The resulting value is a <term>power</term>.</p>
     <p>Roots undo powers where appropriate: for example, <m>\sqrt{49}=7</m> is the principal square root, while <m>7^2=49</m>. The laws of indices express patterns in multiplying and dividing powers with the same non-zero base.</p>
     <p>Before using index rules, identify the base and distinguish a negative base inside brackets from a negative sign outside.</p>
   </section>

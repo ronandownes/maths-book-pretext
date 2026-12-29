@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="first-year-coordinates"><title>Coordinates</title>
 <section xml:id="first-year-coordinates-start"><title>Finding a meeting point</title>
+  <p><em>Priors · <url href="https://ronandownes.github.io/learning-outcomes/primary.html?subject=maths#spatial-awareness-and-location">Spatial awareness and location</url>.</em> Mark a point on a grid. Give a partner directions to find it on a blank copy. What must you agree on before the first move?</p>
   <p>Two people agree to meet at square 3 on a map. Which square is that? What else do they need to agree on?</p>
   <p>A number line gives a position along one direction. On a grid we use two number lines at right angles. They meet at the origin <m>(0,0)</m>. To reach <m>(3,2)</m>, move three units right and two up. The horizontal coordinate comes first.</p>
   <exercise><statement><p>Plot <m>(2,3)</m> and <m>(3,2)</m>. What changes when you swap the numbers? Which point lies further right?</p></statement><answer><p>The first point is one unit higher. The second point is one unit further right because its first coordinate is larger.</p></answer></exercise>

@@ -15,6 +15,7 @@
 <section xml:id="number-multiples-foundations">
   <title>Recognising Multiples</title>
   <objectives><title>Learning Intentions</title><ul><li>I can show why 12 is a multiple of 3 and 13 is not.</li></ul></objectives>
+  <p><em>Priors · <url href="https://ronandownes.github.io/learning-outcomes/primary.html?subject=maths#sets-and-operations">Equal groups</url>.</em> Count twelve counters in twos, then in threes. What does the last number tell you? How many groups did you count each time?</p>
   <p>Make four <xref ref="glossary-equal-groups" text="custom">equal groups</xref> with three counters in each. Point as you count. <q>Three, six, nine, twelve.</q> What happens if you add just one counter?</p>
   <image xml:id="multiples-counters" source="diagrams/groups-of-three" width="72%">
     <shortdescription>Four columns of three dots. The totals beneath the columns are 3, 6, 9 and 12.</shortdescription>

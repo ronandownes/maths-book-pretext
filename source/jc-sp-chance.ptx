@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <section xml:id="jc-sp-chance">
   <title>Measure chance</title>
+  <p><em>Priors · <url href="https://ronandownes.github.io/learning-outcomes/primary.html?subject=maths#chance">Chance</url>.</em> A fair spinner has three equal sectors labelled 1, 2 and 3. Would you rather win on a 3 or on an odd number for the same prize? Explain with a sketch.</p>
   <p><em>Which game would you choose?</em> In one game you win with heads <em>and</em> a 3. In the other you win with heads <em>or</em> a 3. Both games have the same prize.</p>
   <p><em>SP.2a–c</em> I can calculate a probability, place it on a scale and compare it with an estimate from trials.</p>
   <p>Draw a scale from <m>0</m> (impossible) to <m>1</m> (certain). Mark the chance of heads on a fair coin halfway along, at <m>\frac12</m>. Where would you put a <m>30\%</m> chance of rain tomorrow? It belongs at <m>0.3</m>, below halfway.</p>

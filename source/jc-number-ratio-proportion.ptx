@@ -9,13 +9,16 @@
   <introduction><p>Ratios compare quantities multiplicatively; proportionality expresses a relationship between quantities that vary.</p></introduction>
   <section xml:id="ratio-intro">
     <title>Introduction</title>
-    <introduction><p>A ratio compares quantities multiplicatively. Equivalent ratios describe the same relationship. In a direct proportion, multiplying one quantity by a factor multiplies the other by the same factor.</p></introduction>
+    <introduction>
+  <p><em>Priors · <url href="https://ronandownes.github.io/learning-outcomes/primary.html?subject=maths#fractions">Comparing quantities</url>.</em> Mix two cups of water with one cup of juice. Double the recipe. What fraction of each mixture is juice? Show how you know.</p>
+  <p>A ratio compares quantities multiplicatively. Equivalent ratios describe the same relationship. In a direct proportion, multiplying one quantity by a factor multiplies the other by the same factor.</p></introduction>
     <p>In direct proportion <m>y=kx</m>; in inverse proportion <m>y=\frac{k}{x}</m> for <m>x\ne0</m>. A fixed-distance journey has speed inversely proportional to journey time; for a fixed time, speed is directly proportional to distance.</p>
     <p>Absolute comparisons use differences, while relative comparisons use ratios. For 12 and 8, the absolute difference is 4, and the ratio is <m>\frac{12}{8}=1.5</m>.</p>
     <p>Always check that quantities being compared use compatible units. Ratios and rates help us solve problems in recipes, maps, speed and currency.</p>
   </section>
   <section xml:id="ratio-proportion-applications"><title>Direct and Inverse Proportion in Context</title>
-    <p>For distance <m>d</m>, time <m>t\ne0</m> and average speed <m>v</m>, <m>v=\frac{d}{t}</m>. State which quantity is held fixed before claiming proportionality.</p>
+  <p><em>Priors · <url href="https://ronandownes.github.io/learning-outcomes/primary.html?subject=maths#time">Time</url>.</em> A bus leaves at 8.45 a.m. and arrives at 10.15 a.m. Show the journey on a timeline. How would you express its duration in minutes and then in hours?</p>
+  <p>For distance <m>d</m>, time <m>t\ne0</m> and average speed <m>v</m>, <m>v=\frac{d}{t}</m>. State which quantity is held fixed before claiming proportionality.</p>
     <p>A 25% discount on €120 is €30, leaving a price of €90. The reference amount must be identified for every percentage.</p>
     <exercise xml:id="exercise-ratio-inverse"><statement><p>A journey of 120 km takes 2 hours. What average speed would complete the same distance in 3 hours?</p></statement><answer><p>40 km/h, assuming the distance stays at 120 km.</p></answer></exercise>
   </section>

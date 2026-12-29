@@ -3,14 +3,31 @@
   <title>Patterns and Generalisation</title>
   <section xml:id="algebra-patterns-intro">
     <title>Introduction</title>
-    <introduction><p>Algebra expresses general relationships rather than only particular numerical cases. Visual, numeric and geometric patterns can be represented with tables, words, expressions and graphs.</p></introduction>
+    <objectives><title>Learning Intentions</title><ul><li><p>I can use the structure of a picture to predict a total and explain a rule for any step.</p></li></ul></objectives>
+    <p><em>Priors · <url href="https://ronandownes.github.io/learning-outcomes/primary.html?subject=maths#patterns-rules-and-relationships">Patterns, rules and relationships</url>.</em> Make a pattern with counters. Ask a partner to grow it by one step and then shrink it back. How can you tell that you are using the same rule?</p>
+    <paragraphs xml:id="pattern-two-fixed"><title>What stays the same?</title>
+      <p>Place one counter at each end of a row. Keep those two end counters. At step one, put one group of three between them. At each new step, insert another group of three. The open circles show the two end counters.</p>
+      <me>\begin{array}{c|c}
+      \text{Step}&amp;\text{Counters}\\
+      1&amp;\circ\;\bullet\bullet\bullet\;\circ\\
+      2&amp;\circ\;\bullet\bullet\bullet\;\bullet\bullet\bullet\;\circ\\
+      3&amp;\circ\;\bullet\bullet\bullet\;\bullet\bullet\bullet\;\bullet\bullet\bullet\;\circ
+      \end{array}</me>
+      <p>Copy the three pictures. Add a column for the total. Read down the table as the pattern grows, then up as it shrinks. By how much does the total increase or decrease? Which two quantities are you relating?</p>
+      <p>Think on your own first. Predict the total at step ten without drawing all ten steps. Compare your method with a partner’s. Point to the part of the picture that explains each number you used.</p>
+    </paragraphs>
+    <exercise xml:id="pattern-reverse"><title>Can you build it?</title>
+      <statement><p>Can a step have 32 counters? What about 33? Explain both answers. Invent a total for a partner to test.</p></statement>
+      <hint><p>Set aside the two end counters. Can you make complete groups of three with what remains?</p></hint>
+      <answer><p>Step ten has ten groups of three and two end counters, so it has 32 counters. Taking two from 33 leaves 31. Ten groups of three use 30 of them, leaving one extra. No step has 33 counters.</p></answer>
+    </exercise>
     <p>A formula should explain the rule for any term, not merely continue the next few examples.</p>
   </section>
   <section xml:id="algebra-patterns-graphs-from-start">
 <title>From patterns to expressions, tables and graphs</title>
 <objectives><title>Learning Intentions</title><ol><li><p>Represent a relationship in words, symbols, a table and a graph.</p></li><li><p>Distinguish discrete inputs from continuous inputs.</p></li><li><p>Recognise that different equivalent expressions describe the same relationship.</p></li></ol></objectives>
 <paragraphs xml:id="af1-af2-af7-early-signposts"><title>Connecting patterns, expressions and graphs</title><p>We will represent patterns using tables, graphs and general expressions, interpret and evaluate expressions, and explore equality and functions. We will work with these ideas together from the beginning.</p></paragraphs>
-<example xml:id="af1-four-representations"><title>One relationship, four representations</title><statement><p>A pattern starts with five objects at stage one and gains three objects at each new stage. Describe the pattern, write its rule, make a table and plot its graph.</p></statement><solution><p>In words: three times the stage number, plus two. In symbols: <m>f(n)=3n+2</m>, for positive integer stage numbers.</p><me>\begin{array}{c|rrrr}n&amp;1&amp;2&amp;3&amp;4\\\hline f(n)&amp;5&amp;8&amp;11&amp;14\end{array}</me>
+<example xml:id="af1-four-representations"><title>One relationship, four representations</title><statement><p>Return to the <xref ref="pattern-two-fixed" text="custom">two end counters</xref>. Let <m>n</m> be the step number and <m>f(n)</m> the total at that step. Describe the pattern, write its rule, make a table and plot its graph.</p></statement><solution><p>There are <m>n</m> groups of three and two fixed counters. In words, multiply the step number by three and add two. The rule is <m>f(n)=3n+2</m> for positive integer step numbers.</p><me>\begin{array}{c|rrrr}n&amp;1&amp;2&amp;3&amp;4\\\hline f(n)&amp;5&amp;8&amp;11&amp;14\end{array}</me>
 <figure xml:id="af1-discrete-continuous-graph"><caption>The stage counts are individual points. The corresponding real-valued function is a continuous straight line.</caption><image width="95%"><description>Two coordinate graphs on matching scales. The first shows four isolated points at (1,5), (2,8), (3,11), (4,14). The second shows the continuous line y=3x+2.</description><latex-image-code><![CDATA[
 \begin{tikzpicture}[x=0.85cm,y=0.23cm,font=\small]
 \foreach \shift in {0,6.6} {

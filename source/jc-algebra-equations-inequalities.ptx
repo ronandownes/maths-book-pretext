@@ -3,7 +3,8 @@
   <title>Equations and Inequalities</title>
   <section xml:id="algebra-equations-intro">
     <title>Equality and the Language of Equations</title>
-    <p xml:id="algebra-equations-intro-3">Work out <m>3+5</m> and <m>4+4</m>. What do you notice?</p>
+  <p><em>Priors · <url href="https://ronandownes.github.io/learning-outcomes/primary.html?subject=maths#expressions-and-equations">Number sentences</url>.</em> Draw a picture for <m>3+5=4+\boxed{\phantom{4}}</m>. What belongs in the box? Explain how you could move one counter to check.</p>
+  <p xml:id="algebra-equations-intro-3">Work out <m>3+5</m> and <m>4+4</m>. What do you notice?</p>
     <p xml:id="eq-recall-expression">An <term>expression</term> is a way to write a value. Here, <m>3+5</m> and <m>4+4</m> are two ways to write <m>8</m>.</p>
     <p xml:id="eq-read-sign"><em>Notation.</em> Read the equals sign <m>=</m> as “is equal to”.</p>
     <p xml:id="algebra-equations-intro-4"><md>3+5=4+4</md></p>

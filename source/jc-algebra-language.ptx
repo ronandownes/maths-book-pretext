@@ -11,7 +11,7 @@
 <section xml:id="algebra-first-equations">
 <title>From a missing number to an equation</title>
 <objectives><title>Learning Intentions</title><ol><li><p>Recognise an expression and an equation.</p></li><li><p>Find a missing number by undoing addition.</p></li></ol></objectives>
-<p><em>Are you ready?</em> Read this example first. Think of the number that belongs in the box.</p>
+<p><em>Priors · <url href="https://ronandownes.github.io/learning-outcomes/primary.html?subject=maths#expressions-and-equations">Expressions and equations</url>.</em> There are twelve counters. Five are visible. A cup covers the rest. Sketch the scene. In the number sentence below, what does the box stand for? What does the equals sign tell you?</p>
 <me>\boxed{\phantom{7}}+5=12</me>
 <p>Instead of the box, use the letter <m>x</m>. Here <m>x</m> is the <term>unknown</term>.</p>
 <definition xml:id="algebra-first-expression-equation"><title>Expression and equation</title><statement>

@@ -8,6 +8,12 @@
   <p>First Year has 17 chapters. Read them in order or follow a strand. Probability comes fourth and is the first Statistics and Probability chapter, so its code is SP11. Statistics is SP12 and Presenting Data is SP13.</p>
   <p>Ratio and Proportion is N17 because we compare quantities by scaling them. Coordinates is GT13 because we use numbers to locate points in a plane. We will use the same grid again in algebra to draw graphs.</p>
   <p>You can return to an earlier idea or advance when you can demonstrate readiness. Try a question below, explain your answer, then follow a link if you need a hand.</p>
+  <paragraphs xml:id="paths-priors">
+    <title>What can you already do?</title>
+    <p>Start with the short question labelled <em>Priors</em>. Use objects, a sketch or your own words. Compare your idea with a partner’s. If you get stuck, go back to a smaller example and try again. The linked topic shows where the idea comes from in Primary Mathematics.</p>
+    <p>Start with <xref ref="looking-one-thing" text="custom">what a number tells us</xref>. Try <xref ref="looking-grow-and-shrink" text="custom">growing and shrinking a pattern</xref>. In Second Year, use <xref ref="pattern-two-fixed" text="custom">the structure of a picture</xref> to decide which totals are possible.</p>
+    <p>For teachers · <url href="https://ronandownes.github.io/maths-book-pretext/external/primary-priors.html">Primary Mathematics and Junior Cycle connections</url></p>
+  </paragraphs>
   <paragraphs xml:id="paths-number">
     <title>Number</title>
     <p xml:id="paths-number-1"><em><xref ref="jc-looking-at-numbers" text="global"/> · Counting and operations</em> Try <xref ref="looking-dot-studies" text="title"/>. How can the same four dots show both <m>2+2</m> and <m>2\times2</m>? Then try <url href="https://ronandownes.github.io/apps/apps/number/number-investigations/">Number investigations</url> with 24 dots. Connect the groups you see to <xref ref="jc-working-with-numbers" text="custom">the calculations you write</xref>.</p>

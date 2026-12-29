@@ -10,7 +10,9 @@
   <introduction xml:id="chapter-accuracy-standard-form-3"><p>Accuracy, precision, truncation and rounding must be distinguished whenever we report an approximation.</p></introduction>
   <section xml:id="accuracy-intro">
     <title>Introduction</title>
-    <introduction><p>Measurements and calculations should be reported to a degree of accuracy appropriate to the context. Decimal places, significant figures and rounding describe different kinds of precision.</p></introduction>
+    <introduction>
+  <p><em>Priors · <url href="https://ronandownes.github.io/learning-outcomes/primary.html?subject=maths#place-value-and-base-ten">Place value</url>.</em> Mark 3.47 between 3.4 and 3.5 on a number line. Which end is nearer? Which digit helped you decide?</p>
+  <p>Measurements and calculations should be reported to a degree of accuracy appropriate to the context. Decimal places, significant figures and rounding describe different kinds of precision.</p></introduction>
     <p>Truncation discards digits beyond a specified place. Rounding selects the value to a specified precision using an agreed rule.</p>
   </section>
   <section xml:id="accuracy-calculator-precision"><title>Calculator Precision</title>
