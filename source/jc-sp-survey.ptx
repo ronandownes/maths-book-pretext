@@ -28,6 +28,11 @@
       <p>Each <term>frequency</term> tells us how often an answer occurs. Check the total. We counted <m>5+4+2+1=12</m> journeys.</p>
     </solution>
   </example>
+  <exercise xml:id="jc-sp-ordered-journey">
+    <title>Can we put the answers in order?</title>
+    <statement><p>Ask pupils to describe the journey as easy, difficult or very difficult. Which answer lies between the other two? Can you do the same with Walk, Bus and Car? What would change if we coded the three difficulty levels as 1, 2 and 3?</p></statement>
+    <answer><p>Difficulty gives us <term>ordinal data</term>. The categories have a meaningful order even when we use words. Difficult lies between easy and very difficult. The codes preserve this order. They do not tell us that the two increases in difficulty are equal. Travel methods are labels with no built-in ranking. Both questions give categorical data.</p></answer>
+  </exercise>
   <p><url href="https://ronandownes.github.io/apps/statistics-probability/#survey">Open Plan an investigation</url>. Predict how many of the 12 will be bus users if you select them at the bus stop. Test your prediction. Now draw two samples from the school register. Compare both counts with the book sample. Why might the counts differ?</p>
   <p>In the whole school, 24 walked, 18 came by bus, 12 by car and 6 by bicycle. A <term>representative sample</term> would have roughly these proportions. Random selection gives everyone a chance, but a small sample can still miss a group.</p>
   <exercise xml:id="jc-sp-survey-try">

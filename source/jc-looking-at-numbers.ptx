@@ -23,7 +23,7 @@
   <p><em>Priors · <url href="https://ronandownes.github.io/learning-outcomes/primary.html?subject=maths#numeration-and-counting">Counting strategies</url>.</em> Count a handful of potatoes one at a time. Rearrange them in pairs and count again. Did you get the same total? If one is left over, show how you included it.</p>
   <exercise xml:id="looking-five-roles"><title>What does five tell you?</title>
     <statement><p>Five runners finish a race. The runner wearing number 5 finishes fifth. Point out the three jobs that five is doing. If that runner had finished first, which facts would still be true?</p></statement>
-    <answer><p>Five runners tells us how many finished. Number 5 identifies the runner. Fifth tells us the finishing position. Changing the finishing order leaves the number of finishers and the runner’s label unchanged.</p></answer>
+    <answer><p>Five tells us how many runners finished. This is the <term>cardinal</term> use of number. Number 5 is a label identifying the runner. Fifth tells us the finishing position. This is the <term>ordinal</term> use of number. Changing the finishing order leaves the number of finishers and the runner’s label unchanged.</p></answer>
   </exercise>
   <p><url href="https://ronandownes.github.io/learning-outcomes/primary.html?subject=maths#uses-of-number">Uses of number</url> · Try <url href="https://ronandownes.github.io/apps/number/count-them/">Count them</url>. Which object did you count fifth? If you start with a different object, must the fifth object change? Must the total change?</p>
 </section>
