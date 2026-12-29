@@ -30,18 +30,22 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p assets/cicadas
-          curl --fail --location --retry 3 --silent --show-error \
-            --user-agent "Mathematics educational textbook (source: Wikimedia Commons)" \
-            "https://upload.wikimedia.org/wikipedia/commons/a/a9/Riley%27s_13-Year_Cicada_Magicicada_tredecim_JG.jpg" \
-            --output assets/cicadas/magicicada-tredecim-2024.jpg
-          curl --fail --location --retry 3 --silent --show-error \
-            --user-agent "Mathematics educational textbook (source: Wikimedia Commons)" \
-            "https://upload.wikimedia.org/wikipedia/commons/8/8e/Magicicada_septendecim-mating.jpg" \
-            --output assets/cicadas/magicicada-septendecim-2024.jpg
-          curl --fail --location --retry 3 --silent --show-error \
-            --user-agent "Mathematics educational textbook (source: Wikimedia Commons)" \
-            "https://upload.wikimedia.org/wikipedia/commons/9/9e/Periodical_cicadas_in_a_tree.jpg" \
-            --output assets/cicadas/periodical-cicadas-tree-2024.jpg
+          # If Commons is unavailable, reuse the same files from the last successful book.
+          fetch_cicada_photo() {
+            local source="$1" file="$2"
+            local target="assets/cicadas/$file"
+            if ! curl --fail --location --connect-timeout 8 --max-time 25 --silent --show-error \
+              --user-agent "Mathematics educational textbook (source: Wikimedia Commons)" \
+              "$source" --output "$target"; then
+              echo "Using the previously published copy of $file"
+              curl --fail --location --connect-timeout 8 --max-time 25 --silent --show-error \
+                "https://ronandownes.github.io/maths-book-pretext/external/cicadas/$file" --output "$target"
+            fi
+            test "$(od -An -tx1 -N3 "$target" | tr -d '[:space:]')" = ffd8ff
+          }
+          fetch_cicada_photo "https://upload.wikimedia.org/wikipedia/commons/a/a9/Riley%27s_13-Year_Cicada_Magicicada_tredecim_JG.jpg" "magicicada-tredecim-2024.jpg"
+          fetch_cicada_photo "https://upload.wikimedia.org/wikipedia/commons/8/8e/Magicicada_septendecim-mating.jpg" "magicicada-septendecim-2024.jpg"
+          fetch_cicada_photo "https://upload.wikimedia.org/wikipedia/commons/9/9e/Periodical_cicadas_in_a_tree.jpg" "periodical-cicadas-tree-2024.jpg"
           test "$(wc -c < assets/cicadas/periodical-cicadas-tree-2024.jpg)" -gt 50000
           test "$(wc -c < assets/cicadas/magicicada-tredecim-2024.jpg)" -gt 50000
           test "$(wc -c < assets/cicadas/magicicada-septendecim-2024.jpg)" -gt 50000
@@ -143,6 +147,8 @@ jobs:
       - name: Copy and verify textbook interactives
         run: |
           set -euo pipefail
+          test -s output/web/external/primary-priors.html
+          grep -q 'primary-priors.html' output/web/jc-learning-paths.html
           mkdir -p output/web/interactives
           cp assets/interactives/fertility-literacy.html output/web/interactives/fertility-literacy.html
           test -s output/web/functions-intro.html
