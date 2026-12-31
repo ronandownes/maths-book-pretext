@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="jc-looking-at-numbers"><title>Number</title>
 <introduction>
-  <p>To begin learning maths, all you need is one thing. Anything at all. Let’s take a potato.</p>
+  <p>Mathematics allows us to quantify things: to describe how many or how much using numbers. To begin, all you need is one thing. Anything at all. Let’s take a potato.</p>
 </introduction>
 <section xml:id="looking-one-thing">
-  <title>Quantities</title>
+  <title>Quantities and Units</title>
   <objectives><title>Learning intention</title><ul><li>I can say what I am counting, choose a way to count it and explain when the quantity changes.</li></ul></objectives>
   <p>Let’s begin with a potato. Put another potato beside it. What has changed?</p>
   <p>A <term>quantity</term> tells us how much or how many.</p>
@@ -15,9 +15,22 @@
     <title>Unit of counting</title>
     <statement><p>The <term>unit of counting</term> is what we choose to count as one.</p></statement>
   </definition>
+  <paragraphs xml:id="looking-primary-quantity-recap"><title>Primary School Recap — Counting and Measuring</title>
+    <p>Some quantities come in separate units. The number of potatoes, people or books is a <term>discrete quantity</term>: we count whole objects. A length, mass or volume can vary continuously. We quantify a <term>continuous quantity</term> by measuring it in a chosen unit.</p>
+    <p>What are we quantifying? What unit are we using? What values are possible? A count of whole potatoes cannot be negative. A change in the count is a different quantity, even though we are still counting potatoes.</p>
+  </paragraphs>
   <p>Our unit here is one potato. Add another potato. We have increased the quantity by one. Take a potato away. We have decreased the quantity by one.</p>
   <p>Counting is one of the fundamental procedures of mathematics. When we count a collection, we add one repeatedly to our running total, once for each object. This is our first encounter with an arithmetic operation, addition.</p>
   <me>1\longrightarrow 2\longrightarrow 3\longrightarrow 4\longrightarrow 5\longrightarrow\cdots</me>
+  <paragraphs xml:id="looking-primary-number-sets"><title>Primary School Recap — Counting Numbers and Whole Numbers</title>
+    <p>Counting forward produces a sequence: <m>1,2,3,4,\ldots</m>. A sequence has an order. A set lists its members, without regard to order. We use braces to write a set.</p>
+    <p>The <term>positive integers</term>, or natural numbers as we define them in this book, form the set</p>
+    <me>\mathbb{N}=\{1,2,3,4,\ldots\}.</me>
+    <p>When the last potato is removed, there are zero potatoes. The <term>non-negative integers</term>, also called whole numbers, form the set</p>
+    <me>\mathbb{W}=\mathbb{N}_0=\{0,1,2,3,4,\ldots\}.</me>
+    <p>Zero is neither positive nor negative. Some books include zero in the natural numbers; here we use <m>\mathbb N</m> for the positive integers and <m>\mathbb N_0</m> for the non-negative integers.</p>
+    <p>We will meet the full set of integers later, including negative values for directed positions, signed changes and balances.</p>
+  </paragraphs>
   <p>Each counting number has a <term>successor</term>, the number one greater than it. The successor of six is seven. The successor of one is two. A <term>predecessor</term> is the number immediately before another number in a sequence. The predecessor of six in the counting sequence is five. We will explore these words further in <xref ref="looking-sequences" text="title"/>.</p>
   <p>Try it with the <url href="https://ronandownes.github.io/apps/number/stick-tally/?stage=quantity">Quantities</url> app. Increase or decrease the collection by one. Say what happened to the quantity.</p>
   <p><em>Priors · <url href="https://ronandownes.github.io/learning-outcomes/primary.html?subject=maths#numeration-and-counting">Counting strategies</url>.</em> Count a handful of potatoes one at a time. Rearrange them in pairs and count again. Did you get the same total? If one is left over, show how you included it.</p>
@@ -49,7 +62,7 @@
     </statement>
   </definition>
   <p>One is the smallest natural number. It is the <term>lower bound</term> of this set. There is no upper bound: whatever natural number you choose, you can always add one and get a larger natural number.</p>
-  <p>When counting backwards within the natural numbers, we stop at one. Try it with potatoes. What happens if you take the last potato away? The table is empty. We can describe that situation in words; we will introduce a number for it later.</p>
+  <p>When counting backwards within the natural numbers, we stop at one. Try it with potatoes. What happens if you take the last potato away? The table is empty: there are zero potatoes. Zero is in the set of whole numbers, but not in our set of positive natural numbers. We will examine zero further in <xref ref="looking-zero" text="title"/>.</p>
   <p>When a problem asks for a natural-number answer, the answer must belong to this set. For example, how many whole pairs can you make from seven counters? The count of complete pairs is three.</p>
 </section>
 <section xml:id="looking-sequences">
@@ -175,7 +188,7 @@
 <section xml:id="looking-zero">
   <title>Zero: extending the counting numbers</title>
   <p>Return to the table with one potato. Put the last potato back in the basket. The table is empty. How many potatoes are on the table now?</p>
-  <p>We need a number for that answer: <term>zero</term>, written <m>0</m>.</p>
+  <p>As we recalled at the beginning, the number for an empty collection is <term>zero</term>, written <m>0</m>.</p>
   <me>1-1=0</me>
   <p>Subtracting any number from itself gives zero. Extend our number line one mark to the left of one, and label that mark zero.</p>
   <me>0,\quad1,\quad2,\quad3,\quad4,\quad5,\ldots</me>
