@@ -36,7 +36,7 @@
         </paragraphs>
         <paragraphs xml:id="preface-programmes">
           <title>Programmes and levels</title>
-          <p>Coming from sixth class, or looking for a reminder? Open <xref ref="primary-school-maths-recap" text="title"/>. Try <xref ref="primary-start" text="custom">six questions to find your starting point</xref> or go straight to <xref ref="primary-connections" text="custom">the school fair</xref>.</p>
+          <p><xref ref="primary-school-maths-recap" text="title"/> is a reminder of what you met in primary school. We’ll teach these ideas again as we need them. You can start straight into <xref ref="looking-counting" text="custom">natural numbers</xref>, try <xref ref="primary-start" text="custom">six questions</xref> or take on <xref ref="primary-connections" text="custom">the school fair</xref>.</p>
           <p>For Junior Cert maths, open <xref ref="part-jc" text="title"/>. For Leaving Cert maths, choose your level.
           <ul>
             <li><p><xref ref="part-fl" text="title"/> (FL)</p></li>

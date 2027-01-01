@@ -2,15 +2,21 @@
 <chapter xml:id="primary-number">
   <title>Counting and calculating</title>
   <introduction>
+    <p><em>Just a reminder.</em> You’ve been doing maths for years. If you have a way of working something out, bring it with you. You may be able to show us a way we haven’t thought of.</p>
+    <p>Here you can look back at <url href="https://ronandownes.github.io/learning-outcomes/primary.html?subject=maths#primary-mathematics">your primary maths curriculum</url>. We’ll explain each idea again when we need it in this book. Start with the problem that interests you.</p>
     <p>Put three pairs of socks on a table. Ask two people to count what’s on the table. One says three. The other says six. Can both be right? Can you get a third correct answer without moving a sock?</p>
     <p>Try saying <q>I counted …</q> and finish the sentence. Three pairs. Six socks. One collection. The last word matters as much as the number.</p>
     <p><em>Are you ready?</em> Cover one pair. How many socks can you still see? If you said two, point to each thing you counted. Two pairs give you four socks.</p>
     <p><em>Priors.</em> These are the ideas, words and skills you can already use. Here you need to be able to match one spoken number to each object. You can move each object as you count it.</p>
     <p><em>Learning intention.</em> I can choose a unit, calculate with it and check that my answer makes sense in the story.</p>
-    <p>Start with <xref ref="primary-start" text="custom">six questions from across the recap</xref>. If you came back for one idea, choose it from the contents.</p>
+    <p>Ready to go further? <xref ref="looking-counting" text="custom">Could there be a last counting number?</xref> If you’d like a reminder first, <xref ref="primary-start" text="custom">choose an idea or try six questions</xref>.</p>
   </introduction>
   <section xml:id="primary-start">
     <title>Where shall I begin?</title>
+    <p>Think of a question you could answer in more than one way. Could you show me how you did it? In fifth and sixth class, one of the aims of <url href="https://ronandownes.github.io/learning-outcomes/primary.html?subject=maths#sets-and-operations">Sets and operations</url> was to <q>build upon, select and make use of a range of operation strategies.</q></p>
+    <p>Suppose you need the total cost of six tickets at €19 each. You could multiply six by nineteen. You could also imagine paying €20 for each ticket. How much would you get back altogether?</p>
+    <p>Six euro back from €120 leaves €114. Where can you see the six euro in your own method? Which method would you choose if the tickets cost €21?</p>
+    <p>These six questions are optional. If you already have a question in mind, <xref ref="primary-choose" text="custom">go straight to the idea you need</xref>.</p>
     <exercise xml:id="primary-start-check">
       <title>Six questions to try</title>
       <statement>
@@ -35,8 +41,9 @@
         </ol></p>
       </solution>
     </exercise>
-    <p><em>Looking for one idea?</em> Pick the sentence closest to the point where you stopped.</p>
+    <p xml:id="primary-choose"><em>Looking for one idea?</em> Pick the sentence closest to the point where you stopped.</p>
     <p><ul>
+      <li><p>I’m happy counting. Take me to <xref ref="looking-counting" text="custom">the challenge about the largest natural number</xref>.</p></li>
       <li><p>I can count the marks, but I’m unsure what the gaps mean. Try <xref ref="primary-line" text="custom">a number line</xref> or <xref ref="primary-measuring" text="custom">a ruler with a broken end</xref>.</p></li>
       <li><p>I know the calculation, but exchanging across zero catches me out. Try <xref ref="primary-add-subtract" text="custom">counting up from 198 to 403</xref>.</p></li>
       <li><p>I can find a half. I’m less sure about <xref ref="primary-decimals" text="custom">hundredths</xref> and <xref ref="primary-percentages" text="custom">percentages</xref>.</p></li>
