@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="tile-title tile-desc">
+  <title id="tile-title">Two ways to arrange twenty-four square tiles</title>
+  <desc id="tile-desc">A shows four rows of six. B shows three rows of eight. Each tile has a side length of one centimetre. Heavy outlines show the outside edges only.</desc>
+  <rect width="900" height="300" fill="white"/>
+  <g font-family="DejaVu Sans, sans-serif" font-size="29" font-weight="bold" text-anchor="middle" fill="#192330">
+    <text text-anchor="middle" x="195" y="43">A</text>
+    <text text-anchor="middle" x="648" y="43">B</text>
+  </g>
+  <g fill="none">
+    <g stroke="#727983" stroke-width="2.5">
+      <path d="M91 66V274 M143 66V274 M195 66V274 M247 66V274 M299 66V274 M39 118H351 M39 170H351 M39 222H351"/>
+      <path d="M492 92V248 M544 92V248 M596 92V248 M648 92V248 M700 92V248 M752 92V248 M804 92V248 M440 144H856 M440 196H856"/>
+    </g>
+    <g stroke="#142330" stroke-width="6">
+      <rect x="39" y="66" width="312" height="208"/>
+      <rect x="440" y="92" width="416" height="156"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="268" viewBox="0 0 960 268" role="img" aria-labelledby="title">
+  <title id="title">Thirty-five per cent of sixty flags</title>
+  <rect width="960" height="268" fill="white"/>
+  <g font-family="DejaVu Sans, sans-serif" font-size="28" fill="#141b24">
+    <defs>
+      <g id="six">
+        <rect width="90" height="128" fill="none" stroke="#141b24" stroke-width="3.5"/>
+        <path d="M45 1v6 M45 12v6 M45 23v6 M45 34v6 M45 45v6 M45 56v6 M45 67v6 M45 78v6 M45 89v6 M45 100v6 M45 111v6 M45 122v6" stroke="#535d69" fill="none" stroke-width="2.3"/>
+        <circle cx="22.5" cy="23" r="10.5"/>
+        <circle cx="22.5" cy="64" r="10.5"/>
+        <circle cx="22.5" cy="105" r="10.5"/>
+        <circle cx="67.5" cy="23" r="10.5"/>
+        <circle cx="67.5" cy="64" r="10.5"/>
+        <circle cx="67.5" cy="105" r="10.5"/>
+      </g>
+    </defs>
+    <path d="M30 56v-13h270v13 M300 56v-13h45v13" stroke="#141b24" stroke-width="3.5" fill="none"/>
+    <text x="165" y="32" text-anchor="middle">30%</text>
+    <text x="322.5" y="32" text-anchor="middle">5%</text>
+    <rect x="30" y="66" width="315" height="128" fill="#a9c7e9"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#six" x="30" y="66"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#six" x="120" y="66"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#six" x="210" y="66"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#six" x="300" y="66"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#six" x="390" y="66"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#six" x="480" y="66"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#six" x="570" y="66"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#six" x="660" y="66"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#six" x="750" y="66"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#six" x="840" y="66"/>
+    <path d="M30 204v14h315v-14 M187.5 218v10" stroke="#104f93" stroke-width="3.5" fill="none"/>
+    <text x="187.5" y="258" text-anchor="middle" fill="#104f93">35%</text>
+    <path d="M840 204v14h90v-14 M885 218v10" stroke="#155c3a" stroke-width="3.5" fill="none"/>
+    <text x="885" y="258" text-anchor="middle" fill="#155c3a">10%</text>
+  </g>
+</svg>

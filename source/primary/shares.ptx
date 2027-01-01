@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="primary-shares">
+  <title>Fractions, decimals and percentages</title>
+  <introduction>
+    <p>I have half a ribbon. You have a quarter of a ribbon. Who has the longer piece? Hold on to your answer. We’ll come back to it.</p>
+    <p><em>Are you ready?</em> Share twelve counters equally among three people. Now share the same twelve among four. In which case does each person get more? How many tens make a hundred?</p>
+    <p><em>Priors.</em> Three people get four each. Four people get three each. The smaller group gets more per person. Deal out one counter at a time to see why, or revisit <xref ref="primary-groups" text="title"/>. Ten tens make a hundred. If you need a reminder, see <xref ref="primary-place-value" text="title"/>.</p>
+    <p><em>Learning intention.</em> I can identify the whole, express a share as a fraction, a decimal or a percentage and work out how much it represents.</p>
+  </introduction>
+
+  <section xml:id="primary-fractions">
+    <title>Can we add a third and a quarter?</title>
+    <objectives><title>Learning intention</title><ul><li>I can show two fractions on identical strips and add them by counting equal parts.</li></ul></objectives>
+    <p>Cut a third off one end of a ribbon and a quarter of the original length off the other. Put the two pieces end to end. Will they reach halfway along a second identical ribbon? Predict before you cut.</p>
+    <p><em>Priors.</em> To share twelve counters among three people, give each person the same number. To share a ribbon equally, what must be the same?</p>
+    <p>Draw a strip twelve squares long and one square wide on squared paper. Make two more copies. Mark one strip in three equal lengths and another in four. On each, shade the first part. Point to the longer of the two shaded pieces.</p>
+    <definition xml:id="primary-fraction-words">
+      <title>Fractions of a whole</title>
+      <statement>
+        <p>The <term>whole</term> here is the original length. Each of three equal lengths is one third. Three cuts in the wrong places could give you four pieces of quite different lengths. Only four equal lengths give quarters.</p>
+        <p><em>Notation.</em> Read <m>\dfrac{2}{3}</m> as <q>two thirds</q>. The bottom number, the <term>denominator</term>, names the size of the parts. Three equal parts make one whole. The top number, the <term>numerator</term>, counts how many of those parts we take.</p>
+        <p><term>Equivalent fractions</term> name the same number. One third covers four of the twelve squares, so <m>\dfrac{1}{3}=\dfrac{4}{12}</m>. Read the right-hand side as <q>four twelfths</q>.</p>
+      </statement>
+    </definition>
+    <example xml:id="primary-ribbon-example">
+      <title>Put the two pieces together</title>
+      <statement>
+        <p>What fraction of the original ribbon have we cut off altogether? How far past halfway, or short of halfway, do we get?</p>
+      </statement>
+      <solution>
+        <p><em>P1: Understand the problem.</em> I want the total length of the two pieces. Both cuts refer to the same whole. If I took a quarter of what was left after the first cut, I’d have a different problem.</p>
+        <p><em>Plan.</em> I’ll count in twelfths. Each little square on my third strip stands for exactly the same length.</p>
+        <figure xml:id="primary-ribbon-strips">
+          <caption>The third strip shows the pieces end to end. Count the squares up to the halfway mark.</caption>
+          <image source="primary/shares-ribbon" width="85%">
+            <shortdescription>Three strips of twelve squares. One third covers four squares and one quarter covers three. Together they cover seven, passing the midpoint by one square.</shortdescription>
+          </image>
+        </figure>
+        <p><em>Carry out the plan.</em> Four twelfths and three more twelfths make seven twelfths.</p>
+        <p><md>\dfrac{1}{3}+\dfrac{1}{4}=\dfrac{4}{12}+\dfrac{3}{12}</md></p>
+        <p><md>\dfrac{4}{12}+\dfrac{3}{12}=\boxed{\dfrac{7}{12}}</md></p>
+        <p><em>Look back.</em> Halfway is six squares along. We’re one twelfth beyond it. If you got <m>\dfrac{2}{7}</m>, point to a seventh on your strip. Did we ever divide the ribbon into seven equal lengths?</p>
+      </solution>
+    </example>
+    <exercise xml:id="primary-fractions-practice">
+      <title>Over to you</title>
+      <statement>
+        <p><ol>
+          <li><p>What fraction of a twelve-square strip is one square?</p></li>
+          <li><p>How many twelfths make one quarter?</p></li>
+          <li><p>How many twelfths make two thirds?</p></li>
+          <li><p>Write <m>\dfrac{9}{12}</m> in quarters.</p></li>
+          <li><p>Find <m>\dfrac{1}{2}+\dfrac{1}{3}</m>. Try a six-square strip.</p></li>
+          <li><p>What fraction of the original ribbon remains after both cuts?</p></li>
+        </ol></p>
+      </statement>
+      <solution>
+        <p><ol>
+          <li><p>One of twelve equal parts gives <m>\boxed{\dfrac{1}{12}}</m>.</p></li>
+          <li><p>Divide twelve squares into four equal groups. Each group has <m>\boxed{3}</m> squares.</p></li>
+          <li><p>Each third covers four squares. Two cover <m>2\times4=\boxed{8}</m>.</p></li>
+          <li><p>Nine squares make three groups of three, so <m>\dfrac{9}{12}=\boxed{\dfrac{3}{4}}</m>.</p></li>
+          <li><p>Three sixths and two sixths give <m>\dfrac{3}{6}+\dfrac{2}{6}=\boxed{\dfrac{5}{6}}</m>.</p></li>
+          <li><p>Count the five unshaded squares. <m>\dfrac{12}{12}-\dfrac{7}{12}=\boxed{\dfrac{5}{12}}</m>.</p></li>
+        </ol></p>
+      </solution>
+    </exercise>
+    <p>Revisit the fifth question with the <url href="https://ronandownes.github.io/apps/number/fraction-strips/">fraction strips</url> or draw your own. Show why five sixths and ten twelfths cover exactly the same length.</p>
+    <p>Back to our opening question. Half of a strip eight squares long is four squares. A quarter of a strip twenty squares long is five squares. My half could be shorter than your quarter. What would you need to ask me first?</p>
+    <p>Now show the same fraction of a length and of a set in <xref ref="first-year-fractions-first" text="title"/>.</p>
+  </section>
+
+  <section xml:id="primary-decimals">
+    <title>Between two marks on a metre stick</title>
+    <objectives><title>Learning intention</title><ul><li>I can compare two decimals by naming both lengths in hundredths of a metre.</li></ul></objectives>
+    <p>You need a single piece of ribbon 69 centimetres long. The labels on two offcuts read <q>zero point seven metres</q> and <q>zero point six eight metres</q>. Which would you pick?</p>
+    <p><em>Priors.</em> One metre is 100 centimetres. Find the ten equal lengths of 10 centimetres on a metre stick. Each is a tenth of the metre. Run a finger along one tenth. How many hundredths have you passed through?</p>
+    <definition xml:id="primary-decimal-words">
+      <title>Tenths and hundredths</title>
+      <statement>
+        <p>In <term>decimal notation</term>, the first place to the right of the decimal point counts tenths. The next counts hundredths. Ten hundredths make one tenth.</p>
+        <p><em>Notation.</em> Read <m>0.68</m> as <q>zero point six eight</q>. Say what it means too, <q>six tenths and eight hundredths</q>.</p>
+        <p><md>0.68=\dfrac{6}{10}+\dfrac{8}{100}</md></p>
+        <p><md>0.68=\dfrac{68}{100}</md></p>
+        <p>We write <m>1\,\text{m}</m> for one metre and <m>1\,\text{cm}</m> for one centimetre.</p>
+      </statement>
+    </definition>
+    <example xml:id="primary-offcuts-example">
+      <title>A centimetre to spare</title>
+      <statement><p>Can either offcut supply the full <m>69\,\text{cm}</m> in one piece?</p></statement>
+      <solution>
+        <p>I’ll measure both lengths in centimetres. Seven tenths of a metre is seven lots of ten centimetres. Counting the same length in hundredths gives me seventy.</p>
+        <p><md>0.7\,\text{m}=0.70\,\text{m}</md></p>
+        <p><md>0.70\,\text{m}=70\,\text{cm}</md></p>
+        <p><md>0.68\,\text{m}=68\,\text{cm}</md></p>
+        <figure xml:id="primary-offcuts-line">
+          <caption>Read the labelled marks in metres above the line and centimetres below it.</caption>
+          <image source="primary/shares-metre" width="85%">
+            <shortdescription>Part of a metre stick from 60 to 70 centimetres in ten one-centimetre steps. The mark at 69 centimetres lies exactly halfway between 0.68 metres and 0.70 metres.</shortdescription>
+          </image>
+        </figure>
+        <p>I’ll choose the <m>\boxed{0.7\,\text{m}}</m> offcut. It leaves one centimetre to spare. The other falls short by one centimetre.</p>
+        <p>It’s true that 68 is bigger than 7. Now say the units aloud. Compare 68 hundredths with 70 hundredths. Adding a zero after the 7 in <m>0.7</m> tells us there are zero extra hundredths. Inserting a zero before it gives <m>0.07</m>, just seven centimetres of our metre.</p>
+      </solution>
+    </example>
+    <exercise xml:id="primary-decimals-practice">
+      <title>Over to you</title>
+      <statement>
+        <p><ol>
+          <li><p>Write four tenths as a decimal.</p></li>
+          <li><p>How many hundredths are in four tenths?</p></li>
+          <li><p>Write four hundredths as a decimal.</p></li>
+          <li><p>Express <m>0.63\,\text{m}</m> in centimetres.</p></li>
+          <li><p>Which is longer, <m>0.53\,\text{m}</m> or <m>0.6\,\text{m}</m>?</p></li>
+          <li><p>Which number lies halfway between <m>0.56</m> and <m>0.6</m>?</p></li>
+        </ol></p>
+      </statement>
+      <solution>
+        <p><ol>
+          <li><p>Put 4 in the tenths place, giving <m>\boxed{0.4}</m>.</p></li>
+          <li><p>Each tenth contains ten hundredths. Four contain <m>4\times10=\boxed{40}</m>.</p></li>
+          <li><p>Leave the tenths place at zero. Four hundredths is <m>\boxed{0.04}</m>.</p></li>
+          <li><p>Six tenths give 60 centimetres. Three more centimetres bring us to <m>\boxed{63\,\text{cm}}</m>.</p></li>
+          <li><p>Compare 53 and 60 centimetres. The longer piece measures <m>\boxed{0.6\,\text{m}}</m>.</p></li>
+          <li><p>Count from 56 to 60 hundredths. Two steps from either end land on <m>\boxed{0.58}</m>.</p></li>
+        </ol></p>
+      </solution>
+    </exercise>
+    <p>Try a different pair of lengths in <xref ref="first-year-decimals-start" text="title"/>.</p>
+  </section>
+
+  <section xml:id="primary-percentages">
+    <title>What if there are fewer than a hundred?</title>
+    <objectives><title>Learning intention</title><ul><li>I can use a tenth and half a tenth to find a percentage of a quantity.</li></ul></objectives>
+    <p>For sports day you have 60 flags. The caretaker asks you to put thirty-five per cent of them at the gate. Would you bring more or fewer than 30 flags? Explain your prediction.</p>
+    <p><em>Priors.</em> Think back to <xref ref="primary-decimals" text="title"/>. A tenth is ten hundredths. Lay out 60 counters in ten equal groups. How many counters stand for one tenth of the flags?</p>
+    <definition xml:id="primary-percentage-words">
+      <title>Per cent</title>
+      <statement>
+        <p>A <term>percentage</term> describes a share in hundredths. The whole counts as one hundred per cent, however many flags we have.</p>
+        <p><em>Notation.</em> Read <m>35\%</m> as <q>thirty-five per cent</q>. It means thirty-five hundredths. These three ways of writing the same number are interchangeable.</p>
+        <p><md>35\%=\dfrac{35}{100}=0.35</md></p>
+        <p>Half is <m>50\%</m>. A quarter is <m>25\%</m>. A tenth is <m>10\%</m>. Can you show each one on a hundred-square grid?</p>
+      </statement>
+    </definition>
+    <example xml:id="primary-flags-example">
+      <title>Flags at the gate</title>
+      <statement><p>Find <m>35\%</m> of 60 flags.</p></statement>
+      <solution>
+        <p>I know <m>10\%</m> of 60 is 6 because I made ten equal groups. Half a group gives me <m>5\%</m>. I’ll take three full groups and half of the next one.</p>
+        <figure xml:id="primary-flags-bar">
+          <caption>Each box holds six flags. The dashed line inside each box splits it in half.</caption>
+          <image source="primary/shares-flags" width="85%">
+            <shortdescription>Ten equal boxes containing six dots each. Three whole boxes and half the fourth are shaded. They contain eighteen dots and three more, or twenty-one out of sixty.</shortdescription>
+          </image>
+        </figure>
+        <p><md>30\%\text{ of }60=3\times6=18</md></p>
+        <p><md>5\%\text{ of }60=6\div2=3</md></p>
+        <p><md>35\%\text{ of }60=18+3=\boxed{21}</md></p>
+        <p>I’ll take 21 flags. My answer is less than half of 60, as I expected. If I’d taken 35 flags, I’d have taken over half.</p>
+      </solution>
+    </example>
+    <exercise xml:id="primary-percentages-practice">
+      <title>Over to you</title>
+      <statement>
+        <p><ol>
+          <li><p>Write <m>35\%</m> as a decimal.</p></li>
+          <li><p>Write <m>0.05</m> as a percentage.</p></li>
+          <li><p>Find <m>10\%</m> of 80 flags.</p></li>
+          <li><p>Find <m>5\%</m> of 80 flags.</p></li>
+          <li><p>Find <m>35\%</m> of 80 flags.</p></li>
+          <li><p>Another school puts 42 flags at its gate. That’s <m>35\%</m> of its flags. How many flags has it altogether?</p></li>
+        </ol></p>
+      </statement>
+      <solution>
+        <p><ol>
+          <li><p>Thirty-five hundredths gives <m>\boxed{0.35}</m>.</p></li>
+          <li><p>Five hundredths gives <m>\boxed{5\%}</m>. Half would be fifty hundredths.</p></li>
+          <li><p>One of ten equal groups holds <m>80\div10=\boxed{8}</m> flags.</p></li>
+          <li><p>Half of one group holds <m>8\div2=\boxed{4}</m> flags.</p></li>
+          <li><p>Three groups give 24. Another half group makes <m>24+4=\boxed{28}</m> flags.</p></li>
+          <li><p>The percentage is unchanged. Double the flags in every box of the diagram. The number at the gate doubles from 21 to 42, so the total doubles from 60 to <m>\boxed{120}</m>.</p></li>
+        </ol></p>
+      </solution>
+    </exercise>
+    <exercise xml:id="primary-shares-exit">
+      <title>Exit ticket · One box for all the badges</title>
+      <statement>
+        <p>A tray has 24 spaces for badges. Three quarters of the spaces are filled. A second tray has 30 spaces and is <m>60\%</m> full. Each filled space holds one badge.</p>
+        <p><q>The first tray must have more badges. After all, <m>0.75</m> is bigger than <m>0.60</m>.</q> Which part of that argument do you agree with?</p>
+        <p>You have an empty box that holds 35 badges. Will they all fit? Show your reasoning with a sketch or a calculation.</p>
+      </statement>
+      <solution>
+        <p>One quarter is 25 hundredths. Three quarters is <m>\dfrac{75}{100}=0.75</m>. It is a larger share than <m>0.60</m>. The two wholes are different sizes, just like the ribbons.</p>
+        <p>In the first tray a quarter is six spaces. Three quarters hold <m>3\times6=18</m> badges. In the second tray a tenth is three spaces. Six tenths hold <m>6\times3=18</m> badges.</p>
+        <p>The trays hold equal numbers of badges. There are <m>18+18=\boxed{36}</m> in all. One badge will be left out.</p>
+        <p>If your answers differed, draw four groups of six spaces and ten groups of three. Shade the filled groups. Point to each whole before you count the badges again.</p>
+      </solution>
+    </exercise>
+    <p>Compare two quizzes in <xref ref="first-year-percentages-start" text="title"/>. For another way to keep the same share as a quantity changes, try <xref ref="first-year-ratio-start" text="title"/>.</p>
+  </section>
+</chapter>

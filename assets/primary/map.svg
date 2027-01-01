@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="356" viewBox="0 0 550 356" role="img" aria-labelledby="map-title">
+<title id="map-title">The school fair, two metres to each grid interval</title>
+<rect width="550" height="356" fill="white"/>
+<path d="M60 30 L60 302" stroke="#94a5aa" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="60" y="338" font-family="Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#172f41">0</text>
+<path d="M128 30 L128 302" stroke="#94a5aa" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="128" y="338" font-family="Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#172f41">1</text>
+<path d="M196 30 L196 302" stroke="#94a5aa" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="196" y="338" font-family="Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#172f41">2</text>
+<path d="M264 30 L264 302" stroke="#94a5aa" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="264" y="338" font-family="Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#172f41">3</text>
+<path d="M332 30 L332 302" stroke="#94a5aa" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="332" y="338" font-family="Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#172f41">4</text>
+<path d="M400 30 L400 302" stroke="#94a5aa" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="400" y="338" font-family="Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#172f41">5</text>
+<path d="M60 302 L400 302" stroke="#94a5aa" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="28" y="310" font-family="Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#172f41">0</text>
+<path d="M60 234 L400 234" stroke="#94a5aa" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="28" y="242" font-family="Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#172f41">1</text>
+<path d="M60 166 L400 166" stroke="#94a5aa" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="28" y="174" font-family="Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#172f41">2</text>
+<path d="M60 98 L400 98" stroke="#94a5aa" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="28" y="106" font-family="Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#172f41">3</text>
+<path d="M60 30 L400 30" stroke="#94a5aa" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="28" y="38" font-family="Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#172f41">4</text>
+<path d="M60 30 L60 302" stroke="#172f41" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M60 302 L400 302" stroke="#172f41" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="60" cy="302" r="8" fill="#172f41"/>
+<text x="110" y="291" font-family="Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#172f41">Gate</text>
+<circle cx="264" cy="166" r="9" fill="#116544"/>
+<text x="264" y="146" font-family="Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#116544">Plants</text>
+<circle cx="400" cy="234" r="9" fill="#0054bb"/>
+<text x="454" y="242" font-family="Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#0054bb">Game</text>
+<path d="M456 73 L524 73" stroke="#172f41" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M456 65 L456 81" stroke="#172f41" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M524 65 L524 81" stroke="#172f41" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="490" y="55" font-family="Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#172f41">2 m</text>
+</svg>

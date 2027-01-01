@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<part xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="primary-school-maths-recap">
+  <title>Primary School Maths Recap</title>
+  <xi:include href="number.ptx"/>
+  <xi:include href="shares.ptx"/>
+  <xi:include href="algebra.ptx"/>
+  <xi:include href="space.ptx"/>
+  <xi:include href="data.ptx"/>
+  <xi:include href="connections.ptx"/>
+</part>

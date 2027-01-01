@@ -16,6 +16,7 @@
     <statement><p>The <term>unit of counting</term> is what we choose to count as one.</p></statement>
   </definition>
   <paragraphs xml:id="looking-primary-quantity-recap"><title>Primary School Recap — Counting and Measuring</title>
+    <p>Try <xref ref="primary-counting" text="custom">counting the same collection in two ways</xref> or <xref ref="primary-measuring" text="custom">measuring with a broken ruler</xref>. What does one mean in each case?</p>
     <p>Some quantities come in separate units. The number of potatoes, people or books is a <term>discrete quantity</term>: we count whole objects. A length, mass or volume can vary continuously. We quantify a <term>continuous quantity</term> by measuring it in a chosen unit.</p>
     <p>What are we quantifying? What unit are we using? What values are possible? A count of whole potatoes cannot be negative. A change in the count is a different quantity, even though we are still counting potatoes.</p>
   </paragraphs>

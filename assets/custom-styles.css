@@ -1,3 +1,11 @@
+/* Keep the question in ordinary ink and distinguish the reasoning by its label and colour. */
+@media screen {
+  .ptx-content :is(.section,.chapter)[id^="primary-"] .solution-like .para { color:#0053c6; }
+  .ptx-content :is(.section,.chapter)[id^="primary-"] .para > em:first-child { color:#12613e; }
+  :root.dark-mode .ptx-content :is(.section,.chapter)[id^="primary-"] .solution-like .para { color:#9cc8ff; }
+  :root.dark-mode .ptx-content :is(.section,.chapter)[id^="primary-"] .para > em:first-child { color:#a0e3c2; }
+}
+
 /* Chapter Learning Intentions: open rule-and-list treatment, modelled on
    the Applied Precalculus objectives layout. No changes to other blocks. */
 .objectives {

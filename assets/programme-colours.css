@@ -1,4 +1,5 @@
 /* Quiet paper tints. All three Leaving Cert levels have equal prominence. */
+.maths-programme-primary { --wash:#f3f7ed; --edge:#a9bf98; }
 .maths-programme-jc   { --wash:#f2f6f7; --edge:#b3c9cf; }
 .maths-programme-ty   { --wash:#faf7f1; --edge:#dcccb2; }
 .maths-programme-lc   { --wash:#f2f6fb; --edge:#baccdf; }

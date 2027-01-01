@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="primary-algebra">
+  <title>From a missing number to a rule</title>
+  <introduction>
+    <p>Put seven counters in one hand and five in the other. Close your hands. Move one counter from your left hand to your right. I can tell you the new total even though I didn’t see which hand held the seven. How?</p>
+    <p><em>Are you ready?</em> Make twelve in two different ways. If I can see eight of your counters, how many are hidden? What would you need to know if I hadn’t told you the total?</p>
+    <p><em>Priors.</em> Seven and five make twelve. So do eight and four. Moving a counter between hands changes the two amounts, yet the total stays twelve. If the total is unknown, seeing eight gives too little information. Revisit <xref ref="primary-add-subtract" text="custom">addition and its inverse</xref> if it helps.</p>
+    <p><em>Learning intention.</em> I can write a number sentence for a situation, work out a missing value and explain a rule that holds for every arrangement we can make.</p>
+  </introduction>
+  <section xml:id="primary-equations">
+    <title>What does the equals sign say?</title>
+    <objectives><title>Learning intention</title><ul><li>I can find a missing value on either side of an equation and check both sides.</li></ul></objectives>
+    <p>Write eight plus seven on the left of your page. Write nine plus six on the right. Can you put an equals sign between them before doing either sum?</p>
+    <p><em>Priors.</em> <m>+</m> means <q>plus</q> and <m>=</m> says <q>has the same value as</q>. Try sliding one of the seven counters across to join the eight.</p>
+    <definition><title>Expression, equation and unknown</title><statement>
+      <p>An <term>expression</term> names a value. <m>8+7</m> and <m>9+6</m> are two expressions for the same number. An <term>equation</term> says that two expressions have equal values. An <term>unknown</term> is a value we need to find.</p>
+      <p><em>Notation.</em> Let the letter <m>x</m>, read <q>ex</q>, stand for the missing number. Read <m>8+7=x+6</m> as <q>eight plus seven has the same value as x plus six</q>. The expression <m>x+6</m> on its own makes no claim about equality.</p>
+    </statement></definition>
+    <example>
+      <title>Is the answer fifteen?</title>
+      <statement><p>Someone puts 15 in place of <m>x</m> in <m>8+7=x+6</m>. Which question has that person answered? What should replace <m>x</m>?</p></statement>
+      <solution>
+        <p>Fifteen is the total on the left. If I put 15 in place of <m>x</m>, the right side is worth 21. I need the number that makes 15 when I add six.</p>
+        <p>I can see it by moving one counter. Eight grows to nine as seven drops to six. I can also undo the addition of six by subtracting six from both sides.</p>
+        <p><md><mrow>15 &amp;= x+6</mrow><mrow>15-6 &amp;= x+6-6</mrow><mrow>9 &amp;= x</mrow></md></p>
+        <p>Read the last line from right to left. <m>\boxed{x=9}</m>. The check is <m>8+7=9+6</m>. Point to the two expressions that name fifteen.</p>
+      </solution>
+    </example>
+    <exercise xml:id="primary-equations-practice">
+      <title>Over to you</title>
+      <statement><p>Find <m>x</m> each time. Read the completed sentence aloud.</p><p><ol>
+        <li><p><m>x+6=14</m></p></li>
+        <li><p><m>14=x+6</m></p></li>
+        <li><p><m>8+6=9+x</m></p></li>
+        <li><p><m>x-3=11</m></p></li>
+        <li><p><m>18-x=11</m></p></li>
+        <li><p><m>39+24=40+x</m></p></li>
+      </ol></p></statement>
+      <solution><p><ol>
+        <li><p><m>14-6=8</m>, so <m>x=8</m>.</p></li>
+        <li><p><m>x=8</m> again. Reading an equality the other way preserves its meaning.</p></li>
+        <li><p>Move one counter from six to eight. Five remain, so <m>x=5</m>.</p></li>
+        <li><p>Put the three back. <m>11+3=14</m>, so <m>x=14</m>.</p></li>
+        <li><p>How many did I remove? <m>18-11=7</m>. Check <m>18-7=11</m>, so <m>x=7</m>.</p></li>
+        <li><p>Give one of the 24 to the 39. That leaves <m>x=23</m>. Both sides are worth 63.</p></li>
+      </ol></p></solution>
+    </exercise>
+    <p>Ask a partner to write an equation with the shorter expression on the left. Swap copies. Cover one number. Can you recover the hidden number and check the equality?</p>
+  </section>
+
+  <section xml:id="primary-patterns">
+    <title>How many can sit down?</title>
+    <objectives><title>Learning intention</title><ul><li>I can use a drawing to explain a rule for any number of tables in a straight row.</li></ul></objectives>
+    <p>Push two square tables together along one whole edge. Put one chair at each free edge. A pupil made space for eight chairs. Which two chairs are in trouble?</p>
+    <p><em>Priors.</em> Let a square of paper stand for a table and a counter for a chair. Use <xref ref="primary-groups" text="custom">equal groups</xref> to count quickly. In <xref ref="primary-equations" text="custom">an equation</xref> a letter can stand for a number.</p>
+    <image source="primary/tables" width="100%"><shortdescription>Rows of one, two and three square tables. Each table has one chair above and one below. There is also one chair at each end of the entire row.</shortdescription></image>
+    <p>Make the next arrangement. Point to a chair that has to move as you add the new table. How many extra chairs do you actually need?</p>
+    <definition><title>A rule for any row</title><statement>
+      <p>A <term>variable</term> is a quantity that can take different values. Here the number of tables can vary. A <term>rule</term> tells us how to find the number of chairs once we know the number of tables.</p>
+      <p><em>Notation.</em> Let <m>n</m> be the number of tables in a straight row, starting with one. We write <m>2n</m> for <m>2\times n</m>. Say <m>2n+2</m> as <q>twice the number of tables, plus two</q>. Touch what each two counts.</p>
+    </statement></definition>
+    <example>
+      <title>Where is the last two?</title>
+      <statement><p>We have 17 tables. How many chairs fit? Explain without drawing all 17 tables.</p></statement>
+      <solution>
+        <p>I cover the ends of the picture. Each table gives me a pair of chairs, one above and one below. Seventeen pairs give <m>2\times17=34</m>. I uncover the two ends of the row. Now <m>34+2=\boxed{36}</m>.</p>
+        <p>Check with one table. Its pair and its two end chairs make four. The expression <m>4n</m> works for one table too. Try it for two tables. It counts chairs along the join where nobody can sit.</p>
+      </solution>
+    </example>
+    <exercise xml:id="primary-patterns-practice"><title>Over to you</title>
+      <statement><p>Keep one straight row. Put a chair at every free edge.</p><p><ol>
+        <li><p>How many chairs fit around four tables?</p></li>
+        <li><p>How many extra chairs fit if you add one table?</p></li>
+        <li><p>How many chairs fit around ten tables?</p></li>
+        <li><p>If 18 chairs fit exactly, how many tables are there?</p></li>
+        <li><p>How many chairs fit around 100 tables?</p></li>
+        <li><p>Could exactly 31 chairs fill all the places? Explain.</p></li>
+      </ol></p></statement>
+      <solution><p><ol>
+        <li><p>Four pairs and two ends give <m>8+2=10</m>.</p></li>
+        <li><p>One extra pair gives <m>2</m>. There are still just two ends.</p></li>
+        <li><p><m>2\times10+2=22</m>.</p></li>
+        <li><p>Set aside the two ends. <m>18-2=16</m>, so <m>16\div2=8</m> tables.</p></li>
+        <li><p>Two hundreds and two more make <m>202</m>.</p></li>
+        <li><p>No. Pair the chairs along the sides. The two end chairs form one more pair. With 31, one chair would always be left without a partner.</p></li>
+      </ol></p></solution>
+    </exercise>
+    <p>Read the rule backwards. <q>Take off the two ends, then halve what remains.</q> How is that like finding the number of counters in a bag in <xref ref="first-year-equations-start" text="title"/>?</p>
+  </section>
+
+  <section xml:id="primary-splitting">
+    <title>Cut up a difficult product</title>
+    <objectives><title>Learning intention</title><ul><li>I can split a multiplication into smaller products and show where each one is in an array.</li></ul></objectives>
+    <p>A sheet has six rows of 23 stickers. You can have all the stickers in the first twenty columns. I’ll take what’s left. Without counting them one by one, tell me how many I get.</p>
+    <p><em>Priors.</em> The <xref ref="primary-place-value" text="custom">2 in 23</xref> represents twenty. A <xref ref="primary-groups" text="custom">product</xref> is the result of multiplying. Trace one whole row. Then trace one column.</p>
+    <image source="primary/split" width="92%"><shortdescription>Six rows of 23 unit squares. A vertical line splits 20 columns from three. A horizontal line splits five rows from the last row.</shortdescription></image>
+    <definition><title>The distributive property</title><statement>
+      <p>Split a row into two parts. Multiply <em>each part</em> by the number of rows and add the two results. That gives the same total as multiplying the full row by the number of rows.</p>
+      <p><em>Notation.</em> Round brackets keep a group together. Read <m>6\times(20+3)</m> as <q>six lots of the sum of twenty and three</q>. In <m>6\times20+3</m>, multiplication has priority. That expression adds three stickers just once.</p>
+    </statement></definition>
+    <example><title>Can we cut the other way?</title>
+      <statement><p>Find the total using each of the two lines in the drawing. Explain why both methods must agree.</p></statement>
+      <solution>
+        <p>I start with the vertical cut. Your twenty columns hold <m>6\times20=120</m>. My three columns hold <m>6\times3=18</m>. The whole sheet holds <m>120+18=\boxed{138}</m> stickers.</p>
+        <p>Now I ignore that cut. The five rows above the horizontal line hold <m>5\times23=115</m>. The last row holds 23. I get <m>115+23=138</m>.</p>
+        <p>Each sticker is counted once in each method. Trace the three stickers in the bottom right corner. Which group contains them each time?</p>
+      </solution>
+    </example>
+    <exercise xml:id="primary-split-practice"><title>Over to you</title>
+      <statement><p>Choose your own cut for the last three.</p><p><ol>
+        <li><p>Find <m>4\times(10+2)</m>.</p></li>
+        <li><p>Find <m>4\times10+2</m>.</p></li>
+        <li><p>Find <m>7\times20+7\times3</m>.</p></li>
+        <li><p>Find <m>8\times34</m>.</p></li>
+        <li><p>Find <m>19\times6</m> by starting with twenty rows.</p></li>
+        <li><p>Find <m>12\times23</m>.</p></li>
+      </ol></p></statement>
+      <solution><p><ol>
+        <li><p>Four tens and four twos give <m>40+8=48</m>.</p></li>
+        <li><p>Four tens and just two more give <m>40+2=42</m>.</p></li>
+        <li><p>Seven rows of 23 give <m>140+21=161</m>.</p></li>
+        <li><p>Eight thirties and eight fours give <m>240+32=272</m>.</p></li>
+        <li><p>Remove one row of six. <m>120-6=114</m>.</p></li>
+        <li><p>Ten rows give 230 and two more give 46. <m>230+46=276</m>. Or double our six-row sheet.</p></li>
+      </ol></p></solution>
+    </exercise>
+    <exercise xml:id="primary-algebra-exit"><title>Exit ticket · The table against the wall</title>
+      <statement><p>We arrange the square tables in one straight row with one short end against a wall. That end has no chair. The other end has one. With one chair along every free edge, we can seat exactly 25 people. How many tables are there? Write the equation and show that the row works.</p></statement>
+      <solution><p>The wall removes one end chair. A pair still goes with each table. So <m>2n+1=25</m>. Remove the one end chair. <m>25-1=24</m> and <m>24\div2=\boxed{12}</m> tables. Twelve people sit along each side and one at the end. If you got a fraction of a table, check how many ends are free.</p></solution>
+    </exercise>
+    <p>Try <xref ref="algebra-patterns-intro" text="custom">a different growing pattern</xref>. Can you see what is fixed and what grows?</p>
+  </section>
+</chapter>

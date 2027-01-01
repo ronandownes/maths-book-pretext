@@ -7,6 +7,16 @@
   <strand code="SP" name="Statistics and Probability"/>
   <strand code="I" name="Investigations"/>
   <strand code="C" name="Calculus"/>
+  <programme ref="primary-school-maths-recap">
+    <group strand="N">
+      <unit ref="primary-number"/>
+      <unit ref="primary-shares"/>
+    </group>
+    <group strand="AF"><unit ref="primary-algebra"/></group>
+    <group strand="GT"><unit ref="primary-space"/></group>
+    <group strand="SP"><unit ref="primary-data-chance"/></group>
+    <group strand="I"><unit ref="primary-connections"/></group>
+  </programme>
   <programme ref="part-jc">
     <year id="first-year" name="First Year" digit="1">
       <group strand="N">

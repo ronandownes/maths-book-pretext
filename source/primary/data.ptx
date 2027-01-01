@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="primary-data-chance">
+  <title>Data and Chance</title>
+  <introduction>
+    <p>At the school fair you get three beanbags. Each one that lands in the hoop counts as a hit. You hand back your beanbags and write your score on a slip of paper. What should you write if you miss all three?</p>
+    <p><em>Are you ready?</em> Four slips show <m>0,1,1,2</m>. How many pupils played? How many hits did they get altogether? Now take away the first slip. Which answer changes?</p>
+    <p><em>Check.</em> Four pupils scored four hits between them. Remove the zero and you still have four hits, but only three pupils. A zero records a turn. Someone had three throws and missed every time.</p>
+    <p><em>Priors.</em> Count in <xref ref="primary-groups" text="custom">equal groups</xref> and recognise <xref ref="primary-fractions" text="custom">half of a collection</xref>. If the two fours puzzled you, lay out the slips. Put one counter on a slip for each hit. Count slips first, then counters.</p>
+    <p><em>Learning intention.</em> I can use the scores to check a claim about the players and decide whether a game using their slips is fair.</p>
+  </introduction>
+
+  <section xml:id="primary-data">
+    <title>What does each mark count?</title>
+    <objectives><title>Learning intention</title><ul><li>I can record each pupil once and read a bar chart whose scale goes up in twos.</li></ul></objectives>
+    <p>Two pupils both score three. You are keeping a record of how many pupils get each score. How many marks will you make beside three? Decide before you draw.</p>
+    <p><em>Priors.</em> Practise counting in twos. Lay out eight slips in pairs. How many pairs do you see?</p>
+    <p><em>P1: Understand the problem.</em> Ask <q>How many hits did each pupil get in three throws?</q> Try asking <q>Did you hit the target?</q> instead. Would a yes tell you whether the pupil scored one or three?</p>
+    <definition xml:id="primary-data-words">
+      <title>Data, tallies and frequency</title>
+      <statement>
+        <p>Our <term>data</term> are the scores we collected. A <term>tally</term> records each pupil with one mark beside their score. The <term>frequency</term> of a score is the number of times it occurs.</p>
+        <p><em>Notation.</em> Read <m>\vert\,\vert</m> as <q>two tally marks</q>. Draw four upright strokes, then draw the fifth across them. Two pupils scoring three give two marks beside three. Six is their total number of hits.</p>
+        <p>In a <term>bar chart</term> the length of each bar shows the frequency. The <term>scale</term> tells you how much each space between marks represents.</p>
+      </statement>
+    </definition>
+    <p>Here are the results from the stall. Cover the bars. Which row will have the longest bar? Uncover the bars and check.</p>
+    <image xml:id="primary-beanbag-chart" source="primary/data-beanbags" width="95%">
+      <shortdescription>Tallies and horizontal bars show four pupils with no hits, eight with one hit, two with two hits and six with three hits. The scale reads zero, two, four, six, eight pupils.</shortdescription>
+    </image>
+    <example xml:id="primary-data-read-bar">
+      <title>Read the bar two ways</title>
+      <statement><p>How many pupils landed all three beanbags inside the hoop?</p></statement>
+      <solution>
+        <p>I start beside three hits. The bar spans three spaces. Each space stands for two pupils, so I count <m>2,4,6</m>.</p>
+        <p>I check the tally. One group of five and one extra make <m>\boxed{6}</m> pupils. Say what each number means. <q>Six pupils got three hits each.</q></p>
+      </solution>
+    </example>
+    <exercise xml:id="primary-data-practice">
+      <title>Over to you</title>
+      <statement>
+        <p><ol>
+          <li><p>Read the tally for no hits. How many pupils missed every time?</p></li>
+          <li><p>What is the frequency of one hit?</p></li>
+          <li><p>Which score has the shortest bar?</p></li>
+          <li><p>How many pupils took part?</p></li>
+          <li><p>How many scored <em>at least</em> two hits? Include two itself.</p></li>
+          <li><p>Could you tell who went first? Show a partner how you know.</p></li>
+        </ol></p>
+      </statement>
+      <solution>
+        <p><ol>
+          <li><p>Four strokes beside zero represent <m>4</m> pupils.</p></li>
+          <li><p>The bar ends at <m>8</m>. Check the tally by counting five and three more.</p></li>
+          <li><p>Follow the shortest bar back to its label, <m>2</m> hits.</p></li>
+          <li><p>Count every row once, including zero. <m>4+8+2+6=20</m> pupils.</p></li>
+          <li><p>Use the rows for two and three hits. <m>2+6=8</m> pupils.</p></li>
+          <li><p>No. Swap the first two slips. Every tally stays the same. You would need a record of the order of play.</p></li>
+        </ol></p>
+      </solution>
+    </exercise>
+    <p>Compare the chart with a different display in <xref ref="first-year-presenting-start" text="title"/>.</p>
+  </section>
+
+  <section xml:id="primary-averages">
+    <title>Can the average be a score nobody got?</title>
+    <objectives><title>Learning intention</title><ul><li>I can find the mean and the mode and explain what each tells me.</li></ul></objectives>
+    <p>Seven pupils had a practice turn. They scored <m>0,1,1,3,3,3,3</m>. Nobody scored two. Could their average be two?</p>
+    <p><em>Priors.</em> To share equally, give everyone the same amount and account for everything you started with. Revisit <xref ref="primary-groups" text="custom">sharing into equal groups</xref> if you need to.</p>
+    <p>Draw seven boxes. Put a counter in a pupil’s box for each hit. Slide one counter out of each box holding three. Where could you put those four counters to make all the boxes match?</p>
+    <image source="primary/data-sharing" width="95%">
+      <shortdescription>Seven boxes contain zero, one, one, three, three, three and three counters. The same fourteen counters are then shared equally, two per box.</shortdescription>
+    </image>
+    <definition xml:id="primary-mean-mode">
+      <title>Mean and mode</title>
+      <statement>
+        <p>The <term>mean</term> is the average you get by sharing the total equally. Divide the total by the number of values, counting every zero too. The <term>mode</term> is a value that occurs most often.</p>
+        <p><em>Notation.</em> Read <m>14\div7</m> as <q>fourteen divided by seven</q>. Here we share fourteen hits among seven pupils.</p>
+      </statement>
+    </definition>
+    <example xml:id="primary-data-two-questions">
+      <title>One set of scores, two questions</title>
+      <statement><p>Find the mean and the mode of the seven practice scores.</p></statement>
+      <solution>
+        <p>I count the hits. <md>0+1+1+3+3+3+3=14</md></p>
+        <p>I share them. <m>14\div7=\boxed{2}</m> hits per pupil. The mean is two even though nobody scored two.</p>
+        <p>I look back at the original scores. Three hits occurred four times. The mode is <m>\boxed{3}</m> hits. Four tells me how often.</p>
+      </solution>
+    </example>
+    <exercise xml:id="primary-averages-practice">
+      <title>Over to you</title>
+      <statement>
+        <p>Return to the <xref ref="primary-data" text="custom">stall results</xref>. Of the twenty pupils, four scored zero, eight scored one, two scored two and six scored three.</p>
+        <p><ol>
+          <li><p>How many hits came from the six pupils who each scored three?</p></li>
+          <li><p>How many hits came from the pupils who each scored two?</p></li>
+          <li><p>How many hits did all twenty pupils get between them?</p></li>
+          <li><p>Find the mean number of hits per pupil.</p></li>
+          <li><p>What was the mode?</p></li>
+          <li><p><q>More than half the pupils scored one.</q> Is that true? Use the numbers to explain.</p></li>
+        </ol></p>
+      </statement>
+      <solution>
+        <p><ol>
+          <li><p>Six lots of three give <m>6\times3=18</m> hits.</p></li>
+          <li><p>Two lots of two give <m>2\times2=4</m> hits.</p></li>
+          <li><p>Include the eight single hits. <m>0+8+4+18=30</m> hits.</p></li>
+          <li><p><m>30\div20=1.5</m> hits per pupil. Picture one each, then ten shared among twenty.</p></li>
+          <li><p>One hit. Its frequency of eight is the largest.</p></li>
+          <li><p>No. Half of twenty is ten. Only eight scored one. Try saying <q>One hit was the most common score.</q></p></li>
+        </ol></p>
+      </solution>
+    </exercise>
+    <p>How much can the mean hide? Try <xref ref="jc-sp-summary" text="title"/>.</p>
+  </section>
+
+  <section xml:id="primary-chance">
+    <title>Which slip will you draw?</title>
+    <objectives><title>Learning intention</title><ul><li>I can list equally likely outcomes and use them to check whether a game is fair.</li></ul></objectives>
+    <p>Write <m>0,1,1,3</m> on four identical slips, one score per slip. Fold them the same way, mix them in a bag and draw one without looking. Would you prefer to win on a one or on a three?</p>
+    <p><em>Priors.</em> In <m>\dfrac{1}{4}</m>, read <q>one quarter</q>, one of four equal parts is selected. Revisit <xref ref="primary-fractions" text="custom">equal parts</xref> if you need a picture.</p>
+    <p>Put the slip back, mix and draw again. Try ten draws with a partner. Keep a tally. Could the less likely score turn up first?</p>
+    <definition xml:id="primary-probability">
+      <title>Outcomes and probability</title>
+      <statement>
+        <p>An <term>outcome</term> is a possible result. Here we can name the individual slip drawn. We assume the four slips are <term>equally likely</term>. Each has the same chance of being drawn.</p>
+        <p>An <term>event</term> is something we are watching for, such as drawing a one. Its <term>probability</term> measures how likely it is. With equally likely outcomes, count how many give the event and divide by the total number of outcomes.</p>
+        <p><em>Notation.</em> Read <m>P(3)</m> as <q>the probability of drawing a three</q>. Here <m>P(3)=\dfrac{1}{4}</m>. On the probability scale, <m>0</m> means impossible and <m>1</m> means certain for this draw.</p>
+      </statement>
+    </definition>
+    <example xml:id="primary-chance-two-ones">
+      <title>Two ways to draw a one</title>
+      <statement><p>I win on a one. You win on a three. Otherwise nobody wins. We play for the same prize. Is this fair?</p></statement>
+      <solution>
+        <p>I label the slips so I can tell the two ones apart. My list is <m>A</m> (zero), <m>B</m> (one), <m>C</m> (one), <m>D</m> (three).</p>
+        <p>Either <m>B</m> or <m>C</m> wins for me. <m>P(1)=\dfrac{2}{4}=\dfrac{1}{2}</m>.</p>
+        <p>Only <m>D</m> wins for you. <m>P(3)=\dfrac{1}{4}</m>.</p>
+        <p>My chance is twice yours. The game is unfair. You could still win the first draw. Neither of us can say which slip will come out next.</p>
+      </solution>
+    </example>
+    <exercise xml:id="primary-chance-practice">
+      <title>Over to you</title>
+      <statement>
+        <p>Use the four slips <m>0,1,1,3</m>. Replace the slip each time.</p>
+        <p><ol>
+          <li><p>How many equally likely slips are there?</p></li>
+          <li><p>Find the probability of drawing a zero.</p></li>
+          <li><p>Find <m>P(2)</m>.</p></li>
+          <li><p>What is the probability of drawing a score below four?</p></li>
+          <li><p>How likely are you to draw a score of at least one?</p></li>
+          <li><p>I win on one. You win on zero or three. Is this fair for equal prizes?</p></li>
+        </ol></p>
+      </statement>
+      <solution>
+        <p><ol>
+          <li><p>Four. There are three different scores, but both ones can be drawn.</p></li>
+          <li><p>One slip out of four gives <m>\dfrac{1}{4}</m>.</p></li>
+          <li><p>No slip shows two, so <m>P(2)=0</m>.</p></li>
+          <li><p>All four qualify. <m>\dfrac{4}{4}=1</m> means certain.</p></li>
+          <li><p>Only zero is excluded. The probability is <m>\dfrac{3}{4}</m>.</p></li>
+          <li><p>Yes. We each have two winning slips out of four, so each chance is one half.</p></li>
+        </ol></p>
+      </solution>
+    </exercise>
+    <exercise xml:id="primary-data-exit">
+      <title>Exit ticket · Four late arrivals</title>
+      <statement>
+        <p>Use the twenty slips from the stall. Four show zero, eight show one, two show two and six show three. One slip will be drawn at random. The prizes are equal. You win on zero or one. I win on two or three.</p>
+        <p>Four more pupils play. All four score three. We add their slips before the draw. Did the extra slips make the game fair? Show the chances before and after.</p>
+        <p>Update the bar chart. Find the new mode and mean. Explain to a partner why one extra slip can change the total number of hits by more than one.</p>
+      </statement>
+      <solution>
+        <p><em>P1: Understand the problem.</em> We play for equal prizes. For a fair game we need equal chances of winning.</p>
+        <p><em>Plan.</em> Make two piles of winning slips. Count the slips for the game. Count the hits on them for the mean.</p>
+        <p><em>Carry out the plan.</em> Before anyone else played, you had <m>4+8=12</m> winning slips. I had <m>2+6=8</m>. Our chances were <m>\dfrac{12}{20}</m> and <m>\dfrac{8}{20}</m>. You had the advantage.</p>
+        <p>After the four extra turns I gain four slips. Each of us now has <m>12</m> out of <m>24</m>, a chance of <m>\dfrac{1}{2}</m>. The game is fair.</p>
+        <p>Extend the scale by one space to ten. The bar for three hits now reaches ten pupils. It is the longest, so the mode is <m>\boxed{3}</m> hits.</p>
+        <p>The four new slips add <m>4\times3=12</m> hits to the original thirty. The total is <m>30+12=42</m> hits. The mean is <m>42\div24=\boxed{1.75}</m> hits per pupil.</p>
+        <p><em>Look back.</em> Did you add twelve slips? Hold up one new slip. It gives one chance in the draw and records three hits. Check the mean by multiplying it by twenty-four.</p>
+      </solution>
+    </exercise>
+    <p>Change the slips to a spinner and a coin in <xref ref="jc-sp-chance" text="title"/>.</p>
+  </section>
+</chapter>

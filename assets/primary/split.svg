@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="220" viewBox="0 0 670 220" role="img" aria-labelledby="split-title">
+<title id="split-title">Six rows of twenty-three split into five rows and one row, twenty columns and three columns</title>
+<rect width="670" height="220" fill="white"/>
+<rect x="66" y="51" width="552" height="144" rx="0" fill="none" stroke="#172f41" stroke-width="2.5"/>
+<path d="M546 51 L546 195" stroke="#0054bb" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M66 171 L618 171" stroke="#116544" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="306" y="34" font-family="Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#172f41">20</text>
+<text x="582" y="34" font-family="Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#172f41">3</text>
+<text x="41" y="119" font-family="Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#172f41">5</text>
+<text x="41" y="191" font-family="Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#172f41">1</text>
+<path d="M90 53 L90 193" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M114 53 L114 193" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M138 53 L138 193" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M162 53 L162 193" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M186 53 L186 193" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M210 53 L210 193" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M234 53 L234 193" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M258 53 L258 193" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M282 53 L282 193" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M306 53 L306 193" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M330 53 L330 193" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M354 53 L354 193" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M378 53 L378 193" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M402 53 L402 193" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M426 53 L426 193" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M450 53 L450 193" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M474 53 L474 193" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M498 53 L498 193" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M522 53 L522 193" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M570 53 L570 193" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M594 53 L594 193" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M68 75 L616 75" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M68 99 L616 99" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M68 123 L616 123" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M68 147 L616 147" stroke="#a1adb3" stroke-width="1" fill="none" stroke-linecap="round"/>
+</svg>

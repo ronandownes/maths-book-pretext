@@ -2,6 +2,7 @@
 <chapter xml:id="first-year-fractions"><title>Fractions</title>
 <section xml:id="first-year-fractions-first">
   <title>Fractions first: share, then name the shortcut</title>
+  <p><em>Primary recap.</em> Can you <xref ref="primary-fractions" text="custom">fold and compare equal strips</xref>?</p>
   <p><em>Priors · <url href="https://ronandownes.github.io/learning-outcomes/primary.html?subject=maths#fractions">Fractions</url>.</em> Fold a rectangle to show one half of its area. Mark half the length of one edge. Now show half of a set of eight counters. In each model, point to the whole. How can you check that the two parts are equal?</p>
   <p>Try the <url href="https://ronandownes.github.io/apps/number/fraction-strips/">fraction strips app</url>. Predict how many sixths make one third. Then use the strips to find one half plus one third.</p>
   <p>Cut a paper strip into four equal parts. Shade two. Now do the same with a second strip of the same length, but cut it into halves and shade one. Line them up: <m>\dfrac24=\dfrac12</m>. Different numbers describe the same amount of the same whole.</p>

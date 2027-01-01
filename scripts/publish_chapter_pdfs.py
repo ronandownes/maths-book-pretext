@@ -109,6 +109,45 @@ def add_download(page, identifier, chapter_title):
     page.write_text(text[:at] + "\n" + link + "\n" + text[at:], encoding="utf-8")
 
 
+def publish_primary_recap(source, stage, pdf, manifest):
+    """Keep the recap as a single printable unit as well as six chapter downloads."""
+    book = etree.parse(str(source))
+    book.xinclude()
+    recap = book.find("./book/part")
+    slug = recap.get(XML_ID)
+    if slug != "primary-school-maths-recap":
+        raise ValueError("Expected the primary recap as the opening part")
+    title = recap.findtext("title")
+    chapters = recap.findall("chapter")
+    first = manifest[chapters[0].get(XML_ID)]["first_pdf_page"] - 1
+    end = manifest[chapters[-1].get(XML_ID)]["last_pdf_page"]
+    outline = pdf.get_toc()
+    # Include the native part divider when it is present in the PDF outline.
+    start = max((page - 1 for _, text, page in outline
+                 if title in text and 0 < page <= first + 1), default=first)
+    bookmarks = [[1, title, 1]]
+    for chapter in chapters:
+        entry = manifest[chapter.get(XML_ID)]
+        page = entry["first_pdf_page"]
+        bookmarks.append([2, entry["title"], page - start])
+        for _, name, number in outline:
+            if page <= number <= entry["last_pdf_page"] and entry["title"] not in name:
+                bookmarks.append([3, name, number - start])
+    write_chapter(pdf, stage / "downloads" / f"{slug}.pdf", title, start, end, bookmarks)
+    page = stage / f"{slug}.html"
+    html = page.read_text(encoding="utf-8")
+    marker = 'id="primary-recap-links"'
+    if marker not in html:
+        links = (f'<div {marker} class="chapter-pdf-download">'
+                 '<a href="primary-start.html">Try six starting questions</a> · '
+                 f'<a href="downloads/{slug}.pdf" download>Download the whole recap (PDF)</a></div>')
+        html, count = re.subn(r"(<main\b.*?</h1>)", lambda m: m[1] + links, html, count=1, flags=re.S)
+        if count != 1:
+            raise ValueError("Missing primary recap heading")
+        page.write_text(html, encoding="utf-8")
+    print(f"Primary recap: {end - start} pages in one booklet.")
+
+
 def publish(source, stage):
     records = chapter_records(source)
     full = stage / PDF_RELATIVE
@@ -133,6 +172,7 @@ def publish(source, stage):
                     add_download(page, identifier, title)
                     linked += 1
             print(f"{identifier}: {end - start} pages")
+        publish_primary_recap(source, stage, pdf, manifest)
     (directory / "manifest.json").write_text(
         json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )

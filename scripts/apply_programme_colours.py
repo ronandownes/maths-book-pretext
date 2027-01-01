@@ -18,6 +18,7 @@ SOURCE = Path("source/main.ptx")
 ASSETS = Path("assets")
 
 PARTS = {
+    "primary-school-maths-recap": "primary",
     "part-jc": "jc",
     "part-ty": "ty",
     "part-fl": "lc",
@@ -83,6 +84,16 @@ def main() -> None:
             page = etree.HTML((ROOT / f"{ref}.html").read_bytes())
             if page.xpath("//main//h1/span[@class='codenumber']/text()") != [code]:
                 raise ValueError(f"Expected chapter {code} on {ref}.html")
+
+    # The recap is a standalone include before the school programmes.
+    # Check its place and links after expanding the complete source.
+    recap = doc.find("./book/part")
+    if recap is None or recap.get(XML_ID) != "primary-school-maths-recap":
+        raise ValueError("The opening part must be the primary recap")
+    for item in [recap, *recap.iter("section")]:
+        page = ROOT / (item.get(XML_ID) + ".html")
+        if not page.is_file():
+            raise ValueError(f"Missing primary recap page: {page}")
 
     # Confirm the direct lesson link has both sets of six cards, and both scripts
     # were copied by the ordinary PreTeXt asset build.

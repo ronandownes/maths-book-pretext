@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="107" viewBox="0 0 680 107" role="img" aria-labelledby="gaps-title">
+<title id="gaps-title">Six equal gaps from 8 to 14</title>
+<rect width="680" height="107" fill="white"/>
+<path d="M26 42 L654 42" stroke="#172f41" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M55 23 L55 61" stroke="#172f41" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="55" y="94" font-family="Helvetica, sans-serif" font-size="31" text-anchor="middle" fill="#172f41">8</text>
+<path d="M150 30 L150 54" stroke="#172f41" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M245 30 L245 54" stroke="#172f41" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M340 23 L340 61" stroke="#172f41" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="340" y="94" font-family="Helvetica, sans-serif" font-size="31" text-anchor="middle" fill="#116544">?</text>
+<path d="M435 30 L435 54" stroke="#172f41" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M530 30 L530 54" stroke="#172f41" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M625 23 L625 61" stroke="#172f41" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="625" y="94" font-family="Helvetica, sans-serif" font-size="31" text-anchor="middle" fill="#172f41">14</text>
+</svg>

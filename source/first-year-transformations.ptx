@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="first-year-transformations"><title>Transformation Geometry</title>
 <section xml:id="first-year-transformations-start"><title>Sliding a triangle</title>
+  <p><em>Primary recap.</em> Can you <xref ref="primary-shape" text="custom">slide, turn and fold a price card</xref>?</p>
   <p><em>Priors · <url href="https://ronandownes.github.io/learning-outcomes/primary.html?subject=maths#transformation">Transformation</url>.</em> Draw an arrow on a scrap of paper. Slide the paper, then turn it a quarter turn. How could a partner tell which move changed the direction of the arrow?</p>
   <p>Trace a triangle on squared paper. Slide it three squares right and one square up. Which lengths or angles change?</p>
   <p>This slide is a translation. Every point moves the same distance in the same direction. The vertex at <m>(2,1)</m> moves to <m>(5,2)</m>. All side lengths and angles stay the same.</p>

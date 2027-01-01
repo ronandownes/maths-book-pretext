@@ -36,6 +36,7 @@
         </paragraphs>
         <paragraphs xml:id="preface-programmes">
           <title>Programmes and levels</title>
+          <p>Coming from sixth class, or looking for a reminder? Open <xref ref="primary-school-maths-recap" text="title"/>. Try <xref ref="primary-start" text="custom">six questions to find your starting point</xref> or go straight to <xref ref="primary-connections" text="custom">the school fair</xref>.</p>
           <p>For Junior Cert maths, open <xref ref="part-jc" text="title"/>. For Leaving Cert maths, choose your level.
           <ul>
             <li><p><xref ref="part-fl" text="title"/> (FL)</p></li>
@@ -132,6 +133,8 @@
       </preface>
       <xi:include href="./jc-learning-paths.ptx"/>
     </frontmatter>
+
+    <xi:include href="./primary/recap.ptx"/>
 
     <part xml:id="part-jc">
       <title>Junior Cycle</title>

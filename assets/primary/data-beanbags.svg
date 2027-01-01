@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="372" viewBox="0 0 760 372" role="img" aria-labelledby="title description">
+  <title id="title">Three throws per pupil at the school fair</title>
+  <desc id="description">Scores of zero, one, two and three hits. The tally and the horizontal bar for each score show the same number of pupils, respectively four, eight, two and six. Each interval on the scale represents two pupils.</desc>
+  <rect width="760" height="372" fill="white"/>
+  <g font-family="DejaVu Sans, sans-serif" font-size="25" fill="#141b24" text-anchor="middle">
+    <g font-weight="bold" font-size="24">
+      <text text-anchor="middle" x="54" y="35">Hits</text>
+      <text text-anchor="middle" x="166" y="35">Tally</text>
+      <text text-anchor="middle" x="498" y="35">Number of pupils</text>
+    </g>
+    <g fill="none" stroke="#a8b1bd" stroke-width="1.5">
+      <path d="M12 52H746 M105 6V313 M242 52V313"/>
+      <path d="M392 62V319 M498 62V319 M604 62V319 M710 62V319"/>
+    </g>
+    <text text-anchor="middle" x="54" y="99">0</text>
+    <text text-anchor="middle" x="54" y="161">1</text>
+    <text text-anchor="middle" x="54" y="223">2</text>
+    <text text-anchor="middle" x="54" y="285">3</text>
+    <g stroke="#141b24" fill="none" stroke-width="3.5" stroke-linecap="round">
+      <path d="M129 75v30 M141 75v30 M153 75v30 M165 75v30"/>
+      <path d="M129 137v30 M141 137v30 M153 137v30 M165 137v30 M123 166l48 -28 M188 137v30 M200 137v30 M212 137v30"/>
+      <path d="M129 199v30 M141 199v30"/>
+      <path d="M129 261v30 M141 261v30 M153 261v30 M165 261v30 M123 290l48 -28 M188 261v30"/>
+    </g>
+    <g stroke="#20455f" fill="#9bc5e4" stroke-width="2">
+      <rect x="286" y="72" width="212" height="36"/>
+      <rect x="286" y="134" width="424" height="36"/>
+      <rect x="286" y="196" width="106" height="36"/>
+      <rect x="286" y="258" width="318" height="36"/>
+    </g>
+    <path d="M286 60V313H732 M286 313v8 M392 313v8 M498 313v8 M604 313v8 M710 313v8" fill="none" stroke="#141b24" stroke-width="2.5"/>
+    <text text-anchor="middle" x="286" y="353">0</text>
+    <text text-anchor="middle" x="392" y="353">2</text>
+    <text text-anchor="middle" x="498" y="353">4</text>
+    <text text-anchor="middle" x="604" y="353">6</text>
+    <text text-anchor="middle" x="710" y="353">8</text>
+  </g>
+</svg>

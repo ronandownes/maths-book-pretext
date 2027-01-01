@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="272" viewBox="0 0 760 272" role="img" aria-labelledby="title description">
+  <title id="title">Sharing fourteen counters equally among seven pupils</title>
+  <desc id="description">The top row shows seven boxes with zero, one, one, three, three, three and three counters. The bottom row shows the same fourteen counters shared equally between seven boxes, two in each.</desc>
+  <rect width="760" height="272" fill="white"/>
+  <g font-family="DejaVu Sans, sans-serif" font-size="23" fill="#141b24" text-anchor="middle">
+    <text text-anchor="middle" x="92" y="74" font-weight="bold">Hits</text>
+    <rect x="188" y="4" width="62" height="122" rx="8" fill="#f3f5f8" stroke="#687686" stroke-width="1.8"/>
+    <rect x="268" y="4" width="62" height="122" rx="8" fill="#f3f5f8" stroke="#687686" stroke-width="1.8"/>
+    <circle cx="299" cy="103" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <rect x="348" y="4" width="62" height="122" rx="8" fill="#f3f5f8" stroke="#687686" stroke-width="1.8"/>
+    <circle cx="379" cy="103" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <rect x="428" y="4" width="62" height="122" rx="8" fill="#f3f5f8" stroke="#687686" stroke-width="1.8"/>
+    <circle cx="459" cy="103" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <circle cx="459" cy="65" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <circle cx="459" cy="27" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <rect x="508" y="4" width="62" height="122" rx="8" fill="#f3f5f8" stroke="#687686" stroke-width="1.8"/>
+    <circle cx="539" cy="103" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <circle cx="539" cy="65" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <circle cx="539" cy="27" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <rect x="588" y="4" width="62" height="122" rx="8" fill="#f3f5f8" stroke="#687686" stroke-width="1.8"/>
+    <circle cx="619" cy="103" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <circle cx="619" cy="65" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <circle cx="619" cy="27" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <rect x="668" y="4" width="62" height="122" rx="8" fill="#f3f5f8" stroke="#687686" stroke-width="1.8"/>
+    <circle cx="699" cy="103" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <circle cx="699" cy="65" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <circle cx="699" cy="27" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <text text-anchor="middle" x="92" y="214" font-weight="bold">Equal shares</text>
+    <rect x="188" y="144" width="62" height="122" rx="8" fill="#f3f5f8" stroke="#687686" stroke-width="1.8"/>
+    <circle cx="219" cy="243" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <circle cx="219" cy="205" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <rect x="268" y="144" width="62" height="122" rx="8" fill="#f3f5f8" stroke="#687686" stroke-width="1.8"/>
+    <circle cx="299" cy="243" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <circle cx="299" cy="205" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <rect x="348" y="144" width="62" height="122" rx="8" fill="#f3f5f8" stroke="#687686" stroke-width="1.8"/>
+    <circle cx="379" cy="243" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <circle cx="379" cy="205" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <rect x="428" y="144" width="62" height="122" rx="8" fill="#f3f5f8" stroke="#687686" stroke-width="1.8"/>
+    <circle cx="459" cy="243" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <circle cx="459" cy="205" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <rect x="508" y="144" width="62" height="122" rx="8" fill="#f3f5f8" stroke="#687686" stroke-width="1.8"/>
+    <circle cx="539" cy="243" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <circle cx="539" cy="205" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <rect x="588" y="144" width="62" height="122" rx="8" fill="#f3f5f8" stroke="#687686" stroke-width="1.8"/>
+    <circle cx="619" cy="243" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <circle cx="619" cy="205" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <rect x="668" y="144" width="62" height="122" rx="8" fill="#f3f5f8" stroke="#687686" stroke-width="1.8"/>
+    <circle cx="699" cy="243" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+    <circle cx="699" cy="205" r="14" fill="#276287" stroke="#173647" stroke-width="2"/>
+  </g>
+</svg>

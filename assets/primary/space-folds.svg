@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-labelledby="fold-title fold-desc">
+  <title id="fold-title">Two price cards with diagonal folds</title>
+  <desc id="fold-desc">Card A is twelve centimetres by eight. Card B is eight centimetres square. The dotted lines show folds joining bottom left and top right corners.</desc>
+  <rect width="900" height="360" fill="white"/>
+  <g stroke="#192330" stroke-width="4" fill="none">
+    <rect x="114" y="58" width="360" height="240"/>
+    <rect x="623" y="58" width="240" height="240"/>
+  </g>
+  <path d="M126.4 289.7l1 -0.75M138.8 281.4l1 -0.75M151.2 273.2l1 -0.75M163.7 264.9l1 -0.75M176.1 256.6l1 -0.75M188.5 248.3l1 -0.75M200.9 240.1l1 -0.75M213.3 231.8l1 -0.75M225.7 223.5l1 -0.75M238.1 215.2l1 -0.75M250.6 207.0l1 -0.75M263.0 198.7l1 -0.75M275.4 190.4l1 -0.75M287.8 182.1l1 -0.75M300.2 173.9l1 -0.75M312.6 165.6l1 -0.75M325.0 157.3l1 -0.75M337.4 149.0l1 -0.75M349.9 140.8l1 -0.75M362.3 132.5l1 -0.75M374.7 124.2l1 -0.75M387.1 115.9l1 -0.75M399.5 107.7l1 -0.75M411.9 99.4l1 -0.75M424.3 91.1l1 -0.75M436.8 82.8l1 -0.75M449.2 74.6l1 -0.75M461.6 66.3l1 -0.75M633.4 287.6l1 -0.75M643.9 277.1l1 -0.75M654.3 266.7l1 -0.75M664.7 256.3l1 -0.75M675.2 245.8l1 -0.75M685.6 235.4l1 -0.75M696.0 225.0l1 -0.75M706.5 214.5l1 -0.75M716.9 204.1l1 -0.75M727.3 193.7l1 -0.75M737.8 183.2l1 -0.75M748.2 172.8l1 -0.75M758.7 162.3l1 -0.75M769.1 151.9l1 -0.75M779.5 141.5l1 -0.75M790.0 131.0l1 -0.75M800.4 120.6l1 -0.75M810.8 110.2l1 -0.75M821.3 99.7l1 -0.75M831.7 89.3l1 -0.75M842.1 78.9l1 -0.75M852.6 68.4l1 -0.75" stroke="#146142" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <g font-family="DejaVu Sans, sans-serif" font-size="29" text-anchor="middle" fill="#192330">
+    <text text-anchor="middle" x="294" y="37" font-weight="bold">A</text>
+    <text text-anchor="middle" x="743" y="37" font-weight="bold">B</text>
+    <text text-anchor="middle" x="294" y="340">12 cm</text>
+    <text text-anchor="middle" x="743" y="340">8 cm</text>
+    <text text-anchor="middle" x="55" y="188">8 cm</text>
+    <text text-anchor="middle" x="563" y="188">8 cm</text>
+  </g>
+</svg>

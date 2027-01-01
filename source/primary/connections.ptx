@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="primary-connections">
+  <title>Mix It Up · The school fair</title>
+  <introduction>
+    <p>We have the flags, the plant stall and the beanbag game. It’s nearly time to open. Someone asks, <q>Have we enough?</q> Enough of what? Enough for whom? A good question can save you a page of calculations.</p>
+    <p><em>Are you ready?</em> We expect 48 visitors. I have six bags of prizes. Do I have enough to give a prize to each visitor? Give two different answers that could both fit what I’ve told you.</p>
+    <p><em>Check.</em> Six bags with eight prizes each would do. Six bags with seven each would leave six people out. We need to know how many prizes there are, or enough about the contents to guarantee at least 48.</p>
+    <p><em>Priors.</em> Bring <xref ref="primary-groups" text="custom">equal groups</xref>, <xref ref="primary-percentages" text="custom">percentages</xref>, <xref ref="primary-shape" text="custom">directions</xref> and <xref ref="primary-time-money" text="custom">time and change</xref>. Keep a pencil handy.</p>
+    <p><em>Learning intention.</em> I can decide what information I need, choose a method and defend a decision using numbers and units.</p>
+  </introduction>
+  <section xml:id="primary-map">
+    <title>Finding the stall</title>
+    <objectives><title>Learning intention</title><ul><li>I can use a grid and a scale to give directions and work out the length of a route.</li></ul></objectives>
+    <p>I tell you to go three squares across and two up. You do exactly that. We end up in different places. What did I forget to tell you?</p>
+    <p><em>Priors.</em> Think of the <xref ref="primary-line" text="custom">gaps on a number line</xref>. Count moves between marks. On squared paper you can count moves in two directions. Agree where to start, which way to face and how long each step is.</p>
+    <definition><title>Coordinates and scale</title><statement>
+      <p>The <term>coordinates</term> of a point give its position using an agreed order. Here we start at the gate and travel right, then up. The <term>scale</term> tells us the real distance represented by a gap on our map.</p>
+      <p><em>Notation.</em> Read <m>(3,2)</m> as <q>three, two</q>. Go three gaps right from the origin <m>(0,0)</m>, then two up. The point <m>(2,3)</m> is a different place. Try marking both.</p>
+    </statement></definition>
+    <image source="primary/map" width="92%"><shortdescription>A grid with five gaps across and four up. The gate is at zero, zero. The plants are at three, two. The game is at five, one. Each gap represents two metres.</shortdescription></image>
+    <example>
+      <title>How far will I walk?</title>
+      <statement><p>The paths follow the grid lines. You enter at the gate and take a shortest route to the plants. How many metres do you walk? Is there just one such route?</p></statement>
+      <solution>
+        <p><em>P1: Understand the problem.</em> The stall is a point. The question asks for the length of a walk. A diagonal across the grass is out.</p>
+        <p><em>Plan.</em> I need three moves right and two up. Any route must make at least that much progress in both directions.</p>
+        <p><em>Carry out the plan.</em> That’s <m>3+2=5</m> gaps. Each represents two metres. I walk <m>5\times2=\boxed{10\,\text{m}}</m>.</p>
+        <p><em>Look back.</em> Go up twice first and then right three times. It’s a different walk with the same length. Find a third route that turns more than once.</p>
+      </solution>
+    </example>
+    <exercise xml:id="primary-map-practice"><title>Over to you</title>
+      <statement><p>Stay on the grid lines.</p><p><ol>
+        <li><p>Give the coordinates of the game.</p></li>
+        <li><p>Start at the game. Go one gap left and two up. Where are you?</p></li>
+        <li><p>How far is it from the gate to the game by a shortest route?</p></li>
+        <li><p>Give directions from the plants to the game using as few moves as possible.</p></li>
+        <li><p>How many metres does that walk take?</p></li>
+        <li><p>Find the length of a shortest walk from the gate to the game via the plants.</p></li>
+      </ol></p></statement>
+      <solution><p><ol>
+        <li><p><m>(5,1)</m>. Read across first.</p></li>
+        <li><p>Five drops to four. One grows to three. You’re at <m>(4,3)</m>.</p></li>
+        <li><p>Five right and one up give six gaps, or <m>12\,\text{m}</m>.</p></li>
+        <li><p>Two right and one down. You can make the downward move first.</p></li>
+        <li><p>Three gaps give <m>3\times2=6\,\text{m}</m>.</p></li>
+        <li><p>The two legs give <m>10+6=16</m> metres. The detour adds one upward move and one downward move to a shortest direct walk.</p></li>
+      </ol></p></solution>
+    </exercise>
+    <p>Draw a new map with each gap twice as wide on the paper. Keep each gap worth two metres. Has the walk got longer? Explain the difference between the size of the drawing and the distance on the ground.</p>
+    <p>See what happens when you swap the numbers in <xref ref="first-year-coordinates-start" text="title"/>.</p>
+  </section>
+  <section xml:id="primary-fair">
+    <title>Will everybody get a turn?</title>
+    <objectives><title>Learning intention</title><ul><li>I can decide whether a plan works and change it when a new condition is added.</li></ul></objectives>
+    <p>The fair opens at 10:40 and closes at 11:30. A group of four can finish the beanbag game in five minutes. Forty pupils want a turn. Does that settle it?</p>
+    <p><em>Priors.</em> Use <xref ref="primary-time-money" text="custom">counting on across the hour</xref>. A <xref ref="primary-groups" text="custom">full group</xref> of four takes one turn together. Only one group can play at a time.</p>
+    <example><title>The ten minutes we forgot</title>
+      <statement><p>The game pauses from 11:00 to 11:10 for a demonstration. Each group needs a full five minutes, including the changeover. Can all forty play?</p></statement>
+      <solution>
+        <p>Before the pause there are twenty minutes. After it there are another twenty. Each stretch allows <m>20\div5=4</m> groups. That makes eight groups altogether.</p>
+        <p>Only <m>8\times4=\boxed{32}</m> pupils can play. Eight pupils still need a turn. I can check by counting the two groups we lost during the pause.</p>
+      </solution>
+    </example>
+    <exercise xml:id="primary-mixed-practice"><title>Over to you</title>
+      <statement><p>Use the plan with the pause. Assume all eight groups play.</p><p><ol>
+        <li><p>When does the third group start?</p></li>
+        <li><p>Each pupil throws three beanbags. How many throws are made?</p></li>
+        <li><p>A quarter of the 32 players win a badge. How many badges are given out?</p></li>
+        <li><p>Badges come in packs of six. How many full packs must we buy to supply those winners?</p></li>
+        <li><p>Each pack costs €2.40. How much change do we get from €5?</p></li>
+        <li><p>One winning player is picked at random for a bonus prize. Every winner has the same chance. What is one particular winner’s chance?</p></li>
+      </ol></p></statement>
+      <solution><p><ol>
+        <li><p>Two groups play first. Ten minutes after 10:40 is <em>10:50</em>.</p></li>
+        <li><p><m>32\times3=96</m> throws. Count throws separately from players.</p></li>
+        <li><p><m>32\div4=8</m> badges.</p></li>
+        <li><p>One pack leaves two winners out. Two packs supply twelve badges, with four to spare.</p></li>
+        <li><p>Two packs cost €4.80. Counting up to €5 gives 20 cent change.</p></li>
+        <li><p>One of the eight winners gives a chance of <m>\dfrac{1}{8}</m>. The other 24 players aren’t in this draw.</p></li>
+      </ol></p></solution>
+    </exercise>
+    <exercise xml:id="primary-fair-exit">
+      <title>Exit ticket · One change</title>
+      <statement>
+        <p>Keep the pause and the closing time. We can make one change. Either start ten minutes earlier or let five pupils play together in each five-minute turn. Can each plan give all forty pupils a turn?</p>
+        <p>There’s a final condition. Every pupil needs three throws and the helper can manage at most 14 throws in five minutes. Which plan would you choose? Write a two-sentence recommendation. Include the opening time.</p>
+      </statement>
+      <solution>
+        <p><em>Check the time.</em> Starting at 10:30 gives thirty minutes before the pause and twenty after. Six groups and four groups make ten groups of four. Starting at 10:40 gives eight groups of five. Both plans allow forty places on the timetable.</p>
+        <p><em>Check the throws.</em> A group of four needs <m>4\times3=12</m> throws. A group of five needs <m>5\times3=15</m>. The helper can manage only 14.</p>
+        <p><em>One possible reply.</em> Open at 10:30 so that ten groups of four can play. Each group needs twelve throws, whereas a group of five would need fifteen and the helper can manage only fourteen.</p>
+        <p>If both plans still look possible, draw one five-minute turn and cross off a box for every throw. Which pupil misses a throw?</p>
+      </solution>
+    </exercise>
+    <p>Return to <xref ref="primary-start" text="custom">the six starting questions</xref>. Pick one that made you stop. Can you explain it now in a picture and a sentence? Change one number so that the answer changes. Then change something else so that the answer stays the same.</p>
+    <p>Take this question with you into <xref ref="jc-looking-at-numbers" text="custom">Junior Cycle Number</xref>. When you say <q>one</q>, one of what?</p>
+  </section>
+</chapter>

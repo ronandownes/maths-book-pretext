@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="primary-number">
+  <title>Counting and calculating</title>
+  <introduction>
+    <p>Put three pairs of socks on a table. Ask two people to count what’s on the table. One says three. The other says six. Can both be right? Can you get a third correct answer without moving a sock?</p>
+    <p>Try saying <q>I counted …</q> and finish the sentence. Three pairs. Six socks. One collection. The last word matters as much as the number.</p>
+    <p><em>Are you ready?</em> Cover one pair. How many socks can you still see? If you said two, point to each thing you counted. Two pairs give you four socks.</p>
+    <p><em>Priors.</em> These are the ideas, words and skills you can already use. Here you need to be able to match one spoken number to each object. You can move each object as you count it.</p>
+    <p><em>Learning intention.</em> I can choose a unit, calculate with it and check that my answer makes sense in the story.</p>
+    <p>Start with <xref ref="primary-start" text="custom">six questions from across the recap</xref>. If you came back for one idea, choose it from the contents.</p>
+  </introduction>
+  <section xml:id="primary-start">
+    <title>Where shall I begin?</title>
+    <exercise xml:id="primary-start-check">
+      <title>Six questions to try</title>
+      <statement>
+        <p>Try these on paper or talk them through. Draw anything that helps. Whenever you can explain an answer, move on. Keep the question that made you stop.</p>
+        <p><ol>
+          <li><p>How many tens can you make from 103 sticks? What is left?</p></li>
+          <li><p>How many tables do 25 people need if each table seats four?</p></li>
+          <li><p>One quarter of a team of 16 is absent. How many are present?</p></li>
+          <li><p>Two identical full boxes and three loose crayons make 15 crayons. How many are in one box?</p></li>
+          <li><p>A square has sides of 3 metres. How much rope goes once around it?</p></li>
+          <li><p>A bag contains two black beads and one white bead, all the same size and shape. You pick one without looking, with each bead equally likely. Are the colours equally likely?</p></li>
+        </ol></p>
+      </statement>
+      <solution>
+        <p><ol>
+          <li><p>Ten tens make 100. Three singles remain. Explore <xref ref="primary-place-value" text="custom">bundling and exchanging</xref>.</p></li>
+          <li><p>Six tables seat 24. One person still needs a seat, so you need seven tables. Try <xref ref="primary-groups" text="custom">equal groups and leftovers</xref>.</p></li>
+          <li><p>Four groups of four make 16. One group is away. Three groups, or 12 people, are present. Revisit <xref ref="primary-fractions" text="custom">equal shares</xref>.</p></li>
+          <li><p>Set the three loose crayons aside. Share the other twelve equally. Each box holds six. See <xref ref="primary-equations" text="custom">what the equals sign says</xref>.</p></li>
+          <li><p>The rope runs along four edges of three metres each. You need twelve metres. Trace the boundary in <xref ref="primary-area" text="title"/>.</p></li>
+          <li><p>There are two ways to get black and only one to get white. Try <xref ref="primary-chance" text="title"/>.</p></li>
+        </ol></p>
+      </solution>
+    </exercise>
+    <p>Happy with all six? Take on <xref ref="primary-connections" text="title"/> or begin <xref ref="jc-looking-at-numbers" text="custom">Junior Cycle Number</xref>. Come back whenever you need a reminder.</p>
+  </section>
+
+  <section xml:id="primary-counting">
+    <title>What counts as one?</title>
+    <objectives><title>Learning intention</title><ul><li>I can distinguish a count, a position and a label, and count a collection without missing or repeating anything.</li></ul></objectives>
+    <p>In a race, the runner wearing 9 comes fourth. Six people finish. Could that be right? Which number tells you how many people finished ahead of that runner if nobody tied?</p>
+    <p><em>Priors.</em> Put six objects in a row. Touch one at a time as you count. Now start at the other end. Did you touch the same object fourth?</p>
+    <definition xml:id="primary-unit"><title>One of what?</title><statement>
+      <p>The <term>unit</term> is what we count as one. A <term>set</term> is a collection whose members we can identify. If your set consists of the finishers, a spectator does not belong to it.</p>
+      <p><em>Notation.</em> Read <m>6</m> finishers as <q>six finishers</q> and 4th as <q>fourth</q>. Six gives a quantity. Fourth gives a position. The 9 on a vest is a label. We cannot use it to decide how many runners there were.</p>
+    </statement></definition>
+    <p>There are three finishers ahead of the fourth runner. Give the same runner vest 2 instead. Which part of the story changes?</p>
+    <example>
+      <title>Two people kept the score</title>
+      <statement><p>Each time a point is scored, one person puts down a counter. A second person makes a tally mark. Do the two records agree?</p>
+        <image source="primary/score" width="92%"><shortdescription>Two groups of five counters and three singles. Below are two crossed bundles of five tally marks and three upright marks.</shortdescription></image>
+      </statement>
+      <solution>
+        <p>I match each group of five counters with one bundle of tallies. The sloping mark is the fifth mark in each bundle. Three single counters match three single strokes. Nothing remains unmatched.</p>
+        <p>Now I can read the score aloud. Five, ten, thirteen. Both records show <m>\boxed{13}</m> points. Spread out the counters. Which part of my argument still works?</p>
+      </solution>
+    </example>
+    <exercise xml:id="primary-counting-practice">
+      <title>Over to you</title>
+      <statement><p><ol>
+        <li><p>How many points do three complete bundles of five tallies show?</p></li>
+        <li><p>Draw 18 tallies. How many single marks are left outside complete bundles?</p></li>
+        <li><p>How many more marks will complete the next bundle after 18?</p></li>
+        <li><p>Eight runners finish without a tie. How many finish behind the third runner?</p></li>
+        <li><p>Pair up 17 counters. How many complete pairs are there?</p></li>
+        <li><p>Take all the pairs away. How many counters are left?</p></li>
+      </ol></p></statement>
+      <solution><p><ol>
+        <li><p>Count in fives. Five, ten, <m>15</m>.</p></li>
+        <li><p>Three bundles account for 15. There are <m>3</m> singles.</p></li>
+        <li><p>Marks 19 and 20 finish it. You need <m>2</m>.</p></li>
+        <li><p>Fourth through eighth gives <m>5</m>. Leave out the runner in third place.</p></li>
+        <li><p>Sixteen counters make <m>8</m> pairs.</p></li>
+        <li><p>Just <m>1</m>. A single counter cannot make another pair.</p></li>
+      </ol></p></solution>
+    </exercise>
+    <p>Make your own record in <url href="https://ronandownes.github.io/apps/number/stick-tally/">Sticks and tallies</url> or on paper. Let somebody else read it. What helps them see the total at a glance?</p>
+  </section>
+
+  <section xml:id="primary-place-value">
+    <title>What is the zero doing in 304?</title>
+    <objectives><title>Learning intention</title><ul><li>I can exchange ten units for one larger unit and explain the value of every digit.</li></ul></objectives>
+    <p>Write three hundred and four in digits. Now cover the zero. Read what you can see. Has covering a digit worth zero made a difference?</p>
+    <p><em>Priors.</em> In <xref ref="primary-counting" text="custom">the tally record</xref> you counted in fives. Join two fives to make one ten. Tie ten sticks with an elastic band. Put ten such bundles into a bag. How many sticks are in the bag?</p>
+    <definition><title>Place value</title><statement>
+      <p>A <term>digit</term> is one of the ten symbols from 0 to 9. Its position determines its <term>place value</term>. Moving a digit one place to the left makes its value ten times as great.</p>
+      <p><em>Notation.</em> The sign <m>+</m> means <q>plus</q>. The sign <m>=</m> means <q>has the same value as</q>. Read <m>304=300+4</m> in both directions. There are no loose tens in this arrangement. In 34 the 3 stands for three tens.</p>
+    </statement></definition>
+    <example>
+      <title>Can 304 have ten tens?</title>
+      <statement><p>Start with three bags of one hundred sticks and four single sticks. Someone wants ten bundles of ten. Can you hand them over?</p></statement>
+      <solution>
+        <p>I open one bag. I have changed the grouping. I still have every stick.</p>
+        <tabular halign="center">
+          <row header="yes"><cell>Hundreds</cell><cell>Tens</cell><cell>Ones</cell></row>
+          <row><cell>3</cell><cell>0</cell><cell>4</cell></row>
+          <row><cell>2</cell><cell>10</cell><cell>4</cell></row>
+        </tabular>
+        <p>Yes. The open bag supplies exactly ten bundles. Before I hand them over I have <m>200+100+4=304</m> sticks. Afterwards I have <m>\boxed{204}</m>.</p>
+      </solution>
+    </example>
+    <p>Here is a different question. How many <em>complete tens</em> are in 304? Open all three bags. You can make thirty tens and have four left. Compare that with the <em>digit in the tens place</em>.</p>
+    <exercise xml:id="primary-place-practice"><title>Over to you</title>
+      <statement><p><ol>
+        <li><p>What is the value of the 6 in 604?</p></li>
+        <li><p>What is the value of the 6 in 460?</p></li>
+        <li><p>Write five hundreds and seven ones as one number.</p></li>
+        <li><p>How many complete tens are in 507?</p></li>
+        <li><p>Write 4 hundreds, 12 tens and 6 ones as one number.</p></li>
+        <li><p>A counter reads 999. What does it read after one more count?</p></li>
+      </ol></p></statement>
+      <solution><p><ol>
+        <li><p>Six hundreds give <m>600</m>.</p></li>
+        <li><p>Six tens give <m>60</m>.</p></li>
+        <li><p><m>507</m>. Keep the tens place.</p></li>
+        <li><p>Five hundreds make <m>50</m> tens. The seven ones stay loose.</p></li>
+        <li><p>Exchange ten tens for a hundred. Five hundreds, two tens and six ones give <m>526</m>.</p></li>
+        <li><p><m>1\,000</m>. Ten ones make a ten, ten tens a hundred and ten hundreds a thousand.</p></li>
+      </ol></p></solution>
+    </exercise>
+    <p>Ask a partner for the value of each 4 in 4,044. Can you phrase three different questions about the same number whose answers are all four? Try asking for a digit rather than its value.</p>
+  </section>
+
+  <section xml:id="primary-line">
+    <title>Count the gaps</title>
+    <objectives><title>Learning intention</title><ul><li>I can work out the size of one step on a scale and find a missing label.</li></ul></objectives>
+    <p>Lay five pencils across your desk like the rungs of a ladder. How many spaces are there between the first and the last? Slide a finger along each space.</p>
+    <p><em>Priors.</em> Count forwards by ones from 8 to 14. Count backwards to 8. This time tap once for each <em>move</em>. The starting number costs no tap.</p>
+    <definition><title>A number line and its scale</title><statement>
+      <p>On a <term>number line</term>, equal lengths represent equal changes in number. The <term>origin</term> is zero. We can draw just the piece we need. Its first visible mark need not be zero.</p>
+      <p><em>Notation.</em> We read <m>14-8</m> as <q>fourteen minus eight</q>. Here subtraction gives the distance between 8 and 14. The <term>scale</term> tells us how much each gap represents.</p>
+    </statement></definition>
+    <example><title>Halfway between 8 and 14</title>
+      <statement><p>A strip of paper has seven equally spaced marks. Only the ends are labelled. What number goes under the middle mark?</p>
+        <image source="primary/gaps" width="90%"><shortdescription>Seven evenly spaced ticks from 8 to 14. A question mark sits under the fourth tick, three gaps from each end.</shortdescription></image>
+      </statement>
+      <solution>
+        <p>The change is <m>14-8=6</m>. I see six gaps, so each gap is worth one. Fold the strip so that 8 meets 14. The crease is three steps from 8.</p>
+        <p><m>8+3=\boxed{11}</m>. From the other end, <m>14-3=11</m>. Doubling 3 gives the distance between the ends. Halving 14 alone would give the midpoint from zero.</p>
+      </solution>
+    </example>
+    <exercise xml:id="primary-line-practice"><title>Over to you</title>
+      <statement><p>Keep the seven marks equally spaced. Change the end labels.</p><p><ol>
+        <li><p>From 0 to 12, what is one step worth?</p></li>
+        <li><p>From 0 to 12, what is the second mark from the left?</p></li>
+        <li><p>From 8 to 20, what is one step worth?</p></li>
+        <li><p>From 8 to 20, what is the middle number?</p></li>
+        <li><p>From 20 to 50, what comes one step before 50?</p></li>
+        <li><p>Start at 17 and take six steps of ten to the right. Where do you finish?</p></li>
+      </ol></p></statement>
+      <solution><p><ol>
+        <li><p>Six equal steps of <m>2</m> reach 12.</p></li>
+        <li><p>The first mark is zero. One move reaches <m>2</m>.</p></li>
+        <li><p><m>20-8=12</m>. Each of the six gaps still represents <m>2</m>.</p></li>
+        <li><p>Three steps of two from 8 give <m>14</m>.</p></li>
+        <li><p>Six fives make thirty. <m>50-5=45</m>.</p></li>
+        <li><p><m>17+60=77</m>. The ones digit stays the same.</p></li>
+      </ol></p></solution>
+    </exercise>
+    <p>Which ten lies closer to 74? Which to 76? Find the point where they are equally close. At 75 the two tens are equally close. We usually round 75 up to 80 when <xref ref="accuracy-intro" text="custom">rounding to the nearest ten</xref>.</p>
+  </section>
+
+  <section xml:id="primary-add-subtract">
+    <title>How far from 198 to 403?</title>
+    <objectives><title>Learning intention</title><ul><li>I can find a difference by counting up or by exchanging, then check it by adding.</li></ul></objectives>
+    <p>A school has collected 198 tokens. The target is 403. Before calculating, would another 200 be enough? What small change would make the question easier?</p>
+    <p><em>Priors.</em> On <xref ref="primary-line" text="custom">a number line</xref>, a jump from 198 to 200 is a jump of two. In <xref ref="primary-place-value" text="custom">a bundle of a hundred</xref> you can find ten tens.</p>
+    <definition><title>Sum, difference and inverse</title><statement>
+      <p>The <term>sum</term> is the total after adding. The <term>difference</term> between a larger number and a smaller one tells us how much more the larger one is. An <term>inverse operation</term> undoes another operation. Adding five and then subtracting five brings you back to your starting number.</p>
+      <p><em>Notation.</em> Read <m>9-5=4</m> as <q>nine minus five equals four</q>. The same three numbers give <m>5+4=9</m>. Which sentence answers <q>How much more?</q> Which checks it?</p>
+    </statement></definition>
+    <example>
+      <title>One question, two ways to see it</title>
+      <statement><p>How many more tokens does the school need to reach 403?</p></statement>
+      <solution>
+        <p><em>Count up.</em> I add two to get to 200. Another 200 gets me to 400. Three more will do it.</p>
+        <p><md>2+200+3=\boxed{205}</md></p>
+        <p><em>Exchange.</em> I can also start with 403 and take away 198. I need eight ones. I open one hundred into ten tens, then one ten into ten ones.</p>
+        <tabular halign="center">
+          <row header="yes"><cell>Hundreds</cell><cell>Tens</cell><cell>Ones</cell></row>
+          <row><cell>4</cell><cell>0</cell><cell>3</cell></row>
+          <row><cell>3</cell><cell>10</cell><cell>3</cell></row>
+          <row><cell>3</cell><cell>9</cell><cell>13</cell></row>
+        </tabular>
+        <p>Each row is still worth 403. Now I can take eight ones from thirteen, nine tens from nine tens and one hundred from three hundreds. That leaves two hundreds, no tens and five ones.</p>
+        <p><em>Check.</em> <m>198+205=403</m>. My first guess of 200 fell short by five.</p>
+      </solution>
+    </example>
+    <exercise xml:id="primary-add-practice"><title>Over to you</title>
+      <statement><p><ol>
+        <li><p>How far is it from 97 to 100?</p></li>
+        <li><p>How far is it from 97 to 106?</p></li>
+        <li><p>Find <m>106-9</m>.</p></li>
+        <li><p>Find <m>398+27</m>. Can you make 400 first?</p></li>
+        <li><p>Find <m>502-186</m>.</p></li>
+        <li><p>Which number added to 296 gives 701?</p></li>
+      </ol></p></statement>
+      <solution><p><ol>
+        <li><p><m>97+3=100</m>. Three steps.</p></li>
+        <li><p>Three to 100, then six more. <m>3+6=9</m>.</p></li>
+        <li><p><m>97</m>. Use the previous journey in reverse.</p></li>
+        <li><p>Use two of the 27 to make 400. <m>400+25=425</m>.</p></li>
+        <li><p>From 186 to 200 takes 14. From 200 to 502 takes 302. <m>14+302=316</m>.</p></li>
+        <li><p>Four to 300 and another 401 give <m>405</m>. Check that <m>296+405=701</m>.</p></li>
+      </ol></p></solution>
+    </exercise>
+    <p>Suppose I add two to <em>both</em> end numbers in our token problem. What happens to the distance? Slide both fingers two places along your line to show why.</p>
+  </section>
+
+  <section xml:id="primary-groups">
+    <title>How many groups? How many in each?</title>
+    <objectives><title>Learning intention</title><ul><li>I can show two meanings of division, link them to multiplication and decide what to do with a remainder.</li></ul></objectives>
+    <p>Give one person 24 counters and four plates. Give another 24 counters and the instruction <q>Put four on each plate.</q> Will they need the same number of plates if the first person shares the counters equally among all four?</p>
+    <p><em>Priors.</em> Start by <xref ref="primary-counting" text="custom">counting one object at a time</xref>. Can you count a whole row in one go? If a row has six counters, add six for each new row.</p>
+    <definition><title>Equal groups</title><statement>
+      <p>An <term>array</term> arranges objects in rows and columns. Multiplication finds the total when we know how many equal groups there are and the number in each. The total is the <term>product</term>.</p>
+      <p><em>Notation.</em> Read <m>4\times6=24</m> as <q>four times six equals twenty-four</q>. Read <m>24\div4=6</m> as <q>twenty-four divided by four equals six</q>. Division undoes multiplication by a number other than zero.</p>
+      <p>When we make as many full groups as we can, the number left over is the <term>remainder</term>. If we have enough left to fill another group, we have more grouping to do.</p>
+    </statement></definition>
+    <example>
+      <title>Point to the six</title>
+      <statement>
+        <p>Use the same picture to answer both plate questions. Where can you see the six each time?</p>
+        <image source="primary/array" width="82%"><shortdescription>Two copies of the same four rows of six dots. The left picture encloses each row, and the right picture encloses each column.</shortdescription></image>
+      </statement>
+      <solution>
+        <p>On the left, each row goes on one plate. There are four plates and <m>\boxed{6}</m> counters on each. On the right, each column goes on one plate. There are four counters on each of <m>\boxed{6}</m> plates.</p>
+        <p>Both answers come from <m>24\div4=6</m>. Listen for the word after <q>six</q>. It tells you what the question was.</p>
+        <p>Now add two counters. You can still fill only six plates with four on each. Check the total by multiplying, then adding what is left. <m>6\times4+2=26</m>.</p>
+      </solution>
+    </example>
+    <definition><title>Factor and multiple</title><statement>
+      <p>When a positive whole number divides another whole number exactly, the divisor is a <term>factor</term> of that number. The number divided is a <term>multiple</term> of the divisor.</p>
+      <p><em>Notation.</em> <m>24=4\times6</m> says that 4 and 6 are factors of 24. Say it the other way round. Twenty-four is a multiple of four. Twenty-six is not a multiple of four because two remain.</p>
+    </statement></definition>
+    <exercise xml:id="primary-groups-practice"><title>Over to you</title>
+      <statement><p><ol>
+        <li><p>How many counters are in five rows of seven?</p></li>
+        <li><p>Share 35 counters equally among seven people. How many each?</p></li>
+        <li><p>Put 35 counters into bags of five. How many bags?</p></li>
+        <li><p>Make full groups of five from 38. How many are left over?</p></li>
+        <li><p>What is the smallest multiple of five greater than 38?</p></li>
+        <li><p>How many positive factors does 18 have? Use rectangles.</p></li>
+      </ol></p></statement>
+      <solution><p><ol>
+        <li><p><m>5\times7=35</m> counters.</p></li>
+        <li><p><m>35\div7=5</m> counters each.</p></li>
+        <li><p><m>35\div5=7</m> bags.</p></li>
+        <li><p>Seven fives use 35. <m>38-35=3</m> remain.</p></li>
+        <li><p>The next full group gives <m>8\times5=40</m>.</p></li>
+        <li><p>Use one row of 18, two rows of 9 and three rows of 6. Four rows leave two over. A shorter side of five or more would require at least 25 counters. The six factors are 1, 2, 3, 6, 9 and 18.</p></li>
+      </ol></p></solution>
+    </exercise>
+    <exercise xml:id="primary-number-exit"><title>Exit ticket · The last two eggs</title>
+      <statement><p>A grower has 50 eggs. Each carton holds six. How many full cartons can the grower sell? How many cartons will carry all the eggs? Explain why two correct answers differ by one.</p></statement>
+      <solution><p>Eight full cartons hold <m>8\times6=48</m> eggs. The remaining two need a ninth carton. Only <m>\boxed{8}</m> cartons are full, and <m>\boxed{9}</m> are needed for transport. If you got the same answer twice, point to where the last two eggs go.</p></solution>
+    </exercise>
+    <p>Keep the 24 counters. What changes if you share them among three people? Take that question into <xref ref="primary-shares" text="title"/>. For more arrays, explore <xref ref="looking-factors" text="title"/>.</p>
+  </section>
+</chapter>

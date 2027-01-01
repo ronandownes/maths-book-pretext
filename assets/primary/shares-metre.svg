@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" role="img" aria-labelledby="title">
+  <title id="title">Ten centimetre intervals between 0.60 and 0.70 metres</title>
+  <rect width="960" height="230" fill="white"/>
+  <g font-family="DejaVu Sans, sans-serif" font-size="28" fill="#141b24">
+    <text x="125" y="37" text-anchor="end">Metres</text>
+    <text x="125" y="153" text-anchor="end">cm</text>
+    <path d="M180 94H900" stroke="#141b24" stroke-width="4"/>
+    <path d="M180 69v50" stroke="#141b24" stroke-width="3"/>
+    <text x="180" y="37" text-anchor="middle" fill="#104f93">0.60</text>
+    <text x="180" y="153" text-anchor="middle">60</text>
+    <path d="M252 78v32" stroke="#141b24" stroke-width="3"/>
+    <text x="252" y="153" text-anchor="middle">61</text>
+    <path d="M324 78v32" stroke="#141b24" stroke-width="3"/>
+    <text x="324" y="37" text-anchor="middle" fill="#104f93">0.62</text>
+    <text x="324" y="153" text-anchor="middle">62</text>
+    <path d="M396 78v32" stroke="#141b24" stroke-width="3"/>
+    <text x="396" y="153" text-anchor="middle">63</text>
+    <path d="M468 78v32" stroke="#141b24" stroke-width="3"/>
+    <text x="468" y="37" text-anchor="middle" fill="#104f93">0.64</text>
+    <text x="468" y="153" text-anchor="middle">64</text>
+    <path d="M540 69v50" stroke="#141b24" stroke-width="3"/>
+    <text x="540" y="153" text-anchor="middle">65</text>
+    <path d="M612 78v32" stroke="#141b24" stroke-width="3"/>
+    <text x="612" y="37" text-anchor="middle" fill="#104f93">0.66</text>
+    <text x="612" y="153" text-anchor="middle">66</text>
+    <path d="M684 78v32" stroke="#141b24" stroke-width="3"/>
+    <text x="684" y="153" text-anchor="middle">67</text>
+    <path d="M756 78v32" stroke="#141b24" stroke-width="3"/>
+    <text x="756" y="37" text-anchor="middle" fill="#104f93">0.68</text>
+    <text x="756" y="153" text-anchor="middle">68</text>
+    <path d="M828 78v32" stroke="#141b24" stroke-width="3"/>
+    <text x="828" y="153" text-anchor="middle">69</text>
+    <path d="M900 69v50" stroke="#141b24" stroke-width="3"/>
+    <text x="900" y="37" text-anchor="middle" fill="#104f93">0.70</text>
+    <text x="900" y="153" text-anchor="middle">70</text>
+    <path d="M828 71l-10 -20h20Z" fill="#155c3a"/>
+    <path d="M828 167v19" stroke="#155c3a" stroke-width="4"/>
+    <text x="828" y="218" fill="#155c3a" text-anchor="middle">Needed</text>
+  </g>
+</svg>

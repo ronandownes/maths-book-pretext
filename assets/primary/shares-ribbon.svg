@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="295" viewBox="0 0 960 295" role="img" aria-labelledby="title">
+  <title id="title">One third and one quarter measured in twelfths</title>
+  <rect width="960" height="295" fill="white"/>
+  <g font-family="DejaVu Sans, sans-serif" font-size="28" fill="#141b24">
+    <text x="192" y="50" text-anchor="end">One third</text>
+    <path d="M216 22L228 10M216 34L240 10M216 46L252 10M216 58L264 10M216 70L276 10M228 70L288 10M240 70L300 10M252 70L312 10M264 70L324 10M276 70L336 10M288 70L348 10M300 70L360 10M312 70L372 10M324 70L384 10M336 70L396 10M348 70L408 10M360 70L420 10M372 70L432 10M384 70L444 10M396 70L456 10M408 70L456 22M420 70L456 34M432 70L456 46M444 70L456 58" fill="none" stroke="#28629f" stroke-width="2.5"/>
+    <rect x="216" y="10" width="720" height="60" fill="none" stroke="#131a23" stroke-width="3"/>
+    <path d="M276 10v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <path d="M336 10v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <path d="M396 10v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <path d="M456 10v60" fill="none" stroke="#141b24" stroke-width="5"/>
+    <path d="M516 10v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <path d="M576 10v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <path d="M636 10v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <path d="M696 10v60" fill="none" stroke="#141b24" stroke-width="5"/>
+    <path d="M756 10v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <path d="M816 10v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <path d="M876 10v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <text x="192" y="132" text-anchor="end">One quarter</text>
+    <path d="M223 99h1M223 114h1M223 129h1M223 144h1M238 99h1M238 114h1M238 129h1M238 144h1M253 99h1M253 114h1M253 129h1M253 144h1M268 99h1M268 114h1M268 129h1M268 144h1M283 99h1M283 114h1M283 129h1M283 144h1M298 99h1M298 114h1M298 129h1M298 144h1M313 99h1M313 114h1M313 129h1M313 144h1M328 99h1M328 114h1M328 129h1M328 144h1M343 99h1M343 114h1M343 129h1M343 144h1M358 99h1M358 114h1M358 129h1M358 144h1M373 99h1M373 114h1M373 129h1M373 144h1M388 99h1M388 114h1M388 129h1M388 144h1" fill="none" stroke="#176242" stroke-linecap="round" stroke-width="5"/>
+    <rect x="216" y="92" width="720" height="60" fill="none" stroke="#131a23" stroke-width="3"/>
+    <path d="M276 92v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <path d="M336 92v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <path d="M396 92v60" fill="none" stroke="#141b24" stroke-width="5"/>
+    <path d="M456 92v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <path d="M516 92v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <path d="M576 92v60" fill="none" stroke="#141b24" stroke-width="5"/>
+    <path d="M636 92v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <path d="M696 92v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <path d="M756 92v60" fill="none" stroke="#141b24" stroke-width="5"/>
+    <path d="M816 92v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <path d="M876 92v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <text x="192" y="214" text-anchor="end">Together</text>
+    <path d="M216 186L228 174M216 198L240 174M216 210L252 174M216 222L264 174M216 234L276 174M228 234L288 174M240 234L300 174M252 234L312 174M264 234L324 174M276 234L336 174M288 234L348 174M300 234L360 174M312 234L372 174M324 234L384 174M336 234L396 174M348 234L408 174M360 234L420 174M372 234L432 174M384 234L444 174M396 234L456 174M408 234L456 186M420 234L456 198M432 234L456 210M444 234L456 222" fill="none" stroke="#28629f" stroke-width="2.5"/>
+    <path d="M463 181h1M463 196h1M463 211h1M463 226h1M478 181h1M478 196h1M478 211h1M478 226h1M493 181h1M493 196h1M493 211h1M493 226h1M508 181h1M508 196h1M508 211h1M508 226h1M523 181h1M523 196h1M523 211h1M523 226h1M538 181h1M538 196h1M538 211h1M538 226h1M553 181h1M553 196h1M553 211h1M553 226h1M568 181h1M568 196h1M568 211h1M568 226h1M583 181h1M583 196h1M583 211h1M583 226h1M598 181h1M598 196h1M598 211h1M598 226h1M613 181h1M613 196h1M613 211h1M613 226h1M628 181h1M628 196h1M628 211h1M628 226h1" fill="none" stroke="#176242" stroke-linecap="round" stroke-width="5"/>
+    <rect x="216" y="174" width="720" height="60" fill="none" stroke="#131a23" stroke-width="3"/>
+    <path d="M276 174v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <path d="M336 174v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <path d="M396 174v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <path d="M456 174v60" fill="none" stroke="#141b24" stroke-width="5"/>
+    <path d="M516 174v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <path d="M576 174v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <path d="M636 174v60" fill="none" stroke="#141b24" stroke-width="5"/>
+    <path d="M696 174v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <path d="M756 174v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <path d="M816 174v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <path d="M876 174v60" fill="none" stroke="#596574" stroke-width="1.5"/>
+    <path d="M576 234v16" stroke="#141b24" stroke-width="4"/>
+    <text x="576" y="280" text-anchor="middle">Halfway</text>
+  </g>
+</svg>

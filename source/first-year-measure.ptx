@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="first-year-measure"><title>Area, Perimeter and Volume</title>
 <section xml:id="first-year-measure-start"><title>Build with tiles and cubes</title>
+  <p><em>Primary recap.</em> Can you <xref ref="primary-area" text="custom">decide whether to count edges, squares or cubes</xref>?</p>
   <p><em>Priors · <url href="https://ronandownes.github.io/learning-outcomes/primary.html?subject=maths#measuring">Measuring</url>.</em> Run a finger around one square tile, then cover its face with your hand. Which would you measure in centimetres and which in square centimetres? Explain your choice.</p>
   <p>Make two rectangles with twelve square tiles. Must they have the same distance around the edge?</p>
   <p>A three-by-four rectangle covers 12 unit squares. Its boundary measures <m>3+4+3+4=14</m> units. A two-by-six rectangle has the same area and a perimeter of 16 units.</p>

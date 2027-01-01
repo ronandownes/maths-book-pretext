@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="primary-space">
+  <title>Measures, Shape and Space</title>
+  <introduction>
+    <p>We’re getting ready for the school plant sale. I ask you how big a flowerpot is. You tell me it’s 12. What else do I need to know? Would adding the word <q>centimetres</q> settle it?</p>
+    <p><em>Are you ready?</em> Draw a pot. Show me two different lengths I might be asking about. Now draw three rows of five pots. How many pots altogether? How many half-litres would fill a two-litre jug?</p>
+    <p><em>Check your Priors.</em> You might have marked the height and the distance across the top. Each row adds five, so there are 15 pots. Two halves make one litre, so four halves fill the jug. If you got stuck, revisit <xref ref="primary-groups" text="title"/> or <xref ref="primary-fractions" text="title"/>.</p>
+    <p><em>Learning intention.</em> I can show what I’m measuring, choose a unit and use my measurements to decide what will fit and what we can afford.</p>
+  </introduction>
+
+  <section xml:id="primary-measuring">
+    <title>Where does the ruler start?</title>
+    <objectives><title>Learning intention</title><ul><li>I can measure from a mark other than zero and express a measurement in another unit.</li></ul></objectives>
+    <p>The end of my ruler has snapped off. The first number I can see is 3. Can I still measure a plant label accurately?</p>
+    <p><em>Priors.</em> Draw a number line from 3 to 7. Touch each mark. Now run your finger along each gap. Did you find five marks but only four gaps? Which count gives the distance?</p>
+    <definition xml:id="primary-measure-units">
+      <title>Measuring in equal units</title>
+      <statement>
+        <p>A <term>unit</term> is an amount we agree to use as one. To measure a length, imagine laying copies of the unit end to end, with no gaps or overlaps.</p>
+        <p><em>Notation.</em> Read <m>5\,\text{cm}</m> as <q>five centimetres</q>. One centimetre is 10 millimetres (mm). A metre (m) is 100 centimetres. A kilometre (km) is 1,000 metres.</p>
+        <p>A balance measures <term>mass</term>. A kilogram (kg) is 1,000 grams (g). The <term>capacity</term> of a container is how much it can hold when full. A litre (L) is 1,000 millilitres (mL).</p>
+      </statement>
+    </definition>
+    <p>Lift a half-full bottle. Pour some water out. The bottle and water together now have less mass. Has the bottle’s capacity changed? Finish the sentence <q>The bottle still holds up to …</q></p>
+    <example xml:id="primary-broken-ruler">
+      <title>The broken ruler</title>
+      <statement>
+        <p>A label starts at the 3 cm mark and ends at the 11 cm mark. Estimate its length to the nearest ten centimetres, then find its exact length in millimetres.</p>
+      </statement>
+      <solution>
+        <p>Ten centimetres would take me from 3 to 13. The label ends just 2 cm short of that, so 10 cm is a good estimate.</p>
+        <p>I count from 3 to 4 as my first centimetre. The last centimetre runs from 10 to 11. I can subtract the starting reading to count all the gaps.</p>
+        <p><md>11-3=8</md></p>
+        <p>I have 8 centimetres, each made up of 10 millimetres.</p>
+        <p><md>8\times10=\boxed{80\,\text{mm}}</md></p>
+        <p>Slide the label along by 2 cm. It now runs from 5 to 13. Check that you get the same length.</p>
+      </solution>
+    </example>
+    <exercise xml:id="primary-measuring-practice">
+      <title>Over to you</title>
+      <statement>
+        <p><ol>
+          <li><p>A twig runs from 4 cm to 13 cm. How long is it?</p></li>
+          <li><p>How many millimetres long is a 6 cm leaf?</p></li>
+          <li><p>Write 1.4 metres in centimetres.</p></li>
+          <li><p>How many grams are in a quarter of a kilogram?</p></li>
+          <li><p>Express 1 L and 75 mL in millilitres.</p></li>
+          <li><p>A 2 L jug contains 650 mL. How much more will it hold?</p></li>
+        </ol></p>
+      </statement>
+      <solution>
+        <p><ol>
+          <li><p><m>13-4=9</m> cm. The reading 13 tells you where the twig ends.</p></li>
+          <li><p><m>6\times10=60</m> mm. A smaller unit takes more copies.</p></li>
+          <li><p>One metre gives 100 cm. Four tenths add 40 cm, making 140 cm.</p></li>
+          <li><p><m>1\,000\div4=250</m> g. Four bags of this mass make a kilogram.</p></li>
+          <li><p><m>1\,000+75=1\,075</m> mL.</p></li>
+          <li><p><m>2\,000-650=1\,350</m> mL. Express both amounts in the same unit first.</p></li>
+        </ol></p>
+      </solution>
+    </exercise>
+  </section>
+
+  <section xml:id="primary-time-money">
+    <title>Two ways to count up</title>
+    <objectives><title>Learning intention</title><ul><li>I can count on to the next hour or euro to find a difference.</li></ul></objectives>
+    <p>The clock goes from 09:45 to 10:10. The cash box goes from €9.45 to €10.10. I see the same digits. Will I get the same number of minutes as cents?</p>
+    <p><em>Priors.</em> Count up from 45 to 60. Now count up from 45 to 100. Which count might help you work out what a customer gets back?</p>
+    <definition xml:id="primary-elapsed">
+      <title>Elapsed time and change</title>
+      <statement>
+        <p><term>Elapsed time</term> is the time that passes between two moments. <term>Change</term> is the money you get back when you pay more than the price.</p>
+        <p><em>Notation.</em> Read 09:45 as <q>nine forty-five in the morning</q>. The colon separates hours and minutes. An hour has 60 minutes. On the 24-hour clock, noon is 12:00. An hour later it’s 13:00, one in the afternoon.</p>
+        <p>Read €9.45 as <q>nine euro and forty-five cent</q>. The point separates whole euro from fractions of a euro. One euro has 100 cent.</p>
+      </statement>
+    </definition>
+    <example xml:id="primary-stall">
+      <title>What happened at the stall?</title>
+      <statement>
+        <p>Between 09:45 and 10:10, one customer paid the exact price for a seedling. No other money went in or out. The cash in the box rose from €9.45 to €10.10. How much time passed and how much did the seedling cost?</p>
+      </statement>
+      <solution>
+        <p>I draw two lines. On the first I mark 10 o’clock between the two times. On the second I mark ten euro between the two amounts. Try drawing them before you read on.</p>
+        <p>From 09:45 to 10:00 takes 15 minutes. I need another 10 minutes to reach 10:10.</p>
+        <p><md>15+10=\boxed{25\text{ minutes}}</md></p>
+        <p>From €9.45 to €10 takes 55 cent. Another 10 cent brings the total to €10.10.</p>
+        <p><md>55+10=\boxed{65\text{ cent}}</md></p>
+        <p>Check with coins. Add 50 cent, then 10 cent, then 5 cent to €9.45. Do you reach €10.10?</p>
+      </solution>
+    </example>
+    <exercise xml:id="primary-time-practice">
+      <title>Over to you</title>
+      <statement>
+        <p><ol>
+          <li><p>How many minutes pass from 11:35 to noon?</p></li>
+          <li><p>How much change do you get from €12 for an €11.35 purchase?</p></li>
+          <li><p>What time is 35 minutes after 14:40?</p></li>
+          <li><p>What is 35 cent more than €14.40?</p></li>
+          <li><p>A shift ends at 16:05 after 50 minutes. When did it start?</p></li>
+          <li><p>Three pots cost €1.85 each. Find the change from €10.</p></li>
+        </ol></p>
+      </statement>
+      <solution>
+        <p><ol>
+          <li><p><m>60-35=25</m> minutes.</p></li>
+          <li><p><m>100-35=65</m> cent. Compare the first two answers.</p></li>
+          <li><p>Allow 20 minutes to reach 15:00. The remaining 15 take you to 15:15.</p></li>
+          <li><p><m>40+35=75</m> cent, giving €14.75.</p></li>
+          <li><p>Go back 5 minutes to 16:00, then 45 minutes to 15:15.</p></li>
+          <li><p>Three pots cost €5.55. Count up 45 cent to €6, then €4 more. You get €4.45.</p></li>
+        </ol></p>
+      </solution>
+    </exercise>
+  </section>
+
+  <section xml:id="primary-shape">
+    <title>Which folds match?</title>
+    <objectives><title>Learning intention</title><ul><li>I can describe a slide or a turn and test whether a fold makes two halves match.</li></ul></objectives>
+    <p>Which price card will close neatly with no paper sticking out if you fold it along the dotted line? Predict first. Then make the two cards and try it.</p>
+    <p><em>Priors.</em> A quarter is one of four equal parts. Face the door and make a quarter turn to your right. Where are you facing now? How many more quarter turns to the right will bring you back to face the door? Try it. You should need three.</p>
+    <figure xml:id="primary-card-figure">
+      <caption>Draw the two cards on spare paper using these measurements.</caption>
+      <image source="primary/space-folds" width="85%"><shortdescription>Card A is 12 cm wide and 8 cm high. Card B is 8 cm wide and 8 cm high. A dotted line joins the bottom left corner to the top right corner on each card.</shortdescription></image>
+    </figure>
+    <definition xml:id="primary-turns">
+      <title>Angles, rectangles and symmetry</title>
+      <statement>
+        <p>An <term>angle</term> measures a turn. A quarter turn makes a <term>right angle</term>. Check a corner of each card against the corner of your copy.</p>
+        <p><em>Notation.</em> Read <m>90^\circ</m> as <q>ninety degrees</q>. That’s a quarter turn. A half turn measures <m>180^\circ</m> and a full turn measures <m>360^\circ</m>.</p>
+        <p>A <term>rectangle</term> is a flat, closed shape with four straight sides and four right angles. A <term>square</term> is a rectangle with all four sides equal. Both cards are rectangles. Only B is a square.</p>
+        <p>A <term>diagonal</term> joins opposite corners of a rectangle. A <term>line of symmetry</term> is a fold line that makes the two halves match exactly.</p>
+      </statement>
+    </definition>
+    <example xml:id="primary-card-symmetry">
+      <title>Two equal halves</title>
+      <statement>
+        <p>Both diagonals shown divide their card into two equal triangles. Must each diagonal be a line of symmetry?</p>
+      </statement>
+      <solution>
+        <p>I hold the bottom left corner still. On A the bottom edge folds towards the left edge. One is 12 cm long and the other is 8 cm. They cannot match. On B both edges are 8 cm and the two corners off the fold land on one another.</p>
+        <p>Only B matches along this fold. Open A again and try folding left to right, then top to bottom. Both folds work. A has <m>\boxed{2}</m> lines of symmetry.</p>
+      </solution>
+    </example>
+    <p>Put A on squared paper with its long sides running from left to right. Mark the top left corner. Slide the whole card three squares right and one up, without turning it. Now take it back to the start. Keep a finger on the marked corner and turn the card around that point. Which movement left the marked corner in place?</p>
+    <definition xml:id="primary-motion"><title>Two ways to move a card</title><statement>
+      <p>A <term>translation</term> slides every point the same distance in the same direction. A <term>rotation</term> turns the card about a fixed point, here the marked corner.</p>
+      <p><em>Notation.</em> A <m>90^\circ</m> rotation is a quarter turn. To tell someone exactly how to move the card, give the fixed point and the direction of turn too.</p>
+    </statement></definition>
+    <exercise xml:id="primary-shape-practice">
+      <title>Over to you</title>
+      <statement>
+        <p><ol>
+          <li><p>How many degrees are in three quarter turns to the right?</p></li>
+          <li><p>Face north. Which way do you face after a quarter turn to the left?</p></li>
+          <li><p>How many right angles does A have after you rotate it a little?</p></li>
+          <li><p>How many lines of symmetry does B have?</p></li>
+          <li><p>Describe the translation that undoes the slide on the squared paper.</p></li>
+          <li><p>Turn A through a quarter turn from its starting position on the paper. How wide is it now?</p></li>
+        </ol></p>
+      </statement>
+      <solution>
+        <p><ol>
+          <li><p><m>3\times90^\circ=270^\circ</m>.</p></li>
+          <li><p>West. On a map with north at the top, point up and turn left.</p></li>
+          <li><p>Four. The card turned. Its corners kept their shape.</p></li>
+          <li><p>Four. Try the folds from left to right and top to bottom. Try both diagonals too.</p></li>
+          <li><p>Three squares left and one down. Every corner returns to its starting point.</p></li>
+          <li><p>8 cm. The short sides now run across the page.</p></li>
+        </ol></p>
+      </solution>
+    </exercise>
+    <p>Take the same slide to a grid in <xref ref="first-year-transformations-start" text="title"/>.</p>
+  </section>
+
+  <section xml:id="primary-area">
+    <title>Around, across and inside</title>
+    <objectives><title>Learning intention</title><ul><li>I can decide whether to count edges, squares or cubes and give the correct unit.</li></ul></objectives>
+    <p>Lay out 24 square tiles as shown. You have just enough string to fit around A. If you rearrange the same tiles to make B, will the string fit?</p>
+    <p><em>Priors.</em> Run a finger around one tile. Cover the face of the tile with your thumb. Now point to one row of tiles. How many rows of that size do you see?</p>
+    <figure xml:id="primary-tile-figure">
+      <caption>Each tile measures one centimetre along each edge.</caption>
+      <image source="primary/space-tiles" width="85%"><shortdescription>Rectangle A has four rows of six square tiles. Rectangle B has three rows of eight of the same tiles. A heavy line follows the outside of each rectangle.</shortdescription></image>
+    </figure>
+    <definition xml:id="primary-dimensions">
+      <title>Perimeter, area and volume</title>
+      <statement>
+        <p><term>Perimeter</term> is the distance around the boundary. <term>Area</term> measures how much surface is covered. <term>Volume</term> measures how much space something occupies.</p>
+        <p><em>Notation.</em> Read <m>1\,\text{cm}</m> as <q>one centimetre</q>, the length of one tile edge. Read <m>1\,\text{cm}^2</m> as <q>one square centimetre</q>, the area of its face. Build a cube with edges that long. Its volume is <m>1\,\text{cm}^3</m>, read as <q>one cubic centimetre</q>.</p>
+      </statement>
+    </definition>
+    <example xml:id="primary-string">
+      <title>Will the string reach?</title>
+      <statement>
+        <p>Compare the area and perimeter of the two rectangles. How much more string, if any, does B need?</p>
+      </statement>
+      <solution>
+        <p>I count rows. A covers <m>4\times6=24</m> square centimetres. B covers <m>3\times8=24</m> square centimetres too.</p>
+        <p>For string I count exposed edges. I leave out every edge where two tiles touch.</p>
+        <p><md>6+4+6+4=20\,\text{cm}</md></p>
+        <p><md>8+3+8+3=22\,\text{cm}</md></p>
+        <p>B needs <m>\boxed{2\,\text{cm}}</m> more string. Can you point to the two sides that grew and the two that shrank?</p>
+      </solution>
+    </example>
+    <p>Replace each tile in A with a one-centimetre cube. One layer takes 24 cubes. Put a second layer on top. The base still covers <m>24\,\text{cm}^2</m>. You now have <m>48\,\text{cm}^3</m> of blocks.</p>
+    <exercise xml:id="primary-area-practice">
+      <title>Over to you</title>
+      <statement>
+        <p>Use a rectangle 5 cm long and 3 cm wide for the first four questions.</p>
+        <p><ol>
+          <li><p>Find its perimeter.</p></li>
+          <li><p>Find its area.</p></li>
+          <li><p>Build a solid block on that base, 4 cm high. Find its volume.</p></li>
+          <li><p>How much volume does one more centimetre of height add?</p></li>
+          <li><p>A square has perimeter 20 cm. How long is one side?</p></li>
+          <li><p>Make a rectangle with 24 tiles in two equal rows. Find the perimeter.</p></li>
+        </ol></p>
+      </statement>
+      <solution>
+        <p><ol>
+          <li><p><m>5+3+5+3=16</m> cm. Trace all four sides.</p></li>
+          <li><p><m>3\times5=15</m> square centimetres.</p></li>
+          <li><p>Four layers give <m>4\times15=60</m> cubic centimetres.</p></li>
+          <li><p>One layer adds 15 cubes, or <m>15\,\text{cm}^3</m>.</p></li>
+          <li><p><m>20\div4=5</m> cm. All four sides are equal.</p></li>
+          <li><p>Each row has 12 tiles. Around the outside, <m>12+2+12+2=28</m> cm.</p></li>
+        </ol></p>
+      </solution>
+    </exercise>
+    <exercise xml:id="primary-space-exit">
+      <title>Exit ticket · Enough compost?</title>
+      <statement>
+        <p>Our planting box has straight upright sides. The rectangular base measures 40 cm by 25 cm on the inside. We need compost 12 cm deep. A 5 L bag costs €2.40. We have €7. Can we buy enough if we can only buy whole bags?</p>
+        <p>One litre fills <m>1\,000\,\text{cm}^3</m>. Assume the compost stays loose and none spills. Draw the box. Mark the three lengths. Explain what you need to find before you can use the price.</p>
+      </statement>
+      <solution>
+        <p><em>P1: Understand the problem.</em> I need the volume of compost. The shop sells it by the bag. My answer must say whether €7 covers the cost.</p>
+        <p><em>Plan.</em> I’ll work out what a layer 1 cm deep holds and then count layers.</p>
+        <p><em>Carry out the plan.</em> The base covers <m>40\times25=1\,000</m> square centimetres. Each layer holds 1,000 cubic centimetres, or one litre. I need 12 litres.</p>
+        <p>Two bags give 10 L. Three give 15 L. Three bags cost <m>3\times2.40=7.20</m> euro. We’re <m>\boxed{20\text{ cent}}</m> short.</p>
+        <p><em>Look back.</em> If you priced exactly 12 litres, check what the shop will sell you. With €7 we can buy two bags. Show on your sketch why they fill the box to a depth of only 10 cm.</p>
+        <p>Try twelve tiles in <xref ref="first-year-measure-start" text="title"/>.</p>
+      </solution>
+    </exercise>
+  </section>
+</chapter>

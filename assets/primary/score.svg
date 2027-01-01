@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="156" viewBox="0 0 680 156" role="img" aria-labelledby="score-title">
+<title id="score-title">Compare the groups of counters and tally marks</title>
+<rect width="680" height="156" fill="white"/>
+<circle cx="65" cy="38" r="10" fill="#172f41"/>
+<circle cx="99" cy="38" r="10" fill="#172f41"/>
+<circle cx="133" cy="38" r="10" fill="#172f41"/>
+<circle cx="167" cy="38" r="10" fill="#172f41"/>
+<circle cx="201" cy="38" r="10" fill="#172f41"/>
+<path d="M77 82 L77 130" stroke="#0054bb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M111 82 L111 130" stroke="#0054bb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M145 82 L145 130" stroke="#0054bb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M179 82 L179 130" stroke="#0054bb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M61 126 L197 86" stroke="#0054bb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<circle cx="308" cy="38" r="10" fill="#172f41"/>
+<circle cx="342" cy="38" r="10" fill="#172f41"/>
+<circle cx="376" cy="38" r="10" fill="#172f41"/>
+<circle cx="410" cy="38" r="10" fill="#172f41"/>
+<circle cx="444" cy="38" r="10" fill="#172f41"/>
+<path d="M320 82 L320 130" stroke="#0054bb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M354 82 L354 130" stroke="#0054bb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M388 82 L388 130" stroke="#0054bb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M422 82 L422 130" stroke="#0054bb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M304 126 L440 86" stroke="#0054bb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<circle cx="551" cy="38" r="10" fill="#172f41"/>
+<circle cx="585" cy="38" r="10" fill="#172f41"/>
+<circle cx="619" cy="38" r="10" fill="#172f41"/>
+<path d="M563 82 L563 130" stroke="#0054bb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M597 82 L597 130" stroke="#0054bb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M631 82 L631 130" stroke="#0054bb" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

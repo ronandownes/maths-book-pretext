@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="698" height="220" viewBox="0 0 698 220" role="img" aria-labelledby="tables-title">
+<title id="tables-title">One chair along each free edge of a row of square tables</title>
+<rect width="698" height="220" fill="white"/>
+<rect x="66" y="72" width="62" height="62" rx="0" fill="none" stroke="#172f41" stroke-width="2.5"/>
+<circle cx="97" cy="55" r="11" fill="#116544"/>
+<circle cx="97" cy="151" r="11" fill="#116544"/>
+<circle cx="48" cy="103" r="11" fill="#0054bb"/>
+<circle cx="146" cy="103" r="11" fill="#0054bb"/>
+<text x="97" y="199" font-family="Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#172f41">1 table</text>
+<rect x="235" y="72" width="62" height="62" rx="0" fill="none" stroke="#172f41" stroke-width="2.5"/>
+<rect x="297" y="72" width="62" height="62" rx="0" fill="none" stroke="#172f41" stroke-width="2.5"/>
+<circle cx="266" cy="55" r="11" fill="#116544"/>
+<circle cx="266" cy="151" r="11" fill="#116544"/>
+<circle cx="328" cy="55" r="11" fill="#116544"/>
+<circle cx="328" cy="151" r="11" fill="#116544"/>
+<circle cx="217" cy="103" r="11" fill="#0054bb"/>
+<circle cx="377" cy="103" r="11" fill="#0054bb"/>
+<text x="297" y="199" font-family="Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#172f41">2 tables</text>
+<rect x="450" y="72" width="62" height="62" rx="0" fill="none" stroke="#172f41" stroke-width="2.5"/>
+<rect x="512" y="72" width="62" height="62" rx="0" fill="none" stroke="#172f41" stroke-width="2.5"/>
+<rect x="574" y="72" width="62" height="62" rx="0" fill="none" stroke="#172f41" stroke-width="2.5"/>
+<circle cx="481" cy="55" r="11" fill="#116544"/>
+<circle cx="481" cy="151" r="11" fill="#116544"/>
+<circle cx="543" cy="55" r="11" fill="#116544"/>
+<circle cx="543" cy="151" r="11" fill="#116544"/>
+<circle cx="605" cy="55" r="11" fill="#116544"/>
+<circle cx="605" cy="151" r="11" fill="#116544"/>
+<circle cx="432" cy="103" r="11" fill="#0054bb"/>
+<circle cx="654" cy="103" r="11" fill="#0054bb"/>
+<text x="543" y="199" font-family="Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#172f41">3 tables</text>
+</svg>

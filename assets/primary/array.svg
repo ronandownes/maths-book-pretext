@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="250" viewBox="0 0 640 250" role="img" aria-labelledby="array-title">
+<title id="array-title">Four groups of six or six groups of four</title>
+<rect width="640" height="250" fill="white"/>
+<circle cx="55" cy="40" r="8" fill="#172f41"/>
+<circle cx="97" cy="40" r="8" fill="#172f41"/>
+<circle cx="139" cy="40" r="8" fill="#172f41"/>
+<circle cx="181" cy="40" r="8" fill="#172f41"/>
+<circle cx="223" cy="40" r="8" fill="#172f41"/>
+<circle cx="265" cy="40" r="8" fill="#172f41"/>
+<circle cx="55" cy="82" r="8" fill="#172f41"/>
+<circle cx="97" cy="82" r="8" fill="#172f41"/>
+<circle cx="139" cy="82" r="8" fill="#172f41"/>
+<circle cx="181" cy="82" r="8" fill="#172f41"/>
+<circle cx="223" cy="82" r="8" fill="#172f41"/>
+<circle cx="265" cy="82" r="8" fill="#172f41"/>
+<circle cx="55" cy="124" r="8" fill="#172f41"/>
+<circle cx="97" cy="124" r="8" fill="#172f41"/>
+<circle cx="139" cy="124" r="8" fill="#172f41"/>
+<circle cx="181" cy="124" r="8" fill="#172f41"/>
+<circle cx="223" cy="124" r="8" fill="#172f41"/>
+<circle cx="265" cy="124" r="8" fill="#172f41"/>
+<circle cx="55" cy="166" r="8" fill="#172f41"/>
+<circle cx="97" cy="166" r="8" fill="#172f41"/>
+<circle cx="139" cy="166" r="8" fill="#172f41"/>
+<circle cx="181" cy="166" r="8" fill="#172f41"/>
+<circle cx="223" cy="166" r="8" fill="#172f41"/>
+<circle cx="265" cy="166" r="8" fill="#172f41"/>
+<circle cx="375" cy="40" r="8" fill="#172f41"/>
+<circle cx="417" cy="40" r="8" fill="#172f41"/>
+<circle cx="459" cy="40" r="8" fill="#172f41"/>
+<circle cx="501" cy="40" r="8" fill="#172f41"/>
+<circle cx="543" cy="40" r="8" fill="#172f41"/>
+<circle cx="585" cy="40" r="8" fill="#172f41"/>
+<circle cx="375" cy="82" r="8" fill="#172f41"/>
+<circle cx="417" cy="82" r="8" fill="#172f41"/>
+<circle cx="459" cy="82" r="8" fill="#172f41"/>
+<circle cx="501" cy="82" r="8" fill="#172f41"/>
+<circle cx="543" cy="82" r="8" fill="#172f41"/>
+<circle cx="585" cy="82" r="8" fill="#172f41"/>
+<circle cx="375" cy="124" r="8" fill="#172f41"/>
+<circle cx="417" cy="124" r="8" fill="#172f41"/>
+<circle cx="459" cy="124" r="8" fill="#172f41"/>
+<circle cx="501" cy="124" r="8" fill="#172f41"/>
+<circle cx="543" cy="124" r="8" fill="#172f41"/>
+<circle cx="585" cy="124" r="8" fill="#172f41"/>
+<circle cx="375" cy="166" r="8" fill="#172f41"/>
+<circle cx="417" cy="166" r="8" fill="#172f41"/>
+<circle cx="459" cy="166" r="8" fill="#172f41"/>
+<circle cx="501" cy="166" r="8" fill="#172f41"/>
+<circle cx="543" cy="166" r="8" fill="#172f41"/>
+<circle cx="585" cy="166" r="8" fill="#172f41"/>
+<rect x="36" y="23" width="248" height="34" rx="15" fill="none" stroke="#116544" stroke-width="2.5"/>
+<rect x="36" y="65" width="248" height="34" rx="15" fill="none" stroke="#116544" stroke-width="2.5"/>
+<rect x="36" y="107" width="248" height="34" rx="15" fill="none" stroke="#116544" stroke-width="2.5"/>
+<rect x="36" y="149" width="248" height="34" rx="15" fill="none" stroke="#116544" stroke-width="2.5"/>
+<rect x="358" y="21" width="34" height="164" rx="15" fill="none" stroke="#0054bb" stroke-width="2.5"/>
+<rect x="400" y="21" width="34" height="164" rx="15" fill="none" stroke="#0054bb" stroke-width="2.5"/>
+<rect x="442" y="21" width="34" height="164" rx="15" fill="none" stroke="#0054bb" stroke-width="2.5"/>
+<rect x="484" y="21" width="34" height="164" rx="15" fill="none" stroke="#0054bb" stroke-width="2.5"/>
+<rect x="526" y="21" width="34" height="164" rx="15" fill="none" stroke="#0054bb" stroke-width="2.5"/>
+<rect x="568" y="21" width="34" height="164" rx="15" fill="none" stroke="#0054bb" stroke-width="2.5"/>
+<text x="160" y="224" font-family="Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#116544">One plate per row</text>
+<text x="480" y="224" font-family="Helvetica, sans-serif" font-size="24" text-anchor="middle" fill="#0054bb">One plate per column</text>
+</svg>
