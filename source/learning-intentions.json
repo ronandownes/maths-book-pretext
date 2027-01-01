@@ -74,10 +74,10 @@
       "Find a formula for a growing pattern and test it against known stages."
     ],
     "algebra-substitution-intro": [
-      "Substitute values into an algebraic expression while respecting grouping and order of operations."
+      "Check whether a proposed solution makes both sides equal."
     ],
     "algebra-substitution-practice": [
-      "Evaluate expressions correctly for given values, including negative inputs."
+      "Test a negative value in an equation and explain why the brackets matter."
     ],
     "algebra-simplifying-intro": [
       "Identify like terms and simplify expressions by collecting their coefficients."
@@ -116,7 +116,7 @@
       "Represent measurements using variables and relate symbols to lengths or areas."
     ],
     "algebra-vocabulary-definitions": [
-      "Identify and name the components of an algebraic expression accurately."
+      "Explain what each part of the fare equation tells me about the journey."
     ],
     "algebra-context-and-assessment": [
       "Build and interpret an algebraic model for a practical situation."
@@ -128,7 +128,7 @@
       "Use sum, difference, product, quotient and fraction precisely when describing expressions."
     ],
     "algebra-language-practice": [
-      "Translate between verbal descriptions and algebraic expressions."
+      "Choose an equation for a situation and explain how each part of the bill is represented."
     ],
     "expanding-principle": [
       "Explain distribution of multiplication over a grouped sum or difference."

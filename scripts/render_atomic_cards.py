@@ -39,8 +39,8 @@ def build_cards(root, output):
     doc = html.parse(str(page))
     for exercise_id in IDS:
         exercise = source.xpath("//*[@xml:id=$id]", id=exercise_id)[0]
-        questions = exercise.xpath("statement/ol/li/p/m/text()")
-        solutions = exercise.xpath("solution/ol/li")
+        questions = exercise.xpath("statement/p/ol/li/p/m/text()")
+        solutions = exercise.xpath("solution/p/ol/li")
         assert len(questions) == len(solutions) == 6, exercise_id
         title = escape(exercise.findtext("title"))
         pieces = [f'<div class="atomic-practice" id="{exercise_id}"><h3>{title}</h3>',

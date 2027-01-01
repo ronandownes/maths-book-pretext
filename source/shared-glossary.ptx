@@ -26,12 +26,12 @@
   <gi xml:id="glossary-divisible-by"><title>divisible by</title><p>A whole number is divisible by a positive whole number if the division leaves no remainder. Twelve is divisible by three because <m>12=4\times3</m>.</p></gi>
   <gi xml:id="glossary-divisor"><title>divisor</title><p>The divisor is the number we divide by. In <m>13\div3</m>, the divisor is 3. When we say <q>3 is a divisor of 12</q>, we mean that 3 divides 12 exactly.</p></gi>
   <gi xml:id="glossary-equal-groups"><title>equal groups</title><p>Equal groups have the same number of objects in each group. Four groups of three counters make twelve counters.</p></gi>
-  <gi xml:id="glossary-equation"><title>equation</title><p>An equation is a statement. It uses <m>=</m> to say that two expressions have the same value. For example, <m>3+5=4+4</m> is true because both sides equal <m>8</m>.</p></gi>
+  <gi xml:id="glossary-equation"><title>equation</title><p>An equation uses <m>=</m> to say that two quantities have the same value. In <m>x+3=7</m>, both sides describe the final count. The equation is true when <m>x=4</m>.</p></gi>
   <gi xml:id="glossary-equivalence"><title>equivalent expressions</title><p>Expressions that have the same value for every value of the variables for which both are defined.</p></gi>
   <gi xml:id="glossary-estimate"><title>estimate</title><p>An approximate value obtained by reasoning, measurement or calculation.</p></gi>
   <gi xml:id="glossary-event"><title>event</title><p>A subset of the sample space of a random experiment, possibly containing no outcomes, some outcomes or all outcomes.</p></gi>
   <gi xml:id="glossary-expand"><title>expand</title><p>Rewrite a product using the distributive law as a sum or difference of terms.</p></gi>
-  <gi xml:id="glossary-expression"><title>expression</title><p>An expression is a way to write a value. A number on its own, such as <m>8</m>, is an expression. So are <m>3+5</m> and <m>3x+2</m>.</p></gi>
+  <gi xml:id="glossary-expression"><title>expression</title><p>An expression is a way to write a value. In the equation <m>x+3=7</m>, the expression on the left is <m>x+3</m>. The single number <m>7</m> is also an expression.</p></gi>
   <gi xml:id="glossary-factor"><title>factor</title><p>A factor is one of the numbers or expressions you multiply together. Since <m>4\times3=12</m>, both <m>4</m> and <m>3</m> are factors of <m>12</m>. In <m>5x</m>, the factors shown are <m>5</m> and <m>x</m>.</p></gi>
   <gi xml:id="glossary-factor-pair"><title>factor pair</title><p>Two whole numbers that multiply to give a particular total form a factor pair of that total. The numbers 4 and 3 form a factor pair of 12.</p></gi>
   <gi xml:id="glossary-factorisation"><title>factorisation</title><p>Rewrite an expression as a product of factors.</p></gi>
@@ -74,6 +74,7 @@
   <gi xml:id="glossary-term"><title>term</title><p>One of the additive parts of an expression, including its sign. In <m>3x-5</m>, the terms are <m>3x</m> and <m>-5</m>.</p></gi>
   <gi xml:id="glossary-union"><title>union</title><p>The set of elements belonging to at least one of the given sets.</p></gi>
   <gi xml:id="glossary-units-digit"><title>units digit</title><p>The units digit of a whole number is the digit on the far right. It tells how many ones remain after making full groups of ten.</p></gi>
+  <gi xml:id="glossary-unknown"><title>unknown</title><p>A value we want to find. In <m>x+3=7</m>, <m>x</m> stands for the starting count. The added number and the final count are known.</p></gi>
   <gi xml:id="glossary-variable"><title>variable</title><p>A symbol used to represent a quantity whose value may change or may be unknown.</p></gi>
   <gi xml:id="glossary-volume"><title>volume</title><p>The amount of three-dimensional space occupied by an object, measured in cubic units.</p></gi>
   <gi xml:id="glossary-z-score"><title>z-score</title><p>A signed distance from the mean in standard deviation units. For a value <m>x</m>, mean <m>\mu</m> and standard deviation <m>\sigma&gt;0</m>, the z-score is <m>(x-\mu)/\sigma</m>.</p></gi>

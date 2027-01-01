@@ -12,9 +12,12 @@
     <objectives><title>Learning intention</title><ul><li>I can find a missing value on either side of an equation and check both sides.</li></ul></objectives>
     <p>Write eight plus seven on the left of your page. Write nine plus six on the right. Can you put an equals sign between them before doing either sum?</p>
     <p><em>Priors.</em> <m>+</m> means <q>plus</q> and <m>=</m> says <q>has the same value as</q>. Try sliding one of the seven counters across to join the eight.</p>
-    <definition><title>Expression, equation and unknown</title><statement>
-      <p>An <term>expression</term> names a value. <m>8+7</m> and <m>9+6</m> are two expressions for the same number. An <term>equation</term> says that two expressions have equal values. An <term>unknown</term> is a value we need to find.</p>
-      <p><em>Notation.</em> Let the letter <m>x</m>, read <q>ex</q>, stand for the missing number. Read <m>8+7=x+6</m> as <q>eight plus seven has the same value as x plus six</q>. The expression <m>x+6</m> on its own makes no claim about equality.</p>
+    <p><md>8+7=9+6</md></p>
+    <p>Now point to the left-hand side. What do you see there? What could we write on the right if we wanted to use just one number?</p>
+    <definition><title>Equation, expression and unknown</title><statement>
+      <p>An <term>equation</term> says that two quantities have the same value. Here each side gives us a way to write fifteen. We call each of those ways an <term>expression</term>. We could also write <m>8+7=15</m>.</p>
+      <p>Go back to <m>8+7=9+6</m>. Cover the nine. That missing value is the <term>unknown</term>.</p>
+      <p><em>Notation.</em> Let the letter <m>x</m>, read <q>ex</q>, stand for the missing number. Read <m>8+7=x+6</m> as <q>eight plus seven has the same value as x plus six</q>.</p>
     </statement></definition>
     <example>
       <title>Is the answer fifteen?</title>
@@ -45,7 +48,7 @@
         <li><p>Give one of the 24 to the 39. That leaves <m>x=23</m>. Both sides are worth 63.</p></li>
       </ol></p></solution>
     </exercise>
-    <p>Ask a partner to write an equation with the shorter expression on the left. Swap copies. Cover one number. Can you recover the hidden number and check the equality?</p>
+    <p>Ask a partner to write an equation with the shorter expression on the left. Swap copies. Cover one number. Can you recover the hidden number and check the equality? Try the same idea with <xref ref="algebra-first-equations" text="custom">counters hidden in a pocket</xref>.</p>
   </section>
 
   <section xml:id="primary-patterns">

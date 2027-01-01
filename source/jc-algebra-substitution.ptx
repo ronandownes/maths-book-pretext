@@ -2,20 +2,21 @@
 <section xml:id="chapter-algebra-substitution">
   <title>Substitution</title>
   <subsection xml:id="algebra-substitution-intro">
-    <title>Introduction</title>
-    <introduction><p>A variable can stand for a quantity that changes or for a specified value. Substitution replaces the variable with a value while preserving the operations in the expression.</p></introduction>
+    <title>Does my answer work?</title>
+    <p>A friend says the starting count in <m>x+3=7</m> was five. How could you check without opening the pocket?</p>
+    <p><em>Substitution</em> means putting a value in place of a letter. With five in place of <m>x</m>, the left-hand side gives <m>5+3=8</m>. The right-hand side is still seven. Five cannot be the solution. What happens when you try four?</p>
     <p>When substituting negative numbers, use brackets to keep the intended grouping visible.</p>
   </subsection>
   <subsection xml:id="algebra-substitution-practice">
     <title>Worked Example and Practice</title>
     <example xml:id="example-algebra-substitution">
-      <title>Worked example</title>
-      <statement><p>Evaluate 2x²−3 when x=−2.</p></statement>
-      <solution><p>2(−2)²−3=2×4−3=5.</p></solution>
+      <title>Does a negative number work?</title>
+      <statement><p>Is <m>x=-2</m> a solution of <m>2x^2-3=5</m>?</p></statement>
+      <solution><p>The left-hand side becomes <m>2(-2)^2-3=2\times4-3=5</m>. It matches the right-hand side. Yes, <m>-2</m> is a solution. Does <m>2</m> work as well?</p></solution>
     </example>
     <exercise xml:id="exercise-algebra-substitution">
-      <statement><p>Evaluate a²+2a when a=−3.</p></statement>
-      <answer><p>9−6=3.</p></answer>
+      <statement><p>Test the claim that <m>a=-3</m> solves <m>a^2+2a=3</m>. Show both sides.</p></statement>
+      <answer><p>The left-hand side is <m>(-3)^2+2(-3)=9-6=3</m>. The right-hand side is <m>3</m>. The claim is true.</p></answer>
     </exercise>
   </subsection>
 </section>

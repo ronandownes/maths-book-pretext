@@ -4,11 +4,11 @@
   <section xml:id="algebra-equations-intro">
     <title>Equality and the Language of Equations</title>
   <p><em>Priors · <url href="https://ronandownes.github.io/learning-outcomes/primary.html?subject=maths#expressions-and-equations">Number sentences</url>.</em> Draw a picture for <m>3+5=4+\boxed{\phantom{4}}</m>. What belongs in the box? Explain how you could move one counter to check.</p>
-  <p xml:id="algebra-equations-intro-3">Work out <m>3+5</m> and <m>4+4</m>. What do you notice?</p>
-    <p xml:id="eq-recall-expression">An <term>expression</term> is a way to write a value. Here, <m>3+5</m> and <m>4+4</m> are two ways to write <m>8</m>.</p>
-    <p xml:id="eq-read-sign"><em>Notation.</em> Read the equals sign <m>=</m> as “is equal to”.</p>
+    <p xml:id="algebra-equations-intro-3">Remember the <xref ref="algebra-first-equations" text="custom">pocket</xref>. Can two different descriptions give the same total? Decide whether the following equation is true.</p>
+    <p xml:id="eq-read-sign"><em>Notation.</em> Read the equals sign <m>=</m> as <q>is equal to</q>.</p>
     <p xml:id="algebra-equations-intro-4"><md>3+5=4+4</md></p>
-    <p xml:id="algebra-equations-intro-5">Read it aloud. “Three plus five is equal to four plus four.”</p>
+    <p xml:id="algebra-equations-intro-5">Read it aloud. <q>Three plus five is equal to four plus four.</q></p>
+    <p xml:id="eq-recall-expression">What is written on the left-hand side? The <term>expression</term> <m>3+5</m> is one way of writing eight. Point to a second way.</p>
     <definition xml:id="definition-equation-language">
       <title>Equation</title>
       <statement>

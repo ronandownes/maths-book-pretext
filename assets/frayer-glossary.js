@@ -48,12 +48,12 @@
         "One bag with five counters and one with seven"
       ]
     ],
-    "equation":["Work out both sides. If the values match, the equation is true. If they differ, it is false.",["x + 4 = 9","2y = 10","x² − 4 = 0"],["x + 4 is an expression","x > 3 is an inequality","x ∈ A is a membership relation"]],
+    "equation":["Work out both sides. If the values match, the equation is true. If they differ, it is false.",["x + 3 = 7","7 = x + 3","2y = 10"],["x + 3 gives only the left-hand side","x > 3 is an inequality","x ∈ A is a membership relation"]],
     "equivalence":["Identical values on their shared permitted domain.",["2(x + 1) and 2x + 2","(x + 1)² and x² + 2x + 1","x² − 4 and (x − 2)(x + 2)"],["2x + 2 and 2x + 3","(x + 1)² and x² + 1","3(x + 2) and 3x + 2"]],
     "estimate":["Reasoned approximation, not necessarily exact.",["49 × 21 is about 1,000","π is approximately 3.14","A room is roughly 8 m long"],["3 + 4 = 7 is exact","A random guess with no estimation method","Writing π = 3.14 as an exact equality"]],
     "event":["Subset of a sample space.",["Even result on a die: {2,4,6}","Heads from a coin toss: {H}","Any result of a die roll: {1,2,3,4,5,6}"],["Rolling a die is the experiment, not the event","1/6 is a probability, not an event","A bare outcome label 4 is not a set of outcomes"]],
     "expand":["Uses distribution to rewrite a product.",["2(x + 3) → 2x + 6","(x + 1)(x − 1) → x² − 1","−3(2y − 1) → −6y + 3"],["2x + 6 → 2(x + 3) is factorising","x + x → 2x is collecting terms","x + 2 = 5 → x = 3 is solving"]],
-    "expression":["An expression can be a single number, a letter or a calculation. It has no equals sign.",["7","x + 4","sin θ"],["x + 4 = 9 is an equation","x < 2 is an inequality","x ∈ A is a membership statement"]],
+    "expression":["An expression can be a single number, a letter or a calculation. It has no equals sign.",["x + 3 on the left of x + 3 = 7","7 on the right","x on its own"],["x + 3 = 7 is a whole equation","x < 2 is an inequality","x ∈ A is a membership statement"]],
     "factor":[
       "With whole numbers, try making groups. Three is a factor of twelve because twelve counters fit exactly into groups of three.",
       [
@@ -124,6 +124,7 @@
     "surface-area":["Combined outside area of a solid; square units.",["Cube of side 2 cm: 24 cm²","Cuboid 2 × 3 × 4 cm: 52 cm²","Sphere of radius 1 cm: 4π cm²"],["Cube volume 8 cm³ is not surface area","One face of the cube, 4 cm², is not its total surface area","An edge length 2 cm is not an area"]],
     "term":["Additive part of an expression, including its sign.",["3x and −5 are terms in 3x − 5","x², 4x, and 7 are terms in x² + 4x + 7","−y is one term"],["3 and x are factors within the term 3x","Brackets alone are not an additive term","The coefficient 5 in 5x is not itself the whole term"]],
     "union":["Every element in either set, counted once.",["{1,2} ∪ {2,3} = {1,2,3}","A ∪ ∅ = A","A ∪ A = A"],["A ∩ B is intersection","A \\ B is set difference","Listing only shared members gives intersection, not union"]],
+    "unknown":["Which value is missing from the story?",["x in x + 3 = 7","the starting count","the distance in 3x + 5 = 17"],["3 counters added","7 counted at the end","the equals sign"]],
     "variable":["Symbol for an unknown or changing quantity.",["x in 2x + 3","n for the number of students","t representing elapsed time"],["The 5 in 2x + 5 is constant","π is a mathematical constant","cm is a unit of measurement, not a variable"]],
     "volume":["Three-dimensional space occupied; cubic units.",["Cuboid 2 × 3 × 4 cm: 24 cm³","Cube side 3 cm: 27 cm³","Cylinder of radius 1 cm and height 2 cm: 2π cm³"],["Surface area is measured in cm²","Base area alone is not volume","Height in cm is a length, not volume"]],
     "care":["Noticing needs and responding sensitively while maintaining high expectations.",["Checking in with a student","Providing a manageable starting point","Encouraging a student after a mistake"],["Ignoring distress","Making fun of mistakes","Lowering expectations without considering support"]],

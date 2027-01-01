@@ -4,7 +4,7 @@ The [Book Agent](BOOK_AGENT.md) calls on this role when writing or reviewing equ
 
 ## Read the equation
 
-- Start with a familiar calculation. Explain that an expression represents a value. An equation uses `=` to say two expressions have the same value. Check a true case and a false case.
+- Begin with a situation that needs a whole equation. Ask pupils what each side tells them. Only then name the expression on that side and explain it represents a value. Reuse the same equation to introduce each new word or action when needed. Check a true case and a false case.
 - Introduce **left-hand side (LHS)** and **right-hand side (RHS)** in full. Ask pupils to point to each side and read `=` as “is equal to”.
 - Offer **Everyday**, **Classroom** and **Formal** wording. Keep the numbers, symbols, diagrams, reasoning and answers the same. Select Classroom by default and use it in print. Preserve the pupil’s place and working when the wording changes.
 
