@@ -85,7 +85,7 @@
         <li><p>No. Pair the chairs along the sides. The two end chairs form one more pair. With 31, one chair would always be left without a partner.</p></li>
       </ol></p></solution>
     </exercise>
-    <p>Read the rule backwards. <q>Take off the two ends, then halve what remains.</q> How is that like finding the number of counters in a bag in <xref ref="first-year-equations-start" text="title"/>?</p>
+    <p>Read the rule backwards. <q>Take off the two ends, then halve what remains.</q> Try the <xref ref="first-year-equations-start" text="custom">bags of counters</xref> next. What plays the part of the two end chairs?</p>
   </section>
 
   <section xml:id="primary-splitting">

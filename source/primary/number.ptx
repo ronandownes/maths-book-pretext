@@ -31,10 +31,20 @@
           <li><p>Four groups of four make 16. One group is away. Three groups, or 12 people, are present. Revisit <xref ref="primary-fractions" text="custom">equal shares</xref>.</p></li>
           <li><p>Set the three loose crayons aside. Share the other twelve equally. Each box holds six. See <xref ref="primary-equations" text="custom">what the equals sign says</xref>.</p></li>
           <li><p>The rope runs along four edges of three metres each. You need twelve metres. Trace the boundary in <xref ref="primary-area" text="title"/>.</p></li>
-          <li><p>There are two ways to get black and only one to get white. Try <xref ref="primary-chance" text="title"/>.</p></li>
+          <li><p>There are two ways to get black and only one to get white. Try <xref ref="primary-chance" text="custom">a game with four slips of paper</xref>.</p></li>
         </ol></p>
       </solution>
     </exercise>
+    <p><em>Looking for one idea?</em> Pick the sentence closest to the point where you stopped.</p>
+    <p><ul>
+      <li><p>I can count the marks, but I’m unsure what the gaps mean. Try <xref ref="primary-line" text="custom">a number line</xref> or <xref ref="primary-measuring" text="custom">a ruler with a broken end</xref>.</p></li>
+      <li><p>I know the calculation, but exchanging across zero catches me out. Try <xref ref="primary-add-subtract" text="custom">counting up from 198 to 403</xref>.</p></li>
+      <li><p>I can find a half. I’m less sure about <xref ref="primary-decimals" text="custom">hundredths</xref> and <xref ref="primary-percentages" text="custom">percentages</xref>.</p></li>
+      <li><p>I can draw the next picture. I need a <xref ref="primary-patterns" text="custom">rule for any picture</xref>.</p></li>
+      <li><p>I can give directions but mix up the order. Try <xref ref="primary-map" text="custom">finding a stall</xref> or <xref ref="primary-shape" text="custom">sliding and turning a card</xref>.</p></li>
+      <li><p>I subtract times as if they were prices. Compare <xref ref="primary-time-money" text="custom">the clock with the cash box</xref>.</p></li>
+      <li><p>I can read the numbers. I want to know what they tell me. Try <xref ref="primary-data" text="custom">a bar chart</xref> and <xref ref="primary-averages" text="custom">two kinds of average</xref>.</p></li>
+    </ul></p>
     <p>Happy with all six? Take on <xref ref="primary-connections" text="title"/> or begin <xref ref="jc-looking-at-numbers" text="custom">Junior Cycle Number</xref>. Come back whenever you need a reminder.</p>
   </section>
 
@@ -121,7 +131,7 @@
         <li><p><m>1\,000</m>. Ten ones make a ten, ten tens a hundred and ten hundreds a thousand.</p></li>
       </ol></p></solution>
     </exercise>
-    <p>Ask a partner for the value of each 4 in 4,044. Can you phrase three different questions about the same number whose answers are all four? Try asking for a digit rather than its value.</p>
+    <p>Ask a partner for the value of each 4 in 4,044. Now ask for the digit in the thousands place, the tens place and the ones place. How can the same digit have three different values?</p>
   </section>
 
   <section xml:id="primary-line">

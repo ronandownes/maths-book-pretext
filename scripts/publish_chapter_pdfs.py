@@ -74,9 +74,35 @@ def chapter_ranges(pdf, records):
         yield identifier, title, sections, start, end, bookmarks
 
 
-def write_chapter(pdf, target, title, start, end, bookmarks):
+def recap_links(pdf, excerpt, start, end):
+    """Keep the diagnostic and Priors links active when extracting the recap.
+
+    insert_pdf keeps URI links but discards LaTeX named destinations. Resolve
+    those within the booklet and send later references to the full edition.
+    """
+    base = "https://ronandownes.github.io/maths-book-pretext/"
+    for index in range(start, end):
+        page = excerpt[index - start]
+        for link in pdf[index].get_links():
+            dest = link.get("page", -1)
+            if link["kind"] != pymupdf.LINK_NAMED or not 0 <= dest < pdf.page_count:
+                continue
+            if start <= dest < end:
+                # The coordinates of a named destination use the PDF origin.
+                point = link.get("to")
+                to = pymupdf.Point(point) * pdf[dest].transformation_matrix if point else pymupdf.Point(0, 0)
+                page.insert_link({"kind": pymupdf.LINK_GOTO, "from": link["from"],
+                                  "page": dest - start, "to": to})
+            else:
+                page.insert_link({"kind": pymupdf.LINK_URI, "from": link["from"],
+                                  "uri": f"{base}{PDF_RELATIVE.as_posix()}#page={dest + 1}"})
+
+
+def write_chapter(pdf, target, title, start, end, bookmarks, *, recap=False):
     with pymupdf.open() as excerpt:
         excerpt.insert_pdf(pdf, from_page=start, to_page=end - 1, links=True, annots=True)
+        if recap:
+            recap_links(pdf, excerpt, start, end)
         excerpt.set_toc(bookmarks)
         metadata = pdf.metadata.copy()
         metadata["title"] = title + " — First Steps in Maths"
@@ -133,7 +159,7 @@ def publish_primary_recap(source, stage, pdf, manifest):
         for _, name, number in outline:
             if page <= number <= entry["last_pdf_page"] and entry["title"] not in name:
                 bookmarks.append([3, name, number - start])
-    write_chapter(pdf, stage / "downloads" / f"{slug}.pdf", title, start, end, bookmarks)
+    write_chapter(pdf, stage / "downloads" / f"{slug}.pdf", title, start, end, bookmarks, recap=True)
     page = stage / f"{slug}.html"
     html = page.read_text(encoding="utf-8")
     marker = 'id="primary-recap-links"'

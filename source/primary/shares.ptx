@@ -4,7 +4,7 @@
   <introduction>
     <p>I have half a ribbon. You have a quarter of a ribbon. Who has the longer piece? Hold on to your answer. We’ll come back to it.</p>
     <p><em>Are you ready?</em> Share twelve counters equally among three people. Now share the same twelve among four. In which case does each person get more? How many tens make a hundred?</p>
-    <p><em>Priors.</em> Three people get four each. Four people get three each. The smaller group gets more per person. Deal out one counter at a time to see why, or revisit <xref ref="primary-groups" text="title"/>. Ten tens make a hundred. If you need a reminder, see <xref ref="primary-place-value" text="title"/>.</p>
+    <p><em>Priors.</em> Three people get four each. Four people get three each. The smaller group gets more per person. Deal out one counter at a time to see why, or revisit <xref ref="primary-groups" text="custom">sharing into equal groups</xref>. Ten tens make a hundred. If you need a reminder, see <xref ref="primary-place-value" text="custom">bundling sticks into tens</xref>.</p>
     <p><em>Learning intention.</em> I can identify the whole, express a share as a fraction, a decimal or a percentage and work out how much it represents.</p>
   </introduction>
 
@@ -126,7 +126,7 @@
         </ol></p>
       </solution>
     </exercise>
-    <p>Try a different pair of lengths in <xref ref="first-year-decimals-start" text="title"/>.</p>
+    <p>Can you <xref ref="first-year-decimals-start" text="custom">compare two more lengths</xref> without a metre stick?</p>
   </section>
 
   <section xml:id="primary-percentages">
