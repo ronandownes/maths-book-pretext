@@ -41,8 +41,8 @@
         </ol></p>
       </solution>
     </exercise>
-    <p xml:id="primary-choose"><em>Looking for one idea?</em> Pick the sentence closest to the point where you stopped.</p>
-    <p><ul>
+    <p xml:id="primary-choose"><em>Looking for one idea?</em> Pick the sentence closest to the point where you stopped.
+    <ul>
       <li><p>I’m happy counting. Take me to <xref ref="looking-counting" text="custom">the challenge about the largest natural number</xref>.</p></li>
       <li><p>I can count the marks, but I’m unsure what the gaps mean. Try <xref ref="primary-line" text="custom">a number line</xref> or <xref ref="primary-measuring" text="custom">a ruler with a broken end</xref>.</p></li>
       <li><p>I know the calculation, but exchanging across zero catches me out. Try <xref ref="primary-add-subtract" text="custom">counting up from 198 to 403</xref>.</p></li>
